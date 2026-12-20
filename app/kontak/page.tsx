@@ -6,6 +6,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SITE, CONTACT, LOCATION } from "@/content/site";
 import { CONTACT_FAQ } from "@/content/faq";
 import { PAGES, buildMetadata } from "@/content/seo";
+import { ContentFigure } from "@/components/ContentFigure";
 
 export const metadata = buildMetadata(PAGES.kontak);
 
@@ -106,6 +107,14 @@ export default function Kontak() {
             </Link>
             .
           </p>
+          <ContentFigure
+            src="/images/kamera-cctv-bullet-plafon-tebet.webp"
+            alt="Kamera CCTV bullet putih terpasang di sudut plafon, di Tebet"
+            width={960}
+            height={540}
+            caption="Kamera hasil pemasangan tim kami di Tebet, Jakarta Selatan."
+            className="mt-8"
+          />
         </div>
       </section>
 

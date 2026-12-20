@@ -28,6 +28,9 @@ const pages = [
   { file: "harga-pasang-cctv-2-kamera/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv-2-kamera/", keyword: "harga pasang cctv 2 kamera" },
 ];
 
+// Bawaan jumlah gambar isi minimal per halaman. Halaman jenis tempat dan area per kota memakai minImages: 4, artikel minImages: 2.
+const MIN_CONTENT_IMAGES = 1;
+
 let failures = 0;
 function check(ok, label, detail = "") {
   console.log(`${ok ? "OK   " : "GAGAL"} ${label}${detail ? ` (${detail})` : ""}`);
@@ -162,6 +165,12 @@ for (const page of pages) {
   }
 
   const imgs = [...html.matchAll(/<img[^>]*>/g)].map((m) => m[0]);
+
+  // ── Jumlah gambar isi di <main> (aturan di references/images.md, "Jumlah gambar per halaman") ──
+  const mainHtml = (html.match(/<main[\s\S]*<\/main>/) || [""])[0];
+  const contentImages = (mainHtml.match(/<img[^>]*>/g) || []).length;
+  const minImages = page.minImages ?? MIN_CONTENT_IMAGES;
+  check(contentImages >= minImages, `minimal ${minImages} gambar isi di <main>`, `${contentImages} gambar`);
   for (const img of imgs) {
     const ok = /alt="[^"]+"/.test(img) && /width="/.test(img) && /height="/.test(img);
     check(ok, "gambar punya alt, width, height", img.slice(0, 60));

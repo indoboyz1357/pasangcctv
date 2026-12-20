@@ -74,7 +74,7 @@ Semua poin harus lolos. Laporkan hasil **tiap poin** ke pemilik (lolos atau gaga
 | 5 | Minimal 1 halaman lain menautkan ke halaman ini dari isi halamannya (link masuk kontekstual) | Otomatis |
 | 6 | Anchor semua link internal tercatat di `references/internal-links.md` | Manual |
 | 7 | Schema JSON-LD valid, dan isinya sama dengan teks yang tampil | Otomatis (valid JSON) dan manual (isi, Rich Results Test atau validator.schema.org) |
-| 8 | Semua gambar punya `alt`, `width`, dan `height` | Otomatis |
+| 8 | Semua gambar punya `alt`, `width`, dan `height`, dan jumlah gambar isi memenuhi tabel "Jumlah gambar per halaman" di `references/images.md` | Otomatis |
 | 9 | Title dan meta description unik, tidak sama dengan halaman lain | Otomatis |
 | 10 | Tidak ada klaim tanpa bukti: semua angka dari `stats.md`, tidak ada klaim terlarang di `claims.md` | Manual |
 | 11 | Cek suara: tidak ada yang cocok dengan "Tells that it's AI-written" di `references/voice.md` | Manual |

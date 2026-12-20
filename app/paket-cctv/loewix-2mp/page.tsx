@@ -7,6 +7,7 @@ import { SITE, WARRANTY } from "@/content/site";
 import { LOEWIX_ITEMIZED, EXTRA_CABLE } from "@/content/packages";
 import { LOEWIX_FAQ } from "@/content/faq";
 import { PAGES, buildMetadata } from "@/content/seo";
+import { ContentFigure } from "@/components/ContentFigure";
 
 export const metadata = buildMetadata(PAGES.loewix2mp);
 
@@ -134,6 +135,14 @@ export default function Loewix2mpPage() {
             </Link>
             .
           </p>
+          <ContentFigure
+            src="/images/ilustrasi-power-supply-konektor-cctv.webp"
+            alt="Ilustrasi power supply, adaptor, kabel, dan konektor CCTV di atas meja putih"
+            width={960}
+            height={524}
+            caption="Ilustrasi. Paket Loewix 2MP sudah termasuk power supply dan konektor."
+            className="mt-8"
+          />
         </div>
       </section>
 

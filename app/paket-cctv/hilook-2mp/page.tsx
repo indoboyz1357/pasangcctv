@@ -7,6 +7,7 @@ import { SITE, WARRANTY } from "@/content/site";
 import { HILOOK_2MP_ITEMIZED, EXTRA_CABLE } from "@/content/packages";
 import { HILOOK_2MP_FAQ } from "@/content/faq";
 import { PAGES, buildMetadata } from "@/content/seo";
+import { ContentFigure } from "@/components/ContentFigure";
 
 export const metadata = buildMetadata(PAGES.hilook2mp);
 
@@ -138,6 +139,14 @@ export default function Hilook2mpPage() {
             </Link>
             .
           </p>
+          <ContentFigure
+            src="/images/ilustrasi-kotak-kamera-hilook-hikvision.webp"
+            alt="Ilustrasi kotak kamera HiLook dan Hikvision beserta DVR di atas meja pajang"
+            width={960}
+            height={524}
+            caption="Ilustrasi. HiLook adalah merek di bawah Hikvision. Barang di gambar tidak sama persis dengan isi paket."
+            className="mt-8"
+          />
         </div>
       </section>
 

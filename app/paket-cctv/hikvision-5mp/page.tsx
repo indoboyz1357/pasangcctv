@@ -7,6 +7,7 @@ import { SITE, WARRANTY } from "@/content/site";
 import { HIKVISION_5MP_ITEMIZED, EXTRA_CABLE } from "@/content/packages";
 import { HIKVISION_5MP_FAQ } from "@/content/faq";
 import { PAGES, buildMetadata } from "@/content/seo";
+import { ContentFigure } from "@/components/ContentFigure";
 
 export const metadata = buildMetadata(PAGES.hikvision5mp);
 
@@ -133,6 +134,14 @@ export default function Hikvision5mpPage() {
             </Link>
             .
           </p>
+          <ContentFigure
+            src="/images/ilustrasi-dvr-dan-kamera-hilook-hikvision.webp"
+            alt="Ilustrasi DVR HiLook dan Hikvision dengan kamera, gulungan kabel, dan konektor"
+            width={960}
+            height={524}
+            caption="Ilustrasi. Model DVR dan kamera di gambar tidak sama dengan isi paket."
+            className="mt-8"
+          />
         </div>
       </section>
 

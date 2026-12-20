@@ -106,7 +106,8 @@ Detail lengkap ada di `references/images.md` bagian "Alur gambar dari stok-gamba
 
 - Gambar mentah ada di `stok-gambar/` dan arsipnya di `gambar-terpakai/`. Keduanya tidak masuk git
 - Katalog ada di `references/katalog-gambar.md`. Saat stok bertambah, tambahkan hanya file baru
-- Halaman baru memakai 4 gambar yang dipilih dari katalog. Setelah dipakai, file asli dipindahkan ke `gambar-terpakai/`, tidak dihapus. Satu gambar hanya boleh dipakai sekali
+- Setiap halaman wajib punya gambar isi di `<main>`: minimal 1 untuk beranda, harga, paket, tentang, kontak, dan area; minimal 4 untuk halaman jenis tempat dan area per kota; minimal 2 untuk artikel. Tabel lengkap di `references/images.md` bagian "Jumlah gambar per halaman", diperiksa otomatis oleh `seo-check.mjs`
+- Gambar dipilih dari katalog. Setelah dipakai, file asli dipindahkan ke `gambar-terpakai/`, tidak dihapus. Satu gambar hanya boleh dipakai sekali
 - Kalau stok kurang atau tidak ada gambar yang cocok untuk satu slot, berhenti dan minta tambahan ke pemilik
 - Hanya gambar yang tercatat di `references/images.md` yang boleh tampil di halaman
 

@@ -7,6 +7,7 @@ import { SITE, WARRANTY } from "@/content/site";
 import { HIKVISION_2MP_ITEMIZED, EXTRA_CABLE } from "@/content/packages";
 import { HIKVISION_2MP_FAQ } from "@/content/faq";
 import { PAGES, buildMetadata } from "@/content/seo";
+import { ContentFigure } from "@/components/ContentFigure";
 
 export const metadata = buildMetadata(PAGES.hikvision2mp);
 
@@ -141,6 +142,14 @@ export default function Hikvision2mpPage() {
             </Link>
             .
           </p>
+          <ContentFigure
+            src="/images/ilustrasi-kamera-dvr-hikvision.webp"
+            alt="Ilustrasi kamera bullet Hikvision dengan kotaknya, DVR, power supply, dan kabel di atas meja kayu"
+            width={960}
+            height={524}
+            caption="Ilustrasi. Isi dan jumlah barang di gambar tidak sama persis dengan isi paket."
+            className="mt-8"
+          />
         </div>
       </section>
 

@@ -8,6 +8,7 @@ import { SITE } from "@/content/site";
 import { SERIES, PAYMENT_NOTES, EXTRA_CABLE } from "@/content/packages";
 import { PACKAGE_FAQ } from "@/content/faq";
 import { PAGES, buildMetadata } from "@/content/seo";
+import { ContentFigure } from "@/components/ContentFigure";
 
 export const metadata = buildMetadata(PAGES.paket);
 
@@ -118,6 +119,14 @@ export default function PaketCCTV() {
             </Link>{" "}
             kami melayani seluruh wilayah Jabodetabek.
           </p>
+          <ContentFigure
+            src="/images/ilustrasi-jenis-kamera-cctv.webp"
+            alt="Ilustrasi berbagai jenis kamera CCTV, seperti dome, bullet, dan PTZ, di atas latar biru gelap"
+            width={960}
+            height={524}
+            caption="Ilustrasi berbagai jenis kamera CCTV. Semua paket di halaman ini memakai kamera analog Loewix, HiLook, dan Hikvision."
+            className="mt-8"
+          />
         </div>
       </section>
 

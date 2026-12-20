@@ -7,6 +7,7 @@ import { SITE, WARRANTY } from "@/content/site";
 import { HILOOK_5MP_ITEMIZED, EXTRA_CABLE } from "@/content/packages";
 import { HILOOK_5MP_FAQ } from "@/content/faq";
 import { PAGES, buildMetadata } from "@/content/seo";
+import { ContentFigure } from "@/components/ContentFigure";
 
 export const metadata = buildMetadata(PAGES.hilook5mp);
 
@@ -134,6 +135,14 @@ export default function Hilook5mpPage() {
             </Link>
             .
           </p>
+          <ContentFigure
+            src="/images/ilustrasi-kamera-bullet-hikvision-hilook.webp"
+            alt="Ilustrasi kamera bullet Hikvision dan kamera bullet HiLook yang saling berhadapan"
+            width={960}
+            height={524}
+            caption="Ilustrasi kamera bullet Hikvision dan HiLook. Model di gambar tidak sama persis dengan kamera di paket."
+            className="mt-8"
+          />
         </div>
       </section>
 

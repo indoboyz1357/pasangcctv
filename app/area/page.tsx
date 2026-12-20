@@ -6,6 +6,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SITE } from "@/content/site";
 import { AREA_FAQ } from "@/content/faq";
 import { PAGES, buildMetadata } from "@/content/seo";
+import { ContentFigure } from "@/components/ContentFigure";
 
 export const metadata = buildMetadata(PAGES.area);
 
@@ -123,6 +124,14 @@ export default function AreaLayanan() {
             </Link>
             .
           </p>
+          <ContentFigure
+            src="/images/kamera-cctv-dinding-kemayoran.webp"
+            alt="Kamera CCTV terpasang di dinding atas bangunan dengan pipa kabel, di Kemayoran"
+            width={960}
+            height={540}
+            caption="Kamera hasil pemasangan tim kami di Kemayoran, Jakarta Pusat."
+            className="mt-8"
+          />
         </div>
       </section>
 

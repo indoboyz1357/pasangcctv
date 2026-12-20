@@ -35,6 +35,7 @@ Ditetapkan pemilik pada 2026-12-20. Berlaku untuk semua halaman baru.
 
 ### Aturan isi gambar
 
+- Orang tidak ditampilkan, termasuk teknisi yang wajahnya tidak terlihat (`stats.md`: "tanpa foto orang", keputusan pemilik 2026-10-31). Gambar dengan orang sebagai objek utama: tandai "tidak cocok".
 - Wajah atau pelat nomor terlihat: tandai "tidak cocok" di katalog. Jangan diburamkan, jangan dipilih. Aturan ini menggantikan opsi "diburamkan" di bagian Aturan pakai untuk gambar dari stok.
 - Gambar buatan AI hanya boleh dipakai dengan keterangan "ilustrasi", sebagai ilustrasi umum. Tidak boleh dipakai di halaman portofolio, ulasan, atau studi kasus (keputusan pemilik 2026-12-20).
 - Gambar yang memuat teks klaim atau merek pihak lain (misalnya "Bergaransi Resmi", "Tanpa DP", "Terbaik", nama usaha lain): tandai "tidak cocok" (keputusan pemilik 2026-12-20).
@@ -49,10 +50,30 @@ Ditetapkan pemilik pada 2026-12-20. Berlaku untuk semua halaman baru.
 - Untuk menghemat proses, gambar dilihat satu per satu dalam ukuran kecil.
 - Saat stok bertambah, katalog diperbarui hanya untuk file baru. File lama tidak dilihat ulang.
 
+### Jumlah gambar per halaman (aturan 2026-12-21)
+
+Google tidak menetapkan jumlah minimal gambar. Yang dinilai adalah gambar yang relevan dengan teks di dekatnya, asli (bukan stok umum), dengan alt yang deskriptif, nama file yang menjelaskan isi, serta `width` dan `height` agar tidak terjadi pergeseran tata letak (CLS). Halaman tanpa gambar kehilangan peluang tampil di Google Images, tampil kurang menarik di hasil pencarian, dan lebih sulit dibaca. Karena itu situs ini memakai aturan sendiri:
+
+| Jenis halaman | Minimal | Disarankan |
+|---|---|---|
+| Beranda | 1 | 1 sampai 2 |
+| Halaman harga dan paket (termasuk halaman per seri dan per jumlah kamera) | 1 | 2 |
+| Halaman jenis tempat (rumah, ruko, kantor, gudang) dan halaman area per kota | 4 | 4 |
+| Tentang, kontak, dan area | 1 | 1 sampai 3 |
+| Artikel | 2 | 1 gambar untuk sekitar setiap 300 sampai 500 kata |
+
+Aturan pendukung:
+- Yang dihitung hanya gambar isi di dalam `<main>`. Logo, ikon SVG, favicon, dan gambar Open Graph tidak dihitung.
+- Gambar pertama diletakkan di bagian atas halaman atau di dekat H2 pertama, dan isinya berhubungan langsung dengan topik halaman.
+- Setiap gambar harus menambah informasi (isi paket, hasil pemasangan, tampilan rekaman). Gambar yang hanya pengisi tidak dipakai.
+- Foto asli hasil pekerjaan didahulukan. Ilustrasi AI dipakai kalau tidak ada foto asli yang cocok, dengan keterangan "Ilustrasi".
+- Jumlah minimal diperiksa otomatis oleh `scripts/seo-check.mjs` (kolom `minImages` di daftar halaman, bawaan 1).
+- Kalau stok tidak cukup untuk memenuhi jumlah minimal, halaman belum boleh dianggap selesai. Minta tambahan gambar ke pemilik.
+
 ### Memakai gambar untuk halaman baru
 
-1. Pilih gambar dari katalog: halaman harga 1 sampai 2 gambar, halaman jenis tempat (rumah, ruko, kantor, gudang) 4 gambar, halaman lain 4 gambar kecuali pemilik menentukan lain (keputusan pemilik 2026-12-20). Pemilihan dilakukan dari isi katalog, bukan dengan melihat semua gambar.
-2. Lihat keempat gambar itu dalam ukuran penuh, lalu tulis alt text yang deskriptif.
+1. Pilih gambar dari katalog sesuai tabel "Jumlah gambar per halaman" di atas. Pemilihan dilakukan dari isi katalog, bukan dengan melihat semua gambar.
+2. Lihat semua gambar yang dipilih dalam ukuran penuh, lalu tulis alt text yang deskriptif.
 3. Jika foto memuat watermark CCTVGO.ID, timpa dulu dengan `scripts/ganti-watermark.py` dan lihat hasilnya. Lalu resize ke ukuran slot (lebar maksimal 1200 px), convert ke WebP dengan nama file berbahasa Indonesia yang menjelaskan isi (tanpa "cctvgo"), lalu simpan di `public/images/`. Ukuran file di bawah 200 KB.
 4. Catat di file ini, di bagian halaman tersebut: file lokal, nama file asal, alt.
 5. Pindahkan file asli dari `stok-gambar/` ke `gambar-terpakai/`. Jangan dihapus.
@@ -74,6 +95,14 @@ Ditetapkan pemilik pada 2026-12-20. Berlaku untuk semua halaman baru.
 | Harga pasang CCTV (/harga-pasang-cctv/), bagian isi harga | `public/images/ilustrasi-isi-paket-cctv.webp` (960x524, 40 KB). Asal: katalog nomor 64 `harga-paket-cctv-4-kamera.webp`, ilustrasi AI, keterangan "Ilustrasi" wajib tampil. Status: boleh (ilustrasi umum) | Ilustrasi isi paket CCTV: beberapa kamera bullet dan dome, DVR, kotak power supply, gulungan kabel, dan konektor |
 | Harga pasang CCTV 2 kamera (/harga-pasang-cctv-2-kamera/), bagian isi paket | `public/images/ilustrasi-monitor-dvr-4-channel.webp` (960x540, 38 KB). Asal: katalog nomor 10 `Modern CCTV Monitoring Setup.webp`, ilustrasi AI, keterangan "Ilustrasi" wajib tampil. Status: boleh (ilustrasi umum) | Ilustrasi monitor yang menampilkan empat kanal rekaman CCTV di atas DVR, dengan satu kamera bullet terpasang di dinding |
 | Harga pasang CCTV 2 kamera (/harga-pasang-cctv-2-kamera/), bagian kapan 2 kamera cukup | `public/images/kamera-cctv-tiang-teras-rumah.webp` (720x464, 10 KB). Asal: katalog nomor 49 `foto jasa pasang cctv karawaci.webp`, foto asli pemilik. Dipotong (x 120 sampai 1020, y 0 sampai 580) sehingga watermark CCTVGO.ID terbuang. Kompresi asli berat, tampil maksimal 720 px. Status: boleh | Kamera CCTV bullet terpasang di tiang teras rumah, menghadap ke halaman depan |
+| Paket (/paket-cctv/), header (2026-12-21) | `public/images/ilustrasi-jenis-kamera-cctv.webp` (960x524, 55 KB). Asal: katalog nomor 9 `Kenali 7 jenis kamera CCTV dan fungsinya.webp`, ilustrasi AI. Status: boleh | Ilustrasi berbagai jenis kamera CCTV, seperti dome, bullet, dan PTZ, di atas latar biru gelap |
+| Loewix 2MP (/paket-cctv/loewix-2mp/), header (2026-12-21) | `public/images/ilustrasi-power-supply-konektor-cctv.webp` (960x524, 46 KB). Asal: katalog nomor 32 `Whisk_a527d2fcc2c1144bd8c4f3f46f2224e8dr.webp`, ilustrasi AI. Status: boleh | Ilustrasi power supply, adaptor, kabel, dan konektor CCTV di atas meja putih |
+| HiLook 2MP (/paket-cctv/hilook-2mp/), header (2026-12-21) | `public/images/ilustrasi-kotak-kamera-hilook-hikvision.webp` (960x524, 39 KB). Asal: katalog nomor 44 `display.webp`, ilustrasi AI. Status: boleh | Ilustrasi kotak kamera HiLook dan Hikvision beserta DVR di atas meja pajang |
+| HiLook 5MP (/paket-cctv/hilook-5mp/), header (2026-12-21) | `public/images/ilustrasi-kamera-bullet-hikvision-hilook.webp` (960x524, 19 KB). Asal: katalog nomor 6 `Hikvision vs HiLook.webp`, ilustrasi AI. Status: boleh | Ilustrasi kamera bullet Hikvision dan kamera bullet HiLook yang saling berhadapan |
+| Hikvision 2MP (/paket-cctv/hikvision-2mp/), header (2026-12-21) | `public/images/ilustrasi-kamera-dvr-hikvision.webp` (960x524, 41 KB). Asal: katalog nomor 36 `Whisk_d737f0f5da4ecca8ebf487f9d0457239dr.webp`, ilustrasi AI. Status: boleh | Ilustrasi kamera bullet Hikvision dengan kotaknya, DVR, power supply, dan kabel di atas meja kayu |
+| Hikvision 5MP (/paket-cctv/hikvision-5mp/), header (2026-12-21) | `public/images/ilustrasi-dvr-dan-kamera-hilook-hikvision.webp` (960x524, 34 KB). Asal: katalog nomor 83 `jasa-pasang-cctv-tangerang.webp`, ilustrasi AI (model DVR di gambar fiktif, keterangan menyebut tidak sama dengan isi paket). Status: boleh | Ilustrasi DVR HiLook dan Hikvision dengan kamera, gulungan kabel, dan konektor |
+| Area (/area/), header (2026-12-21) | `public/images/kamera-cctv-dinding-kemayoran.webp` (960x540, 14 KB). Asal: katalog nomor 52 `foto jasa pasang cctv kemayoran.webp`, foto asli, watermark diganti (posisi manual kiri atas). Status: boleh | Kamera CCTV terpasang di dinding atas bangunan dengan pipa kabel, di Kemayoran |
+| Kontak (/kontak/), header (2026-12-21) | `public/images/kamera-cctv-bullet-plafon-tebet.webp` (960x540, 7 KB). Asal: katalog nomor 77 `jasa pasang cctv tebet.webp`, foto asli, watermark diganti (posisi manual kanan bawah). Status: boleh | Kamera CCTV bullet putih terpasang di sudut plafon, di Tebet |
 
 Nama file lokal sengaja tidak memuat "cctvgo". Foto asli di Cloudinary bernama `cctvgo_2.webp`. Aturan: gambar dengan nama berawalan "cctvgo" (termasuk `cctvgo_4` dan `cctvgo_5` di bawah) harus diunduh dan diganti namanya sebelum dipakai di halaman. `scripts/seo-check.mjs` menolak nama gambar yang memuat "cctvgo".
 
