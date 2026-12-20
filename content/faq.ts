@@ -4,7 +4,7 @@
 // Jangan menambah FAQ tanpa mengecek kebenarannya (lihat references/faq-bank.md dan claims.md).
 
 import { CONTACT } from "@/content/site";
-import { getPackage, EXTRA_CABLE } from "@/content/packages";
+import { getPackage, EXTRA_CABLE, LABOR_ONLY_PER_CAMERA_FORMATTED } from "@/content/packages";
 
 export interface FaqItem {
   question: string;
@@ -312,3 +312,43 @@ export const HIKVISION_2MP_FAQ: FaqItem[] = [
   },
 ];
 
+
+// FAQ halaman /harga-pasang-cctv/ (brief disetujui pemilik 2026-12-20).
+// Tarif jasa pasang saja diambil dari content/packages.ts (LABOR_ONLY_PER_CAMERA).
+const loewix2 = getPackage("loewix-2mp", 2).priceFormatted;
+
+export const PRICE_PAGE_FAQ: FaqItem[] = [
+  {
+    question: "Apakah harga paket sudah termasuk pemasangan?",
+    answer:
+      "Ya. Semua harga paket di halaman ini sudah termasuk kamera, DVR, hard disk, power supply, konektor, kabel, pemasangan, dan setting ke HP.",
+  },
+  {
+    question: "Berapa biaya pasang CCTV per titik?",
+    answer: `Kalau perangkat sudah Anda punya, ongkos pemasangan ${LABOR_ONLY_PER_CAMERA_FORMATTED} per kamera. Bahan seperti kabel, konektor, dan power supply dihitung terpisah. Kalau perangkat belum ada, paket terpasang mulai ${loewix2} untuk 2 kamera Loewix 2MP.`,
+  },
+  {
+    question: "Berapa biaya kabel di luar paket?",
+    answer: `Setiap paket mendapat jatah kabel 20 meter per kamera. Kabel yang melebihi jatah dikenakan ${coaxial.priceFormatted} per meter untuk kabel coaxial RG59+P.`,
+  },
+  {
+    question: "Apakah survei lokasi gratis?",
+    answer:
+      "Ya, survei lokasi gratis di wilayah Jabodetabek. Teknisi datang untuk memeriksa denah dan jalur kabel sebelum pemasangan.",
+  },
+  {
+    question: "Bagaimana cara pembayaran?",
+    answer:
+      "Paket 2 sampai 8 kamera dibayar setelah pemasangan selesai. Paket 9 sampai 16 kamera memakai uang muka 50 persen, sisanya dibayar setelah pemasangan.",
+  },
+  {
+    question: "Berapa lama garansinya?",
+    answer:
+      "Kamera Loewix bergaransi 1 tahun. Kamera HiLook dan Hikvision bergaransi 2 tahun. Pemasangan oleh tim kami bergaransi 3 bulan, termasuk untuk jasa pasang saja.",
+  },
+  {
+    question: "Apakah CCTV bisa dipantau dari HP?",
+    answer:
+      "Bisa. Setting ke HP sudah termasuk dalam semua paket, dan teknisi mengajari cara melihat rekaman dari HP setelah pemasangan.",
+  },
+];

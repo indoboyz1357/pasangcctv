@@ -2,6 +2,8 @@
 // Jalankan setelah build: npm run build && node scripts/seo-check.mjs
 // Memeriksa title, meta description, canonical, H1, JSON-LD, jumlah kata (800-2000),
 // keyword density (0.5-2%), broken internal links, gambar, sitemap, dan robots.
+// Juga gerbang kualitas dari references/page-quality-standard.md (Langkah 6) yang bisa diotomatisasi:
+// keyword di H1/title/meta, link internal kontekstual keluar dan masuk, serta title/meta unik.
 // Keluar dengan kode 1 jika ada kegagalan.
 
 import { readFileSync, existsSync, readdirSync, statSync } from "fs";
@@ -22,6 +24,7 @@ const pages = [
   { file: "paket-cctv/hikvision-2mp/index.html", url: "https://pasangcctv.my.id/paket-cctv/hikvision-2mp/", keyword: "paket cctv hikvision 2mp" },
   { file: "paket-cctv/hilook-5mp/index.html", url: "https://pasangcctv.my.id/paket-cctv/hilook-5mp/", keyword: "paket cctv hilook 5mp" },
   { file: "paket-cctv/hikvision-5mp/index.html", url: "https://pasangcctv.my.id/paket-cctv/hikvision-5mp/", keyword: "paket cctv hikvision 5mp" },
+  { file: "harga-pasang-cctv/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv/", keyword: "harga pasang cctv" },
 ];
 
 let failures = 0;
@@ -35,6 +38,37 @@ function first(re, html) {
   return m ? m[1] : "";
 }
 
+// Ubah potongan HTML menjadi teks biasa: buang tag, ubah entitas umum, rapikan spasi.
+function toText(fragment) {
+  return fragment
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Link internal kontekstual: link ke halaman lain di dalam <main>, di luar navbar, breadcrumb,
+// header, dan footer. Aset (_next, og, images, ikon) dan link ke diri sendiri tidak dihitung.
+function contextualLinks(html, selfPath) {
+  const main = first(/<main[^>]*>([\s\S]*?)<\/main>/, html)
+    .replace(/<nav[\s\S]*?<\/nav>/gi, " ")
+    .replace(/<header[\s\S]*?<\/header>/gi, " ")
+    .replace(/<footer[\s\S]*?<\/footer>/gi, " ");
+  const hrefs = [...main.matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1]);
+  return new Set(
+    hrefs.filter((h) => !/^\/(_next|og|images)\/|^\/(favicon|apple-icon|icon)/.test(h) && h !== selfPath)
+  );
+}
+
+const MIN_CONTEXTUAL_OUT = 3;
+const MIN_CONTEXTUAL_IN = 1;
+const seenTitles = new Map();
+const seenDescs = new Map();
+const outLinks = new Map();
+
 for (const page of pages) {
   const path = join(outDir, page.file);
   console.log(`\n== ${page.url}`);
@@ -44,10 +78,10 @@ for (const page of pages) {
   }
   const html = readFileSync(path, "utf8");
 
-  const title = first(/<title>([^<]*)<\/title>/, html);
+  const title = toText(first(/<title>([^<]*)<\/title>/, html));
   check(title.length > 0 && title.length <= 60, "title 60 karakter atau kurang", `${title.length}: ${title}`);
 
-  const desc = first(/<meta name="description" content="([^"]*)"/, html);
+  const desc = toText(first(/<meta name="description" content="([^"]*)"/, html));
   check(desc.length >= 140 && desc.length <= 155, "meta description 140 sampai 155 karakter", `${desc.length}`);
 
   const canonical = first(/<link rel="canonical" href="([^"]*)"/, html);
@@ -55,6 +89,18 @@ for (const page of pages) {
 
   const h1 = (html.match(/<h1[\s>]/g) || []).length;
   check(h1 === 1, "tepat satu H1", `${h1}`);
+  const h1Text = toText(first(/<h1[^>]*>([\s\S]*?)<\/h1>/, html));
+
+  const selfPath = new URL(page.url).pathname;
+  seenTitles.set(page.url, title);
+  seenDescs.set(page.url, desc);
+  const links = contextualLinks(html, selfPath);
+  outLinks.set(selfPath, links);
+  check(
+    links.size >= MIN_CONTEXTUAL_OUT,
+    `minimal ${MIN_CONTEXTUAL_OUT} link internal kontekstual keluar`,
+    `${links.size}: ${[...links].join(", ") || "-"}`
+  );
 
   // ── Jumlah kata & Keyword density ──
   const plainText = html
@@ -76,6 +122,8 @@ for (const page of pages) {
     const first100 = words.slice(0, 100).join(" ").toLowerCase();
     check(first100.includes(page.keyword.toLowerCase()), "keyword ada di 100 kata pertama");
     check(title.toLowerCase().includes(page.keyword.toLowerCase()), "title memuat keyword utama");
+    check(h1Text.toLowerCase().includes(page.keyword.toLowerCase()), "H1 memuat keyword utama", h1Text);
+    check(desc.toLowerCase().includes(page.keyword.toLowerCase()), "meta description memuat keyword utama");
   }
 
   // ── Pemeriksaan broken internal links ──
@@ -124,6 +172,26 @@ for (const page of pages) {
 
   check(!/Rp2\.350\.000/.test(html), "tidak ada harga lama Rp2.350.000");
   check(!/garansi resmi/i.test(html), "tidak ada klaim 'garansi resmi'");
+}
+
+console.log("\n== link internal kontekstual masuk");
+for (const page of pages) {
+  const selfPath = new URL(page.url).pathname;
+  const from = [...outLinks].filter(([src, links]) => src !== selfPath && links.has(selfPath)).map(([src]) => src);
+  check(
+    from.length >= MIN_CONTEXTUAL_IN,
+    `minimal ${MIN_CONTEXTUAL_IN} halaman lain menautkan dari isi halamannya`,
+    `${selfPath} <- ${from.join(", ") || "-"}`
+  );
+}
+
+console.log("\n== title dan meta description unik");
+for (const [label, seen] of [["title", seenTitles], ["meta description", seenDescs]]) {
+  const byValue = new Map();
+  for (const [url, value] of seen) byValue.set(value, [...(byValue.get(value) || []), url]);
+  for (const [value, urls] of byValue) {
+    check(urls.length === 1, `${label} unik`, urls.length === 1 ? urls[0] : `sama di ${urls.join(", ")}: ${value}`);
+  }
 }
 
 console.log("\n== ukuran file gambar");

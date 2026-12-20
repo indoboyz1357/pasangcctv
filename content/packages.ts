@@ -2,6 +2,7 @@
 // Jangan menambah atau mengubah harga tanpa memperbarui stats.md.
 // Harga diperbarui 2026-10-31: +Rp50.000 per paket (Loewix, HiLook 2MP, Hikvision 2MP)
 // Harga diperbarui 2026-11-01: +Rp50.000 per paket (HiLook 5MP, Hikvision 5MP). Lihat stats.md.
+// Harga diperbarui 2026-12-20: Semua seri memakai total rincian daftar harga baru pemilik + Rp100.000 per paket. Lihat stats.md.
 
 import { WARRANTY } from "@/content/site";
 
@@ -51,58 +52,58 @@ const LOEWIX: Series = {
   warranty: WARRANTY.loewix,
   hasSpecs: true,
   packages: [
-    pkg(2, 2400000, { dvr: "4 channel", hdd: "500GB", cable: "40 meter" }),
-    pkg(3, 3100000, { dvr: "4 channel", hdd: "500GB", cable: "60 meter" }),
-    pkg(4, 3750000, { dvr: "4 channel", hdd: "500GB", cable: "80 meter" }),
-    pkg(5, 4650000, { dvr: "8 channel", hdd: "500GB", cable: "100 meter" }),
-    pkg(6, 5850000, { dvr: "8 channel", hdd: "1TB", cable: "120 meter" }),
-    pkg(7, 6550000, { dvr: "8 channel", hdd: "1TB", cable: "140 meter" }),
-    pkg(8, 7150000, { dvr: "8 channel", hdd: "1TB", cable: "160 meter" }),
-    pkg(9, 8550000, { dvr: "16 channel", hdd: "1TB", cable: "180 meter" }),
-    pkg(10, 9250000, { dvr: "16 channel", hdd: "1TB", cable: "200 meter" }),
-    pkg(11, 10650000, { dvr: "16 channel", hdd: "2TB", cable: "220 meter" }),
-    pkg(12, 11300000, { dvr: "16 channel", hdd: "2TB", cable: "240 meter" }),
-    pkg(13, 11950000, { dvr: "16 channel", hdd: "2TB", cable: "260 meter" }),
-    pkg(14, 12650000, { dvr: "16 channel", hdd: "2TB", cable: "280 meter" }),
-    pkg(15, 13300000, { dvr: "16 channel", hdd: "2TB", cable: "300 meter" }),
-    pkg(16, 13950000, { dvr: "16 channel", hdd: "2TB", cable: "320 meter" }),
+    pkg(2, 2730000, { dvr: "4 channel", hdd: "500GB", cable: "40 meter" }),
+    pkg(3, 3395000, { dvr: "4 channel", hdd: "500GB", cable: "60 meter" }),
+    pkg(4, 4060000, { dvr: "4 channel", hdd: "500GB", cable: "80 meter" }),
+    pkg(5, 5025000, { dvr: "8 channel", hdd: "500GB", cable: "100 meter" }),
+    pkg(6, 6240000, { dvr: "8 channel", hdd: "1TB", cable: "120 meter" }),
+    pkg(7, 6905000, { dvr: "8 channel", hdd: "1TB", cable: "140 meter" }),
+    pkg(8, 7570000, { dvr: "8 channel", hdd: "1TB", cable: "160 meter" }),
+    pkg(9, 8985000, { dvr: "16 channel", hdd: "1TB", cable: "180 meter" }),
+    pkg(10, 9650000, { dvr: "16 channel", hdd: "1TB", cable: "200 meter" }),
+    pkg(11, 10865000, { dvr: "16 channel", hdd: "2TB", cable: "220 meter" }),
+    pkg(12, 11530000, { dvr: "16 channel", hdd: "2TB", cable: "240 meter" }),
+    pkg(13, 12195000, { dvr: "16 channel", hdd: "2TB", cable: "260 meter" }),
+    pkg(14, 12860000, { dvr: "16 channel", hdd: "2TB", cable: "280 meter" }),
+    pkg(15, 13525000, { dvr: "16 channel", hdd: "2TB", cable: "300 meter" }),
+    pkg(16, 14190000, { dvr: "16 channel", hdd: "2TB", cable: "320 meter" }),
   ],
 };
 
 export const LOEWIX_ITEMIZED = [
-  { cameras: 2, price: 2400000, priceFormatted: "Rp2.400.000", indoor: 1, outdoor: 1, dvr: "DVR Loewix 1080N 4 Channel", hdd: "500GB", psu: "PSU 4 Port", connectors: 4, cableMeters: 40 },
-  { cameras: 3, price: 3100000, priceFormatted: "Rp3.100.000", indoor: 1, outdoor: 2, dvr: "DVR Loewix 1080N 4 Channel", hdd: "500GB", psu: "PSU 4 Port", connectors: 6, cableMeters: 60 },
-  { cameras: 4, price: 3750000, priceFormatted: "Rp3.750.000", indoor: 2, outdoor: 2, dvr: "DVR Loewix 1080N 4 Channel", hdd: "500GB", psu: "PSU 4 Port", connectors: 8, cableMeters: 80 },
-  { cameras: 5, price: 4650000, priceFormatted: "Rp4.650.000", indoor: 2, outdoor: 3, dvr: "DVR Loewix 1080N 8 Channel", hdd: "500GB", psu: "PSU 8 Port", connectors: 10, cableMeters: 100 },
-  { cameras: 6, price: 5850000, priceFormatted: "Rp5.850.000", indoor: 3, outdoor: 3, dvr: "DVR Loewix 1080N 8 Channel", hdd: "1TB", psu: "PSU 8 Port", connectors: 12, cableMeters: 120 },
-  { cameras: 7, price: 6550000, priceFormatted: "Rp6.550.000", indoor: 3, outdoor: 4, dvr: "DVR Loewix 1080N 8 Channel", hdd: "1TB", psu: "PSU 8 Port", connectors: 14, cableMeters: 140 },
-  { cameras: 8, price: 7150000, priceFormatted: "Rp7.150.000", indoor: 4, outdoor: 4, dvr: "DVR Loewix 1080N 8 Channel", hdd: "1TB", psu: "PSU 8 Port", connectors: 16, cableMeters: 160 },
-  { cameras: 9, price: 8550000, priceFormatted: "Rp8.550.000", indoor: 4, outdoor: 5, dvr: "DVR Loewix 1080N 16 Channel", hdd: "1TB", psu: "PSU 16 Port", connectors: 18, cableMeters: 180 },
-  { cameras: 10, price: 9250000, priceFormatted: "Rp9.250.000", indoor: 5, outdoor: 5, dvr: "DVR Loewix 1080N 16 Channel", hdd: "1TB", psu: "PSU 16 Port", connectors: 20, cableMeters: 200 },
-  { cameras: 11, price: 10650000, priceFormatted: "Rp10.650.000", indoor: 5, outdoor: 6, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 22, cableMeters: 220 },
-  { cameras: 12, price: 11300000, priceFormatted: "Rp11.300.000", indoor: 6, outdoor: 6, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 24, cableMeters: 240 },
-  { cameras: 13, price: 11950000, priceFormatted: "Rp11.950.000", indoor: 6, outdoor: 7, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 26, cableMeters: 260 },
-  { cameras: 14, price: 12650000, priceFormatted: "Rp12.650.000", indoor: 7, outdoor: 7, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 28, cableMeters: 280 },
-  { cameras: 15, price: 13300000, priceFormatted: "Rp13.300.000", indoor: 7, outdoor: 8, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 30, cableMeters: 300 },
-  { cameras: 16, price: 13950000, priceFormatted: "Rp13.950.000", indoor: 8, outdoor: 8, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 32, cableMeters: 320 },
+  { cameras: 2, price: 2730000, priceFormatted: "Rp2.730.000", indoor: 1, outdoor: 1, dvr: "DVR Loewix 1080N 4 Channel", hdd: "500GB", psu: "PSU 4 Port", connectors: 4, cableMeters: 40 },
+  { cameras: 3, price: 3395000, priceFormatted: "Rp3.395.000", indoor: 1, outdoor: 2, dvr: "DVR Loewix 1080N 4 Channel", hdd: "500GB", psu: "PSU 4 Port", connectors: 6, cableMeters: 60 },
+  { cameras: 4, price: 4060000, priceFormatted: "Rp4.060.000", indoor: 2, outdoor: 2, dvr: "DVR Loewix 1080N 4 Channel", hdd: "500GB", psu: "PSU 4 Port", connectors: 8, cableMeters: 80 },
+  { cameras: 5, price: 5025000, priceFormatted: "Rp5.025.000", indoor: 2, outdoor: 3, dvr: "DVR Loewix 1080N 8 Channel", hdd: "500GB", psu: "PSU 8 Port", connectors: 10, cableMeters: 100 },
+  { cameras: 6, price: 6240000, priceFormatted: "Rp6.240.000", indoor: 3, outdoor: 3, dvr: "DVR Loewix 1080N 8 Channel", hdd: "1TB", psu: "PSU 8 Port", connectors: 12, cableMeters: 120 },
+  { cameras: 7, price: 6905000, priceFormatted: "Rp6.905.000", indoor: 3, outdoor: 4, dvr: "DVR Loewix 1080N 8 Channel", hdd: "1TB", psu: "PSU 8 Port", connectors: 14, cableMeters: 140 },
+  { cameras: 8, price: 7570000, priceFormatted: "Rp7.570.000", indoor: 4, outdoor: 4, dvr: "DVR Loewix 1080N 8 Channel", hdd: "1TB", psu: "PSU 8 Port", connectors: 16, cableMeters: 160 },
+  { cameras: 9, price: 8985000, priceFormatted: "Rp8.985.000", indoor: 4, outdoor: 5, dvr: "DVR Loewix 1080N 16 Channel", hdd: "1TB", psu: "PSU 16 Port", connectors: 18, cableMeters: 180 },
+  { cameras: 10, price: 9650000, priceFormatted: "Rp9.650.000", indoor: 5, outdoor: 5, dvr: "DVR Loewix 1080N 16 Channel", hdd: "1TB", psu: "PSU 16 Port", connectors: 20, cableMeters: 200 },
+  { cameras: 11, price: 10865000, priceFormatted: "Rp10.865.000", indoor: 5, outdoor: 6, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 22, cableMeters: 220 },
+  { cameras: 12, price: 11530000, priceFormatted: "Rp11.530.000", indoor: 6, outdoor: 6, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 24, cableMeters: 240 },
+  { cameras: 13, price: 12195000, priceFormatted: "Rp12.195.000", indoor: 6, outdoor: 7, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 26, cableMeters: 260 },
+  { cameras: 14, price: 12860000, priceFormatted: "Rp12.860.000", indoor: 7, outdoor: 7, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 28, cableMeters: 280 },
+  { cameras: 15, price: 13525000, priceFormatted: "Rp13.525.000", indoor: 7, outdoor: 8, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 30, cableMeters: 300 },
+  { cameras: 16, price: 14190000, priceFormatted: "Rp14.190.000", indoor: 8, outdoor: 8, dvr: "DVR Loewix 1080N 16 Channel", hdd: "2TB", psu: "PSU 16 Port", connectors: 32, cableMeters: 320 },
 ];
 
 export const HILOOK_2MP_ITEMIZED = [
-  { cameras: 2, price: 2800000, priceFormatted: "Rp2.800.000", indoor: 1, outdoor: 1, dvr: "DVR Hilook 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 4, supporting: 1, cableMeters: 40 },
-  { cameras: 3, price: 3500000, priceFormatted: "Rp3.500.000", indoor: 1, outdoor: 2, dvr: "DVR Hilook 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 6, supporting: 1.5, cableMeters: 60 },
-  { cameras: 4, price: 4200000, priceFormatted: "Rp4.200.000", indoor: 2, outdoor: 2, dvr: "DVR Hilook 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 8, supporting: 2, cableMeters: 80 },
-  { cameras: 5, price: 5200000, priceFormatted: "Rp5.200.000", indoor: 2, outdoor: 3, dvr: "DVR Hilook 8 Ch 2MP", hdd: "500GB", psu: "PSU 8 Port", connectors: 10, supporting: 2.5, cableMeters: 100 },
-  { cameras: 6, price: 6400000, priceFormatted: "Rp6.400.000", indoor: 3, outdoor: 3, dvr: "DVR Hilook 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 12, supporting: 3, cableMeters: 120 },
-  { cameras: 7, price: 7100000, priceFormatted: "Rp7.100.000", indoor: 3, outdoor: 4, dvr: "DVR Hilook 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 14, supporting: 3.5, cableMeters: 140 },
-  { cameras: 8, price: 7800000, priceFormatted: "Rp7.800.000", indoor: 4, outdoor: 4, dvr: "DVR Hilook 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 16, supporting: 4, cableMeters: 160 },
-  { cameras: 9, price: 9500000, priceFormatted: "Rp9.500.000", indoor: 4, outdoor: 5, dvr: "DVR Hilook 16 Ch 2MP", hdd: "1TB", psu: "PSU 16 Port", connectors: 18, supporting: 4.5, cableMeters: 180 },
-  { cameras: 10, price: 10200000, priceFormatted: "Rp10.200.000", indoor: 5, outdoor: 5, dvr: "DVR Hilook 16 Ch 2MP", hdd: "1TB", psu: "PSU 16 Port", connectors: 20, supporting: 5, cableMeters: 200 },
-  { cameras: 11, price: 11650000, priceFormatted: "Rp11.650.000", indoor: 5, outdoor: 6, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 22, supporting: 5.5, cableMeters: 220 },
-  { cameras: 12, price: 12350000, priceFormatted: "Rp12.350.000", indoor: 6, outdoor: 6, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 24, supporting: 6, cableMeters: 240 },
-  { cameras: 13, price: 13050000, priceFormatted: "Rp13.050.000", indoor: 6, outdoor: 7, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 26, supporting: 6.5, cableMeters: 260 },
-  { cameras: 14, price: 13750000, priceFormatted: "Rp13.750.000", indoor: 7, outdoor: 7, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 28, supporting: 7, cableMeters: 280 },
-  { cameras: 15, price: 14450000, priceFormatted: "Rp14.450.000", indoor: 7, outdoor: 8, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 30, supporting: 7.5, cableMeters: 300 },
-  { cameras: 16, price: 15150000, priceFormatted: "Rp15.150.000", indoor: 8, outdoor: 8, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 32, supporting: 8, cableMeters: 320 },
+  { cameras: 2, price: 3160000, priceFormatted: "Rp3.160.000", indoor: 1, outdoor: 1, dvr: "DVR Hilook 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 4, supporting: 1, cableMeters: 40 },
+  { cameras: 3, price: 3895000, priceFormatted: "Rp3.895.000", indoor: 1, outdoor: 2, dvr: "DVR Hilook 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 6, supporting: 1.5, cableMeters: 60 },
+  { cameras: 4, price: 4620000, priceFormatted: "Rp4.620.000", indoor: 2, outdoor: 2, dvr: "DVR Hilook 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 8, supporting: 2, cableMeters: 80 },
+  { cameras: 5, price: 5705000, priceFormatted: "Rp5.705.000", indoor: 2, outdoor: 3, dvr: "DVR Hilook 8 Ch 2MP", hdd: "500GB", psu: "PSU 8 Port", connectors: 10, supporting: 2.5, cableMeters: 100 },
+  { cameras: 6, price: 6980000, priceFormatted: "Rp6.980.000", indoor: 3, outdoor: 3, dvr: "DVR Hilook 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 12, supporting: 3, cableMeters: 120 },
+  { cameras: 7, price: 7715000, priceFormatted: "Rp7.715.000", indoor: 3, outdoor: 4, dvr: "DVR Hilook 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 14, supporting: 3.5, cableMeters: 140 },
+  { cameras: 8, price: 8440000, priceFormatted: "Rp8.440.000", indoor: 4, outdoor: 4, dvr: "DVR Hilook 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 16, supporting: 4, cableMeters: 160 },
+  { cameras: 9, price: 10275000, priceFormatted: "Rp10.275.000", indoor: 4, outdoor: 5, dvr: "DVR Hilook 16 Ch 2MP", hdd: "1TB", psu: "PSU 16 Port", connectors: 18, supporting: 4.5, cableMeters: 180 },
+  { cameras: 10, price: 11000000, priceFormatted: "Rp11.000.000", indoor: 5, outdoor: 5, dvr: "DVR Hilook 16 Ch 2MP", hdd: "1TB", psu: "PSU 16 Port", connectors: 20, supporting: 5, cableMeters: 200 },
+  { cameras: 11, price: 12285000, priceFormatted: "Rp12.285.000", indoor: 5, outdoor: 6, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 22, supporting: 5.5, cableMeters: 220 },
+  { cameras: 12, price: 13010000, priceFormatted: "Rp13.010.000", indoor: 6, outdoor: 6, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 24, supporting: 6, cableMeters: 240 },
+  { cameras: 13, price: 13745000, priceFormatted: "Rp13.745.000", indoor: 6, outdoor: 7, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 26, supporting: 6.5, cableMeters: 260 },
+  { cameras: 14, price: 14470000, priceFormatted: "Rp14.470.000", indoor: 7, outdoor: 7, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 28, supporting: 7, cableMeters: 280 },
+  { cameras: 15, price: 15205000, priceFormatted: "Rp15.205.000", indoor: 7, outdoor: 8, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 30, supporting: 7.5, cableMeters: 300 },
+  { cameras: 16, price: 15930000, priceFormatted: "Rp15.930.000", indoor: 8, outdoor: 8, dvr: "DVR Hilook 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 32, supporting: 8, cableMeters: 320 },
 ];
 
 const HILOOK_2MP: Series = {
@@ -125,21 +126,21 @@ const HILOOK_2MP: Series = {
 };
 
 export const HIKVISION_2MP_ITEMIZED = [
-  { cameras: 2, price: 3900000, priceFormatted: "Rp3.900.000", indoor: 1, outdoor: 1, dvr: "DVR Hikvision 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 4, supporting: 1, cableMeters: 40 },
-  { cameras: 3, price: 4750000, priceFormatted: "Rp4.750.000", indoor: 1, outdoor: 2, dvr: "DVR Hikvision 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 6, supporting: 1.5, cableMeters: 60 },
-  { cameras: 4, price: 5600000, priceFormatted: "Rp5.600.000", indoor: 2, outdoor: 2, dvr: "DVR Hikvision 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 8, supporting: 2, cableMeters: 80 },
-  { cameras: 5, price: 7500000, priceFormatted: "Rp7.500.000", indoor: 2, outdoor: 3, dvr: "DVR Hikvision 8 Ch 2MP", hdd: "500GB", psu: "PSU 8 Port", connectors: 10, supporting: 2.5, cableMeters: 100 },
-  { cameras: 6, price: 8850000, priceFormatted: "Rp8.850.000", indoor: 3, outdoor: 3, dvr: "DVR Hikvision 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 12, supporting: 3, cableMeters: 120 },
-  { cameras: 7, price: 9750000, priceFormatted: "Rp9.750.000", indoor: 3, outdoor: 4, dvr: "DVR Hikvision 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 14, supporting: 3.5, cableMeters: 140 },
-  { cameras: 8, price: 10600000, priceFormatted: "Rp10.600.000", indoor: 4, outdoor: 4, dvr: "DVR Hikvision 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 16, supporting: 4, cableMeters: 160 },
-  { cameras: 9, price: 13800000, priceFormatted: "Rp13.800.000", indoor: 4, outdoor: 5, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "1TB", psu: "PSU 16 Port", connectors: 18, supporting: 4.5, cableMeters: 180 },
-  { cameras: 10, price: 14650000, priceFormatted: "Rp14.650.000", indoor: 5, outdoor: 5, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "1TB", psu: "PSU 16 Port", connectors: 20, supporting: 5, cableMeters: 200 },
-  { cameras: 11, price: 16250000, priceFormatted: "Rp16.250.000", indoor: 5, outdoor: 6, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 22, supporting: 5.5, cableMeters: 220 },
-  { cameras: 12, price: 17150000, priceFormatted: "Rp17.150.000", indoor: 6, outdoor: 6, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 24, supporting: 6, cableMeters: 240 },
-  { cameras: 13, price: 18000000, priceFormatted: "Rp18.000.000", indoor: 6, outdoor: 7, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 26, supporting: 6.5, cableMeters: 260 },
-  { cameras: 14, price: 18850000, priceFormatted: "Rp18.850.000", indoor: 7, outdoor: 7, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 28, supporting: 7, cableMeters: 280 },
-  { cameras: 15, price: 19750000, priceFormatted: "Rp19.750.000", indoor: 7, outdoor: 8, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 30, supporting: 7.5, cableMeters: 300 },
-  { cameras: 16, price: 20600000, priceFormatted: "Rp20.600.000", indoor: 8, outdoor: 8, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 32, supporting: 8, cableMeters: 320 },
+  { cameras: 2, price: 4140000, priceFormatted: "Rp4.140.000", indoor: 1, outdoor: 1, dvr: "DVR Hikvision 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 4, supporting: 1, cableMeters: 40 },
+  { cameras: 3, price: 5025000, priceFormatted: "Rp5.025.000", indoor: 1, outdoor: 2, dvr: "DVR Hikvision 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 6, supporting: 1.5, cableMeters: 60 },
+  { cameras: 4, price: 5880000, priceFormatted: "Rp5.880.000", indoor: 2, outdoor: 2, dvr: "DVR Hikvision 4 Ch 2MP", hdd: "500GB", psu: "PSU 4 Port", connectors: 8, supporting: 2, cableMeters: 80 },
+  { cameras: 5, price: 7815000, priceFormatted: "Rp7.815.000", indoor: 2, outdoor: 3, dvr: "DVR Hikvision 8 Ch 2MP", hdd: "500GB", psu: "PSU 8 Port", connectors: 10, supporting: 2.5, cableMeters: 100 },
+  { cameras: 6, price: 9220000, priceFormatted: "Rp9.220.000", indoor: 3, outdoor: 3, dvr: "DVR Hikvision 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 12, supporting: 3, cableMeters: 120 },
+  { cameras: 7, price: 10105000, priceFormatted: "Rp10.105.000", indoor: 3, outdoor: 4, dvr: "DVR Hikvision 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 14, supporting: 3.5, cableMeters: 140 },
+  { cameras: 8, price: 10960000, priceFormatted: "Rp10.960.000", indoor: 4, outdoor: 4, dvr: "DVR Hikvision 8 Ch 2MP", hdd: "1TB", psu: "PSU 8 Port", connectors: 16, supporting: 4, cableMeters: 160 },
+  { cameras: 9, price: 14245000, priceFormatted: "Rp14.245.000", indoor: 4, outdoor: 5, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "1TB", psu: "PSU 16 Port", connectors: 18, supporting: 4.5, cableMeters: 180 },
+  { cameras: 10, price: 15100000, priceFormatted: "Rp15.100.000", indoor: 5, outdoor: 5, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "1TB", psu: "PSU 16 Port", connectors: 20, supporting: 5, cableMeters: 200 },
+  { cameras: 11, price: 16535000, priceFormatted: "Rp16.535.000", indoor: 5, outdoor: 6, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 22, supporting: 5.5, cableMeters: 220 },
+  { cameras: 12, price: 17390000, priceFormatted: "Rp17.390.000", indoor: 6, outdoor: 6, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 24, supporting: 6, cableMeters: 240 },
+  { cameras: 13, price: 18275000, priceFormatted: "Rp18.275.000", indoor: 6, outdoor: 7, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 26, supporting: 6.5, cableMeters: 260 },
+  { cameras: 14, price: 19130000, priceFormatted: "Rp19.130.000", indoor: 7, outdoor: 7, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 28, supporting: 7, cableMeters: 280 },
+  { cameras: 15, price: 20015000, priceFormatted: "Rp20.015.000", indoor: 7, outdoor: 8, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 30, supporting: 7.5, cableMeters: 300 },
+  { cameras: 16, price: 20870000, priceFormatted: "Rp20.870.000", indoor: 8, outdoor: 8, dvr: "DVR Hikvision 16 Ch 2MP", hdd: "2TB", psu: "PSU 16 Port", connectors: 32, supporting: 8, cableMeters: 320 },
 ];
 
 const HIKVISION_2MP: Series = {
@@ -198,21 +199,21 @@ function otherSeries(
 }
 
 export const HILOOK_5MP_ITEMIZED = [
-  { cameras: 2,  price: 3550000,  priceFormatted: "Rp3.550.000",  indoor: 1, outdoor: 1,  dvr: "DVR Hilook 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 4,  supporting: 1,   cableMeters: 40  },
-  { cameras: 3,  price: 4500000,  priceFormatted: "Rp4.500.000",  indoor: 1, outdoor: 2,  dvr: "DVR Hilook 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 6,  supporting: 1.5, cableMeters: 60  },
-  { cameras: 4,  price: 5400000,  priceFormatted: "Rp5.400.000",  indoor: 2, outdoor: 2,  dvr: "DVR Hilook 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 8,  supporting: 2,   cableMeters: 80  },
-  { cameras: 5,  price: 7050000,  priceFormatted: "Rp7.050.000",  indoor: 2, outdoor: 3,  dvr: "DVR Hilook 8 Ch 5MP",  hdd: "500GB", psu: "PSU 8 Port",   connectors: 10, supporting: 2.5, cableMeters: 100 },
-  { cameras: 6,  price: 8450000,  priceFormatted: "Rp8.450.000",  indoor: 3, outdoor: 3,  dvr: "DVR Hilook 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 12, supporting: 3,   cableMeters: 120 },
-  { cameras: 7,  price: 9400000,  priceFormatted: "Rp9.400.000",  indoor: 3, outdoor: 4,  dvr: "DVR Hilook 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 14, supporting: 3.5, cableMeters: 140 },
-  { cameras: 8,  price: 10300000, priceFormatted: "Rp10.300.000", indoor: 4, outdoor: 4,  dvr: "DVR Hilook 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 16, supporting: 4,   cableMeters: 160 },
-  { cameras: 9,  price: 13200000, priceFormatted: "Rp13.200.000", indoor: 4, outdoor: 5,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "1TB",   psu: "PSU 16 Port",  connectors: 18, supporting: 4.5, cableMeters: 180 },
-  { cameras: 10, price: 14100000, priceFormatted: "Rp14.100.000", indoor: 5, outdoor: 5,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "1TB",   psu: "PSU 16 Port",  connectors: 20, supporting: 5,   cableMeters: 200 },
-  { cameras: 11, price: 15750000, priceFormatted: "Rp15.750.000", indoor: 5, outdoor: 6,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 22, supporting: 5.5, cableMeters: 220 },
-  { cameras: 12, price: 16650000, priceFormatted: "Rp16.650.000", indoor: 6, outdoor: 6,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 24, supporting: 6,   cableMeters: 240 },
-  { cameras: 13, price: 17550000, priceFormatted: "Rp17.550.000", indoor: 6, outdoor: 7,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 26, supporting: 6.5, cableMeters: 260 },
-  { cameras: 14, price: 18450000, priceFormatted: "Rp18.450.000", indoor: 7, outdoor: 7,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 28, supporting: 7,   cableMeters: 280 },
-  { cameras: 15, price: 19400000, priceFormatted: "Rp19.400.000", indoor: 7, outdoor: 8,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 30, supporting: 7.5, cableMeters: 300 },
-  { cameras: 16, price: 20300000, priceFormatted: "Rp20.300.000", indoor: 8, outdoor: 8,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 32, supporting: 8,   cableMeters: 320 },
+  { cameras: 2,  price: 3990000,  priceFormatted: "Rp3.990.000",  indoor: 1, outdoor: 1,  dvr: "DVR Hilook 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 4,  supporting: 1,   cableMeters: 40  },
+  { cameras: 3,  price: 4975000,  priceFormatted: "Rp4.975.000",  indoor: 1, outdoor: 2,  dvr: "DVR Hilook 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 6,  supporting: 1.5, cableMeters: 60  },
+  { cameras: 4,  price: 5930000,  priceFormatted: "Rp5.930.000",  indoor: 2, outdoor: 2,  dvr: "DVR Hilook 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 8,  supporting: 2,   cableMeters: 80  },
+  { cameras: 5,  price: 7665000,  priceFormatted: "Rp7.665.000",  indoor: 2, outdoor: 3,  dvr: "DVR Hilook 8 Ch 5MP",  hdd: "500GB", psu: "PSU 8 Port",   connectors: 10, supporting: 2.5, cableMeters: 100 },
+  { cameras: 6,  price: 9170000,  priceFormatted: "Rp9.170.000",  indoor: 3, outdoor: 3,  dvr: "DVR Hilook 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 12, supporting: 3,   cableMeters: 120 },
+  { cameras: 7,  price: 10155000,  priceFormatted: "Rp10.155.000",  indoor: 3, outdoor: 4,  dvr: "DVR Hilook 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 14, supporting: 3.5, cableMeters: 140 },
+  { cameras: 8,  price: 11110000, priceFormatted: "Rp11.110.000", indoor: 4, outdoor: 4,  dvr: "DVR Hilook 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 16, supporting: 4,   cableMeters: 160 },
+  { cameras: 9,  price: 14145000, priceFormatted: "Rp14.145.000", indoor: 4, outdoor: 5,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "1TB",   psu: "PSU 16 Port",  connectors: 18, supporting: 4.5, cableMeters: 180 },
+  { cameras: 10, price: 15100000, priceFormatted: "Rp15.100.000", indoor: 5, outdoor: 5,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "1TB",   psu: "PSU 16 Port",  connectors: 20, supporting: 5,   cableMeters: 200 },
+  { cameras: 11, price: 16635000, priceFormatted: "Rp16.635.000", indoor: 5, outdoor: 6,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 22, supporting: 5.5, cableMeters: 220 },
+  { cameras: 12, price: 17590000, priceFormatted: "Rp17.590.000", indoor: 6, outdoor: 6,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 24, supporting: 6,   cableMeters: 240 },
+  { cameras: 13, price: 18575000, priceFormatted: "Rp18.575.000", indoor: 6, outdoor: 7,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 26, supporting: 6.5, cableMeters: 260 },
+  { cameras: 14, price: 19530000, priceFormatted: "Rp19.530.000", indoor: 7, outdoor: 7,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 28, supporting: 7,   cableMeters: 280 },
+  { cameras: 15, price: 20515000, priceFormatted: "Rp20.515.000", indoor: 7, outdoor: 8,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 30, supporting: 7.5, cableMeters: 300 },
+  { cameras: 16, price: 21470000, priceFormatted: "Rp21.470.000", indoor: 8, outdoor: 8,  dvr: "DVR Hilook 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 32, supporting: 8,   cableMeters: 320 },
 ];
 
 const HILOOK_5MP: Series = {
@@ -235,21 +236,21 @@ const HILOOK_5MP: Series = {
 };
 
 export const HIKVISION_5MP_ITEMIZED = [
-  { cameras: 2,  price: 5400000,  priceFormatted: "Rp5.400.000",  indoor: 1, outdoor: 1,  dvr: "DVR Hikvision 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 4,  supporting: 1,   cableMeters: 40  },
-  { cameras: 3,  price: 6600000,  priceFormatted: "Rp6.600.000",  indoor: 1, outdoor: 2,  dvr: "DVR Hikvision 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 6,  supporting: 1.5, cableMeters: 60  },
-  { cameras: 4,  price: 7650000,  priceFormatted: "Rp7.650.000",  indoor: 2, outdoor: 2,  dvr: "DVR Hikvision 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 8,  supporting: 2,   cableMeters: 80  },
-  { cameras: 5,  price: 10750000, priceFormatted: "Rp10.750.000", indoor: 2, outdoor: 3,  dvr: "DVR Hikvision 8 Ch 5MP",  hdd: "500GB", psu: "PSU 8 Port",   connectors: 10, supporting: 2.5, cableMeters: 100 },
-  { cameras: 6,  price: 12350000, priceFormatted: "Rp12.350.000", indoor: 3, outdoor: 3,  dvr: "DVR Hikvision 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 12, supporting: 3,   cableMeters: 120 },
-  { cameras: 7,  price: 13550000, priceFormatted: "Rp13.550.000", indoor: 3, outdoor: 4,  dvr: "DVR Hikvision 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 14, supporting: 3.5, cableMeters: 140 },
-  { cameras: 8,  price: 14550000, priceFormatted: "Rp14.550.000", indoor: 4, outdoor: 4,  dvr: "DVR Hikvision 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 16, supporting: 4,   cableMeters: 160 },
-  { cameras: 9,  price: 20000000, priceFormatted: "Rp20.000.000", indoor: 4, outdoor: 5,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "1TB",   psu: "PSU 16 Port",  connectors: 18, supporting: 4.5, cableMeters: 180 },
-  { cameras: 10, price: 21050000, priceFormatted: "Rp21.050.000", indoor: 5, outdoor: 5,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "1TB",   psu: "PSU 16 Port",  connectors: 20, supporting: 5,   cableMeters: 200 },
-  { cameras: 11, price: 23000000, priceFormatted: "Rp23.000.000", indoor: 5, outdoor: 6,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 22, supporting: 5.5, cableMeters: 220 },
-  { cameras: 12, price: 24000000, priceFormatted: "Rp24.000.000", indoor: 6, outdoor: 6,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 24, supporting: 6,   cableMeters: 240 },
-  { cameras: 13, price: 25200000, priceFormatted: "Rp25.200.000", indoor: 6, outdoor: 7,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 26, supporting: 6.5, cableMeters: 260 },
-  { cameras: 14, price: 26300000, priceFormatted: "Rp26.300.000", indoor: 7, outdoor: 7,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 28, supporting: 7,   cableMeters: 280 },
-  { cameras: 15, price: 27450000, priceFormatted: "Rp27.450.000", indoor: 7, outdoor: 8,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 30, supporting: 7.5, cableMeters: 300 },
-  { cameras: 16, price: 28500000, priceFormatted: "Rp28.500.000", indoor: 8, outdoor: 8,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 32, supporting: 8,   cableMeters: 320 },
+  { cameras: 2,  price: 5780000,  priceFormatted: "Rp5.780.000",  indoor: 1, outdoor: 1,  dvr: "DVR Hikvision 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 4,  supporting: 1,   cableMeters: 40  },
+  { cameras: 3,  price: 6995000,  priceFormatted: "Rp6.995.000",  indoor: 1, outdoor: 2,  dvr: "DVR Hikvision 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 6,  supporting: 1.5, cableMeters: 60  },
+  { cameras: 4,  price: 8110000,  priceFormatted: "Rp8.110.000",  indoor: 2, outdoor: 2,  dvr: "DVR Hikvision 4 Ch 5MP",  hdd: "500GB", psu: "PSU 4 Port",   connectors: 8,  supporting: 2,   cableMeters: 80  },
+  { cameras: 5,  price: 11275000, priceFormatted: "Rp11.275.000", indoor: 2, outdoor: 3,  dvr: "DVR Hikvision 8 Ch 5MP",  hdd: "500GB", psu: "PSU 8 Port",   connectors: 10, supporting: 2.5, cableMeters: 100 },
+  { cameras: 6,  price: 12940000, priceFormatted: "Rp12.940.000", indoor: 3, outdoor: 3,  dvr: "DVR Hikvision 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 12, supporting: 3,   cableMeters: 120 },
+  { cameras: 7,  price: 14155000, priceFormatted: "Rp14.155.000", indoor: 3, outdoor: 4,  dvr: "DVR Hikvision 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 14, supporting: 3.5, cableMeters: 140 },
+  { cameras: 8,  price: 15270000, priceFormatted: "Rp15.270.000", indoor: 4, outdoor: 4,  dvr: "DVR Hikvision 8 Ch 5MP",  hdd: "1TB",   psu: "PSU 8 Port",   connectors: 16, supporting: 4,   cableMeters: 160 },
+  { cameras: 9,  price: 20785000, priceFormatted: "Rp20.785.000", indoor: 4, outdoor: 5,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "1TB",   psu: "PSU 16 Port",  connectors: 18, supporting: 4.5, cableMeters: 180 },
+  { cameras: 10, price: 21900000, priceFormatted: "Rp21.900.000", indoor: 5, outdoor: 5,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "1TB",   psu: "PSU 16 Port",  connectors: 20, supporting: 5,   cableMeters: 200 },
+  { cameras: 11, price: 23665000, priceFormatted: "Rp23.665.000", indoor: 5, outdoor: 6,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 22, supporting: 5.5, cableMeters: 220 },
+  { cameras: 12, price: 24780000, priceFormatted: "Rp24.780.000", indoor: 6, outdoor: 6,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 24, supporting: 6,   cableMeters: 240 },
+  { cameras: 13, price: 25995000, priceFormatted: "Rp25.995.000", indoor: 6, outdoor: 7,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 26, supporting: 6.5, cableMeters: 260 },
+  { cameras: 14, price: 27110000, priceFormatted: "Rp27.110.000", indoor: 7, outdoor: 7,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 28, supporting: 7,   cableMeters: 280 },
+  { cameras: 15, price: 28325000, priceFormatted: "Rp28.325.000", indoor: 7, outdoor: 8,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 30, supporting: 7.5, cableMeters: 300 },
+  { cameras: 16, price: 29440000, priceFormatted: "Rp29.440.000", indoor: 8, outdoor: 8,  dvr: "DVR Hikvision 16 Ch 5MP", hdd: "2TB",   psu: "PSU 16 Port",  connectors: 32, supporting: 8,   cableMeters: 320 },
 ];
 
 const HIKVISION_5MP: Series = {
@@ -301,6 +302,15 @@ export function getPackage(seriesId: string, cameras: number): SeriesPackage {
   return found;
 }
 
+// Harga termurah satu seri (dipakai di meta description halaman seri).
+export function seriesMinPriceFormatted(seriesId: string): string {
+  const series = SERIES.find((s) => s.id === seriesId);
+  if (!series) {
+    throw new Error(`Seri tidak ditemukan: ${seriesId}`);
+  }
+  return formatRupiah(Math.min(...series.packages.map((p) => p.price)));
+}
+
 const ALL_PRICES = SERIES.flatMap((s) => s.packages.map((p) => p.price));
 export const MIN_PRICE = Math.min(...ALL_PRICES);
 export const MAX_PRICE = Math.max(...ALL_PRICES);
@@ -319,3 +329,18 @@ export const PAYMENT_NOTES = [
 export const EXTRA_CABLE = [
   { type: "Coaxial RG59+P (kamera analog)", pricePerMeter: 6000 },
 ].map((c) => ({ ...c, priceFormatted: formatRupiah(c.pricePerMeter) }));
+
+// Jasa pasang saja, perangkat dari pelanggan (dikonfirmasi pemilik 2026-12-20).
+// Hanya ongkos pemasangan, tidak ditambah Rp100.000. Bahan dihitung terpisah
+// memakai harga satuan dari rincian di references/harga/ (sama untuk semua seri).
+export const LABOR_ONLY_PER_CAMERA = 250000;
+export const LABOR_ONLY_PER_CAMERA_FORMATTED = formatRupiah(LABOR_ONLY_PER_CAMERA);
+
+export const LABOR_ONLY_MATERIALS = [
+  { item: "Kabel CCTV coaxial RG59+P", unit: "per meter", price: 6000 },
+  { item: "Konektor BNC + DC", unit: "per buah", price: 10000 },
+  { item: "Power supply 4 port", unit: "per unit", price: 200000 },
+  { item: "Power supply 8 port", unit: "per unit", price: 250000 },
+  { item: "Power supply 16 port", unit: "per unit", price: 400000 },
+  { item: "Supporting device", unit: "per unit", price: 50000 },
+].map((m) => ({ ...m, priceFormatted: formatRupiah(m.price) }));

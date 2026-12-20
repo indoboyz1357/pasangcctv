@@ -104,7 +104,12 @@ export default function PaketCCTV() {
             Tabel harga paket CCTV di bawah dibagi menurut merek dan resolusi.
             Semua harga sudah termasuk kamera, DVR, hard disk, kabel,
             pemasangan, dan setting pemantauan ke HP. Paket Loewix juga sudah
-            termasuk power supply dan konektor.
+            termasuk power supply dan konektor. Apa saja yang membuat total
+            berubah dijelaskan di halaman{" "}
+            <Link href="/harga-pasang-cctv/" className="text-accent hover:underline">
+              rincian harga pasang CCTV
+            </Link>
+            .
           </p>
           <p className="mt-3 text-sm text-text-secondary">
             Butuh pemasangan sekarang?{" "}
@@ -141,6 +146,7 @@ export default function PaketCCTV() {
                 >
                   <PackageSeriesCard
                     series={series}
+                    detailHref={`/paket-cctv/${series.id}/`}
                     description={
                       isLoewix
                         ? "Kamera 2MP ColorVu: gambar tetap berwarna di malam hari. Rekam suara 1 arah dan bisa dipantau dari HP. Kamera indoor atau outdoor bebas dipilih. Sudah termasuk power supply, konektor, pemasangan, dan setting ke HP."

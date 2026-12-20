@@ -14,6 +14,9 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Loewix 2MP | /paket-cctv/loewix-2mp/ | paket cctv loewix 2mp | cctv loewix colorvu, harga loewix 2mp, paket cctv audio, spesifikasi cctv loewix | Komersial dan transaksional | belum dicek |
 | HiLook 2MP | /paket-cctv/hilook-2mp/ | paket cctv hilook 2mp | cctv hilook full hd, harga hilook 2mp, paket hilook hikvision, spesifikasi cctv hilook | Komersial dan transaksional | belum dicek |
 | Hikvision 2MP | /paket-cctv/hikvision-2mp/ | paket cctv hikvision 2mp | cctv hikvision full hd, harga hikvision 2mp, dvr hikvision 2mp, spesifikasi cctv hikvision | Komersial dan transaksional | belum dicek |
+| HiLook 5MP | /paket-cctv/hilook-5mp/ | paket cctv hilook 5mp | cctv hilook 5mp, kamera hilook 5mp, hilook 5mp ultra hd, dvr hilook | Komersial dan transaksional | belum dicek |
+| Hikvision 5MP | /paket-cctv/hikvision-5mp/ | paket cctv hikvision 5mp | cctv hikvision 5mp, kamera hikvision 5mp, hikvision 5mp ultra hd, dvr hikvision | Komersial dan transaksional | belum dicek |
+| Harga pasang CCTV | /harga-pasang-cctv/ | harga pasang cctv | biaya pasang cctv, harga pasang cctv per titik, harga paket cctv (pindah dari /paket-cctv/ setelah halaman ini terindeks), harga pasang cctv rumah, harga pasang cctv jabodetabek | Membandingkan biaya, komersial | belum dicek |
 
 ## Calon halaman (belum dibuat, butuh data pemilik)
 
@@ -28,4 +31,5 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 ## Aturan
 - Tambahkan baris di sini sebelum membuat halaman baru, lalu buat page brief (`page-brief-template.md`).
 - Cek tumpang tindih: kalau keyword utama sudah dipakai halaman lain, jangan dipakai lagi.
+- Keputusan pemilik 2026-12-20 (roadmap Fase 1, `roadmap-url.md`): keyword sekunder "harga paket cctv" dan "paket cctv 2/4/8 kamera" pindah dari /paket-cctv/ ke halaman harga baru (nomor 11 sampai 14). Keyword sekunder "pasang cctv rumah" dan "pasang cctv ruko" pindah dari beranda ke halaman 16 dan 17. Keyword lama baru dicabut dari halaman asal setelah halaman baru terbit dan terindeks. Sampai saat itu, baris di atas tidak diubah.
 - Isi kolom "Volume" dan tanggal pengecekan setelah data Search Console tersedia.

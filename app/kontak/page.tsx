@@ -100,6 +100,10 @@ export default function Kontak() {
             <Link href="/tentang/" className="text-accent hover:underline">
               halaman tentang kami
             </Link>
+            . Rincian kota yang kami layani ada di halaman{" "}
+            <Link href="/area/" className="text-accent hover:underline">
+              area survei pasang CCTV Jabodetabek
+            </Link>
             .
           </p>
         </div>

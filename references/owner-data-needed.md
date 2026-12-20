@@ -12,6 +12,46 @@ Tidak ada. Biaya lain selain kabel (misalnya bongkar tembok) tidak ditulis di si
 1. Tautan profil Google Bisnis PasangCCTV dan akun media sosial (untuk `sameAs` di schema).
 2. Lama usaha berjalan dan jumlah pemasangan (hanya jika bisa dibuktikan), waktu respons WhatsApp, status dealer resmi (hanya jika ada buktinya).
 
+## E. Fase 1 roadmap URL (ditanyakan 2026-12-20)
+
+Dijawab 2026-12-20 dan dicatat: 1, 2 (`keywords.md`), 3 sampai 5, 8, 11, 15 (`stats.md`), 7 (`claims.md`), 18, 19 (`images.md`). Dilewati pemilik, jangan ditulis: 6, 7, 9, 10. Masih terbuka: 12 (menunda halaman 19), 13 dan 14 (pakai yang sudah ada), 16 (menunda halaman 12), 17 (menunda halaman 20).
+
+Halaman yang terdampak: lihat `references/roadmap-url.md` nomor 11 sampai 20. Nomor pertanyaan sama dengan pesan ke pemilik.
+
+Keyword dan pembagian halaman
+1. Keyword sekunder /paket-cctv/ ("harga paket cctv", "paket cctv 2 kamera", "paket cctv 4 kamera", "paket cctv 8 kamera") bentrok dengan halaman 11 sampai 14. Pilihan: keyword itu dipindah ke halaman harga baru, atau halaman harga diberi sudut lain.
+2. Keyword sekunder beranda ("pasang cctv rumah", "pasang cctv ruko") bentrok dengan halaman 16 dan 17. Pilihan sama.
+
+Harga dan biaya
+3. Selain jumlah kamera, merek dan resolusi, serta kabel di luar jatah, apa saja yang membuat harga akhir naik atau turun? Keputusan 2026-10-31: biaya lain selain kabel tidak ditulis. Tetap begitu?
+4. Pipa atau ducting kabel, kabel ditanam di tembok, dan pemasangan di ketinggian (gudang, plafon tinggi): termasuk harga paket atau ada biaya tambahan?
+5. Bolehkah pelanggan mengubah komposisi paket (perbandingan indoor dan outdoor, hard disk lebih besar, campur merek)? Kalau boleh, bagaimana harganya dihitung?
+6. Berapa hari rekaman tersimpan di hard disk paket (500GB, 1TB, 2TB) untuk 2MP dan 5MP? Hanya ditulis kalau ada dasar hitungan dari pemilik.
+7. Apakah ada cicilan atau pembayaran lewat marketplace?
+8. Pelanggan yang butuh lebih dari 16 kamera: bagaimana penawarannya?
+
+Waktu dan proses
+9. Lama pengerjaan nyata untuk 2, 4, 8, dan 16 kamera, dan jumlah teknisi per tim.
+10. Setelah pelanggan menghubungi, biasanya berapa lama sampai survei dan sampai pemasangan?
+11. Apa saja yang dicek saat survei untuk gudang atau pabrik (ketinggian, jarak, sumber listrik, UPS, jaringan internet)?
+
+Per jenis tempat
+12. Rekomendasi jumlah kamera untuk gudang, ruko 3 sampai 4 lantai, dan kantor lebih dari satu lantai. Yang sudah ada: rumah 1 lantai 2 sampai 4, rumah 2 lantai 4 sampai 8, ruko 2 lantai 4, kantor 6 sampai 8.
+13. Satu cerita nyata (2 sampai 3 kalimat) untuk masing-masing rumah, ruko, kantor, dan gudang, tanpa nama pelanggan.
+14. Seri yang biasanya disarankan untuk tiap jenis tempat, dan alasannya.
+15. Kapan pelanggan ruko, kantor, atau gudang tidak perlu jasa kami?
+16. Perbedaan nyata Loewix, HiLook, dan Hikvision yang biasa dijelaskan ke pelanggan, selain harga, garansi, dan resolusi.
+
+Kalkulator (halaman 20)
+17. Aturan menghitung jumlah kamera dari data pelanggan (jenis tempat, jumlah lantai, jumlah pintu masuk, luas). Estimasi harga memakai seri apa, dan apakah ditambah perkiraan kabel?
+
+Gambar
+18. Foto bernama "foto / hasil / monitor / monitoring / proses jasa pasang cctv [lokasi]": apakah semuanya hasil pekerjaan Tim PasangCCTV, dan bolehkah nama lokasinya ditulis?
+19. Gambar dengan teks atau merek pihak lain (misalnya "kontak cctvgo", "Bergaransi Resmi & Tanpa DP", "CCTV Terbaik ... 2026"): ditandai tidak cocok kecuali pemilik bilang lain.
+
+## F. Brief halaman 11 (/harga-pasang-cctv/)
+Dijawab 2026-12-20: tarif jasa pasang saja Rp250.000 per kamera, bahan terpisah sesuai harga satuan di rincian. Dicatat di `stats.md`.
+
 ## C. Gambar
 Pemilik tidak menambah gambar selain hero. Daftar di `images.md` tetap sebagai arsip dan tidak dipakai di halaman. Kalau nanti ada foto sendiri, isi kolom "Status" di `images.md`.
 

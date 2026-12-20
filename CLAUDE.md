@@ -2,7 +2,13 @@
 
 Situs Next.js yang dioptimalkan untuk SEO: PasangCCTV (pasangcctv.my.id), jasa pasang CCTV di Jabodetabek. Halaman dirender menjadi HTML statis saat build.
 
-Halaman saat ini: beranda (`/`) dan paket CCTV (`/paket-cctv/`).
+Halaman saat ini:
+- Beranda (`/`)
+- Paket CCTV (`/paket-cctv/`) dan halaman per seri: `/paket-cctv/loewix-2mp/`, `/paket-cctv/hilook-2mp/`, `/paket-cctv/hilook-5mp/`, `/paket-cctv/hikvision-2mp/`, `/paket-cctv/hikvision-5mp/`
+- Area (`/area/`)
+- Kontak (`/kontak/`)
+- Tentang (`/tentang/`)
+- Harga pasang CCTV (`/harga-pasang-cctv/`)
 
 Bahasa: semua teks yang dibaca pengunjung dan semua dokumen di `references/` ditulis dalam Bahasa Indonesia. Nama variabel dan kode memakai bahasa Inggris. Komentar kode memakai Bahasa Indonesia.
 
@@ -65,6 +71,13 @@ Tambahan untuk artikel panjang:
 
 **Halaman baru:** isi page brief dari `references/page-brief-template.md` dan minta persetujuan pemilik sebelum menulis kode.
 
+**Standar kualitas halaman baru (wajib):** ikuti `references/page-quality-standard.md` langkah demi langkah. Ringkasnya:
+1. Tentukan 1 keyword utama, 3 sampai 5 turunan, dan intent. Cek `keywords.md` agar tidak bentrok dengan halaman lain
+2. Riset SERP lewat WebSearch/WebFetch (5 sampai 10 hasil teratas, tanpa menyalin). Kalau alatnya tidak ada, minta pemilik menempelkan hasilnya
+3. Tulis information gain dari data asli (`stats.md`, `stories.md`, `opinions.md`, foto asli)
+4. Kalau ada data yang kurang, kumpulkan semua pertanyaan dalam satu pesan lalu berhenti. Dilarang menebak
+5. Brief disetujui, lalu alur gambar, lalu menulis. Sebelum bilang selesai, laporkan hasil tiap poin gerbang kualitas
+
 ---
 
 # SEO teknis
@@ -84,6 +97,18 @@ Berlaku untuk seluruh situs:
 Target kinerja di URL produksi: LCP di bawah 2,5 detik, CLS di bawah 0,1, INP di bawah 200 ms, Lighthouse SEO, Accessibility, dan Best Practices di atas 90.
 
 Setelah rilis: verifikasi Google Search Console, kirim sitemap, cek status indeks, validasi schema dengan Rich Results Test atau validator.schema.org.
+
+---
+
+# Gambar
+
+Detail lengkap ada di `references/images.md` bagian "Alur gambar dari stok-gambar/".
+
+- Gambar mentah ada di `stok-gambar/` dan arsipnya di `gambar-terpakai/`. Keduanya tidak masuk git
+- Katalog ada di `references/katalog-gambar.md`. Saat stok bertambah, tambahkan hanya file baru
+- Halaman baru memakai 4 gambar yang dipilih dari katalog. Setelah dipakai, file asli dipindahkan ke `gambar-terpakai/`, tidak dihapus. Satu gambar hanya boleh dipakai sekali
+- Kalau stok kurang atau tidak ada gambar yang cocok untuk satu slot, berhenti dan minta tambahan ke pemilik
+- Hanya gambar yang tercatat di `references/images.md` yang boleh tampil di halaman
 
 ---
 

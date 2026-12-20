@@ -441,7 +441,12 @@ export default function Home() {
 
           <ScrollReveal className="mt-6 text-sm text-text-secondary text-center max-w-2xl mx-auto">
             Tersedia juga paket HiLook dan Hikvision 5MP, serta spesifikasi DVR,
-            hard disk, dan kabel paket Loewix, di halaman paket.
+            hard disk, dan kabel paket Loewix, di halaman paket. Perbandingan
+            semua merek ada di halaman{" "}
+            <Link href="/harga-pasang-cctv/" className="text-accent hover:underline">
+              harga pasang CCTV per jumlah kamera
+            </Link>
+            .
           </ScrollReveal>
 
           <ScrollReveal className="mt-8 text-center">

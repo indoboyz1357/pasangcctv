@@ -120,7 +120,11 @@ export default function Loewix2mpPage() {
             unit kamera untuk merekam suara satu arah secara jernih langsung ke hard disk DVR.
           </p>
           <p className="mt-3 text-sm text-text-secondary">
-            Ingin membandingkan dengan seri lain seperti HiLook dan Hikvision? Buka halaman{" "}
+            Ingin membandingkan dengan seri lain? Lihat{" "}
+            <Link href="/paket-cctv/hilook-2mp/" className="text-accent hover:underline">
+              paket CCTV HiLook 2MP Full HD
+            </Link>
+            , buka halaman{" "}
             <Link href="/paket-cctv/" className="text-accent hover:underline">
               semua paket CCTV
             </Link>{" "}

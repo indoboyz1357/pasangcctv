@@ -19,6 +19,11 @@ Setiap anchor dipakai satu kali per halaman. Perbarui file ini setiap kali menam
 | layanan pasang CCTV | / | Paragraf pembuka |
 | Lihat jasa pasang CCTV | / | Tombol di bagian akhir |
 | tim pasang CCTV kami | /tentang/ | Panduan memilih jumlah kamera |
+| Rincian paket CCTV Loewix 2MP ColorVu + Audio | /paket-cctv/loewix-2mp/ | Kartu seri (PackageSeriesCard) |
+| Rincian paket CCTV HiLook 2MP Full HD | /paket-cctv/hilook-2mp/ | Kartu seri (PackageSeriesCard) |
+| Rincian paket CCTV Hikvision 2MP Full HD | /paket-cctv/hikvision-2mp/ | Kartu seri (PackageSeriesCard) |
+| Rincian paket CCTV HiLook 5MP Ultra HD | /paket-cctv/hilook-5mp/ | Kartu seri (PackageSeriesCard) |
+| Rincian paket CCTV Hikvision 5MP Ultra HD | /paket-cctv/hikvision-5mp/ | Kartu seri (PackageSeriesCard) |
 
 ## Tentang (/tentang/)
 
@@ -27,6 +32,27 @@ Setiap anchor dipakai satu kali per halaman. Perbarui file ini setiap kali menam
 | Beranda | / | Breadcrumb |
 | layanan pasang CCTV untuk rumah dan ruko | / | Paragraf pembuka |
 | paket CCTV Loewix, HiLook, dan Hikvision | /paket-cctv/ | Bagian merek dan garansi |
+| area pasang CCTV dan survei gratis | /area/ | Paragraf pembuka |
+
+## Halaman lain (anchor yang ditambahkan 2026-12-20)
+
+Bagian ini baru memuat anchor yang ditambahkan pada 2026-12-20. Anchor lama di halaman ini belum dicatat.
+
+| Halaman | Anchor | Tujuan | Lokasi di halaman |
+|---|---|---|---|
+| Area (/area/) | tim pasang CCTV kami | /tentang/ | Paragraf pembuka |
+| Kontak (/kontak/) | area survei pasang CCTV Jabodetabek | /area/ | Paragraf pembuka |
+| Loewix 2MP (/paket-cctv/loewix-2mp/) | paket CCTV HiLook 2MP Full HD | /paket-cctv/hilook-2mp/ | Paragraf pembuka |
+| HiLook 2MP (/paket-cctv/hilook-2mp/) | paket CCTV HiLook 5MP Ultra HD | /paket-cctv/hilook-5mp/ | Paragraf pembuka |
+| Hikvision 2MP (/paket-cctv/hikvision-2mp/) | paket CCTV Hikvision 5MP Ultra HD | /paket-cctv/hikvision-5mp/ | Paragraf pembuka |
+| Paket (/paket-cctv/) | rincian harga pasang CCTV | /harga-pasang-cctv/ | Paragraf pembuka |
+| Beranda (/) | harga pasang CCTV per jumlah kamera | /harga-pasang-cctv/ | Catatan di bawah cuplikan paket |
+| Harga pasang CCTV (/harga-pasang-cctv/) | tabel lengkap paket CCTV 2 sampai 16 kamera | /paket-cctv/ | Bagian tabel harga |
+| Harga pasang CCTV (/harga-pasang-cctv/) | paket CCTV Loewix 2MP ColorVu | /paket-cctv/loewix-2mp/ | Bagian merek dan resolusi |
+| Harga pasang CCTV (/harga-pasang-cctv/) | paket CCTV HiLook 2MP Full HD | /paket-cctv/hilook-2mp/ | Bagian merek dan resolusi |
+| Harga pasang CCTV (/harga-pasang-cctv/) | paket CCTV Hikvision 2MP Full HD | /paket-cctv/hikvision-2mp/ | Bagian merek dan resolusi |
+| Harga pasang CCTV (/harga-pasang-cctv/) | area survei pasang CCTV | /area/ | Bagian survei dan cara bayar |
+| Harga pasang CCTV (/harga-pasang-cctv/) | hubungi tim kami | /kontak/ | Bagian survei dan cara bayar |
 
 ## Aturan
 - Dari beranda ke paket: anchor memakai variasi "paket cctv". Dari paket ke beranda: anchor memakai variasi "pasang cctv".

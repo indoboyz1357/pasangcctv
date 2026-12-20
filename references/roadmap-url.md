@@ -1,0 +1,22 @@
+# Roadmap URL
+
+Daftar halaman baru yang akan dibuat. Setiap halaman mengikuti `references/page-quality-standard.md` dan alur gambar di `references/images.md`. Satu halaman dikerjakan sampai selesai, lalu menunggu pemilik bilang "lanjut" sebelum halaman berikutnya.
+
+Status: belum / pertanyaan pemilik / brief menunggu persetujuan / brief disetujui / selesai (belum commit) / rilis
+
+## Fase 1
+
+Ditetapkan pemilik 2026-12-20. Urutan kerja: 11, 13, 14, 15, 16, 17, 18. Halaman 12 (menunggu jawaban beda merek), 19 (menunggu rekomendasi jumlah kamera gudang), dan 20 (menunggu aturan kalkulator) ditunda. Gambar: halaman harga 1 sampai 2, halaman jenis tempat 4.
+
+| No | URL | Keyword utama | Catatan pemilik | Status |
+|---|---|---|---|---|
+| 11 | /harga-pasang-cctv/ | harga pasang cctv | Pillar harga: tabel per jumlah kamera, faktor penentu biaya, tautkan ke 4 halaman harga per kamera | selesai, belum commit (2026-12-20, brief `references/brief/11-harga-pasang-cctv.md`) |
+| 12 | /harga-pasang-cctv-4-kamera/ | harga pasang cctv 4 kamera | Ukuran paling dicari untuk rumah. Bandingkan 3 merek, jangan menduplikasi halaman seri | ditunda (menunggu data pemilik) |
+| 13 | /harga-pasang-cctv-2-kamera/ | harga pasang cctv 2 kamera | | belum |
+| 14 | /harga-pasang-cctv-8-kamera/ | harga pasang cctv 8 kamera | Ruko dan kantor kecil | belum |
+| 15 | /harga-pasang-cctv-16-kamera/ | harga pasang cctv 16 kamera | Gudang dan pabrik, jelaskan perlunya survei | belum |
+| 16 | /pasang-cctv-rumah/ | pasang cctv rumah | | belum |
+| 17 | /pasang-cctv-ruko/ | pasang cctv ruko | | belum |
+| 18 | /pasang-cctv-kantor/ | pasang cctv kantor | | belum |
+| 19 | /pasang-cctv-gudang/ | pasang cctv gudang | | ditunda (menunggu data pemilik) |
+| 20 | /kalkulator-cctv/ | kalkulator cctv | Hitung jumlah kamera dan estimasi harga. Dikerjakan terakhir | ditunda (menunggu data pemilik) |

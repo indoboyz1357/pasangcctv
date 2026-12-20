@@ -2,7 +2,7 @@
 
 Aturan: hanya angka dan fakta di file ini yang boleh dipakai di situs. Jangan dibulatkan. Hal yang tidak ada di file ini tidak boleh ditulis. File ini diperbarui hanya ketika pemilik memberikan data. Setiap perubahan harga di sini harus diikuti `content/packages.ts`, lalu build ulang dan `node scripts/seo-check.mjs`.
 
-Terakhir diperbarui: 2026-10-31 (harga paket naik, lihat "Riwayat harga").
+Terakhir diperbarui: 2026-12-20 (harga semua paket berubah, lihat "Riwayat harga").
 
 ## Nama usaha
 - Nama brand dan nama usaha: PasangCCTV (dikonfirmasi pemilik 2026-10-31). Tidak ada nama lain. Di situs dan schema hanya pakai "PasangCCTV".
@@ -37,6 +37,7 @@ Semua: rumah tinggal, ruko, kantor, gudang.
 - Loewix: 1 tahun.
 - HiLook: 2 tahun.
 - Hikvision: 2 tahun.
+- Garansi instalasi (pemasangan): 3 bulan (pemilik 2026-12-20). Berlaku untuk pemasangan oleh tim kami, termasuk jasa pasang saja.
 
 ## Brand
 Brand yang dijual: Loewix (seri utama, tabel lengkap di bawah), HiLook, dan Hikvision. Brand lain belum dikonfirmasi, jangan ditulis (termasuk HiView dan Dahua).
@@ -46,21 +47,21 @@ Semua paket: kamera 2MP ColorVu (gambar berwarna siang dan malam), rekam suara 1
 
 | Kamera | Harga | DVR | Hard disk | Kabel |
 |---|---|---|---|---|
-| 2 | Rp2.400.000 | 4 channel | 500GB | 40 meter |
-| 3 | Rp3.100.000 | 4 channel | 500GB | 60 meter |
-| 4 | Rp3.750.000 | 4 channel | 500GB | 80 meter |
-| 5 | Rp4.650.000 | 8 channel | 500GB | 100 meter |
-| 6 | Rp5.850.000 | 8 channel | 1TB | 120 meter |
-| 7 | Rp6.550.000 | 8 channel | 1TB | 140 meter |
-| 8 | Rp7.150.000 | 8 channel | 1TB | 160 meter |
-| 9 | Rp8.550.000 | 16 channel | 1TB | 180 meter |
-| 10 | Rp9.250.000 | 16 channel | 1TB | 200 meter |
-| 11 | Rp10.650.000 | 16 channel | 2TB | 220 meter |
-| 12 | Rp11.300.000 | 16 channel | 2TB | 240 meter |
-| 13 | Rp11.950.000 | 16 channel | 2TB | 260 meter |
-| 14 | Rp12.650.000 | 16 channel | 2TB | 280 meter |
-| 15 | Rp13.300.000 | 16 channel | 2TB | 300 meter |
-| 16 | Rp13.950.000 | 16 channel | 2TB | 320 meter |
+| 2 | Rp2.730.000 | 4 channel | 500GB | 40 meter |
+| 3 | Rp3.395.000 | 4 channel | 500GB | 60 meter |
+| 4 | Rp4.060.000 | 4 channel | 500GB | 80 meter |
+| 5 | Rp5.025.000 | 8 channel | 500GB | 100 meter |
+| 6 | Rp6.240.000 | 8 channel | 1TB | 120 meter |
+| 7 | Rp6.905.000 | 8 channel | 1TB | 140 meter |
+| 8 | Rp7.570.000 | 8 channel | 1TB | 160 meter |
+| 9 | Rp8.985.000 | 16 channel | 1TB | 180 meter |
+| 10 | Rp9.650.000 | 16 channel | 1TB | 200 meter |
+| 11 | Rp10.865.000 | 16 channel | 2TB | 220 meter |
+| 12 | Rp11.530.000 | 16 channel | 2TB | 240 meter |
+| 13 | Rp12.195.000 | 16 channel | 2TB | 260 meter |
+| 14 | Rp12.860.000 | 16 channel | 2TB | 280 meter |
+| 15 | Rp13.525.000 | 16 channel | 2TB | 300 meter |
+| 16 | Rp14.190.000 | 16 channel | 2TB | 320 meter |
 
 ## Cara pembayaran
 - Paket 2 sampai 8 kamera: bayar setelah pemasangan.
@@ -73,57 +74,94 @@ Semua paket di situs ini (Loewix, HiLook, Hikvision) adalah kamera analog. Kabel
 - Coaxial RG59+P (kamera analog): Rp6.000 per meter. Ini satu-satunya tarif yang ditulis di situs.
 - Kabel LAN (kamera IP): Rp9.000 per meter. Belum relevan dan tidak ditulis di situs, karena belum ada paket IP camera. Tulis setelah pemilik menambah paket IP camera.
 
-## Paket CCTV HiLook 2MP (Dikonfirmasi pemilik 2026-11-01)
-Semua harga sudah dinaikkan Rp50.000 per paket. Termasuk unit kamera indoor/outdoor, DVR HiLook, hard disk, power supply, konektor BNC+DC, supporting device, kabel CCTV, jasa instalasi, dan setting ke HP. Garansi unit 2 tahun.
+## Paket CCTV HiLook 2MP (Dikonfirmasi pemilik 2026-11-01, harga diperbarui 2026-12-20)
+Harga per 2026-12-20: total rincian daftar harga pemilik + Rp100.000 per paket (lihat `references/harga/hilook-2mp.md`). Termasuk unit kamera indoor/outdoor, DVR HiLook, hard disk, power supply, konektor BNC+DC, supporting device, kabel CCTV, jasa instalasi, dan setting ke HP. Garansi unit 2 tahun.
 
 | Kamera | Harga | Indoor | Outdoor | DVR | Hard disk | Power supply | BNC+DC | Supporting | Kabel |
 |---|---|---|---|---|---|---|---|---|---|
-| 2 | Rp2.800.000 | 1 | 1 | DVR Hilook 4 Ch 2MP | 500GB | PSU 4 Port | 4 | 1 | 40 meter |
-| 3 | Rp3.500.000 | 1 | 2 | DVR Hilook 4 Ch 2MP | 500GB | PSU 4 Port | 6 | 1.5 | 60 meter |
-| 4 | Rp4.200.000 | 2 | 2 | DVR Hilook 4 Ch 2MP | 500GB | PSU 4 Port | 8 | 2 | 80 meter |
-| 5 | Rp5.200.000 | 2 | 3 | DVR Hilook 8 Ch 2MP | 500GB | PSU 8 Port | 10 | 2.5 | 100 meter |
-| 6 | Rp6.400.000 | 3 | 3 | DVR Hilook 8 Ch 2MP | 1TB | PSU 8 Port | 12 | 3 | 120 meter |
-| 7 | Rp7.100.000 | 3 | 4 | DVR Hilook 8 Ch 2MP | 1TB | PSU 8 Port | 14 | 3.5 | 140 meter |
-| 8 | Rp7.800.000 | 4 | 4 | DVR Hilook 8 Ch 2MP | 1TB | PSU 8 Port | 16 | 4 | 160 meter |
-| 9 | Rp9.500.000 | 4 | 5 | DVR Hilook 16 Ch 2MP | 1TB | PSU 16 Port | 18 | 4.5 | 180 meter |
-| 10 | Rp10.200.000 | 5 | 5 | DVR Hilook 16 Ch 2MP | 1TB | PSU 16 Port | 20 | 5 | 200 meter |
-| 11 | Rp11.650.000 | 5 | 6 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 22 | 5.5 | 220 meter |
-| 12 | Rp12.350.000 | 6 | 6 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 24 | 6 | 240 meter |
-| 13 | Rp13.050.000 | 6 | 7 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 26 | 6.5 | 260 meter |
-| 14 | Rp13.750.000 | 7 | 7 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 28 | 7 | 280 meter |
-| 15 | Rp14.450.000 | 7 | 8 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 30 | 7.5 | 300 meter |
-| 16 | Rp15.150.000 | 8 | 8 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 32 | 8 | 320 meter |
+| 2 | Rp3.160.000 | 1 | 1 | DVR Hilook 4 Ch 2MP | 500GB | PSU 4 Port | 4 | 1 | 40 meter |
+| 3 | Rp3.895.000 | 1 | 2 | DVR Hilook 4 Ch 2MP | 500GB | PSU 4 Port | 6 | 1.5 | 60 meter |
+| 4 | Rp4.620.000 | 2 | 2 | DVR Hilook 4 Ch 2MP | 500GB | PSU 4 Port | 8 | 2 | 80 meter |
+| 5 | Rp5.705.000 | 2 | 3 | DVR Hilook 8 Ch 2MP | 500GB | PSU 8 Port | 10 | 2.5 | 100 meter |
+| 6 | Rp6.980.000 | 3 | 3 | DVR Hilook 8 Ch 2MP | 1TB | PSU 8 Port | 12 | 3 | 120 meter |
+| 7 | Rp7.715.000 | 3 | 4 | DVR Hilook 8 Ch 2MP | 1TB | PSU 8 Port | 14 | 3.5 | 140 meter |
+| 8 | Rp8.440.000 | 4 | 4 | DVR Hilook 8 Ch 2MP | 1TB | PSU 8 Port | 16 | 4 | 160 meter |
+| 9 | Rp10.275.000 | 4 | 5 | DVR Hilook 16 Ch 2MP | 1TB | PSU 16 Port | 18 | 4.5 | 180 meter |
+| 10 | Rp11.000.000 | 5 | 5 | DVR Hilook 16 Ch 2MP | 1TB | PSU 16 Port | 20 | 5 | 200 meter |
+| 11 | Rp12.285.000 | 5 | 6 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 22 | 5.5 | 220 meter |
+| 12 | Rp13.010.000 | 6 | 6 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 24 | 6 | 240 meter |
+| 13 | Rp13.745.000 | 6 | 7 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 26 | 6.5 | 260 meter |
+| 14 | Rp14.470.000 | 7 | 7 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 28 | 7 | 280 meter |
+| 15 | Rp15.205.000 | 7 | 8 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 30 | 7.5 | 300 meter |
+| 16 | Rp15.930.000 | 8 | 8 | DVR Hilook 16 Ch 2MP | 2TB | PSU 16 Port | 32 | 8 | 320 meter |
 
-## Paket CCTV Hikvision 2MP (Dikonfirmasi pemilik 2026-11-01)
-Semua harga sudah dinaikkan Rp50.000 per paket. Termasuk unit kamera indoor/outdoor, DVR Hikvision, hard disk, power supply, konektor BNC+DC, supporting device, kabel CCTV, jasa instalasi, dan setting ke HP. Garansi unit 2 tahun.
+## Paket CCTV Hikvision 2MP (Dikonfirmasi pemilik 2026-11-01, harga diperbarui 2026-12-20)
+Harga per 2026-12-20: total rincian daftar harga pemilik + Rp100.000 per paket (lihat `references/harga/hikvision-2mp.md`). Termasuk unit kamera indoor/outdoor, DVR Hikvision, hard disk, power supply, konektor BNC+DC, supporting device, kabel CCTV, jasa instalasi, dan setting ke HP. Garansi unit 2 tahun.
 
 | Kamera | Harga | Indoor | Outdoor | DVR | Hard disk | Power supply | BNC+DC | Supporting | Kabel |
 |---|---|---|---|---|---|---|---|---|---|
-| 2 | Rp3.900.000 | 1 | 1 | DVR Hikvision 4 Ch 2MP | 500GB | PSU 4 Port | 4 | 1 | 40 meter |
-| 3 | Rp4.750.000 | 1 | 2 | DVR Hikvision 4 Ch 2MP | 500GB | PSU 4 Port | 6 | 1.5 | 60 meter |
-| 4 | Rp5.600.000 | 2 | 2 | DVR Hikvision 4 Ch 2MP | 500GB | PSU 4 Port | 8 | 2 | 80 meter |
-| 5 | Rp7.500.000 | 2 | 3 | DVR Hikvision 8 Ch 2MP | 500GB | PSU 8 Port | 10 | 2.5 | 100 meter |
-| 6 | Rp8.850.000 | 3 | 3 | DVR Hikvision 8 Ch 2MP | 1TB | PSU 8 Port | 12 | 3 | 120 meter |
-| 7 | Rp9.750.000 | 3 | 4 | DVR Hikvision 8 Ch 2MP | 1TB | PSU 8 Port | 14 | 3.5 | 140 meter |
-| 8 | Rp10.600.000 | 4 | 4 | DVR Hikvision 8 Ch 2MP | 1TB | PSU 8 Port | 16 | 4 | 160 meter |
-| 9 | Rp13.800.000 | 4 | 5 | DVR Hikvision 16 Ch 2MP | 1TB | PSU 16 Port | 18 | 4.5 | 180 meter |
-| 10 | Rp14.650.000 | 5 | 5 | DVR Hikvision 16 Ch 2MP | 1TB | PSU 16 Port | 20 | 5 | 200 meter |
-| 11 | Rp16.250.000 | 5 | 6 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 22 | 5.5 | 220 meter |
-| 12 | Rp17.150.000 | 6 | 6 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 24 | 6 | 240 meter |
-| 13 | Rp18.000.000 | 6 | 7 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 26 | 6.5 | 260 meter |
-| 14 | Rp18.850.000 | 7 | 7 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 28 | 7 | 280 meter |
-| 15 | Rp19.750.000 | 7 | 8 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 30 | 7.5 | 300 meter |
-| 16 | Rp20.600.000 | 8 | 8 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 32 | 8 | 320 meter |
+| 2 | Rp4.140.000 | 1 | 1 | DVR Hikvision 4 Ch 2MP | 500GB | PSU 4 Port | 4 | 1 | 40 meter |
+| 3 | Rp5.025.000 | 1 | 2 | DVR Hikvision 4 Ch 2MP | 500GB | PSU 4 Port | 6 | 1.5 | 60 meter |
+| 4 | Rp5.880.000 | 2 | 2 | DVR Hikvision 4 Ch 2MP | 500GB | PSU 4 Port | 8 | 2 | 80 meter |
+| 5 | Rp7.815.000 | 2 | 3 | DVR Hikvision 8 Ch 2MP | 500GB | PSU 8 Port | 10 | 2.5 | 100 meter |
+| 6 | Rp9.220.000 | 3 | 3 | DVR Hikvision 8 Ch 2MP | 1TB | PSU 8 Port | 12 | 3 | 120 meter |
+| 7 | Rp10.105.000 | 3 | 4 | DVR Hikvision 8 Ch 2MP | 1TB | PSU 8 Port | 14 | 3.5 | 140 meter |
+| 8 | Rp10.960.000 | 4 | 4 | DVR Hikvision 8 Ch 2MP | 1TB | PSU 8 Port | 16 | 4 | 160 meter |
+| 9 | Rp14.245.000 | 4 | 5 | DVR Hikvision 16 Ch 2MP | 1TB | PSU 16 Port | 18 | 4.5 | 180 meter |
+| 10 | Rp15.100.000 | 5 | 5 | DVR Hikvision 16 Ch 2MP | 1TB | PSU 16 Port | 20 | 5 | 200 meter |
+| 11 | Rp16.535.000 | 5 | 6 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 22 | 5.5 | 220 meter |
+| 12 | Rp17.390.000 | 6 | 6 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 24 | 6 | 240 meter |
+| 13 | Rp18.275.000 | 6 | 7 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 26 | 6.5 | 260 meter |
+| 14 | Rp19.130.000 | 7 | 7 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 28 | 7 | 280 meter |
+| 15 | Rp20.015.000 | 7 | 8 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 30 | 7.5 | 300 meter |
+| 16 | Rp20.870.000 | 8 | 8 | DVR Hikvision 16 Ch 2MP | 2TB | PSU 16 Port | 32 | 8 | 320 meter |
 
-## Seri lain (harga sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP)
-Dikonfirmasi pemilik 2026-10-31. Paket 2, 4, 8, dan 16 kamera. DVR, hard disk, dan kabel mengikuti jumlah kamera paket. Power supply, konektor, dan pilihan indoor atau outdoor sudah dikonfirmasi untuk paket Loewix, HiLook 2MP, dan Hikvision 2MP.
+## Paket CCTV HiLook 5MP (rincian dari pemilik 2026-12-20)
+Harga per 2026-12-20: total rincian daftar harga pemilik + Rp100.000 per paket (lihat `references/harga/hilook-5mp.md`). Termasuk unit kamera indoor/outdoor, DVR HiLook, hard disk, power supply, konektor BNC+DC, supporting device, kabel CCTV, jasa instalasi, dan setting ke HP. Garansi unit 2 tahun.
 
-| Seri | 2 kamera | 4 kamera | 8 kamera | 16 kamera |
-|---|---|---|---|---|
-| HiLook 5MP | Rp3.620.000 | Rp5.437.000 | Rp10.335.000 | Rp20.332.000 |
-| Hikvision 5MP | Rp5.450.000 | Rp7.700.000 | Rp14.600.000 | Rp28.550.000 |
+| Kamera | Harga | Indoor | Outdoor | DVR | Hard disk | Power supply | BNC+DC | Supporting | Kabel |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | Rp3.990.000 | 1 | 1 | DVR Hilook 4 Ch 5MP | 500GB | PSU 4 Port | 4 | 1 | 40 meter |
+| 3 | Rp4.975.000 | 1 | 2 | DVR Hilook 4 Ch 5MP | 500GB | PSU 4 Port | 6 | 1.5 | 60 meter |
+| 4 | Rp5.930.000 | 2 | 2 | DVR Hilook 4 Ch 5MP | 500GB | PSU 4 Port | 8 | 2 | 80 meter |
+| 5 | Rp7.665.000 | 2 | 3 | DVR Hilook 8 Ch 5MP | 500GB | PSU 8 Port | 10 | 2.5 | 100 meter |
+| 6 | Rp9.170.000 | 3 | 3 | DVR Hilook 8 Ch 5MP | 1TB | PSU 8 Port | 12 | 3 | 120 meter |
+| 7 | Rp10.155.000 | 3 | 4 | DVR Hilook 8 Ch 5MP | 1TB | PSU 8 Port | 14 | 3.5 | 140 meter |
+| 8 | Rp11.110.000 | 4 | 4 | DVR Hilook 8 Ch 5MP | 1TB | PSU 8 Port | 16 | 4 | 160 meter |
+| 9 | Rp14.145.000 | 4 | 5 | DVR Hilook 16 Ch 5MP | 1TB | PSU 16 Port | 18 | 4.5 | 180 meter |
+| 10 | Rp15.100.000 | 5 | 5 | DVR Hilook 16 Ch 5MP | 1TB | PSU 16 Port | 20 | 5 | 200 meter |
+| 11 | Rp16.635.000 | 5 | 6 | DVR Hilook 16 Ch 5MP | 2TB | PSU 16 Port | 22 | 5.5 | 220 meter |
+| 12 | Rp17.590.000 | 6 | 6 | DVR Hilook 16 Ch 5MP | 2TB | PSU 16 Port | 24 | 6 | 240 meter |
+| 13 | Rp18.575.000 | 6 | 7 | DVR Hilook 16 Ch 5MP | 2TB | PSU 16 Port | 26 | 6.5 | 260 meter |
+| 14 | Rp19.530.000 | 7 | 7 | DVR Hilook 16 Ch 5MP | 2TB | PSU 16 Port | 28 | 7 | 280 meter |
+| 15 | Rp20.515.000 | 7 | 8 | DVR Hilook 16 Ch 5MP | 2TB | PSU 16 Port | 30 | 7.5 | 300 meter |
+| 16 | Rp21.470.000 | 8 | 8 | DVR Hilook 16 Ch 5MP | 2TB | PSU 16 Port | 32 | 8 | 320 meter |
+
+## Paket CCTV Hikvision 5MP (rincian dari pemilik 2026-12-20)
+Harga per 2026-12-20: total rincian daftar harga pemilik + Rp100.000 per paket (lihat `references/harga/hikvision-5mp.md`). Termasuk unit kamera indoor/outdoor, DVR Hikvision, hard disk, power supply, konektor BNC+DC, supporting device, kabel CCTV, jasa instalasi, dan setting ke HP. Garansi unit 2 tahun.
+
+| Kamera | Harga | Indoor | Outdoor | DVR | Hard disk | Power supply | BNC+DC | Supporting | Kabel |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | Rp5.780.000 | 1 | 1 | DVR Hikvision 4 Ch 5MP | 500GB | PSU 4 Port | 4 | 1 | 40 meter |
+| 3 | Rp6.995.000 | 1 | 2 | DVR Hikvision 4 Ch 5MP | 500GB | PSU 4 Port | 6 | 1.5 | 60 meter |
+| 4 | Rp8.110.000 | 2 | 2 | DVR Hikvision 4 Ch 5MP | 500GB | PSU 4 Port | 8 | 2 | 80 meter |
+| 5 | Rp11.275.000 | 2 | 3 | DVR Hikvision 8 Ch 5MP | 500GB | PSU 8 Port | 10 | 2.5 | 100 meter |
+| 6 | Rp12.940.000 | 3 | 3 | DVR Hikvision 8 Ch 5MP | 1TB | PSU 8 Port | 12 | 3 | 120 meter |
+| 7 | Rp14.155.000 | 3 | 4 | DVR Hikvision 8 Ch 5MP | 1TB | PSU 8 Port | 14 | 3.5 | 140 meter |
+| 8 | Rp15.270.000 | 4 | 4 | DVR Hikvision 8 Ch 5MP | 1TB | PSU 8 Port | 16 | 4 | 160 meter |
+| 9 | Rp20.785.000 | 4 | 5 | DVR Hikvision 16 Ch 5MP | 1TB | PSU 16 Port | 18 | 4.5 | 180 meter |
+| 10 | Rp21.900.000 | 5 | 5 | DVR Hikvision 16 Ch 5MP | 1TB | PSU 16 Port | 20 | 5 | 200 meter |
+| 11 | Rp23.665.000 | 5 | 6 | DVR Hikvision 16 Ch 5MP | 2TB | PSU 16 Port | 22 | 5.5 | 220 meter |
+| 12 | Rp24.780.000 | 6 | 6 | DVR Hikvision 16 Ch 5MP | 2TB | PSU 16 Port | 24 | 6 | 240 meter |
+| 13 | Rp25.995.000 | 6 | 7 | DVR Hikvision 16 Ch 5MP | 2TB | PSU 16 Port | 26 | 6.5 | 260 meter |
+| 14 | Rp27.110.000 | 7 | 7 | DVR Hikvision 16 Ch 5MP | 2TB | PSU 16 Port | 28 | 7 | 280 meter |
+| 15 | Rp28.325.000 | 7 | 8 | DVR Hikvision 16 Ch 5MP | 2TB | PSU 16 Port | 30 | 7.5 | 300 meter |
+| 16 | Rp29.440.000 | 8 | 8 | DVR Hikvision 16 Ch 5MP | 2TB | PSU 16 Port | 32 | 8 | 320 meter |
 
 ## Riwayat harga
+- 2026-12-20: harga Hikvision 2MP, HiLook 5MP, dan Hikvision 5MP memakai daftar harga baru dari pemilik (`references/harga/`), total rincian + Rp100.000 per paket. Hikvision 2MP Rp4.140.000 sampai Rp20.870.000 (sebelumnya Rp3.900.000 sampai Rp20.600.000); HiLook 5MP Rp3.990.000 sampai Rp21.470.000 (sebelumnya Rp3.550.000 sampai Rp20.300.000); Hikvision 5MP Rp5.780.000 sampai Rp29.440.000 (sebelumnya Rp5.400.000 sampai Rp28.500.000). Komposisi paket tidak berubah. Tabel 5MP di file ini sebelumnya hanya memuat 4 paket dengan harga yang sudah tidak sama dengan `content/packages.ts`; kini diganti tabel lengkap 2 sampai 16 kamera.
+- 2026-12-20: harga HiLook 2MP memakai daftar harga baru dari pemilik (`references/harga/hilook-2mp.md`), total rincian + Rp100.000 per paket. HiLook 2MP 2 kamera Rp3.160.000 sampai 16 kamera Rp15.930.000. Sebelumnya Rp2.800.000 sampai Rp15.150.000. Komposisi paket tidak berubah.
+- 2026-12-20: atas keputusan pemilik, harga Loewix memakai daftar harga baru dari pemilik (`references/harga/loewix-2mp.md`), dengan total rincian (jumlah harga satuan x qty) di daftar itu + Rp100.000 per paket. Tujuannya agar harga tidak sama persis dengan daftar tersebut. Loewix 2 kamera Rp2.730.000 sampai 16 kamera Rp14.190.000. Sebelumnya Rp2.400.000 sampai Rp13.950.000. Komposisi paket tidak berubah.
 - 2026-10-31: atas keputusan pemilik, semua paket Loewix, HiLook 2MP, dan Hikvision 2MP naik Rp50.000 per paket. Paket HiLook 5MP dan Hikvision 5MP naik Rp100.000 per paket. Tujuannya agar harga tidak sama persis dengan situs lain milik pemilik.
 - Sebelumnya: Loewix 2 kamera Rp2.350.000 sampai 16 kamera Rp13.900.000; HiLook 2MP Rp2.750.000 sampai Rp15.100.000; Hikvision 2MP Rp3.800.000 sampai Rp20.550.000; HiLook 5MP Rp3.520.000 sampai Rp20.232.000; Hikvision 5MP Rp5.350.000 sampai Rp28.450.000.
 
@@ -134,6 +172,23 @@ Dikonfirmasi pemilik 2026-10-31. Paket 2, 4, 8, dan 16 kamera. DVR, hard disk, d
 
 ## Data yang ada tapi tidak boleh ditampilkan
 - Rating 5,0 dari 5 ulasan milik listing Google Maps "Jasa Pasang CCTV - CCTVGO Cilandak". Ulasan itu milik nama CCTVGO, bukan PasangCCTV. Jangan menyebutnya di situs ini, jangan dipakai di schema, dan jangan dibuat AggregateRating.
+
+## Harga, survei, dan batas paket (dikonfirmasi pemilik 2026-12-20)
+- Faktor yang menentukan harga ditulis sebagai kategori, tanpa angka: jumlah kamera, merek dan resolusi, kabel di luar jatah, dan kondisi lokasi yang dinilai saat survei. Jangan menyebut pipa, ducting, tembok, atau ketinggian sebagai faktor harga.
+- Biaya lain selain kabel di luar jatah tetap tidak ditulis.
+- Campuran kamera indoor dan outdoor hanya ditulis untuk paket Loewix. Perubahan isi paket lain (hard disk lebih besar, campur merek) tidak ditulis.
+- Kebutuhan di atas 16 kamera: penawaran ditentukan setelah survei lokasi.
+- Jasa pasang saja (perangkat dari pelanggan): tersedia (pemilik 2026-12-20). Tarif hanya ongkos pemasangan; bahan dihitung terpisah memakai harga satuan di rincian `references/harga/` (sama untuk semua seri):
+  - Jasa pemasangan: Rp250.000 per kamera
+  - Kabel CCTV (coaxial): Rp6.000 per meter
+  - Konektor BNC + DC: Rp10.000 per buah (2 buah per kamera di rincian paket)
+  - Power supply: 4 port Rp200.000, 8 port Rp250.000, 16 port Rp400.000
+  - Supporting device: Rp50.000 per unit (0,5 unit per kamera di rincian paket)
+  Tarif Rp250.000 per kamera tidak ditambah Rp100.000 (pemilik 2026-12-20). Garansi instalasi 3 bulan berlaku. Jangan menulis bahwa jasa pasang saja sudah termasuk survei atau setting ke HP, karena pemilik belum menyatakannya.
+- Rincian harga per item dari paket tidak ditampilkan di situs (pemilik 2026-12-20). Pengecualian: harga satuan di atas boleh ditulis di bagian jasa pasang saja.
+- Survei gudang atau pabrik mengecek ketinggian pemasangan, jarak dan jalur kabel, sumber listrik, titik buta, dan jaringan internet. (Ketinggian boleh disebut sebagai hal yang dicek saat survei, bukan sebagai faktor harga.)
+- Kapan pelanggan tidak perlu jasa kami: pakai alasan yang sudah ada di beranda (satu kamera di dalam ruangan, tanpa kebutuhan rekaman di DVR). Jangan menambah alasan baru.
+- Tidak ditulis (dilewati pemilik): lama rekaman di hard disk, cicilan atau marketplace, lama pengerjaan, jumlah teknisi, lama dari kontak ke survei atau pemasangan, rekomendasi jumlah kamera untuk gudang, ruko 3 sampai 4 lantai, dan kantor lebih dari satu lantai.
 
 ## Belum diketahui, jangan ditulis di situs
 Jumlah proyek selesai, waktu respons, sertifikasi, klaim "Dealer Resmi Hikvision" atau "garansi resmi" (belum dikonfirmasi), testimoni pelanggan, tautan profil Google Bisnis dan media sosial (pemilik akan memperbarui bila sudah ada).

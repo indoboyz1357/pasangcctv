@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import Link from "next/link";
 import type { Series } from "@/content/packages";
 
 interface PackageSeriesCardProps {
@@ -6,6 +7,8 @@ interface PackageSeriesCardProps {
   description?: ReactNode;
   note?: ReactNode;
   className?: string;
+  // URL halaman rincian seri. Jika diisi, kartu menampilkan link "Rincian paket ...".
+  detailHref?: string;
 }
 
 // Satu kartu per seri kamera. Dipakai oleh semua seri (Loewix, HiLook, Hikvision)
@@ -15,6 +18,7 @@ export function PackageSeriesCard({
   description,
   note,
   className = "",
+  detailHref,
 }: PackageSeriesCardProps) {
   const text = description ?? series.description;
 
@@ -95,6 +99,14 @@ export function PackageSeriesCard({
         <div className="mt-4 text-xs text-text-secondary leading-relaxed">
           {note}
         </div>
+      )}
+
+      {detailHref && (
+        <p className="mt-4 text-sm">
+          <Link href={detailHref} className="text-accent hover:underline">
+            Rincian paket CCTV {series.title}
+          </Link>
+        </p>
       )}
     </div>
   );

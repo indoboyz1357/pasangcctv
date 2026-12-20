@@ -3,6 +3,9 @@
 Setiap klaim di situs harus punya sumber. Sumber utama: `stats.md`. Sumber kedua: pengetahuan umum CCTV yang benar dan bisa dicek. Klaim di luar itu masuk daftar "perlu konfirmasi" sampai pemilik menjawab.
 
 ## Dilarang (tanpa data di stats.md)
+- Cicilan, pembayaran lewat marketplace (keputusan pemilik 2026-12-20: jangan ditulis)
+- Lama pengerjaan, lama rekaman di hard disk, waktu sampai survei atau pemasangan (belum ada data)
+- Pipa, ducting, tembok, atau ketinggian sebagai faktor harga (keputusan pemilik 2026-12-20)
 - "garansi resmi", "dealer resmi", "distributor resmi"
 - "terbaik", "termurah", "terpercaya", "paling lengkap", "nomor satu"
 - "tanpa biaya tersembunyi", "dijamin", "100 persen aman", "pasti"
@@ -17,6 +20,7 @@ Setiap klaim di situs harus punya sumber. Sumber utama: `stats.md`. Sumber kedua
 - Biaya lain di luar harga paket selain kabel (misalnya bongkar tembok), karena belum ada datanya
 
 ## Diizinkan
+- Garansi instalasi 3 bulan dan tarif jasa pasang saja Rp250.000 per kamera (pemilik 2026-12-20, `stats.md`)
 - "Bekerja sejak 2020" dan jenis proyek umum di `stats.md` bagian Pengalaman (dinyatakan pemilik 2026-10-31)
 - Semua angka, harga, spesifikasi Loewix, garansi, alamat, jam buka di `stats.md`
 - HiLook adalah merek di bawah Hikvision (pengetahuan umum)

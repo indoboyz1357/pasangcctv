@@ -3,7 +3,7 @@
 
 import type { Metadata } from "next";
 import { SITE } from "@/content/site";
-import { MIN_PRICE_FORMATTED } from "@/content/packages";
+import { MIN_PRICE_FORMATTED, seriesMinPriceFormatted } from "@/content/packages";
 
 export interface PageSeo {
   path: string;
@@ -22,7 +22,7 @@ export const PAGES = {
     description: `Jasa pasang CCTV Jabodetabek untuk rumah, ruko, kantor, dan gudang. Paket 2 sampai 16 kamera mulai ${MIN_PRICE_FORMATTED}, sudah termasuk pasang. Tanya via WhatsApp.`,
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
-    lastModified: "2026-10-31",
+    lastModified: "2026-12-20",
   },
   paket: {
     path: "/paket-cctv/",
@@ -31,13 +31,13 @@ export const PAGES = {
       "Daftar harga paket CCTV 2 sampai 16 kamera: Loewix, HiLook, Hikvision. Sudah termasuk DVR, hard disk, kabel, dan pasang. Tanya paket via WhatsApp.",
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, daftar harga paket CCTV terpasang",
-    lastModified: "2026-10-31",
+    lastModified: "2026-12-20",
   },
   tentang: {
     path: "/tentang/",
     title: `Tentang Kami: Tim Pasang CCTV untuk Jabodetabek | ${SITE.name}`,
     description:
-      "Tim PasangCCTV memasang CCTV sejak 2020 untuk rumah, ruko, hotel, instansi, dan pabrik di Jabodetabek. Survei gratis, hubungi kami lewat WhatsApp.",
+      "Kenali tim pasang CCTV kami: bekerja sejak 2020 untuk rumah, ruko, hotel, instansi, dan pabrik di Jabodetabek. Survei gratis, hubungi kami lewat WhatsApp.",
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, tim pasang CCTV untuk Jabodetabek",
     lastModified: "2026-10-31",
@@ -63,47 +63,51 @@ export const PAGES = {
   loewix2mp: {
     path: "/paket-cctv/loewix-2mp/",
     title: `Paket CCTV Loewix 2MP ColorVu Audio | ${SITE.name}`,
-    description:
-      "Harga paket CCTV Loewix 2MP ColorVu 2 sampai 16 kamera terpasang mulai Rp2.400.000. Rekam suara, gambar berwarna malam hari, gratis survei. Hubungi kami.",
+    description: `Harga paket CCTV Loewix 2MP ColorVu 2 sampai 16 kamera terpasang mulai ${seriesMinPriceFormatted("loewix-2mp")}. Rekam suara, gambar berwarna malam hari, gratis survei. Hubungi kami.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, paket CCTV Loewix 2MP ColorVu Audio terpasang",
-    lastModified: "2026-11-01",
+    lastModified: "2026-12-20",
   },
   hilook2mp: {
     path: "/paket-cctv/hilook-2mp/",
     title: `Paket CCTV HiLook 2MP Full HD | ${SITE.name}`,
-    description:
-      "Harga paket CCTV HiLook 2MP Full HD 2 sampai 16 kamera terpasang mulai Rp2.800.000. Garansi unit 2 tahun, gratis survei Jabodetabek. Hubungi kami via WA.",
+    description: `Harga paket CCTV HiLook 2MP Full HD 2 sampai 16 kamera terpasang mulai ${seriesMinPriceFormatted("hilook-2mp")}. Garansi unit 2 tahun, gratis survei Jabodetabek. Hubungi kami via WA.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, paket CCTV HiLook 2MP Full HD terpasang",
-    lastModified: "2026-11-01",
+    lastModified: "2026-12-20",
   },
   hikvision2mp: {
     path: "/paket-cctv/hikvision-2mp/",
     title: `Paket CCTV Hikvision 2MP Full HD | ${SITE.name}`,
-    description:
-      "Harga paket CCTV Hikvision 2MP Full HD 2 sampai 16 kamera terpasang mulai Rp3.900.000. Garansi unit 2 tahun, gratis survei Jabodetabek. Hubungi kami via WA.",
+    description: `Harga paket CCTV Hikvision 2MP Full HD 2 sampai 16 kamera terpasang mulai ${seriesMinPriceFormatted("hikvision-2mp")}. Garansi unit 2 tahun, gratis survei Jabodetabek. Tanya kami via WA.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, paket CCTV Hikvision 2MP Full HD terpasang",
-    lastModified: "2026-11-01",
+    lastModified: "2026-12-20",
   },
   hilook5mp: {
     path: "/paket-cctv/hilook-5mp/",
     title: `Paket CCTV HiLook 5MP Ultra HD | ${SITE.name}`,
-    description:
-      "Harga paket CCTV HiLook 5MP Ultra HD 2 sampai 16 kamera terpasang mulai Rp3.550.000. Resolusi tinggi 3K, garansi 2 tahun, gratis survei Jabodetabek. WA kami.",
+    description: `Harga paket CCTV HiLook 5MP Ultra HD 2 sampai 16 kamera terpasang mulai ${seriesMinPriceFormatted("hilook-5mp")}. Resolusi 3K, garansi 2 tahun, gratis survei Jabodetabek. WA kami.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, paket CCTV HiLook 5MP Ultra HD terpasang",
-    lastModified: "2026-11-01",
+    lastModified: "2026-12-20",
   },
   hikvision5mp: {
     path: "/paket-cctv/hikvision-5mp/",
     title: `Paket CCTV Hikvision 5MP Ultra HD | ${SITE.name}`,
-    description:
-      "Harga paket CCTV Hikvision 5MP Ultra HD 2 sampai 16 kamera terpasang mulai Rp5.400.000. Resolusi tinggi 3K, merek nomor 1 dunia, garansi 2 tahun, gratis survei Jabodetabek.",
+    description: `Harga paket CCTV Hikvision 5MP Ultra HD 2 sampai 16 kamera terpasang mulai ${seriesMinPriceFormatted("hikvision-5mp")}. Resolusi 3K, garansi 2 tahun, gratis survei Jabodetabek. WA kami.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, paket CCTV Hikvision 5MP Ultra HD terpasang",
-    lastModified: "2026-11-01",
+    lastModified: "2026-12-20",
+  },
+  // Tahun di title wajib diganti setiap awal tahun (keputusan pemilik 2026-12-20).
+  hargaPasang: {
+    path: "/harga-pasang-cctv/",
+    title: `Harga Pasang CCTV 2027, Termasuk Alat dan Kabel | ${SITE.name}`,
+    description: `Harga pasang CCTV di Jabodetabek mulai ${MIN_PRICE_FORMATTED}, sudah termasuk kamera, DVR, hard disk, kabel, dan pemasangan. Harga 2 sampai 16 kamera, survei gratis.`,
+    ogImage: "/og/paket.png",
+    ogAlt: "PasangCCTV, harga pasang CCTV 2 sampai 16 kamera",
+    lastModified: "2026-12-20",
   },
 } as const satisfies Record<string, PageSeo>;
 

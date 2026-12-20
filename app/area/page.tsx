@@ -117,6 +117,10 @@ export default function AreaLayanan() {
             <Link href="/kontak/" className="text-accent hover:underline">
               halaman kontak kami
             </Link>
+            . Teknisi yang datang survei berasal dari{" "}
+            <Link href="/tentang/" className="text-accent hover:underline">
+              tim pasang CCTV kami
+            </Link>
             .
           </p>
         </div>

@@ -18,11 +18,60 @@ sebelum statusnya "boleh" dan asal gambarnya jelas.
   Indonesia bila disimpan lokal. Gambar di atas lipatan memakai `priority`; sisanya lazy-load.
 - Format akhir WebP, lebar maksimal 1200 px untuk gambar konten.
 
+## Alur gambar dari stok-gambar/
+
+Ditetapkan pemilik pada 2026-12-20. Berlaku untuk semua halaman baru.
+
+### Folder
+
+- `stok-gambar/`: gambar mentah yang belum dipakai.
+- `gambar-terpakai/`: arsip file asli yang sudah dipakai di halaman.
+- Kedua folder masuk `.gitignore`. Yang masuk git hanya hasil olahan di `public/images/`.
+
+### Status izin
+
+- Semua gambar di `stok-gambar/` adalah foto milik pemilik dan otomatis berstatus "boleh", selama lolos aturan isi di bawah.
+- Jika asal gambar meragukan (misalnya tampak seperti materi promosi pabrikan, tangkapan layar situs lain, atau buatan AI), tandai "ragu" di katalog dan jangan dipakai sampai pemilik memberi konfirmasi.
+
+### Aturan isi gambar
+
+- Wajah atau pelat nomor terlihat: tandai "tidak cocok" di katalog. Jangan diburamkan, jangan dipilih. Aturan ini menggantikan opsi "diburamkan" di bagian Aturan pakai untuk gambar dari stok.
+- Gambar buatan AI hanya boleh dipakai dengan keterangan "ilustrasi", sebagai ilustrasi umum. Tidak boleh dipakai di halaman portofolio, ulasan, atau studi kasus (keputusan pemilik 2026-12-20).
+- Gambar yang memuat teks klaim atau merek pihak lain (misalnya "Bergaransi Resmi", "Tanpa DP", "Terbaik", nama usaha lain): tandai "tidak cocok" (keputusan pemilik 2026-12-20).
+- Merek di luar Loewix, HiLook, dan Hikvision tidak boleh tampil.
+- Foto bernama "foto / hasil / monitor / monitoring / proses jasa pasang cctv [lokasi]" dan foto pekerjaan lain di stok adalah hasil pekerjaan Tim PasangCCTV (dikonfirmasi pemilik 2026-12-20). File bernama "cctvgo" ditandai tidak cocok.
+- Watermark CCTVGO.ID di foto pekerjaan ditimpa badge pasangcctv.my.id dengan `python3 scripts/ganti-watermark.py <masukan> <keluaran> x,y,lebar,tinggi` (keputusan pemilik 2026-12-20). Posisi badge ditentukan dengan melihat foto dalam ukuran penuh. Deteksi otomatis (tanpa argumen posisi) tidak selalu tepat, jadi hasilnya wajib dilihat sebelum dipakai.
+- Nama lokasi di alt dan keterangan hanya level kawasan (misalnya Kemang, Tebet), tanpa nama usaha, hotel, atau gedung.
+
+### Katalog (`references/katalog-gambar.md`)
+
+- Satu baris per file. Isinya nama file, isi gambar, kualitas, status (cocok / ragu / tidak cocok), dan cocok untuk halaman atau slot apa.
+- Untuk menghemat proses, gambar dilihat satu per satu dalam ukuran kecil.
+- Saat stok bertambah, katalog diperbarui hanya untuk file baru. File lama tidak dilihat ulang.
+
+### Memakai gambar untuk halaman baru
+
+1. Pilih gambar dari katalog: halaman harga 1 sampai 2 gambar, halaman jenis tempat (rumah, ruko, kantor, gudang) 4 gambar, halaman lain 4 gambar kecuali pemilik menentukan lain (keputusan pemilik 2026-12-20). Pemilihan dilakukan dari isi katalog, bukan dengan melihat semua gambar.
+2. Lihat keempat gambar itu dalam ukuran penuh, lalu tulis alt text yang deskriptif.
+3. Jika foto memuat watermark CCTVGO.ID, timpa dulu dengan `scripts/ganti-watermark.py` dan lihat hasilnya. Lalu resize ke ukuran slot (lebar maksimal 1200 px), convert ke WebP dengan nama file berbahasa Indonesia yang menjelaskan isi (tanpa "cctvgo"), lalu simpan di `public/images/`. Ukuran file di bawah 200 KB.
+4. Catat di file ini, di bagian halaman tersebut: file lokal, nama file asal, alt.
+5. Pindahkan file asli dari `stok-gambar/` ke `gambar-terpakai/`. Jangan dihapus.
+6. Tandai baris di katalog sebagai terpakai, beserta nama halamannya.
+
+### Batasan
+
+- Satu gambar hanya boleh dipakai sekali. File di `gambar-terpakai/` tidak boleh dipakai lagi.
+- Setelah tiap halaman selesai, laporkan sisa stok yang berstatus cocok.
+- Kalau sisa stok kurang dari kebutuhan halaman berikutnya, atau tidak ada gambar yang cocok untuk satu slot: berhenti dan minta tambahan ke pemilik. Jangan mengarang gambar dan jangan memakai ulang gambar.
+- Hanya gambar yang tercatat di file ini yang boleh tampil di halaman.
+
 ## Sedang dipakai di halaman
 
 | Halaman | Gambar | Alt |
 |---|---|---|
 | Beranda (hero) | `public/images/kotak-kamera-hilook-turbo-hd.webp` (800x600, salinan lokal dari Cloudinary) | Tumpukan kotak kamera CCTV HiLook Turbo HD indoor dan outdoor |
+| Harga pasang CCTV (/harga-pasang-cctv/), bagian tabel harga | `public/images/monitor-cctv-rumah-16-kamera-bekasi.webp` (832x470, 68 KB). Asal: katalog nomor 55 `foto jasa pasang cctv summarecon bekasi.webp`, foto asli pemilik. Dipotong (x 368 sampai 1200, y 30 sampai 500) sehingga watermark CCTVGO.ID, kanal berisi orang, dan kanal kosong berlogo terbuang; watermark tidak perlu diganti. Status: boleh | Monitor di rumah pelanggan di Bekasi menampilkan rekaman banyak kamera CCTV sekaligus, termasuk halaman depan, kamar, dan kolam renang |
+| Harga pasang CCTV (/harga-pasang-cctv/), bagian isi harga | `public/images/ilustrasi-isi-paket-cctv.webp` (960x524, 40 KB). Asal: katalog nomor 64 `harga-paket-cctv-4-kamera.webp`, ilustrasi AI, keterangan "Ilustrasi" wajib tampil. Status: boleh (ilustrasi umum) | Ilustrasi isi paket CCTV: beberapa kamera bullet dan dome, DVR, kotak power supply, gulungan kabel, dan konektor |
 
 Nama file lokal sengaja tidak memuat "cctvgo". Foto asli di Cloudinary bernama `cctvgo_2.webp`. Aturan: gambar dengan nama berawalan "cctvgo" (termasuk `cctvgo_4` dan `cctvgo_5` di bawah) harus diunduh dan diganti namanya sebelum dipakai di halaman. `scripts/seo-check.mjs` menolak nama gambar yang memuat "cctvgo".
 

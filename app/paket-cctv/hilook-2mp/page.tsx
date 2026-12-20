@@ -128,6 +128,10 @@ export default function Hilook2mpPage() {
             <Link href="/paket-cctv/" className="text-accent hover:underline">
               daftar semua paket CCTV
             </Link>
+            . Butuh rekaman lebih tajam dari merek yang sama? Lihat{" "}
+            <Link href="/paket-cctv/hilook-5mp/" className="text-accent hover:underline">
+              paket CCTV HiLook 5MP Ultra HD
+            </Link>
             . Untuk kepastian jalur kabel, Anda dapat mengajukan survei melalui{" "}
             <Link href="/area/" className="text-accent hover:underline">
               layanan survei Jabodetabek

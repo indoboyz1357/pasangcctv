@@ -147,6 +147,10 @@ export default function Tentang() {
             <Link href="/" className="text-accent hover:underline">
               layanan pasang CCTV rumah dan ruko
             </Link>
+            . Wilayah yang kami datangi tercantum di halaman{" "}
+            <Link href="/area/" className="text-accent hover:underline">
+              area pasang CCTV dan survei gratis
+            </Link>
             .
           </p>
         </div>

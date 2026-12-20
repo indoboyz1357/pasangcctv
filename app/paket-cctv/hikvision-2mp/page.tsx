@@ -127,6 +127,10 @@ export default function Hikvision2mpPage() {
             <Link href="/paket-cctv/loewix-2mp/" className="text-accent hover:underline">
               paket Loewix 2MP ColorVu Audio
             </Link>
+            . Butuh rekaman lebih tajam dari merek yang sama? Lihat{" "}
+            <Link href="/paket-cctv/hikvision-5mp/" className="text-accent hover:underline">
+              paket CCTV Hikvision 5MP Ultra HD
+            </Link>
             . Anda juga dapat melihat tabel perbandingan di{" "}
             <Link href="/paket-cctv/" className="text-accent hover:underline">
               semua paket CCTV
