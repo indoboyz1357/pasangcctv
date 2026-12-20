@@ -265,7 +265,12 @@ export default function PaketCCTV() {
                 Ruko dua lantai rata-rata menggunakan 4 kamera: satu di depan,
                 satu di area kasir, satu di tangga atau lorong, dan satu di
                 gudang. Kantor dengan beberapa ruang kerja dan area parkir
-                biasanya membutuhkan 6 hingga 8 kamera.
+                biasanya membutuhkan 6 hingga 8 kamera.{" "}
+                Untuk membandingkan seri di jumlah tersebut, lihat{" "}
+                <Link href="/harga-pasang-cctv-8-kamera/" className="text-accent hover:underline">
+                  rincian paket 8 kamera terpasang
+                </Link>
+                .
               </p>
               <p>
                 Kalau Anda belum yakin, ceritakan denah dan area yang ingin

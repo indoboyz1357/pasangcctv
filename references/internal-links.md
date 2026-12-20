@@ -62,6 +62,18 @@ Bagian ini baru memuat anchor yang ditambahkan pada 2026-12-20. Anchor lama di h
 | Harga 2 kamera (/harga-pasang-cctv-2-kamera/) | area survei pasang CCTV | /area/ | Bagian survei, bayar, garansi |
 | Harga 2 kamera (/harga-pasang-cctv-2-kamera/) | hubungi tim kami | /kontak/ | Bagian survei, bayar, garansi |
 
+## Harga pasang CCTV 8 kamera (/harga-pasang-cctv-8-kamera/)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /harga-pasang-cctv/ | rincian paket CCTV 8 kamera | /harga-pasang-cctv-8-kamera/ |
+| /paket-cctv/ | rincian paket 8 kamera terpasang | /harga-pasang-cctv-8-kamera/ |
+| /harga-pasang-cctv-8-kamera/ | perbandingan harga untuk jumlah kamera lain | /harga-pasang-cctv/ |
+| /harga-pasang-cctv-8-kamera/ | katalog paket CCTV per seri | /paket-cctv/ |
+| /harga-pasang-cctv-8-kamera/ | rincian paket Loewix 2MP | /paket-cctv/loewix-2mp/ |
+| /harga-pasang-cctv-8-kamera/ | area survei pasang CCTV | /area/ |
+| /harga-pasang-cctv-8-kamera/ | hubungi tim kami | /kontak/ |
+
 ## Aturan
 - Dari beranda ke paket: anchor memakai variasi "paket cctv". Dari paket ke beranda: anchor memakai variasi "pasang cctv".
 - Dua halaman saja belum cukup untuk target link kontekstual yang banyak. Target naik setelah ada halaman area, kontak, atau artikel: 3 sampai 5 link kontekstual per halaman panjang.

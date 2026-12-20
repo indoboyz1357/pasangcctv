@@ -387,3 +387,26 @@ export const TWO_CAMERA_FAQ: FaqItem[] = [
       "Kamera Loewix bergaransi 1 tahun. Kamera HiLook dan Hikvision bergaransi 2 tahun. Pemasangan oleh tim kami bergaransi 3 bulan.",
   },
 ];
+
+export const EIGHT_CAMERA_FAQ: FaqItem[] = [
+  {
+    question: "Apa yang termasuk dalam paket CCTV?",
+    answer: "Harga paket sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP.",
+  },
+  {
+    question: "Bagaimana cara pembayaran?",
+    answer: "Paket 8 kamera dibayar setelah pemasangan. Ketentuan ini berlaku untuk Loewix, HiLook, dan Hikvision.",
+  },
+  {
+    question: "Berapa biaya kabel di luar paket?",
+    answer: `Kabel coaxial RG59+P di luar jatah paket dikenakan ${coaxial.priceFormatted} per meter. Untuk paket Loewix 8 kamera, jatah kabelnya ${getPackage("loewix-2mp", 8).cable}.`,
+  },
+  {
+    question: "Berapa lama garansi kamera CCTV?",
+    answer: "Garansi unit Loewix 1 tahun, sedangkan HiLook dan Hikvision 2 tahun. Pemasangan oleh tim kami bergaransi 3 bulan.",
+  },
+  {
+    question: "Berapa jumlah kamera yang tepat untuk ruko atau kantor?",
+    answer: "Acuan kami untuk ruko dua lantai adalah 4 kamera, sedangkan kantor 6 sampai 8 kamera. Jumlah yang tepat bisa dibahas saat survei lokasi.",
+  },
+];

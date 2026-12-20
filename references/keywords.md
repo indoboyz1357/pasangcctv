@@ -18,6 +18,7 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Hikvision 5MP | /paket-cctv/hikvision-5mp/ | paket cctv hikvision 5mp | cctv hikvision 5mp, kamera hikvision 5mp, hikvision 5mp ultra hd, dvr hikvision | Komersial dan transaksional | belum dicek |
 | Harga pasang CCTV | /harga-pasang-cctv/ | harga pasang cctv | biaya pasang cctv, harga pasang cctv per titik, harga paket cctv (pindah dari /paket-cctv/ setelah halaman ini terindeks), harga pasang cctv rumah, harga pasang cctv jabodetabek | Membandingkan biaya, komersial | belum dicek |
 | Harga pasang CCTV 2 kamera | /harga-pasang-cctv-2-kamera/ | harga pasang cctv 2 kamera | paket cctv 2 kamera (pindah dari /paket-cctv/ setelah halaman ini terindeks), biaya pasang cctv 2 kamera, harga cctv 2 kamera plus pasang, cctv 2 kamera untuk rumah | Membandingkan harga, komersial | belum dicek |
+| Harga pasang CCTV 8 kamera | /harga-pasang-cctv-8-kamera/ | harga pasang cctv 8 kamera | paket cctv 8 kamera (pindah dari /paket-cctv/ setelah terindeks), biaya pasang cctv 8 kamera, harga cctv 8 kamera plus pasang, paket cctv 8 kamera untuk kantor | Membandingkan harga, komersial | belum dicek |
 
 ## Calon halaman (belum dibuat, butuh data pemilik)
 

@@ -7,6 +7,7 @@ import { MIN_PRICE_FORMATTED, seriesMinPriceFormatted, getPackage } from "@/cont
 
 // Paket 2 kamera termurah, dipakai di meta description /harga-pasang-cctv-2-kamera/.
 const LOEWIX_2 = getPackage("loewix-2mp", 2);
+const LOEWIX_8 = getPackage("loewix-2mp", 8);
 
 export interface PageSeo {
   path: string;
@@ -110,7 +111,7 @@ export const PAGES = {
     description: `Harga pasang CCTV di Jabodetabek mulai ${MIN_PRICE_FORMATTED}, sudah termasuk kamera, DVR, hard disk, kabel, dan pemasangan. Harga 2 sampai 16 kamera, survei gratis.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, harga pasang CCTV 2 sampai 16 kamera",
-    lastModified: "2026-12-20",
+    lastModified: "2026-12-21",
   },
   // Tahun di title wajib diganti setiap awal tahun.
   hargaPasang2Kamera: {
@@ -120,6 +121,14 @@ export const PAGES = {
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, harga pasang CCTV 2 kamera terpasang",
     lastModified: "2026-12-20",
+  },
+  hargaPasang8Kamera: {
+    path: "/harga-pasang-cctv-8-kamera/",
+    title: `Harga Pasang CCTV 8 Kamera, Termasuk Alat | ${SITE.name}`,
+    description: `Harga pasang CCTV 8 kamera mulai ${LOEWIX_8.priceFormatted}, termasuk perangkat, kabel, dan pemasangan. Bayar setelah pemasangan. Minta survei gratis di Jabodetabek.`,
+    ogImage: "/og/paket.png",
+    ogAlt: "PasangCCTV, harga pasang CCTV 8 kamera terpasang",
+    lastModified: "2026-12-21",
   },
 } as const satisfies Record<string, PageSeo>;
 
