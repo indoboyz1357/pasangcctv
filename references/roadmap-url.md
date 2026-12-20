@@ -10,9 +10,9 @@ Ditetapkan pemilik 2026-12-20. Urutan kerja: 11, 13, 14, 15, 16, 17, 18. Halaman
 
 | No | URL | Keyword utama | Catatan pemilik | Status |
 |---|---|---|---|---|
-| 11 | /harga-pasang-cctv/ | harga pasang cctv | Pillar harga: tabel per jumlah kamera, faktor penentu biaya, tautkan ke 4 halaman harga per kamera | selesai, belum commit (2026-12-20, brief `references/brief/11-harga-pasang-cctv.md`) |
+| 11 | /harga-pasang-cctv/ | harga pasang cctv | Pillar harga: tabel per jumlah kamera, faktor penentu biaya, tautkan ke 4 halaman harga per kamera | selesai, di-push 2026-12-20 (commit 3f60856, brief `references/brief/11-harga-pasang-cctv.md`) |
 | 12 | /harga-pasang-cctv-4-kamera/ | harga pasang cctv 4 kamera | Ukuran paling dicari untuk rumah. Bandingkan 3 merek, jangan menduplikasi halaman seri | ditunda (menunggu data pemilik) |
-| 13 | /harga-pasang-cctv-2-kamera/ | harga pasang cctv 2 kamera | | belum |
+| 13 | /harga-pasang-cctv-2-kamera/ | harga pasang cctv 2 kamera | | selesai, di-push 2026-12-21 (brief `references/brief/13-harga-pasang-cctv-2-kamera.md`) |
 | 14 | /harga-pasang-cctv-8-kamera/ | harga pasang cctv 8 kamera | Ruko dan kantor kecil | belum |
 | 15 | /harga-pasang-cctv-16-kamera/ | harga pasang cctv 16 kamera | Gudang dan pabrik, jelaskan perlunya survei | belum |
 | 16 | /pasang-cctv-rumah/ | pasang cctv rumah | | belum |

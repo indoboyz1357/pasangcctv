@@ -69,9 +69,11 @@ Ditetapkan pemilik pada 2026-12-20. Berlaku untuk semua halaman baru.
 
 | Halaman | Gambar | Alt |
 |---|---|---|
-| Beranda (hero) | `public/images/kotak-kamera-hilook-turbo-hd.webp` (800x600, salinan lokal dari Cloudinary) | Tumpukan kotak kamera CCTV HiLook Turbo HD indoor dan outdoor |
+| Beranda (hero) | `public/images/ilustrasi-kamera-cctv-outdoor-rumah.webp` (800x600, 51 KB, ilustrasi AI katalog nomor 13). Detail di bagian "Hero beranda" | Ilustrasi kamera CCTV bullet outdoor terpasang di dinding depan rumah pada malam hari saat hujan |
 | Harga pasang CCTV (/harga-pasang-cctv/), bagian tabel harga | `public/images/monitor-cctv-rumah-16-kamera-bekasi.webp` (832x470, 68 KB). Asal: katalog nomor 55 `foto jasa pasang cctv summarecon bekasi.webp`, foto asli pemilik. Dipotong (x 368 sampai 1200, y 30 sampai 500) sehingga watermark CCTVGO.ID, kanal berisi orang, dan kanal kosong berlogo terbuang; watermark tidak perlu diganti. Status: boleh | Monitor di rumah pelanggan di Bekasi menampilkan rekaman banyak kamera CCTV sekaligus, termasuk halaman depan, kamar, dan kolam renang |
 | Harga pasang CCTV (/harga-pasang-cctv/), bagian isi harga | `public/images/ilustrasi-isi-paket-cctv.webp` (960x524, 40 KB). Asal: katalog nomor 64 `harga-paket-cctv-4-kamera.webp`, ilustrasi AI, keterangan "Ilustrasi" wajib tampil. Status: boleh (ilustrasi umum) | Ilustrasi isi paket CCTV: beberapa kamera bullet dan dome, DVR, kotak power supply, gulungan kabel, dan konektor |
+| Harga pasang CCTV 2 kamera (/harga-pasang-cctv-2-kamera/), bagian isi paket | `public/images/ilustrasi-monitor-dvr-4-channel.webp` (960x540, 38 KB). Asal: katalog nomor 10 `Modern CCTV Monitoring Setup.webp`, ilustrasi AI, keterangan "Ilustrasi" wajib tampil. Status: boleh (ilustrasi umum) | Ilustrasi monitor yang menampilkan empat kanal rekaman CCTV di atas DVR, dengan satu kamera bullet terpasang di dinding |
+| Harga pasang CCTV 2 kamera (/harga-pasang-cctv-2-kamera/), bagian kapan 2 kamera cukup | `public/images/kamera-cctv-tiang-teras-rumah.webp` (720x464, 10 KB). Asal: katalog nomor 49 `foto jasa pasang cctv karawaci.webp`, foto asli pemilik. Dipotong (x 120 sampai 1020, y 0 sampai 580) sehingga watermark CCTVGO.ID terbuang. Kompresi asli berat, tampil maksimal 720 px. Status: boleh | Kamera CCTV bullet terpasang di tiang teras rumah, menghadap ke halaman depan |
 
 Nama file lokal sengaja tidak memuat "cctvgo". Foto asli di Cloudinary bernama `cctvgo_2.webp`. Aturan: gambar dengan nama berawalan "cctvgo" (termasuk `cctvgo_4` dan `cctvgo_5` di bawah) harus diunduh dan diganti namanya sebelum dipakai di halaman. `scripts/seo-check.mjs` menolak nama gambar yang memuat "cctvgo".
 
@@ -127,10 +129,12 @@ Tidak boleh dipakai sebagai foto pekerjaan nyata.
 Awalan lengkap semua URL: `https://res.cloudinary.com/w8egcbkm/image/upload/`
 
 
-## Hero beranda (diganti 2026-10-31)
-- File: `public/images/ilustrasi-pasang-cctv-rumah.svg`, ilustrasi vektor buatan sendiri (bukan foto), 800x600.
-- Isi: rumah, kamera di sudut atap, area pantauan, dan tampilan 4 kamera di HP. Tanpa teks, tanpa merek, tanpa orang nyata.
-- Status: boleh dipakai. Keterangan di halaman: "Ilustrasi pemasangan CCTV di rumah".
+## Hero beranda (diganti 2026-12-20)
+- File: `public/images/ilustrasi-kamera-cctv-outdoor-rumah.webp` (800x600, 51 KB). Asal: katalog nomor 13 `Rainy Night Security Camera.webp`, ilustrasi AI, dipotong ke 4:3 (x 300 sampai 1200).
+- Isi: kamera bullet berlogo Hikvision di dinding, rumah dan mobil di latar, malam hujan. Pelat mobil tidak terbaca, tanpa orang.
+- Status: boleh (ilustrasi umum). Keterangan di halaman: "Ilustrasi kamera CCTV outdoor di depan rumah".
+- Alt: Ilustrasi kamera CCTV bullet outdoor terpasang di dinding depan rumah pada malam hari saat hujan.
+- Pengganti `ilustrasi-pasang-cctv-rumah.svg` (2026-10-31). File SVG itu rusak (hanya 6 byte) sehingga gambar hero tidak tampil di situs, lalu dihapus.
 - Foto lama `kotak-kamera-hilook-turbo-hd.webp` masih ada di `public/images/` tapi tidak dipakai di beranda.
 
 

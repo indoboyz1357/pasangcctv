@@ -8,7 +8,7 @@ Halaman saat ini:
 - Area (`/area/`)
 - Kontak (`/kontak/`)
 - Tentang (`/tentang/`)
-- Harga pasang CCTV (`/harga-pasang-cctv/`)
+- Harga pasang CCTV (`/harga-pasang-cctv/`) dan per jumlah kamera: `/harga-pasang-cctv-2-kamera/`
 
 Bahasa: semua teks yang dibaca pengunjung dan semua dokumen di `references/` ditulis dalam Bahasa Indonesia. Nama variabel dan kode memakai bahasa Inggris. Komentar kode memakai Bahasa Indonesia.
 

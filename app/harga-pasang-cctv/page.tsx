@@ -144,6 +144,10 @@ export default function HargaPasangCCTV() {
                 <Link href="/paket-cctv/" className="text-accent hover:underline">
                   tabel lengkap paket CCTV 2 sampai 16 kamera
                 </Link>
+                . Isi paket terkecil dan kapan 2 kamera sudah cukup dibahas di{" "}
+                <Link href="/harga-pasang-cctv-2-kamera/" className="text-accent hover:underline">
+                  rincian harga pasang CCTV 2 kamera
+                </Link>
                 .
               </p>
             </ScrollReveal>

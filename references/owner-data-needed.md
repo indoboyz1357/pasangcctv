@@ -80,3 +80,15 @@ Cerita harus kejadian nyata dari pengalaman tim. Claude tidak boleh mengarangnya
 5. Satu kejadian ketika rekaman playback dipakai pelanggan (umum saja, tanpa detail yang bisa mengenali orang).
 
 Cara mengisi: balas dengan nomor dan jawaban singkat. Claude yang merapikan ke gaya `voice.md` dan memasukkannya ke `stories.md` dan `opinions.md` setelah Anda setuju.
+
+## G. Halaman 13, harga pasang CCTV 2 kamera (ditanyakan 2026-12-20)
+
+Status: dijawab pemilik 2026-12-20, dicatat di `stats.md` (bagian Pengalaman).
+- Jawaban 1: tidak ditulis.
+- Jawaban 2: pintu depan dan dalam ruangan.
+- Jawaban 3: kios, rumah kontrakan, rumah biasa.
+
+Pertanyaan:
+1. Tambah kamera belakangan di paket 2 kamera (DVR 4 channel, 2 slot kosong): bisa lewat kami? Cara menulis harganya: (a) disampaikan saat dihubungi, (b) jasa Rp250.000 per kamera ditambah kamera dan bahan, atau (c) jangan ditulis.
+2. Penempatan 2 kamera yang biasa disarankan tim (misalnya pintu depan dan carport, atau pintu depan dan pintu belakang).
+3. Tempat selain rumah satu lantai yang cukup dengan 2 kamera (misalnya kios kecil, rumah kontrakan, kamar kos), atau "lewati".

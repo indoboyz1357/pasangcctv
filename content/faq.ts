@@ -352,3 +352,38 @@ export const PRICE_PAGE_FAQ: FaqItem[] = [
       "Bisa. Setting ke HP sudah termasuk dalam semua paket, dan teknisi mengajari cara melihat rekaman dari HP setelah pemasangan.",
   },
 ];
+
+// FAQ halaman /harga-pasang-cctv-2-kamera/ (brief disetujui pemilik 2026-12-20).
+const loewix2Pkg = getPackage("loewix-2mp", 2);
+const loewix4Pkg = getPackage("loewix-2mp", 4);
+
+export const TWO_CAMERA_FAQ: FaqItem[] = [
+  {
+    question: "Apakah paket 2 kamera sudah termasuk pemasangan?",
+    answer: `Ya. Paket 2 kamera sudah termasuk kamera, DVR ${loewix2Pkg.dvr}, hard disk ${loewix2Pkg.hdd}, kabel ${loewix2Pkg.cable}, power supply, konektor, pemasangan, dan setting ke HP.`,
+  },
+  {
+    question: "Apakah 2 kamera cukup untuk rumah?",
+    answer:
+      "Untuk kios, rumah kontrakan, dan rumah biasa, 2 kamera umumnya cukup. Rumah satu lantai biasanya butuh 2 sampai 4 kamera. Paket 2 kamera sering dinaikkan menjadi 4 kamera setelah survei, supaya tidak ada area yang tidak terjangkau kamera.",
+  },
+  {
+    question: "Di mana 2 kamera biasanya dipasang?",
+    answer:
+      "Yang biasa kami sarankan: satu kamera di pintu depan dan satu di dalam ruangan.",
+  },
+  {
+    question: "Berapa selisih harga paket 2 kamera dan 4 kamera?",
+    answer: `Untuk Loewix 2MP, paket 2 kamera ${loewix2Pkg.priceFormatted} dan paket 4 kamera ${loewix4Pkg.priceFormatted}. Selisih untuk merek lain ada di tabel halaman ini.`,
+  },
+  {
+    question: "Bagaimana cara bayar paket 2 kamera?",
+    answer:
+      "Paket 2 kamera dibayar setelah pemasangan selesai. Aturan ini berlaku untuk paket 2 sampai 8 kamera.",
+  },
+  {
+    question: "Berapa lama garansi paket 2 kamera?",
+    answer:
+      "Kamera Loewix bergaransi 1 tahun. Kamera HiLook dan Hikvision bergaransi 2 tahun. Pemasangan oleh tim kami bergaransi 3 bulan.",
+  },
+];

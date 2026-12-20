@@ -25,6 +25,7 @@ const pages = [
   { file: "paket-cctv/hilook-5mp/index.html", url: "https://pasangcctv.my.id/paket-cctv/hilook-5mp/", keyword: "paket cctv hilook 5mp" },
   { file: "paket-cctv/hikvision-5mp/index.html", url: "https://pasangcctv.my.id/paket-cctv/hikvision-5mp/", keyword: "paket cctv hikvision 5mp" },
   { file: "harga-pasang-cctv/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv/", keyword: "harga pasang cctv" },
+  { file: "harga-pasang-cctv-2-kamera/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv-2-kamera/", keyword: "harga pasang cctv 2 kamera" },
 ];
 
 let failures = 0;

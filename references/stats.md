@@ -26,6 +26,7 @@ Terakhir diperbarui: 2026-12-20 (harga semua paket berubah, lihat "Riwayat harga
 - Nama klien tertentu tidak boleh ditulis di situs sebelum pemilik memastikan klien mengizinkan. Pakai bentuk umum saja. Jumlah proyek tetap tidak diketahui, jangan ditulis.
 - Rekomendasi pemilik: 2MP cukup untuk rumah. Jarak pandang jernih 2MP sekitar 10 meter ke depan, 5MP sekitar 15 sampai 20 meter. Tulis sebagai perkiraan, bukan spesifikasi pabrik.
 - Paket 2 kamera sering dinaikkan menjadi 4 kamera setelah survei supaya tidak ada blind spot.
+- Paket 2 kamera (pemilik 2026-12-20): titik yang biasa disarankan tim adalah pintu depan dan satu di dalam ruangan. Tempat yang cukup dengan 2 kamera: kios, rumah kontrakan, dan rumah biasa. Tambah kamera belakangan tidak ditulis di situs.
 
 ## Area layanan
 JABODETABEK (Jakarta, Bogor, Depok, Tangerang, Bekasi).

@@ -20,10 +20,10 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 7 | `Jasa Pasang CCTV Bogor Bergaransi, Rapi dan Bayar Setelah Pasang.webp` | Presentasi di ruang rapat, beberapa orang | 1200x614, 87 KB | tidak cocok: wajah terlihat | - |
 | 8 | `Jasa Pasang CCTV Karawaci Tangerang - Bergaransi Resmi & Tanpa DP.webp` | Monitor 4 kanal ruangan kosong, logo CCTVGO.ID | 1200x675, 78 KB | tidak cocok: merek CCTVGO di gambar | - |
 | 9 | `Kenali 7 jenis kamera CCTV dan fungsinya.webp` | Kumpulan kamera berbagai jenis, render latar biru | 1200x655, 74 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Ilustrasi umum jenis kamera |
-| 10 | `Modern CCTV Monitoring Setup.webp` | Monitor 4 kanal dan DVR di meja dekat jendela, render | 1200x675, 53 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Halaman rumah atau harga (isi paket) |
+| 10 | `Modern CCTV Monitoring Setup.webp` | Monitor 4 kanal dan DVR di meja dekat jendela, render | 1200x675, 53 KB | terpakai (/harga-pasang-cctv-2-kamera/, ilustrasi AI) | - |
 | 11 | `Panduan Setting CCTV di HP.webp` | Banner "Cara Setting CCTV di HP" CCTVGO.ID | 1200x675, 77 KB | tidak cocok: teks dan merek CCTVGO | - |
 | 12 | `Premium Loewix CCTV Security Package.webp` | Banner promosi paket Loewix 2MP dengan harga lama Rp2.350.000 | 1200x675, 72 KB | tidak cocok: teks harga lama | - |
-| 13 | `Rainy Night Security Camera.webp` | Kamera bullet Hikvision di tiang, malam hujan, render | 1200x675, 70 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Ilustrasi outdoor, rumah atau gudang |
+| 13 | `Rainy Night Security Camera.webp` | Kamera bullet Hikvision di tiang, malam hujan, render | 1200x675, 70 KB | terpakai (hero beranda, ilustrasi AI) | - |
 | 14 | `Rekomendasi CCTV Terbaik untuk Awasi Toko dan Minimarket 2026.webp` | Rak toko kamera CCTV dengan logo toko tak dikenal, render | 1200x655, 112 KB | ragu (logo toko pihak lain, bisa dikira toko kami) | - |
 | 15 | `Rekomendasi CCTV Terbaik untuk Awasi Toko dan Minimarket.webp` | Ruang teknisi, beberapa orang di meja kerja | 1200x614, 121 KB | tidak cocok: wajah terlihat | - |
 | 16 | `Tampilan aplikasi Hik-Connect untuk monitoring CCTV dari HP.webp` | HP menampilkan aplikasi Hik-Connect 4 kamera, render | 1200x655, 32 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Bagian pantau dari HP |
@@ -35,7 +35,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 22 | `Whisk_3193f5adb328c21b78d47acb4cb1ba2edr.webp` | Pria memasang kamera di rak minimarket | 1200x655, 75 KB | tidak cocok: wajah terlihat | - |
 | 23 | `Whisk_3cf970cf278f9d09c4f403aa817f615adr.webp` | Pria memasang kamera di dapur | 1200x655, 31 KB | tidak cocok: wajah terlihat | - |
 | 24 | `Whisk_4709d519474f35795384615b138dd63fdr.webp` | Pria mengebor dinding untuk kamera di teras | 1200x655, 59 KB | tidak cocok: wajah terlihat | - |
-| 25 | `Whisk_55fa3d1e9479e2d9c7947399f628d962dr.webp` | Teknisi bertopi memasang dome di teras rumah, wajah tidak terlihat | 1200x655, 42 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Halaman rumah |
+| 25 | `Whisk_55fa3d1e9479e2d9c7947399f628d962dr.webp` | Teknisi bertopi memasang dome di teras rumah, wajah tidak terlihat | 1200x655, 42 KB | tidak cocok (pelat nomor motor terbaca; dicek ukuran penuh 2026-12-20) | - |
 | 26 | `Whisk_68545d5794c13f7aa05473fdd7ca9410dr.webp` | Kolase teknisi, rak DVR berlabel ANALOG dan IP, HP 4 kanal | 1200x655, 63 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Ilustrasi umum, wajah tidak jelas |
 | 27 | `Whisk_6e513ff38006950a991490bfdc11c2fddr.webp` | Teknisi berseragam biru memasang kamera di dinding | 1200x655, 27 KB | tidak cocok: wajah terlihat | - |
 | 28 | `Whisk_7db216a3f22786e9ab04f310c87006b3dr.webp` | Showroom bertulisan "CCTV Solutions" | 1200x655, 52 KB | ragu (bisa dikira toko kami) | - |
@@ -59,7 +59,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 46 | `foto jasa pasang cctv ciledug.webp` | Dua orang di depan monitor | 1200x675, 53 KB | tidak cocok: wajah terlihat | - |
 | 47 | `foto jasa pasang cctv hotel.webp` | Dua orang di kamar dengan monitor | 1200x675, 61 KB | tidak cocok: wajah terlihat | - |
 | 48 | `foto jasa pasang cctv kalideres.webp` | Monitor 16 kanal, satu kanal NO VIDEO | 1200x675, 134 KB | ragu (watermark diganti, lalu NO VIDEO bisa dikira rusak | - |
-| 49 | `foto jasa pasang cctv karawaci.webp` | Kamera bullet di tiang teras bertanaman | 1200x675, 21 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman rumah |
+| 49 | `foto jasa pasang cctv karawaci.webp` | Kamera bullet di tiang teras bertanaman | 1200x675, 21 KB, kompresi berat | terpakai (/harga-pasang-cctv-2-kamera/, dipotong tanpa watermark) | - |
 | 50 | `foto jasa pasang cctv kebayoran baru.webp` | Monitor 4 kanal toko, orang kecil di rekaman | 1200x675, 53 KB | cocok setelah watermark diganti (foto asli) | Halaman ruko |
 | 51 | `foto jasa pasang cctv kemang.webp` | Kamera dome di bawah atap | 1200x675, 17 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman rumah |
 | 52 | `foto jasa pasang cctv kemayoran.webp` | Kamera box di dinding atas | 1200x675, 19 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman rumah atau ruko |
@@ -80,7 +80,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 67 | `hasil jasa pasang cctv cikupa.webp` | Monitor menggantung di toko kelontong | 1200x675, 60 KB | cocok setelah watermark diganti (foto asli) | Halaman ruko |
 | 68 | `hasil jasa pasang cctv karawaci.webp` | Monitor rekaman halaman taman luas (216 KB) | 1200x675, 216 KB, di atas 200 KB, wajib kompres | cocok setelah watermark diganti (foto asli) | Halaman gudang atau area luas |
 | 69 | `hasil jasa pasang cctv minimarket.webp` | Monitor 16 kanal minimarket, NO VIDEO | 1200x675, 128 KB | ragu (watermark diganti, lalu NO VIDEO | - |
-| 70 | `hasil jasa pasang cctv perumahan.webp` | Monitor 16 kanal perumahan | 1200x675, 139 KB | cocok setelah watermark diganti (foto asli) | Halaman rumah |
+| 70 | `hasil jasa pasang cctv perumahan.webp` | Monitor 16 kanal salon atau toko, banyak orang | 1200x675, 139 KB | tidak cocok (banyak orang dengan wajah terlihat di rekaman; dicek ukuran penuh 2026-12-20) | - |
 | 71 | `hasil jasa pasang cctv tebet.webp` | Monitor 4 kanal restoran, orang di rekaman | 1200x675, 146 KB | ragu (watermark diganti, lalu cek wajah | - |
 | 72 | `hasil kamera cctv ptz.webp` | Monitor rekaman garasi dengan mobil | 1200x675, 148 KB | ragu (watermark diganti, lalu cek pelat mobil | - |
 | 73 | `hero-gudang.webp` | Pekerja menurunkan jeriken dari truk | 1200x655, 67 KB | tidak cocok: wajah terlihat | - |
@@ -108,7 +108,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 95 | `pelajari cara backup rekaman cctv.webp` | Kamera dome di plafon | 1200x675, 15 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman rumah atau kantor |
 | 96 | `pelajari poe switch untuk cctv.webp` | Kamera dome di sudut plafon putih | 1200x675, 10 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman kantor |
 | 97 | `penyebab cctv tidak merekam.webp` | Monitor 4 kanal kantor | 1200x675, 104 KB | cocok setelah watermark diganti (foto asli) | Halaman kantor |
-| 98 | `proses jasa pasang cctv kuningan.webp` | Teknisi memasang kamera di rangka kayu, wajah tidak terlihat | 1200x675, 57 KB | cocok setelah watermark diganti (foto asli) | Halaman rumah |
+| 98 | `proses jasa pasang cctv kuningan.webp` | Teknisi memasang kamera di rangka kayu | 1200x675, 57 KB | tidak cocok (sebagian wajah teknisi terlihat dari samping; dicek ukuran penuh 2026-12-20) | - |
 | 99 | `rekaman cctv baca plat nomor.webp` | Monitor rekaman untuk membaca pelat nomor | 1200x675, 106 KB | tidak cocok: pelat nomor | - |
 | 100 | `rekomendasi-cctv-wifi.webp` | Tangan memegang HP, kamera WiFi (sama dengan nomor 29) | 1200x655, 28 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Duplikat nomor 29 |
 | 101 | `rincian biaya listrik cctv per bulan.webp` | Monitor 2 kanal teras dan motor | 1200x675, 112 KB | ragu (watermark diganti, lalu cek pelat | - |

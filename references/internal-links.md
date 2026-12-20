@@ -53,6 +53,14 @@ Bagian ini baru memuat anchor yang ditambahkan pada 2026-12-20. Anchor lama di h
 | Harga pasang CCTV (/harga-pasang-cctv/) | paket CCTV Hikvision 2MP Full HD | /paket-cctv/hikvision-2mp/ | Bagian merek dan resolusi |
 | Harga pasang CCTV (/harga-pasang-cctv/) | area survei pasang CCTV | /area/ | Bagian survei dan cara bayar |
 | Harga pasang CCTV (/harga-pasang-cctv/) | hubungi tim kami | /kontak/ | Bagian survei dan cara bayar |
+| Harga pasang CCTV (/harga-pasang-cctv/) | rincian harga pasang CCTV 2 kamera | /harga-pasang-cctv-2-kamera/ | Bagian tabel harga |
+| Paket (/paket-cctv/) | harga pasang CCTV 2 kamera | /harga-pasang-cctv-2-kamera/ | Bagian panduan memilih jumlah kamera |
+| Harga 2 kamera (/harga-pasang-cctv-2-kamera/) | paket CCTV Loewix 2MP ColorVu | /paket-cctv/loewix-2mp/ | Di bawah tabel harga |
+| Harga 2 kamera (/harga-pasang-cctv-2-kamera/) | paket CCTV HiLook 2MP Full HD | /paket-cctv/hilook-2mp/ | Di bawah tabel harga |
+| Harga 2 kamera (/harga-pasang-cctv-2-kamera/) | paket CCTV Hikvision 2MP Full HD | /paket-cctv/hikvision-2mp/ | Di bawah tabel harga |
+| Harga 2 kamera (/harga-pasang-cctv-2-kamera/) | harga pasang CCTV untuk 4, 8, dan 16 kamera | /harga-pasang-cctv/ | Di bawah tabel harga |
+| Harga 2 kamera (/harga-pasang-cctv-2-kamera/) | area survei pasang CCTV | /area/ | Bagian survei, bayar, garansi |
+| Harga 2 kamera (/harga-pasang-cctv-2-kamera/) | hubungi tim kami | /kontak/ | Bagian survei, bayar, garansi |
 
 ## Aturan
 - Dari beranda ke paket: anchor memakai variasi "paket cctv". Dari paket ke beranda: anchor memakai variasi "pasang cctv".

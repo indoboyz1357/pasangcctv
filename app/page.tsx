@@ -281,8 +281,8 @@ export default function Home() {
             <div className="lg:col-span-5">
               <div className="relative rounded-2xl overflow-hidden border border-border shadow-2xl bg-surface group">
                 <Image
-                  src="/images/ilustrasi-pasang-cctv-rumah.svg"
-                  alt="Ilustrasi kamera CCTV di sudut rumah dengan area pantauan dan tampilan kamera di HP"
+                  src="/images/ilustrasi-kamera-cctv-outdoor-rumah.webp"
+                  alt="Ilustrasi kamera CCTV bullet outdoor terpasang di dinding depan rumah pada malam hari saat hujan"
                   width={800}
                   height={600}
                   sizes="(min-width: 1024px) 40vw, 100vw"
@@ -291,7 +291,7 @@ export default function Home() {
                   className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="p-3 bg-surface/90 border-t border-border text-xs text-text-secondary">
-                  Ilustrasi pemasangan CCTV di rumah
+                  Ilustrasi kamera CCTV outdoor di depan rumah
                 </div>
               </div>
             </div>

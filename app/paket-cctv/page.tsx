@@ -243,6 +243,11 @@ export default function PaketCCTV() {
               <p>
                 Untuk rumah tinggal satu lantai, 2 hingga 4 kamera biasanya
                 cukup untuk mencakup pintu depan, carport, dan pintu belakang.
+                Kapan 2 kamera saja sudah cukup dijelaskan di halaman{" "}
+                <Link href="/harga-pasang-cctv-2-kamera/" className="text-accent hover:underline">
+                  harga pasang CCTV 2 kamera
+                </Link>
+                .{" "}
                 Rumah dua lantai atau lebih umumnya membutuhkan 4 hingga 8
                 kamera tergantung jumlah titik masuk dan area yang perlu
                 diawasi.
