@@ -20,13 +20,13 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Harga pasang CCTV 2 kamera | /harga-pasang-cctv-2-kamera/ | harga pasang cctv 2 kamera | paket cctv 2 kamera (pindah dari /paket-cctv/ setelah halaman ini terindeks), biaya pasang cctv 2 kamera, harga cctv 2 kamera plus pasang, cctv 2 kamera untuk rumah | Membandingkan harga, komersial | belum dicek |
 | Harga pasang CCTV 8 kamera | /harga-pasang-cctv-8-kamera/ | harga pasang cctv 8 kamera | paket cctv 8 kamera (pindah dari /paket-cctv/ setelah terindeks), biaya pasang cctv 8 kamera, harga cctv 8 kamera plus pasang, paket cctv 8 kamera untuk kantor | Membandingkan harga, komersial | belum dicek |
 | Blog CCTV | /blog/ | blog cctv | artikel cctv, panduan memilih kamera cctv, tips cctv untuk rumah | Mencari bacaan dan panduan | belum dicek |
+| Perbedaan CCTV 2MP dan 5MP | /blog/perbedaan-cctv-2mp-dan-5mp/ | cctv 2mp atau 5mp | perbedaan cctv 2mp dan 5mp, resolusi cctv untuk rumah, kamera cctv 2mp vs 5mp, pengaruh resolusi pada penyimpanan cctv | Informasi sebelum membeli | belum dicek |
 
 ## Calon halaman (belum dibuat, butuh data pemilik)
 
 | Calon halaman | Keyword utama | Intent | Syarat sebelum dibuat |
 |---|---|---|---|
 | Halaman area (satu per area) | jasa pasang cctv [area] | Jasa lokal | Isi nyata per area dari pengalaman pemilik, bukan sekadar mengganti nama kota |
-| Artikel: beda 2MP dan 5MP | cctv 2mp atau 5mp | Informasi | Boleh dibuat dari pengetahuan umum yang akurat |
 | Artikel: beda DVR dan NVR | dvr dan nvr bedanya | Informasi | Pengetahuan umum yang akurat |
 | Artikel: kapasitas hard disk CCTV | berapa hard disk cctv | Informasi | Hitungan hanya jika pemilik memberi dasar angka |
 | Artikel: cara melihat CCTV dari HP | cara lihat cctv dari hp | Informasi | Langkah sesuai aplikasi yang dipakai pemilik |

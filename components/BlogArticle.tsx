@@ -13,12 +13,13 @@ const linkStyle = "text-accent hover:underline";
 export function BlogArticle({ article }: { article: Article }) {
   const path = articlePath(article.slug);
   const related = relatedArticles(article);
+  const breadcrumbLabel = article.status === "published" ? article.breadcrumbLabel ?? article.title : article.title;
   const area = article.status === "published" && article.relatedArea
     ? article.relatedArea : { href: PAGES.area.path, label: "cek wilayah layanan" };
 
   return (
     <div className="mx-auto max-w-3xl px-4 pt-24 pb-16 sm:px-6">
-      <BlogBreadcrumbs items={[{ label: "Blog CCTV", path: PAGES.blog.path }, { label: article.title, path }]} />
+      <BlogBreadcrumbs items={[{ label: "Blog CCTV", path: PAGES.blog.path }, { label: breadcrumbLabel, path }]} />
       <article>
         <header>
           <div className="label-tag">{article.status === "draft" ? "Draf" : article.category}</div>
@@ -47,11 +48,16 @@ export function BlogArticle({ article }: { article: Article }) {
                 {article.sections.map(({ id, title }) => <li key={id}><a href={`#${id}`} className={linkStyle}>{title}</a></li>)}
               </ul>
             </nav>
-            {article.sections.map(({ id, title, paragraphs, image }) => (
+            {article.sections.map(({ id, title, paragraphs, image, links }) => (
               <section key={id} id={id} className="mt-8 scroll-mt-24">
                 <h2 className="text-2xl font-bold">{title}</h2>
                 {paragraphs.map((text, index) => <p key={index} className="mt-3 leading-relaxed text-text-secondary">{text}</p>)}
                 {image && <ContentFigure {...image} className="mt-5" />}
+                {links?.length ? (
+                  <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+                    {links.map(({ href, label }) => <li key={href}><Link href={href} className={linkStyle}>{label}</Link></li>)}
+                  </ul>
+                ) : null}
               </section>
             ))}
             {article.faq.length > 0 && (

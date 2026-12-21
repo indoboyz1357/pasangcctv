@@ -21,6 +21,9 @@ FAQ di `content/faq.ts` hanya boleh berisi pertanyaan dari file ini yang statusn
 | Bagaimana cara pembayaran? | Paket | stats.md (berlaku untuk semua paket) |
 | Berapa kapasitas DVR dan hard disk di paket Loewix? | Paket | stats.md (tabel Loewix) |
 | Berapa jumlah kamera yang tepat untuk ruko atau kantor? | Paket | stats.md (rekomendasi disetujui pemilik) |
+| Apakah CCTV 2MP cukup untuk rumah? | Artikel 2MP atau 5MP | stats.md, opinions.md |
+| Apakah CCTV 5MP selalu lebih jelas? | Artikel 2MP atau 5MP | Panduan Imou dan TP-Link yang dicatat di brief |
+| Apakah CCTV 5MP membutuhkan lebih banyak ruang penyimpanan? | Artikel 2MP atau 5MP | claims.md dan panduan Imou |
 
 ## Calon pertanyaan (belum bisa dijawab, butuh data)
 

@@ -11,7 +11,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 
 | No | File | Isi gambar | Kualitas | Status | Cocok untuk |
 |---|---|---|---|---|---|
-| 1 | `7 Jenis Kamera CCTV dan Fungsinya Panduan Lengkap.webp` | Kamera dome di plafon kantor kosong, render | 1200x655, 45 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Halaman kantor, ilustrasi umum |
+| 1 | `7 Jenis Kamera CCTV dan Fungsinya Panduan Lengkap.webp` | Kamera dome di plafon kantor kosong, render | 1200x655, 45 KB | terpakai (/blog/perbedaan-cctv-2mp-dan-5mp/, ilustrasi) | - |
 | 2 | `AcuSense 8MP_ Smart Security at Dusk.webp` | Banner promosi AcuSense 8MP bertulisan CCTVGO.ID | 1200x675, 98 KB | tidak cocok: teks klaim dan merek CCTVGO | - |
 | 3 | `CCTV Depok_ Trusted Security Solutions.webp` | Banner "Jasa Pasang CCTV Depok Terpercaya & Bergaransi" CCTVGO.ID | 1200x675, 108 KB | tidak cocok: teks klaim dan merek CCTVGO | - |
 | 4 | `CCTV Installation Checklist Guide.webp` | Banner checklist sebelum pasang CCTV, logo CCTVGO | 1200x675, 95 KB | tidak cocok: teks dan merek CCTVGO | - |
@@ -86,7 +86,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 73 | `hero-gudang.webp` | Pekerja menurunkan jeriken dari truk | 1200x655, 67 KB | tidak cocok: wajah terlihat | - |
 | 74 | `instalasi-nvr-hikvision-monitor-kantor.webp` | Monitor di atas NVR di meja | 1200x675, 107 KB | cocok setelah watermark diganti (foto asli) | Halaman kantor |
 | 75 | `jasa pasang cctv kuningan.webp` | Monitor 16 kanal, dua kanal NO VIDEO | 1200x675, 110 KB | ragu (watermark diganti, lalu NO VIDEO | - |
-| 76 | `jasa pasang cctv pulo gadung.webp` | Kamera dome di sudut plafon krem | 1200x675, 12 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman rumah |
+| 76 | `jasa pasang cctv pulo gadung.webp` | Kamera dome di sudut plafon krem | 1200x675, 12 KB, kompresi berat | terpakai (/blog/perbedaan-cctv-2mp-dan-5mp/, watermark diganti pada salinan) | - |
 | 77 | `jasa pasang cctv tebet.webp` | Kamera bullet di dinding putih | 1200x675, 11 KB, kompresi berat, cek ketajaman | terpakai (/kontak/, 2026-12-21) | - |
 | 78 | `jasa service cctv terdekat.webp` | Monitor parkir motor dan mobil | 1200x675, 108 KB | ragu (watermark diganti, lalu cek pelat | - |
 | 79 | `jasa-pasang-cctv-apartemen.webp` | Pria memasang kamera di dapur (sama dengan nomor 23) | 1200x655, 31 KB | tidak cocok: wajah terlihat | - |
@@ -282,7 +282,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 262 | `WhatsApp Image 2026-10-15 at 13.37.37.webp` | Perangkat atau rekaman bermerek | 1200x675, 164 KB | tidak cocok (merek di luar daftar terlihat) | - |
 
 ## Ringkasan
-- Cocok: 27
+- Cocok: 25
 - Ragu: 95
 - Tidak cocok: 125
-- Terpakai: 15
+- Terpakai: 17

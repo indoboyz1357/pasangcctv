@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Props) {
     path: articlePath(article.slug),
     title: `${published ? "" : "Draf: "}${article.title} | ${SITE.name}`,
     description: article.summary,
-    ...(published ? { lastModified: article.updatedAt ?? article.date, ogImage: article.ogImage, ogAlt: article.image.alt } : {}),
+    ...(published ? { lastModified: article.updatedAt ?? article.date, ogImage: article.ogImage, ogAlt: article.ogAlt } : {}),
   });
   return published ? metadata : { ...metadata, robots: { index: false } };
 }

@@ -233,6 +233,9 @@ export default function PaketCCTV() {
                 rekaman lebih besar.
               </div>
             </div>
+            <p className="mt-4 text-sm text-text-secondary">
+              Masih menimbang resolusi untuk rumah? Baca <Link href="/blog/perbedaan-cctv-2mp-dan-5mp/" className="text-accent hover:underline">perbedaan CCTV 2MP dan 5MP</Link> sebelum memilih paket.
+            </p>
           </ScrollReveal>
         </div>
       </section>

@@ -2,6 +2,18 @@
 
 Setiap anchor dipakai satu kali per halaman. Perbarui file ini setiap kali menambah atau mengubah link di badan teks. Link di navbar dan footer tidak dihitung.
 
+## Artikel perbedaan CCTV 2MP dan 5MP
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /blog/ | CCTV 2MP atau 5MP: Mana yang Cukup untuk Rumah? | /blog/perbedaan-cctv-2mp-dan-5mp/ |
+| /paket-cctv/ | perbedaan CCTV 2MP dan 5MP | /blog/perbedaan-cctv-2mp-dan-5mp/ |
+| /blog/perbedaan-cctv-2mp-dan-5mp/ | Paket CCTV HiLook 2MP | /paket-cctv/hilook-2mp/ |
+| /blog/perbedaan-cctv-2mp-dan-5mp/ | Paket CCTV HiLook 5MP | /paket-cctv/hilook-5mp/ |
+| /blog/perbedaan-cctv-2mp-dan-5mp/ | Bandingkan paket CCTV | /paket-cctv/ |
+| /blog/perbedaan-cctv-2mp-dan-5mp/ | Lihat rincian biaya pemasangan | /harga-pasang-cctv/ |
+| /blog/perbedaan-cctv-2mp-dan-5mp/ | cek wilayah layanan | /area/ |
+
 ## Pratinjau area Bekasi
 
 | Halaman asal | Anchor | Tujuan |

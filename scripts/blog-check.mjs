@@ -49,5 +49,17 @@ assert.ok(html(path).includes(`rel="canonical" href="https://pasangcctv.my.id${p
 assert.ok(!html("/blog/").includes(path));
 assert.ok(!sitemap.includes(path));
 assert.ok(sitemap.includes("<loc>https://pasangcctv.my.id/blog/</loc>"));
+for (const entry of blogSitemapEntries()) {
+  const source = html(entry.path);
+  assert.ok(sitemap.includes(`<loc>https://pasangcctv.my.id${entry.path}</loc>`));
+  assert.ok(source.includes(`rel="canonical" href="https://pasangcctv.my.id${entry.path}"`));
+  assert.doesNotMatch(source, /<meta name="robots" content="[^\"]*noindex/);
+  for (const type of ["Article", "BreadcrumbList", "FAQPage"]) {
+    assert.ok(source.includes(`"@type":"${type}"`), `${entry.path}: schema ${type} tidak ditemukan`);
+  }
+}
+for (const { slug } of getBlogPage(1).articles) {
+  assert.ok(html("/blog/").includes(`href="${articlePath(slug)}"`));
+}
 if (getBlogPage(1).totalPages === 1) assert.ok(!existsSync(new URL("blog/halaman/2/index.html", out)));
 console.log("Pemeriksaan blog lolos: pagination, Baca juga, canonical, sitemap, dan pengecualian draf.");

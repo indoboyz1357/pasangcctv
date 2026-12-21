@@ -35,7 +35,7 @@ export const PAGES = {
       "Daftar harga paket CCTV 2 sampai 16 kamera: Loewix, HiLook, Hikvision. Sudah termasuk DVR, hard disk, kabel, dan pasang. Tanya paket via WhatsApp.",
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, daftar harga paket CCTV terpasang",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-22",
   },
   tentang: {
     path: "/tentang/",
@@ -61,7 +61,7 @@ export const PAGES = {
     description: "Blog CCTV PasangCCTV membahas cara memilih titik pantau, membandingkan isi paket, dan menyiapkan survei. Baca panduan sebelum memilih kamera CCTV.",
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-22",
   },
   kontak: {
     path: "/kontak/",
