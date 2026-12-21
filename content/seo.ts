@@ -55,6 +55,14 @@ export const PAGES = {
     ogAlt: "PasangCCTV, cakupan area pasang CCTV dan survei gratis Jabodetabek",
     lastModified: "2026-12-21",
   },
+  blog: {
+    path: "/blog/",
+    title: `Blog CCTV: Panduan Memilih Kamera | ${SITE.name}`,
+    description: "Blog CCTV PasangCCTV membahas cara memilih titik pantau, membandingkan isi paket, dan menyiapkan survei. Baca panduan sebelum memilih kamera CCTV.",
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    lastModified: "2026-12-21",
+  },
   kontak: {
     path: "/kontak/",
     title: `Kontak Pasang CCTV Jabodetabek: Survei Gratis | ${SITE.name}`,

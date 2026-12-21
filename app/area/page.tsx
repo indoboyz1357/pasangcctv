@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SITE } from "@/content/site";
 import { AREA_FAQ } from "@/content/faq";
+import { AREAS, areaPath } from "@/content/areas";
 import { PAGES, buildMetadata } from "@/content/seo";
 import { ContentFigure } from "@/components/ContentFigure";
 
@@ -132,6 +133,22 @@ export default function AreaLayanan() {
             caption="Kamera hasil pemasangan tim kami di Kemayoran, Jakarta Pusat."
             className="mt-8"
           />
+        </div>
+      </section>
+
+      <section id="daftar-wilayah" className="section-padding pt-0" aria-labelledby="judul-daftar-wilayah">
+        <div className="container-max">
+          <h2 id="judul-daftar-wilayah" className="text-2xl font-extrabold text-white">Daftar wilayah layanan</h2>
+          <p className="mt-3 max-w-3xl text-text-secondary">Rincian cakupan tetap tersedia di bawah. Untuk Bekasi, Anda juga bisa membuka pratinjau direktori Kota Bekasi.</p>
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {AREAS.map(({ name, slug, description, preview }) => (
+              <li key={slug} className="card">
+                <h3 className="text-lg font-bold text-white">{name}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-text-secondary">{description}</p>
+                {preview && <Link href={areaPath(slug)} className="mt-3 inline-block text-sm text-accent hover:underline">Pratinjau area {preview.name}</Link>}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

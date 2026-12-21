@@ -319,7 +319,7 @@ export default function Home() {
                 Kamera yang tersedia: Loewix 2MP ColorVu (gambar tetap berwarna di malam hari), HiLook, dan Hikvision.
               </p>
               <p className="mt-3 text-text-secondary leading-relaxed">
-                Kami memasang CCTV sejak 2020, dari rumah dan ruko sampai hotel, instansi pemerintah, dan pabrik. Anda bisa membaca <Link href="/tentang/" className="text-accent hover:underline">tentang tim PasangCCTV</Link> di halaman tersendiri.
+                Kami memasang CCTV sejak 2020, dari rumah dan ruko sampai hotel, instansi pemerintah, dan pabrik. Anda bisa membaca <Link href="/tentang/" className="text-accent hover:underline">tentang tim PasangCCTV</Link> di halaman tersendiri. Kalau masih menentukan titik pantau, baca <Link href="/blog/" className="text-accent hover:underline">panduan memilih CCTV</Link> sebelum membandingkan paket.
               </p>
             </div>
           </ScrollReveal>

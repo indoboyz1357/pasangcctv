@@ -68,7 +68,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 55 | `foto jasa pasang cctv summarecon bekasi.webp` | Monitor 16 kanal rumah besar dan kolam | 1200x675, 96 KB | terpakai (/harga-pasang-cctv/, dipotong tanpa watermark dan tanpa kanal berisi orang) | - |
 | 56 | `foto jasa tarik kabel cctv.webp` | Kamera dome di plafon dekat speaker | 1200x675, 14 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman kantor |
 | 57 | `foto kamera fisheye 360.webp` | Monitor 16 kanal toko, NO VIDEO di beberapa kanal | 1200x675, 142 KB | ragu (watermark diganti, lalu NO VIDEO bisa dikira rusak | - |
-| 58 | `foto ongkos pasang cctv per titik.webp` | Kamera dome di sudut plafon | 1200x675, 13 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman rumah atau kantor |
+| 58 | `foto ongkos pasang cctv per titik.webp` | Kamera dome di sudut plafon | 1200x675, 13 KB, kompresi berat | terpakai (/blog/, watermark diganti pada salinan) | - |
 | 59 | `foto teknisi cctv panggilan.webp` | Kamera di sudut plafon dengan tangga | 1200x675, 20 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman rumah |
 | 60 | `harga jasa pasang cctv 2 jutaan.webp` | Monitor rekaman restoran, satu orang dekat kamera | 1200x675, 111 KB | ragu (watermark diganti, lalu cek wajah | - |
 | 61 | `harga paket cctv 3 kamera.webp` | Monitor 4 kanal toko kecil di lantai | 1200x675, 50 KB | tidak cocok (merek monitor LG terlihat; dicek 2026-12-21) | - |
@@ -282,7 +282,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 262 | `WhatsApp Image 2026-10-15 at 13.37.37.webp` | Perangkat atau rekaman bermerek | 1200x675, 164 KB | tidak cocok (merek di luar daftar terlihat) | - |
 
 ## Ringkasan
-- Cocok: 28
+- Cocok: 27
 - Ragu: 95
 - Tidak cocok: 125
-- Terpakai: 14
+- Terpakai: 15

@@ -2,6 +2,27 @@
 
 Setiap anchor dipakai satu kali per halaman. Perbarui file ini setiap kali menambah atau mengubah link di badan teks. Link di navbar dan footer tidak dihitung.
 
+## Pratinjau area Bekasi
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /area/ | Pratinjau area Kota Bekasi | /area/bekasi/ |
+| /area/bekasi/ | Bekasi Barat | /area/bekasi/bekasi-barat/ |
+| /area/bekasi/ | Bekasi Timur | /area/bekasi/bekasi-timur/ |
+| /area/bekasi/ dan kedua kecamatan | cakupan layanan Jabodetabek | /area/ |
+| Kedua kecamatan | direktori area Kota Bekasi | /area/bekasi/ |
+
+## Blog CCTV (/blog/) dan contoh draf
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /blog/ | bandingkan paket CCTV per seri | /paket-cctv/ |
+| /blog/ | rincian biaya pasang CCTV | /harga-pasang-cctv/ |
+| /blog/ | cek wilayah layanan | /area/ |
+| /blog/contoh-draf/ | Bandingkan paket CCTV | /paket-cctv/ |
+| /blog/contoh-draf/ | Lihat rincian biaya pemasangan | /harga-pasang-cctv/ |
+| /blog/contoh-draf/ | cek wilayah layanan | /area/ |
+
 ## Beranda (/)
 
 | Anchor | Tujuan | Lokasi di halaman |
@@ -10,6 +31,7 @@ Setiap anchor dipakai satu kali per halaman. Perbarui file ini setiap kali menam
 | Lihat daftar paket CCTV lengkap | /paket-cctv/ | Tombol hero |
 | Lihat tabel harga semua paket CCTV | /paket-cctv/ | Akhir cuplikan paket |
 | tentang tim PasangCCTV | /tentang/ | Bagian pengantar |
+| panduan memilih CCTV | /blog/ | Bagian pengantar |
 
 ## Paket (/paket-cctv/)
 

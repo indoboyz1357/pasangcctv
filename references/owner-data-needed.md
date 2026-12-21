@@ -92,3 +92,11 @@ Pertanyaan:
 1. Tambah kamera belakangan di paket 2 kamera (DVR 4 channel, 2 slot kosong): bisa lewat kami? Cara menulis harganya: (a) disampaikan saat dihubungi, (b) jasa Rp250.000 per kamera ditambah kamera dan bahan, atau (c) jangan ditulis.
 2. Penempatan 2 kamera yang biasa disarankan tim (misalnya pintu depan dan carport, atau pintu depan dan pintu belakang).
 3. Tempat selain rumah satu lantai yang cukup dengan 2 kamera (misalnya kios kecil, rumah kontrakan, kamar kos), atau "lewati".
+
+## H. Tahap 2, pilot hub area Kota Bekasi
+
+Pemilik memilih Kota Bekasi, Bekasi Barat, dan Bekasi Timur. Pengalaman, titik survei, jumlah pemasangan, dan foto spesifik belum diberikan; isian berupa placeholder, bukan fakta. Pemilik menyetujui tiga brief pratinjau dan pengecualian SEO sementara; pilot tetap `noindex` sampai tersedia bahan nyata. Pertanyaan di bawah tetap berlaku sebelum halaman diajukan untuk indeks, bukan sebagai penghalang perencanaan pratinjau.
+
+1. Konfirmasi pilot **Kota Bekasi** dan pilih dua kecamatan yang punya bahan berbeda. Usulan awal dari halaman `/area/`: Bekasi Barat dan Bekasi Timur. Jangan mencampur Kota Bekasi dengan Kabupaten Bekasi atau menganggap nama perumahan sebagai kecamatan.
+2. Untuk masing-masing kecamatan, berikan pengalaman atau kebutuhan yang benar-benar ditemui: jenis tempat, tujuan pantauan, kendala atau pertimbangan di lokasi, dan perubahan yang tim sarankan. Tanpa nama pelanggan, alamat lengkap, atau klaim jumlah proyek. Jika hanya satu kecamatan punya data, nyatakan yang satunya belum siap.
+3. Berikan nama file atau nomor katalog foto yang boleh digunakan serta sebutkan lokasi yang boleh ditulis. Untuk halaman kota siapkan empat gambar berbeda; untuk pilot usulkan empat gambar berbeda per halaman kecamatan dengan standar halaman lokal yang sama. Foto umum boleh diusulkan sebagai ilustrasi bila tidak diklaim sebagai proyek setempat. Jangan memakai ulang foto atau foto dengan wajah dan pelat nomor terlihat.

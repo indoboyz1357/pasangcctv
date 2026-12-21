@@ -14,6 +14,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const outDir = join(__dirname, "../out");
 
 const pages = [
+  { file: "blog/index.html", url: "https://pasangcctv.my.id/blog/", keyword: "blog cctv" },
   { file: "index.html", url: "https://pasangcctv.my.id/", keyword: "pasang cctv" },
   { file: "paket-cctv/index.html", url: "https://pasangcctv.my.id/paket-cctv/", keyword: "paket cctv" },
   { file: "area/index.html", url: "https://pasangcctv.my.id/area/", keyword: "area pasang cctv" },

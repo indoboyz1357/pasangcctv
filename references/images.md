@@ -60,7 +60,8 @@ Google tidak menetapkan jumlah minimal gambar. Yang dinilai adalah gambar yang r
 | Halaman harga dan paket (termasuk halaman per seri dan per jumlah kamera) | 1 | 2 |
 | Halaman jenis tempat (rumah, ruko, kantor, gudang) dan halaman area per kota | 4 | 4 |
 | Tentang, kontak, dan area | 1 | 1 sampai 3 |
-| Artikel | 2 | 1 gambar untuk sekitar setiap 300 sampai 500 kata |
+| Indeks blog | 1 | 1 sampai 2 |
+| Artikel terbit | 2 | 1 gambar untuk sekitar setiap 300 sampai 500 kata |
 
 Aturan pendukung:
 - Yang dihitung hanya gambar isi di dalam `<main>`. Logo, ikon SVG, favicon, dan gambar Open Graph tidak dihitung.
@@ -104,6 +105,7 @@ Aturan pendukung:
 | Area (/area/), header (2026-12-21) | `public/images/kamera-cctv-dinding-kemayoran.webp` (960x540, 14 KB). Asal: katalog nomor 52 `foto jasa pasang cctv kemayoran.webp`, foto asli, watermark diganti (posisi manual kiri atas). Status: boleh | Kamera CCTV terpasang di dinding atas bangunan dengan pipa kabel, di Kemayoran |
 | Kontak (/kontak/), header (2026-12-21) | `public/images/kamera-cctv-bullet-plafon-tebet.webp` (960x540, 7 KB). Asal: katalog nomor 77 `jasa pasang cctv tebet.webp`, foto asli, watermark diganti (posisi manual kanan bawah). Status: boleh | Kamera CCTV bullet putih terpasang di sudut plafon, di Tebet |
 | Harga pasang CCTV 8 kamera (/harga-pasang-cctv-8-kamera/), setelah tabel harga | `public/images/kamera-cctv-dan-jalur-kabel-gudang.webp` (960x540, 25 KB). Asal: katalog #147 `43-pasang-cctv-ip-camera-dinding-gudang-kabel-rapi.webp`, foto asli. Watermark diganti pada salinan. Status: boleh sebagai contoh jalur kabel, bukan isi paket | Kamera CCTV di dinding gudang dengan kabel mengarah ke bagian atas dinding |
+| Blog CCTV (/blog/) | `public/images/kamera-dome-di-sudut-plafon.webp` (960x540, 10 KB). Foto asli katalog #58 `foto ongkos pasang cctv per titik.webp`. Watermark diganti pada salinan. Status: boleh | Kamera dome putih terpasang di sudut plafon ruangan |
 
 Nama file lokal sengaja tidak memuat "cctvgo". Foto asli di Cloudinary bernama `cctvgo_2.webp`. Aturan: gambar dengan nama berawalan "cctvgo" (termasuk `cctvgo_4` dan `cctvgo_5` di bawah) harus diunduh dan diganti namanya sebelum dipakai di halaman. `scripts/seo-check.mjs` menolak nama gambar yang memuat "cctvgo".
 

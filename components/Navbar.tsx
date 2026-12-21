@@ -79,7 +79,7 @@ export function Navbar() {
         </Link>
 
         {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-7 text-sm font-semibold">
+        <div className="hidden md:flex items-center gap-4 xl:gap-7 text-sm font-semibold">
           <Link
             href="/"
             className="text-text-secondary hover:text-white transition-colors"
@@ -173,6 +173,9 @@ export function Navbar() {
             className="text-text-secondary hover:text-white transition-colors"
           >
             Area Layanan
+          </Link>
+          <Link href="/blog/" onClick={() => setOpen(false)} className="text-text-secondary hover:text-white transition-colors py-1.5 md:py-0">
+            Blog
           </Link>
           <Link
             href="/tentang/"
@@ -287,6 +290,9 @@ export function Navbar() {
             className="text-text-secondary hover:text-white transition-colors py-1.5"
           >
             Area Layanan
+          </Link>
+          <Link href="/blog/" onClick={() => setOpen(false)} className="text-text-secondary hover:text-white transition-colors py-1.5 md:py-0">
+            Blog
           </Link>
           <Link
             href="/tentang/"
