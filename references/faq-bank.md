@@ -24,6 +24,9 @@ FAQ di `content/faq.ts` hanya boleh berisi pertanyaan dari file ini yang statusn
 | Apakah CCTV 2MP cukup untuk rumah? | Artikel 2MP atau 5MP | stats.md, opinions.md |
 | Apakah CCTV 5MP selalu lebih jelas? | Artikel 2MP atau 5MP | Panduan Imou dan TP-Link yang dicatat di brief |
 | Apakah CCTV 5MP membutuhkan lebih banyak ruang penyimpanan? | Artikel 2MP atau 5MP | claims.md dan panduan Imou |
+| Apakah DVR bisa menerima kamera IP? | Artikel DVR dan NVR | Panduan DVR hibrida Hikvision Indonesia pada brief |
+| Bolehkah kamera lama dipakai saat mengganti perekam? | Artikel DVR dan NVR | Wilson Cables dan panduan kompatibilitas pada brief |
+| Apakah NVR otomatis membuat gambar lebih tajam? | Artikel DVR dan NVR | Panduan resolusi dan rujukan teknis pada brief |
 
 ## Calon pertanyaan (belum bisa dijawab, butuh data)
 

@@ -44,7 +44,20 @@ for (const [path, label] of previews) {
   assert.deepEqual(breadcrumb?.itemListElement.map((entry) => entry.name), expected);
   assert.equal(breadcrumb.itemListElement.at(-1).item, `${site}${path}`);
   assert.ok(source.includes(`href="${hub}"`));
-  if (path !== city) assert.ok(source.includes(`href="${city}"`));
-  else for (const [district] of previews.slice(1)) assert.ok(source.includes(`href="${district}"`));
+  const main = source.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
+  for (const resource of ["/paket-cctv/", "/harga-pasang-cctv/", "/blog/perbedaan-cctv-2mp-dan-5mp/"]) {
+    assert.ok(main.includes(`href="${resource}"`));
+    assert.ok(html(resource).length > 0);
+  }
+  if (path !== city) {
+    assert.ok(main.includes(`href="${city}"`));
+    const nearby = main.match(/<section\b[^>]*aria-labelledby="area-sekitar"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? "";
+    const sibling = previews.slice(1).find(([candidate]) => candidate !== path)?.[0];
+    assert.ok(nearby.includes(`href="${sibling}"`));
+    assert.ok(!nearby.includes(`href="${path}"`));
+  } else {
+    for (const [district] of previews.slice(1)) assert.ok(main.includes(`href="${district}"`));
+    assert.ok(!main.includes('aria-labelledby="area-sekitar"'));
+  }
 }
 console.log("Pratinjau area lolos: hanya tiga rute, breadcrumb, canonical, noindex, dan tidak masuk sitemap.");

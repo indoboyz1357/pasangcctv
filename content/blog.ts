@@ -35,6 +35,91 @@ export type BlogArticle = DraftArticle | PublishedArticle;
 // Materi yang belum siap dibaca publik tidak disimpan di rute draf ini.
 export const ARTICLES: readonly BlogArticle[] = [
   {
+    slug: "perbedaan-dvr-dan-nvr",
+    title: "DVR dan NVR Bedanya Apa? Panduan Perekam CCTV",
+    summary: "DVR dan NVR bedanya di jenis kamera dan sambungan video. Kenali perangkat Anda dan cek apakah kamera serta kabel lama bisa dipakai sebelum membeli.",
+    category: "Memilih perekam",
+    status: "published",
+    keyword: "dvr dan nvr bedanya",
+    breadcrumbLabel: "Perbedaan DVR dan NVR",
+    date: "2026-12-22",
+    image: {
+      src: "/images/perekam-cctv-di-bawah-monitor.webp",
+      alt: "Perekam CCTV hitam di bawah dudukan monitor dengan tetikus di atasnya",
+      width: 960,
+      height: 428,
+      caption: "Tampak depan perekam CCTV. Untuk mengetahui tipe dan kecocokannya, lihat label model dan sambungan di belakang perangkat.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "alur-video-dan-kabel",
+        title: "Perbedaan DVR dan NVR dimulai dari jalur video",
+        paragraphs: [
+          "DVR umumnya menerima video dari kamera analog melalui kabel koaksial. Perekam mengubah sinyal itu menjadi video digital untuk disimpan. NVR menerima video digital yang sudah diproses oleh kamera IP melalui jaringan. Keduanya menyimpan rekaman, tetapi cara video sampai ke perekam berbeda. Itulah sebabnya mengganti kotak perekam tanpa mengetahui jenis kamera bisa membuat kamera lama tidak bisa dipakai.",
+          "Pada sambungan analog yang umum, kabel video dari tiap kamera menuju masukan video tersendiri di DVR. Daya kamera bisa berasal dari sambungan yang terpisah. Pada sistem IP, kamera dan NVR bisa terhubung melalui perangkat jaringan seperti switch. Sebagian perangkat mendukung Power over Ethernet atau PoE, sehingga kabel jaringan bisa membawa data sekaligus daya. Periksa dukungan PoE pada perangkat, jangan menganggap setiap port jaringan menyediakan daya.",
+          "Tampilan monitor tidak cukup untuk membedakan keduanya. DVR dan NVR sama-sama dapat menampilkan beberapa rekaman kamera, dan DVR juga bisa punya port jaringan. Keberadaan port itu belum membuktikan bahwa DVR menerima kamera IP. Periksa apakah spesifikasi menyebut masukan untuk kamera IP, bukan sekadar fungsi jaringan untuk membuka tampilan dari perangkat lain.",
+        ],
+      },
+      {
+        id: "kenali-perangkat",
+        title: "Cara mengenali kamera, kabel, dan perekam yang sudah ada",
+        paragraphs: [
+          "Mulailah dengan mencatat nomor model perekam dan kamera yang ingin dipertahankan. Nomor model bisa terlihat di label perangkat, kotak, atau nota lama. Nama merek saja tidak cukup karena dua perekam dari merek yang sama belum tentu menerima jenis kamera yang sama. Bila label kamera sulit dijangkau, jangan melepas kamera hanya untuk melihatnya. Gunakan catatan pembelian atau minta bantuan untuk memeriksa saat survei.",
+          "Lihat sambungan video di bagian belakang perekam tanpa mencabut kabel yang sedang dipakai. Deretan soket bulat untuk konektor BNC adalah petunjuk adanya masukan video analog. Kabel Ethernet dengan konektor jaringan adalah petunjuk adanya sambungan jaringan, tetapi bukan bukti bahwa setiap port bisa dipakai langsung oleh kamera. Foto panel belakang dan label model akan lebih berguna saat bertanya daripada sekadar foto tampilan monitor.",
+          "Buat catatan per titik: kamera mana yang masih berfungsi, jalurnya menuju mana, dan titik mana yang ingin ditambah. Pisahkan kamera yang ingin tetap dipakai dari kamera yang memang akan diganti. Dengan begitu, Anda bisa menanyakan kecocokan perangkat untuk kebutuhan yang jelas, bukan membeli perekam berdasarkan jumlah lubang di bagian belakangnya.",
+        ],
+        image: {
+          src: "/images/kamera-dome-di-bawah-balok.webp",
+          alt: "Kamera dome putih terpasang di bawah balok plafon",
+          width: 960,
+          height: 540,
+          caption: "Bentuk kamera saja tidak menentukan apakah sinyalnya analog atau IP. Gunakan nomor model dan jenis sambungannya untuk mengecek.",
+        },
+      },
+      {
+        id: "cek-kamera-lama",
+        title: "Apa yang perlu dicocokkan agar kamera lama masih bisa dipakai?",
+        paragraphs: [
+          "Untuk kamera analog, cocokkan format sinyal dan resolusi yang didukung kamera dengan masukan DVR baru. Konektor yang bentuknya sama belum menjamin format videonya cocok. Periksa juga keadaan jalur koaksial yang sudah terpasang. Kabel yang bisa dipertahankan pada sistem analog tidak otomatis menjadi jalur Ethernet jika Anda beralih ke kamera IP.",
+          "Untuk kamera IP, cek dukungan kamera pada perekam, pengaturan video yang dapat direkam, dan jumlah kanal IP yang tersisa. Masukkan juga kebutuhan daya ke daftar periksa. Jika Anda berencana memasok daya melalui jaringan, cek apakah kamera dan perangkat yang memberikan daya sama-sama mendukung cara tersebut. Jangan menjadikan satu fitur yang cocok sebagai bukti bahwa seluruh gabungan perangkat siap dipakai.",
+          "Sebagian DVR hibrida dapat menerima kamera analog dan kamera IP, tetapi batasnya berbeda menurut model. Ada perbedaan antara jumlah kamera analog yang bisa disambung dan jumlah kamera IP yang dapat ditambahkan. Periksa apakah memakai kanal IP mengubah kapasitas yang tersedia untuk kamera analog. Mintalah jawaban untuk model tepat yang akan dipakai, terutama jika kamera lama akan tetap aktif sambil menambah kamera baru.",
+          "Jika memungkinkan, uji satu kamera lama yang mewakili jenis sambungan sebelum memindahkan semua perangkat. Cek gambar langsung, rekam lalu buka kembali hasilnya, dan pastikan titik yang diuji bisa dikenali di daftar kamera. Gambar yang muncul sekali belum menjawab apakah perekam dapat menyimpan video dengan pengaturan yang Anda butuhkan. Jangan membongkar semua jalur sebelum hasil uji sesuai.",
+        ],
+      },
+      {
+        id: "memilih-sistem",
+        title: "Kapan mempertahankan DVR, memilih NVR, atau mengecek hibrida?",
+        paragraphs: [
+          "Kalau kamera dan koaksial lama masih layak, memeriksa DVR yang kompatibel adalah langkah awal yang masuk akal. Anda tidak perlu mengganti jalur hanya karena perekamnya bermasalah. Jika perangkat yang lama sudah menampilkan dan menyimpan rekaman seperti yang dibutuhkan, periksa gangguan yang sedang terjadi sebelum membeli kotak baru. Masalah pada satu titik belum tentu berasal dari perekam.",
+          "NVR masuk pertimbangan ketika instalasi yang direncanakan memakai kamera IP. Petakan bagaimana kamera akan tersambung ke jaringan dan dari mana dayanya berasal. Perekam jaringan tidak otomatis membuat gambar lebih tajam. Kamera, sudut, pencahayaan, dan pengaturan rekaman masih berpengaruh. Tentukan dulu apa yang ingin terlihat, baru pilih perangkat yang bisa menyimpan video dengan pengaturan tersebut.",
+          "Perekam hibrida layak diperiksa jika Anda ingin mempertahankan kamera analog sambil menambah titik IP secara bertahap. Jangan menganggap hibrida selalu lebih sederhana. Bandingkan daftar kamera yang harus tetap berfungsi dengan spesifikasi model, lalu catat jalur yang harus diganti dan perangkat tambahan yang memang diperlukan. Pilih berdasarkan instalasi yang akan dipakai, bukan rencana menambah titik yang belum jelas.",
+          "Paket CCTV yang ditampilkan di situs ini memakai kamera analog dan mencakup DVR. Kalau Anda sudah memiliki sebagian perangkat, jelaskan model yang ada saat membandingkan paket atau jasa pemasangan. Tanyakan yang perlu diganti dan yang bisa tetap dipakai sebelum memilih penawaran. Artikel ini menjelaskan pilihan perekam, bukan penawaran paket NVR.",
+        ],
+      },
+      {
+        id: "kapan-tidak-perlu-ganti",
+        title: "Kapan Anda tidak perlu mengganti perekam?",
+        paragraphs: [
+          "Jika kamera lama masih memperlihatkan area yang dibutuhkan dan rekaman bisa dibuka kembali, tidak perlu mengganti perekam hanya untuk beralih dari analog ke IP. Kalau satu titik kelihatan kurang jelas, cek dulu arah kamera dan cahaya di lokasi. Jenis perekam bukan satu-satunya hal yang menentukan apa yang dapat dilihat dalam rekaman.",
+          "Jika hanya perlu satu kamera dalam ruangan, tidak perlu DVR, dan tidak keberatan mengatur sendiri, kamera WiFi sudah cukup. Anda tidak perlu memesan paket beberapa titik hanya untuk kebutuhan itu. Jika tetap menimbang DVR dan NVR bedanya apa untuk instalasi Anda, bawa daftar model kamera, foto sambungan perekam, dan catatan titik yang perlu dipertahankan. Itu memberi dasar untuk menentukan apakah cukup mengganti perekam atau ada bagian lain yang perlu diperiksa.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Apakah DVR bisa menerima kamera IP?", answer: "Beberapa DVR hibrida bisa. Periksa apakah modelnya mendukung kamera IP dan berapa kanal yang tersedia tanpa mengorbankan kamera analog yang masih dipakai." },
+      { question: "Bolehkah kamera lama dipakai saat mengganti perekam?", answer: "Bisa jika kamera dan jalurnya masih berfungsi serta kompatibel dengan perekam pengganti. Gunakan nomor model dan jenis sinyal untuk memeriksa sebelum membeli." },
+      { question: "Apakah NVR otomatis membuat gambar lebih tajam?", answer: "Tidak. Kejernihan tetap dipengaruhi kamera, pencahayaan, sudut, dan pengaturan rekaman. NVR menerima video dari kamera IP; nama perekam saja tidak menentukan detail gambar." },
+    ],
+    sources: [
+      { label: "Wilson Cables: perbedaan DVR dan NVR", href: "https://www.wilsoncables.com/id/news/perbedaan-dvr-dan-nvr" },
+      { label: "Axis: dokumentasi perekam jaringan dan sambungan PoE", href: "https://help.axis.com/en-us/axis-s3008" },
+      { label: "Hikvision Indonesia: contoh dukungan DVR untuk kamera IP", href: "https://hikvision-indonesia.com/solusi-praktis-dvr-untuk-ip-camera-hikvision-dan-switch-dvr/" },
+    ],
+    relatedSlugs: ["perbedaan-cctv-2mp-dan-5mp"],
+  },
+  {
     slug: "perbedaan-cctv-2mp-dan-5mp",
     title: "CCTV 2MP atau 5MP: Mana yang Cukup untuk Rumah?",
     summary: "CCTV 2MP atau 5MP untuk rumah? Pilih 2MP untuk memantau aktivitas di titik dekat. Pertimbangkan 5MP jika butuh detail tambahan saat memperbesar rekaman.",
@@ -99,6 +184,7 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Jika Anda sudah memiliki perekam, catat modelnya sebelum membeli kamera. Perekam perlu mendukung tipe sinyal dan resolusi kamera pada pengaturan yang Anda inginkan. Periksa spesifikasinya atau tanyakan kecocokan perangkat yang sudah ada. Jangan berasumsi kamera baru pasti bisa direkam pada resolusi penuhnya hanya karena bisa disambungkan.",
           "Jika membandingkan penawaran terpasang, tanyakan perangkat mana yang dipakai untuk merekam dan menyimpan video. Saat sistem sudah siap, coba buka rekaman yang tersimpan di HP. Yang perlu Anda ketahui bukan sekadar gambar bisa dilihat langsung, tetapi juga apakah Anda dapat menemukan dan melihat kembali bagian yang dibutuhkan.",
         ],
+        links: [{ href: "/blog/perbedaan-dvr-dan-nvr/", label: "Perbedaan DVR dan NVR dan cara cek kamera lama" }],
       },
       {
         id: "kapan-tidak-perlu-ganti",

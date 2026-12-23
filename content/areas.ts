@@ -3,7 +3,7 @@ type Area = {
   name: string;
   slug: string;
   description: string;
-  preview?: { name: string; districts: readonly District[] };
+  preview?: { name: string; districts: readonly District[]; guideSlugs: readonly string[] };
 };
 
 // Nama wilayah berasal dari cakupan yang sudah tercantum di /area/.
@@ -19,6 +19,7 @@ export const AREAS: readonly Area[] = [
     description: "Pratinjau direktori kecamatan di Kota Bekasi. Cakupan Kabupaten Bekasi tetap tercantum di bawah.",
     preview: {
       name: "Kota Bekasi",
+      guideSlugs: ["perbedaan-cctv-2mp-dan-5mp"],
       districts: [
         { name: "Bekasi Barat", slug: "bekasi-barat" },
         { name: "Bekasi Timur", slug: "bekasi-timur" },

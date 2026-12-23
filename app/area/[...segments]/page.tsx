@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AreaAround } from "@/components/AreaAround";
 import { JsonLd } from "@/components/JsonLd";
+import { articlePath, publishedArticles } from "@/content/blog";
 import { areaPath, areaPreviewParams, resolveAreaPreview } from "@/content/areas";
 import { buildMetadata, PAGES } from "@/content/seo";
 import { SITE } from "@/content/site";
@@ -42,6 +44,9 @@ export default async function AreaPreviewPage({ params }: Props) {
   const { city, preview, district } = await getPreview(params);
   const cityPath = areaPath(city.slug);
   const name = district?.name ?? preview.name;
+  const guides = publishedArticles().filter(({ slug }) => preview.guideSlugs.includes(slug));
+  const nearby = preview.districts.filter(({ slug }) => slug !== district?.slug)
+    .map(({ name, slug }) => ({ name, href: areaPath(city.slug, slug) }));
   const breadcrumbs = [
     { label: "Beranda", path: PAGES.home.path },
     { label: "Area Layanan", path: PAGES.area.path },
@@ -91,6 +96,18 @@ export default async function AreaPreviewPage({ params }: Props) {
           <p className="mt-6 text-text-secondary">Untuk cakupan yang sudah tersedia, buka <Link href={PAGES.area.path} className={linkStyle}>cakupan layanan Jabodetabek</Link>.</p>
         </>
       )}
+      {district && <AreaAround areas={nearby} />}
+      <section className="card mt-6" aria-labelledby="panduan-area">
+        <h2 id="panduan-area" className="text-xl font-bold">Paket, biaya, dan panduan</h2>
+        <p className="mt-2 text-sm text-text-secondary">Informasi ini berlaku untuk layanan umum, bukan penawaran khusus kecamatan.</p>
+        <ul className="mt-3 space-y-2">
+          <li><Link href={PAGES.paket.path} className={linkStyle}>Bandingkan paket CCTV per seri</Link></li>
+          <li><Link href={PAGES.hargaPasang.path} className={linkStyle}>Lihat rincian biaya pasang CCTV</Link></li>
+          {guides.map(({ slug, title }) => (
+            <li key={slug}><Link href={articlePath(slug)} className={linkStyle}>{title}</Link></li>
+          ))}
+        </ul>
+      </section>
     </article>
   );
 }

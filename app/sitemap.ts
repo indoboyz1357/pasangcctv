@@ -5,7 +5,9 @@ import { blogSitemapEntries } from "@/content/blog";
 
 export const dynamic = "force-static";
 
-// Tanggal ubah diambil dari content/seo.ts dan hanya berubah saat isi halaman berubah.
+// Halaman utama, termasuk hub /area/, berasal dari PAGES. Artikel hanya yang terbit.
+// Rute dari areaPreviewParams sengaja tidak dipakai: seluruh turunannya masih noindex.
+// Tanggal ubah mengikuti data halaman atau artikel.
 // Google mengabaikan changeFrequency dan priority, jadi tidak ditulis.
 export default function sitemap(): MetadataRoute.Sitemap {
   return [...Object.values(PAGES), ...blogSitemapEntries()].map((page) => ({

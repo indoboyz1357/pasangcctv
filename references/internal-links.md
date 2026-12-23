@@ -14,6 +14,17 @@ Setiap anchor dipakai satu kali per halaman. Perbarui file ini setiap kali menam
 | /blog/perbedaan-cctv-2mp-dan-5mp/ | Lihat rincian biaya pemasangan | /harga-pasang-cctv/ |
 | /blog/perbedaan-cctv-2mp-dan-5mp/ | cek wilayah layanan | /area/ |
 
+## Artikel perbedaan DVR dan NVR
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /blog/ | DVR dan NVR Bedanya Apa? Panduan Perekam CCTV | /blog/perbedaan-dvr-dan-nvr/ |
+| /blog/perbedaan-cctv-2mp-dan-5mp/ | Perbedaan DVR dan NVR dan cara cek kamera lama | /blog/perbedaan-dvr-dan-nvr/ |
+| /blog/perbedaan-dvr-dan-nvr/ | CCTV 2MP atau 5MP: Mana yang Cukup untuk Rumah? | /blog/perbedaan-cctv-2mp-dan-5mp/ |
+| /blog/perbedaan-dvr-dan-nvr/ | Bandingkan paket CCTV | /paket-cctv/ |
+| /blog/perbedaan-dvr-dan-nvr/ | Lihat rincian biaya pemasangan | /harga-pasang-cctv/ |
+| /blog/perbedaan-dvr-dan-nvr/ | cek wilayah layanan | /area/ |
+
 ## Pratinjau area Bekasi
 
 | Halaman asal | Anchor | Tujuan |
@@ -23,6 +34,14 @@ Setiap anchor dipakai satu kali per halaman. Perbarui file ini setiap kali menam
 | /area/bekasi/ | Bekasi Timur | /area/bekasi/bekasi-timur/ |
 | /area/bekasi/ dan kedua kecamatan | cakupan layanan Jabodetabek | /area/ |
 | Kedua kecamatan | direktori area Kota Bekasi | /area/bekasi/ |
+| /area/bekasi/bekasi-barat/ | Bekasi Timur | /area/bekasi/bekasi-timur/ |
+| /area/bekasi/bekasi-timur/ | Bekasi Barat | /area/bekasi/bekasi-barat/ |
+| Hub Kota Bekasi dan kedua kecamatan | Bandingkan paket CCTV per seri | /paket-cctv/ |
+| Hub Kota Bekasi dan kedua kecamatan | Lihat rincian biaya pasang CCTV | /harga-pasang-cctv/ |
+| Hub Kota Bekasi dan kedua kecamatan | CCTV 2MP atau 5MP: Mana yang Cukup untuk Rumah? | /blog/perbedaan-cctv-2mp-dan-5mp/ |
+| /area/ | panduan memilih resolusi CCTV | /blog/perbedaan-cctv-2mp-dan-5mp/ |
+
+Footer hanya menampilkan tautan utama dan satu artikel pilihan. Draf, seluruh daftar seri paket, dan pratinjau wilayah tidak ditampilkan di footer.
 
 ## Blog CCTV (/blog/) dan contoh draf
 

@@ -53,7 +53,7 @@ export const PAGES = {
       "Cakupan area pasang CCTV dan survei gratis di Jakarta, Bogor, Depok, Tangerang, dan Bekasi. Teknisi datang cek denah dan jalur kabel. Hubungi kami.",
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, cakupan area pasang CCTV dan survei gratis Jabodetabek",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-22",
   },
   blog: {
     path: "/blog/",

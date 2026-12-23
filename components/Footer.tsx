@@ -1,6 +1,19 @@
 import Link from "next/link";
 import { CONTACT, LOCATION } from "@/content/site";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { articlePath, publishedArticles } from "@/content/blog";
+import { PAGES } from "@/content/seo";
+
+const primaryLinks = [
+  { href: PAGES.paket.path, label: "Paket CCTV" },
+  { href: PAGES.hargaPasang.path, label: "Biaya pemasangan" },
+  { href: PAGES.area.path, label: "Area Layanan" },
+  { href: PAGES.blog.path, label: "Blog" },
+  { href: PAGES.kontak.path, label: "Kontak" },
+];
+
+// Pilihan editorial, bukan klaim popularitas atau daftar semua artikel.
+const featuredGuide = publishedArticles().find(({ slug }) => slug === "perbedaan-cctv-2mp-dan-5mp");
 
 export function Footer() {
   return (
@@ -33,88 +46,12 @@ export function Footer() {
               Halaman
             </h3>
             <ul className="space-y-2 text-sm text-text-secondary">
-              <li>
-                <Link href="/" className="hover:text-white transition-colors">
-                  Beranda
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/paket-cctv/"
-                  className="hover:text-white transition-colors"
-                >
-                  Paket CCTV
-                </Link>
-                <ul className="pl-3 mt-1 space-y-1 text-xs text-text-muted">
-                  <li>
-                    <Link
-                      href="/paket-cctv/loewix-2mp/"
-                      className="hover:text-white transition-colors"
-                    >
-                      • Paket Loewix 2MP ColorVu
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/paket-cctv/hilook-2mp/"
-                      className="hover:text-white transition-colors"
-                    >
-                      • Paket HiLook 2MP Full HD
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/paket-cctv/hikvision-2mp/"
-                      className="hover:text-white transition-colors"
-                    >
-                      • Paket Hikvision 2MP Full HD
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/paket-cctv/hilook-5mp/"
-                      className="hover:text-white transition-colors"
-                    >
-                      • Paket HiLook 5MP Ultra HD
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/paket-cctv/hikvision-5mp/"
-                      className="hover:text-white transition-colors"
-                    >
-                      • Paket Hikvision 5MP Ultra HD
-                    </Link>
-                  </li>
-                </ul>
-              </li>
-              <li>
-                <Link
-                  href="/area/"
-                  className="hover:text-white transition-colors"
-                >
-                  Area Layanan
-                </Link>
-              </li>
-              <li>
-                <Link href="/blog/" className="hover:text-white transition-colors">Blog</Link>
-              </li>
-              <li>
-                <Link
-                  href="/tentang/"
-                  className="hover:text-white transition-colors"
-                >
-                  Tentang Kami
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/kontak/"
-                  className="hover:text-white transition-colors"
-                >
-                  Kontak
-                </Link>
-              </li>
+              {primaryLinks.map(({ href, label }) => (
+                <li key={href}><Link href={href} className="hover:text-white transition-colors">{label}</Link></li>
+              ))}
+              {featuredGuide && (
+                <li><Link href={articlePath(featuredGuide.slug)} className="hover:text-white transition-colors">Panduan memilih resolusi CCTV</Link></li>
+              )}
             </ul>
           </div>
 

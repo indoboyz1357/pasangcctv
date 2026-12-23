@@ -125,6 +125,9 @@ export default function AreaLayanan() {
             </Link>
             .
           </p>
+          <p className="mt-3 text-sm text-text-secondary">
+            Kalau masih menentukan kamera yang dibutuhkan, baca <Link href="/blog/perbedaan-cctv-2mp-dan-5mp/" className="text-accent hover:underline">panduan memilih resolusi CCTV</Link> sebelum menjadwalkan survei.
+          </p>
           <ContentFigure
             src="/images/kamera-cctv-dinding-kemayoran.webp"
             alt="Kamera CCTV terpasang di dinding atas bangunan dengan pipa kabel, di Kemayoran"

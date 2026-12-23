@@ -105,7 +105,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 92 | `monitoring jasa pasang cctv restoran.webp` | Monitor 4 kanal gudang atau dapur restoran | 1200x675, 67 KB | cocok setelah watermark diganti (foto asli) | Halaman gudang |
 | 93 | `monitoring ups untuk cctv.webp` | Monitor 16 kanal area luar dan parkir, logo Hikvision | 1200x675, 175 KB | ragu (watermark diganti, lalu cek pelat | - |
 | 94 | `nama_restonya_cafe_202604150548.jpeg` | Perempuan dan kurir di depan "Ceria Cafe" (683 KB) | 1376x768, 683 KB, di atas 200 KB, wajib kompres | tidak cocok: wajah terlihat dan nama usaha | - |
-| 95 | `pelajari cara backup rekaman cctv.webp` | Kamera dome di plafon | 1200x675, 15 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman rumah atau kantor |
+| 95 | `pelajari cara backup rekaman cctv.webp` | Kamera dome di plafon | 1200x675, 15 KB, kompresi berat | terpakai (/blog/perbedaan-dvr-dan-nvr/, watermark diganti) | - |
 | 96 | `pelajari poe switch untuk cctv.webp` | Kamera dome di sudut plafon putih | 1200x675, 10 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman kantor |
 | 97 | `penyebab cctv tidak merekam.webp` | Monitor 4 kanal kantor | 1200x675, 104 KB | tidak cocok (orang di rekaman, merek monitor Samsung; dicek 2026-12-21) | - |
 | 98 | `proses jasa pasang cctv kuningan.webp` | Teknisi memasang kamera di rangka kayu | 1200x675, 57 KB | tidak cocok (sebagian wajah teknisi terlihat dari samping; dicek ukuran penuh 2026-12-20) | - |
@@ -187,7 +187,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 167 | `64-kamera-cctv-wifi-ezviz-c6n-2mp-indoor.webp` | Perangkat atau rekaman bermerek | 1200x675, 66 KB | tidak cocok (merek di luar daftar terlihat) | - |
 | 168 | `65-pasang-cctv-gang-perumahan-night-vision-malam.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 47 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 169 | `66-hasil-pasang-cctv-12-kamera-kantor-hikvision-live.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 80 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
-| 170 | `67-paket-nvr-hikvision-monitor-set-pasang-cctv.webp` | Perekam di bawah monitor | 1200x675, 40 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 170 | `67-paket-nvr-hikvision-monitor-set-pasang-cctv.webp` | Perekam di bawah monitor | 1200x675, 40 KB | terpakai (/blog/perbedaan-dvr-dan-nvr/, potongan bebas merek monitor dan watermark) | - |
 | 171 | `68-pemasangan-cctv-pertokoan-jalan-raya-2-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 76 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 172 | `69-pasang-cctv-ruang-finance-kantor-jernih.webp` | Orang dalam foto atau rekaman | 1200x675, 91 KB | tidak cocok (orang terlihat) | - |
 | 173 | `70-pasang-cctv-bisa-dipantau-lewat-hp-proyek-rumah-16-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 80 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
@@ -282,7 +282,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 262 | `WhatsApp Image 2026-10-15 at 13.37.37.webp` | Perangkat atau rekaman bermerek | 1200x675, 164 KB | tidak cocok (merek di luar daftar terlihat) | - |
 
 ## Ringkasan
-- Cocok: 25
-- Ragu: 95
+- Cocok: 24
+- Ragu: 94
 - Tidak cocok: 125
-- Terpakai: 17
+- Terpakai: 19

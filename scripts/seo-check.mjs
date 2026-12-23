@@ -16,6 +16,7 @@ const outDir = join(__dirname, "../out");
 const pages = [
   { file: "blog/index.html", url: "https://pasangcctv.my.id/blog/", keyword: "blog cctv" },
   { file: "blog/perbedaan-cctv-2mp-dan-5mp/index.html", url: "https://pasangcctv.my.id/blog/perbedaan-cctv-2mp-dan-5mp/", keyword: "cctv 2mp atau 5mp", minImages: 2 },
+  { file: "blog/perbedaan-dvr-dan-nvr/index.html", url: "https://pasangcctv.my.id/blog/perbedaan-dvr-dan-nvr/", keyword: "dvr dan nvr bedanya", minImages: 2 },
   { file: "index.html", url: "https://pasangcctv.my.id/", keyword: "pasang cctv" },
   { file: "paket-cctv/index.html", url: "https://pasangcctv.my.id/paket-cctv/", keyword: "paket cctv" },
   { file: "area/index.html", url: "https://pasangcctv.my.id/area/", keyword: "area pasang cctv" },
