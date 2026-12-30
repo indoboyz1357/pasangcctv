@@ -136,7 +136,7 @@ export default function PasangCCTVRuko() {
                 <li><strong className="text-white">Ruko dua lantai: 4 kamera.</strong> Isi paketnya ada di <Link href={PAGES.hargaPasang4Kamera.path} className={linkStyle}>rincian paket CCTV 4 kamera</Link>.</li>
                 <li><strong className="text-white">Ruko tiga lantai ke atas: tergantung hasil survei.</strong> Fungsi tiap lantai bisa berbeda, jadi kami tidak memberi angka patokan.</li>
               </ul>
-              <p>Jumlah kamera ditentukan oleh survei, bukan tebakan. Tim survei memberi masukan tentang titik yang dibutuhkan, lalu menyesuaikannya dengan anggaran Anda. Kalau sebagian ruko dipakai sebagai kantor, bandingkan juga dengan <Link href={PAGES.hargaPasang8Kamera.path} className={linkStyle}>paket CCTV 8 kamera</Link>.</p>
+              <p>Jumlah kamera ditentukan oleh survei, bukan tebakan. Tim survei memberi masukan tentang titik yang dibutuhkan, lalu menyesuaikannya dengan anggaran Anda. Kalau sebagian ruko dipakai sebagai kantor, baca juga <Link href={PAGES.pasangKantor.path} className={linkStyle}>pasang CCTV untuk kantor</Link> dan bandingkan dengan <Link href={PAGES.hargaPasang8Kamera.path} className={linkStyle}>paket CCTV 8 kamera</Link>.</p>
             </div>
           </section>
 

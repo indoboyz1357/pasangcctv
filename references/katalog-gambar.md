@@ -84,7 +84,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 71 | `hasil jasa pasang cctv tebet.webp` | Monitor 4 kanal restoran, orang di rekaman | 1200x675, 146 KB | ragu (watermark diganti, lalu cek wajah | - |
 | 72 | `hasil kamera cctv ptz.webp` | Monitor rekaman garasi dengan mobil | 1200x675, 148 KB | ragu (watermark diganti, lalu cek pelat mobil | - |
 | 73 | `hero-gudang.webp` | Pekerja menurunkan jeriken dari truk | 1200x655, 67 KB | tidak cocok: wajah terlihat | - |
-| 74 | `instalasi-nvr-hikvision-monitor-kantor.webp` | Monitor di atas NVR di meja | 1200x675, 107 KB | cocok setelah watermark diganti (foto asli) | Halaman kantor |
+| 74 | `instalasi-nvr-hikvision-monitor-kantor.webp` | Monitor di atas NVR di meja | 1200x675, 107 KB | terpakai (/pasang-cctv-kantor/, 2026-12-30) | Halaman kantor |
 | 75 | `jasa pasang cctv kuningan.webp` | Monitor 16 kanal, dua kanal NO VIDEO | 1200x675, 110 KB | ragu (watermark diganti, lalu NO VIDEO | - |
 | 76 | `jasa pasang cctv pulo gadung.webp` | Kamera dome di sudut plafon krem | 1200x675, 12 KB, kompresi berat | terpakai (/blog/perbedaan-cctv-2mp-dan-5mp/, watermark diganti pada salinan) | - |
 | 77 | `jasa pasang cctv tebet.webp` | Kamera bullet di dinding putih | 1200x675, 11 KB, kompresi berat, cek ketajaman | terpakai (/kontak/, 2026-12-21) | - |
@@ -106,7 +106,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 93 | `monitoring ups untuk cctv.webp` | Monitor 16 kanal area luar dan parkir, logo Hikvision | 1200x675, 175 KB | ragu (watermark diganti, lalu cek pelat | - |
 | 94 | `nama_restonya_cafe_202604150548.jpeg` | Perempuan dan kurir di depan "Ceria Cafe" (683 KB) | 1376x768, 683 KB, di atas 200 KB, wajib kompres | tidak cocok: wajah terlihat dan nama usaha | - |
 | 95 | `pelajari cara backup rekaman cctv.webp` | Kamera dome di plafon | 1200x675, 15 KB, kompresi berat | terpakai (/blog/perbedaan-dvr-dan-nvr/, watermark diganti) | - |
-| 96 | `pelajari poe switch untuk cctv.webp` | Kamera dome di sudut plafon putih | 1200x675, 10 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman kantor |
+| 96 | `pelajari poe switch untuk cctv.webp` | Kamera dome di sudut plafon putih | 1200x675, 10 KB, kompresi berat, cek ketajaman | terpakai (/pasang-cctv-kantor/, 2026-12-30) | Halaman kantor |
 | 97 | `penyebab cctv tidak merekam.webp` | Monitor 4 kanal kantor | 1200x675, 104 KB | tidak cocok (orang di rekaman, merek monitor Samsung; dicek 2026-12-21) | - |
 | 98 | `proses jasa pasang cctv kuningan.webp` | Teknisi memasang kamera di rangka kayu | 1200x675, 57 KB | tidak cocok (sebagian wajah teknisi terlihat dari samping; dicek ukuran penuh 2026-12-20) | - |
 | 99 | `rekaman cctv baca plat nomor.webp` | Monitor rekaman untuk membaca pelat nomor | 1200x675, 106 KB | tidak cocok: pelat nomor | - |
@@ -191,7 +191,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 171 | `68-pemasangan-cctv-pertokoan-jalan-raya-2-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 76 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 172 | `69-pasang-cctv-ruang-finance-kantor-jernih.webp` | Orang dalam foto atau rekaman | 1200x675, 91 KB | tidak cocok (orang terlihat) | - |
 | 173 | `70-pasang-cctv-bisa-dipantau-lewat-hp-proyek-rumah-16-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 80 KB | terpakai (/pasang-cctv-rumah/, 2026-12-30) | - |
-| 174 | `71-pemasangan-cctv-kantor-12-kamera-hikvision.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 115 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 174 | `71-pemasangan-cctv-kantor-12-kamera-hikvision.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 115 KB | terpakai (/pasang-cctv-kantor/, 2026-12-30) | - |
 | 175 | `CCTV Control Room Technician Monitoring Feeds.webp` | Orang dalam foto atau rekaman | 1200x675, 123 KB | tidak cocok (orang terlihat) | - |
 | 176 | `CCTV Coverage Home Infographic.webp` | Infografik cakupan kamera dalam rumah | 1200x675, 85 KB | ragu (tampak seperti ilustrasi; cek asal dan teks sebelum dipakai) | Ilustrasi umum jika disetujui |
 | 177 | `CCTV Deck Renovation with Workers.webp` | Orang dalam foto atau rekaman | 1200x675, 265 KB | tidak cocok (orang terlihat) | - |
@@ -264,7 +264,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 244 | `hiview (5).webp` | Perangkat atau rekaman bermerek | 1200x675, 31 KB | tidak cocok (merek di luar daftar terlihat) | - |
 | 245 | `hiview (6).webp` | Perangkat atau rekaman bermerek | 1200x675, 48 KB | tidak cocok (merek di luar daftar terlihat) | - |
 | 246 | `HiView CCTV Monitor Playground Grid.webp` | Perangkat atau rekaman bermerek | 1200x675, 153 KB | tidak cocok (merek di luar daftar terlihat) | - |
-| 247 | `Modern Lobby CCTV with Construction View.webp` | Lobi dengan pintu kaca | 1200x675, 113 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
+| 247 | `Modern Lobby CCTV with Construction View.webp` | Lobi dengan pintu kaca | 1200x675, 113 KB | terpakai (/pasang-cctv-kantor/, 2026-12-30) | Contoh area pantauan atau pemasangan jika lolos |
 | 248 | `Nighttime Construction Site Surveillance.webp` | Perangkat atau rekaman bermerek | 1200x675, 198 KB | tidak cocok (merek di luar daftar terlihat) | - |
 | 249 | `rekomendasi-cctv-indoor.webp` | Orang dalam foto atau rekaman | 1200x655, 25 KB | tidak cocok (orang terlihat) | - |
 | 250 | `rekomendasi-cctv-murah.webp` | Orang dalam foto atau rekaman | 1200x655, 63 KB | tidak cocok (orang terlihat) | - |

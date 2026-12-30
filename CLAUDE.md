@@ -9,7 +9,7 @@ Halaman saat ini:
 - Kontak (`/kontak/`)
 - Tentang (`/tentang/`)
 - Harga pasang CCTV (`/harga-pasang-cctv/`) dan per jumlah kamera: `/harga-pasang-cctv-2-kamera/`, `/harga-pasang-cctv-4-kamera/`, `/harga-pasang-cctv-8-kamera/`, `/harga-pasang-cctv-16-kamera/`
-- Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`
+- Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`, `/pasang-cctv-kantor/`
 
 Bahasa: semua teks yang dibaca pengunjung dan semua dokumen di `references/` ditulis dalam Bahasa Indonesia. Nama variabel dan kode memakai bahasa Inggris. Komentar kode memakai Bahasa Indonesia.
 
@@ -92,6 +92,7 @@ Berlaku untuk seluruh situs:
 - HTML semantik (`<header>`, `<nav>`, `<main>`, `<article>`, `<footer>`)
 - Pre-render statis: `output: 'export'` di `next.config.ts`
 - Viewport lewat `export const viewport` di `app/layout.tsx`
+- Analitik: `components/Analytics.tsx` memuat Google Tag Manager (`GTM_ID` di `content/site.ts`) yang sudah berisi GA4. Jangan memasang tag GA4 terpisah. Event: `klik_whatsapp`, `klik_telepon`, `klik_peta`. Isi form tidak boleh dikirim
 - Konten tidak boleh tersembunyi di HTML hasil build. Animasi `ScrollReveal` hanya dipasang di browser
 - Favicon (gambar kamera CCTV) dan `apple-touch-icon` sudah ada, dibuat dengan `node scripts/generate-icons.mjs`. Logo nama (`public/logo.png`) dipakai di schema
 

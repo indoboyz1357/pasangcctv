@@ -335,7 +335,8 @@ export default function AreaLayanan() {
                   Kebutuhan mencakup area lobi penerimaan tamu, ruang kerja staf, koridor
                   lorong, gerbang bongkar muat logistik, dan area parkir karyawan. Untuk gudang
                   terbuka luas, kami menyarankan resolusi 5MP dengan jarak pandang 15 sampai 20
-                  meter.
+                  meter. Untuk kantor, baca{" "}
+                  <Link href="/pasang-cctv-kantor/" className="text-accent hover:underline">panduan pasang CCTV kantor</Link>.
                 </p>
               </div>
             </div>

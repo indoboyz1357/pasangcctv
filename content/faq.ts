@@ -502,3 +502,26 @@ export const SHOPHOUSE_FAQ: FaqItem[] = [
     answer: "Paket 2 sampai 8 kamera dibayar setelah pemasangan. Paket di atas itu memakai uang muka 50 persen.",
   },
 ];
+
+export const OFFICE_FAQ: FaqItem[] = [
+  {
+    question: "Berapa kamera yang dibutuhkan untuk kantor?",
+    answer: "Acuan kami 6 sampai 8 kamera untuk pintu masuk, ruang kerja, dan parkir. Jumlah akhirnya mengikuti denah dan dibahas saat survei.",
+  },
+  {
+    question: "Berapa harga pasang CCTV untuk kantor?",
+    answer: `Paket Loewix 2MP 6 kamera ${getPackage("loewix-2mp", 6).priceFormatted} dan 8 kamera ${getPackage("loewix-2mp", 8).priceFormatted}, sudah termasuk pemasangan. Harga merek lain ada di tabel halaman ini.`,
+  },
+  {
+    question: "Apakah rekaman kantor bisa dibuka dari HP?",
+    answer: "Bisa. Setting ke HP sudah termasuk di semua paket, dan teknisi mengajarkan cara membuka rekaman. DVR perlu tersambung ke internet.",
+  },
+  {
+    question: "Bagaimana cara pembayaran untuk kantor?",
+    answer: "Paket 2 sampai 8 kamera dibayar setelah pemasangan. Paket 9 sampai 16 kamera memakai uang muka 50 persen, sisanya setelah pemasangan.",
+  },
+  {
+    question: "Bagaimana kalau kantor butuh lebih dari 16 kamera?",
+    answer: "Penawarannya ditentukan setelah survei lokasi. Survei gratis untuk wilayah Jabodetabek.",
+  },
+];

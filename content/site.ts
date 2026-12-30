@@ -10,6 +10,10 @@ export const SITE = {
   lang: "id",
 } as const;
 
+// Google Tag Manager (dari pemilik 2026-12-30). Container ini sudah memuat tag GA4 G-30EGW33ELJ,
+// jadi tag GA4 tidak dipasang lagi secara terpisah supaya kunjungan tidak terhitung dua kali.
+export const GTM_ID = "GTM-T97MCRCM";
+
 export const CONTACT = {
   whatsapp: "+6281919037533",
   whatsappUrl: "https://wa.me/6281919037533",

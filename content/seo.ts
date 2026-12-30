@@ -8,6 +8,7 @@ import { MIN_PRICE_FORMATTED, seriesMinPriceFormatted, getPackage } from "@/cont
 // Paket 2 kamera termurah, dipakai di meta description /harga-pasang-cctv-2-kamera/.
 const LOEWIX_2 = getPackage("loewix-2mp", 2);
 const LOEWIX_4 = getPackage("loewix-2mp", 4);
+const LOEWIX_6 = getPackage("loewix-2mp", 6);
 const LOEWIX_8 = getPackage("loewix-2mp", 8);
 const LOEWIX_16 = getPackage("loewix-2mp", 16);
 
@@ -170,6 +171,14 @@ export const PAGES = {
     description: `Pasang CCTV ruko di Jabodetabek, 4 kamera mulai ${LOEWIX_4.priceFormatted} terpasang. Titik depan, kasir, tangga, dan gudang. Minta survei gratis lewat WhatsApp.`,
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV ruko di Jabodetabek",
+    lastModified: "2026-12-30",
+  },
+  pasangKantor: {
+    path: "/pasang-cctv-kantor/",
+    title: `Pasang CCTV Kantor: Titik Kamera dan Harga | ${SITE.name}`,
+    description: `Pasang CCTV kantor di Jabodetabek, 6 kamera mulai ${LOEWIX_6.priceFormatted} terpasang. Titik lobi, parkir, dan ruang kerja. Minta survei gratis lewat WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV kantor di Jabodetabek",
     lastModified: "2026-12-30",
   },
 } as const satisfies Record<string, PageSeo>;

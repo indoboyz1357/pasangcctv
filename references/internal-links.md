@@ -182,6 +182,21 @@ Bagian ini baru memuat anchor yang ditambahkan pada 2026-12-20. Anchor lama di h
 | /pasang-cctv-ruko/ | area survei pasang CCTV | /area/ |
 | /pasang-cctv-ruko/ | hubungi tim kami | /kontak/ |
 
+## Pasang CCTV kantor (/pasang-cctv-kantor/)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| / | kantor | /pasang-cctv-kantor/ |
+| /area/ | panduan pasang CCTV kantor | /pasang-cctv-kantor/ |
+| /harga-pasang-cctv-8-kamera/ | titik kamera untuk kantor | /pasang-cctv-kantor/ |
+| /pasang-cctv-ruko/ | pasang CCTV untuk kantor | /pasang-cctv-kantor/ |
+| /pasang-cctv-kantor/ | titik kamera di ruko | /pasang-cctv-ruko/ |
+| /pasang-cctv-kantor/ | paket CCTV 8 kamera | /harga-pasang-cctv-8-kamera/ |
+| /pasang-cctv-kantor/ | harga pasang CCTV 16 kamera | /harga-pasang-cctv-16-kamera/ |
+| /pasang-cctv-kantor/ | daftar lengkap paket CCTV | /paket-cctv/ |
+| /pasang-cctv-kantor/ | area survei pasang CCTV | /area/ |
+| /pasang-cctv-kantor/ | hubungi tim kami | /kontak/ |
+
 Catatan 2026-12-30: tautan dari /area/ ke pratinjau Kota Bekasi dilepas sampai halaman itu siap diindeks.
 
 ## Aturan

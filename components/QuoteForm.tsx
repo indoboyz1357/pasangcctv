@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { whatsappLink } from "@/content/site";
+import { trackEvent } from "@/content/analytics";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 
 interface FormData {
@@ -42,6 +43,7 @@ export function QuoteForm() {
 
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
+    trackEvent("klik_whatsapp", "form-penawaran");
     window.open(buildWhatsAppUrl(), "_blank", "noopener,noreferrer");
   }
 

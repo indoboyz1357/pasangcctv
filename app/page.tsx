@@ -311,7 +311,8 @@ export default function Home() {
               <p className="mt-4 text-text-secondary leading-relaxed">
                 Kami mengerjakan pemasangan CCTV di Jabodetabek untuk{" "}
                 <Link href="/pasang-cctv-rumah/" className="text-accent hover:underline">rumah tinggal</Link>,{" "}
-                <Link href="/pasang-cctv-ruko/" className="text-accent hover:underline">ruko</Link>, kantor, dan gudang. Teknisi datang ke lokasi Anda,
+                <Link href="/pasang-cctv-ruko/" className="text-accent hover:underline">ruko</Link>,{" "}
+                <Link href="/pasang-cctv-kantor/" className="text-accent hover:underline">kantor</Link>, dan gudang. Teknisi datang ke lokasi Anda,
                 memasang kamera di titik yang disepakati, menarik kabel, dan
                 mengonfigurasi DVR (alat perekam CCTV) hingga pemantauan dari HP aktif.
               </p>

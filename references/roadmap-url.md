@@ -16,7 +16,7 @@ Ditetapkan pemilik 2026-12-20. Urutan kerja: 11, 13, 14, 15, 16, 17, 18. Halaman
 | 14 | /harga-pasang-cctv-8-kamera/ | harga pasang cctv 8 kamera | Ruko dan kantor kecil | implementasi dan verifikasi lokal lulus 2026-12-21 (`references/brief/14-harga-pasang-cctv-8-kamera.md`) |
 | 15 | /harga-pasang-cctv-16-kamera/ | harga pasang cctv 16 kamera | Gudang dan pabrik, jelaskan perlunya survei | selesai, di-push 2026-12-30 (commit 146570b, brief `references/brief/15-harga-pasang-cctv-16-kamera.md`) |
 | 16 | /pasang-cctv-rumah/ | pasang cctv rumah | Pemilik minta dikerjakan tanpa brief (2026-12-30) | selesai, di-push 2026-12-30 (commit 972c36e) |
-| 17 | /pasang-cctv-ruko/ | pasang cctv ruko | Pemilik minta dikerjakan tanpa brief (2026-12-30) | selesai (belum commit) 2026-12-30 |
-| 18 | /pasang-cctv-kantor/ | pasang cctv kantor | | belum |
+| 17 | /pasang-cctv-ruko/ | pasang cctv ruko | Pemilik minta dikerjakan tanpa brief (2026-12-30) | selesai, di-push 2026-12-30 (commit 9c041e5) |
+| 18 | /pasang-cctv-kantor/ | pasang cctv kantor | Pemilik minta dikerjakan tanpa brief (2026-12-30) | selesai (belum commit) 2026-12-30 |
 | 19 | /pasang-cctv-gudang/ | pasang cctv gudang | | ditunda (menunggu data pemilik) |
 | 20 | /kalkulator-cctv/ | kalkulator cctv | Hitung jumlah kamera dan estimasi harga. Dikerjakan terakhir | ditunda (menunggu data pemilik) |
