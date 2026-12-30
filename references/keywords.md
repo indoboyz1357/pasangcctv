@@ -50,6 +50,11 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Artikel jumlah kamera | /blog/berapa-kamera-cctv-untuk-rumah/ | berapa kamera cctv untuk rumah | jumlah cctv rumah | Informasional | belum dicek |
 | Artikel DVR bunyi | /blog/dvr-cctv-bunyi-terus/ | dvr cctv bunyi | dvr bunyi beep | Informasional | belum dicek |
 | Artikel CCTV di HP | /blog/cara-melihat-cctv-dari-hp/ | cara melihat cctv dari hp | setting cctv ke hp | Informasional | belum dicek |
+| Kos | /pasang-cctv-kos-kosan/ | pasang cctv kos | cctv kos kosan | Jasa | belum dicek |
+| Sekolah | /pasang-cctv-sekolah/ | pasang cctv sekolah | cctv sekolah | Jasa | belum dicek |
+| Artikel tidak merekam | /blog/cctv-tidak-merekam/ | cctv tidak merekam | dvr tidak merekam | Informasional | belum dicek |
+| Artikel perawatan | /blog/cara-merawat-cctv/ | cara merawat cctv | perawatan cctv | Informasional | belum dicek |
+| Artikel pasang sendiri | /blog/pasang-cctv-sendiri/ | pasang cctv sendiri | cara pasang cctv sendiri | Informasional | belum dicek |
 | Servis CCTV | /jasa-service-cctv/ | jasa service cctv | servis cctv, perbaikan cctv, service dvr | Mencari jasa | belum dicek |
 | Tambah kamera | /tambah-kamera-cctv/ | tambah kamera cctv | ongkos pasang kamera cctv, dvr penuh | Mencari jasa | belum dicek |
 | Pindah kamera | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | bongkar pasang cctv, pindah cctv rumah | Mencari jasa | belum dicek |

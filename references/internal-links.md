@@ -255,6 +255,15 @@ Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan ba
 | /jasa-service-cctv/ | DVR CCTV bunyi terus | /blog/dvr-cctv-bunyi-terus/ |
 | /jasa-service-cctv/ | cara menyambungkannya ke HP | /blog/cara-melihat-cctv-dari-hp/ |
 
+## Kos, sekolah, dan tiga artikel (2026-12-31)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /, /area/, Depok, Jakarta Barat | rumah kos | /pasang-cctv-kos-kosan/ |
+| /, /area/, Depok | sekolah | /pasang-cctv-sekolah/ |
+| /jasa-service-cctv/, /blog/cara-merawat-cctv/ | CCTV tidak merekam | /blog/cctv-tidak-merekam/ |
+| artikel terkait | (judul artikel) | /blog/cara-merawat-cctv/, /blog/pasang-cctv-sendiri/ |
+
 ## Ciledug dan layanan (2026-12-30)
 
 | Halaman asal | Anchor | Tujuan |

@@ -164,7 +164,7 @@ export const DEPOK: AreaCity = {
           "Tangga: satu kamera di tiap lantai yang punya pintu keluar sendiri.",
           "Dapur bersama: hanya kalau penghuni sudah tahu dan setuju.",
         ] },
-        "Tulis aturan rekaman di perjanjian sewa: area mana yang direkam dan siapa yang bisa melihatnya. Dengan begitu tidak ada penghuni yang merasa diawasi diam-diam.",
+        "Tulis aturan rekaman di perjanjian sewa: area mana yang direkam dan siapa yang bisa melihatnya. Dengan begitu tidak ada penghuni yang merasa diawasi diam-diam. Panduan lengkapnya ada di [[/pasang-cctv-kos-kosan/|pasang CCTV kos]].",
       ],
     },
     {
@@ -178,7 +178,7 @@ export const DEPOK: AreaCity = {
           caption: "Kamera dari sudut atas melihat seluruh halaman bermain. Contoh pekerjaan kami di Jabodetabek, bukan sekolah di Depok.",
         },
         "Atap permainan yang lebar bisa menutupi anak di bawahnya. Periksa gambar dari tinggi badan anak, dan tambah kamera di sisi seberang kalau ada bagian yang tertutup.",
-        "Jangan membagikan akses langsung ke semua orang tua. Rekaman itu memuat anak orang lain. Lebih baik sekolah yang membuka rekaman ketika ada kejadian, dengan satu petugas yang ditunjuk.",
+        "Jangan membagikan akses langsung ke semua orang tua. Rekaman itu memuat anak orang lain. Lebih baik sekolah yang membuka rekaman ketika ada kejadian, dengan satu petugas yang ditunjuk. Aturan lengkapnya ada di [[/pasang-cctv-sekolah/|pasang CCTV sekolah]].",
       ],
     },
     {

@@ -202,7 +202,7 @@ export default function PasangCCTVRumah() {
 
           <section id="tidak-perlu-jasa">
             <h2 className={headingStyle}>Kapan Anda tidak perlu jasa kami</h2>
-            <p className={copyStyle}>Kalau Anda hanya ingin melihat satu ruangan, misalnya ruang bermain anak, kamera WiFi sudah cukup. Syaratnya, Anda tidak perlu rekaman di DVR dan bisa mengatur perangkatnya sendiri.</p>
+            <p className={copyStyle}>Kalau Anda hanya ingin melihat satu ruangan, misalnya ruang bermain anak, kamera WiFi sudah cukup. Syaratnya, Anda tidak perlu rekaman di DVR dan bisa mengatur perangkatnya sendiri. Pertimbangannya ada di <Link href="/blog/pasang-cctv-sendiri/" className={linkStyle}>pasang CCTV sendiri atau pakai jasa</Link>.</p>
           </section>
 
           <section aria-labelledby="faq-rumah">

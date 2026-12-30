@@ -260,3 +260,233 @@ export const PERUMAHAN: AreaCity = {
     text: "Untuk pasang CCTV perumahan, kirim nama lingkungan, jumlah gerbang dan portal, serta denah kalau ada. Penawarannya bisa Anda bawa ke rapat warga.",
   },
 };
+
+export const KOS: AreaCity = {
+  id: "kos",
+  pageKey: "pasangKos",
+  name: "Rumah kos",
+  areaServed: JABODETABEK,
+  headingAccent: "Gerbang, Parkir, dan Lorong",
+  place: {
+    heading: "Pasang CCTV Kos",
+    service: "Pasang CCTV Rumah Kos",
+    whatsapp: "Halo, saya pemilik kos dan ingin minta survei pasang CCTV.",
+  },
+  intro: [
+    `Rumah kos satu bangunan bisa dimulai dari 4 kamera: gerbang, parkir motor, tangga, dan lorong utama. Paketnya ${loewix(4)} untuk Loewix 2MP, sudah terpasang dan bisa dibuka dari HP.`,
+    "Kamera hanya untuk area bersama. Kamar, kamar mandi, dan bagian dalam pintu kamar tidak boleh terekam, dan penghuni perlu tahu sejak awal bahwa ada CCTV.",
+  ],
+  sections: [
+    {
+      id: "gerbang",
+      title: "Gerbang: siapa yang masuk dan jam berapa",
+      blocks: [
+        "Pemilik kos jarang ada di lokasi, jadi rekaman gerbang adalah catatan tamu Anda. Pasang kamera di dalam, menghadap orang yang masuk. Kalau kamera menghadap ke jalan dari luar, yang terlihat hanya punggung orang yang membuka pintu.",
+        "Lampu di atas gerbang lebih penting daripada merek kamera. Orang yang masuk pukul sebelas malam harus tetap terlihat wajahnya. Kamera ColorVu menampilkan warna pada malam hari, sehingga jaket atau helmnya bisa dikenali. Cara kerjanya ada di [[/blog/cctv-malam-hari/|CCTV malam hari]].",
+        "Kalau kos memakai kunci bersama, catat juga siapa yang memegang duplikatnya. Rekaman menunjukkan orangnya, dan catatan kunci menunjukkan apakah ia memang berhak masuk.",
+      ],
+    },
+    {
+      id: "parkir",
+      title: "Parkir motor",
+      blocks: [
+        "Motor adalah barang penghuni yang paling mahal di area bersama. Tempatkan kamera cukup tinggi dengan sudut ke bawah, supaya motor di baris belakang tidak tertutup baris depan.",
+        {
+          type: "figure", file: "rekaman-cctv-parkir-motor-di-tepi-jalan-malam.webp", width: 960, height: 456,
+          alt: "Rekaman CCTV malam hari menampilkan deretan motor yang diparkir di tepi jalan",
+          caption: "Parkir motor pada malam hari. Motor yang rapat saling menutupi, jadi sudut dari atas lebih aman. Contoh tampilan kamera, pelat diburamkan.",
+        },
+        "Minta penghuni memarkir dengan arah yang sama. Aturan kecil ini membuat jalan keluar jelas, dan motor yang digeser pada malam hari langsung terlihat berbeda di rekaman.",
+      ],
+    },
+    {
+      id: "lorong",
+      title: "Lorong dan tangga",
+      blocks: [
+        "Satu kamera di ujung lorong bisa melihat semua pintu dari samping. Posisi ini cukup untuk tahu siapa yang keluar masuk, tanpa memperlihatkan isi kamar ketika pintunya terbuka.",
+        {
+          type: "figure", file: "monitor-cctv-lorong-dan-tangga-bangunan.webp", width: 800, height: 467,
+          alt: "Monitor CCTV menampilkan empat gambar lorong sempit, pintu, dan tangga di dalam bangunan",
+          caption: "Lorong sempit dan tangga butuh kamera sendiri di tiap lantai. Contoh dari pekerjaan kami di Jabodetabek. Orang diburamkan.",
+        },
+        "Untuk kos bertingkat, dahulukan tangga. Setiap orang yang naik pasti melewatinya, jadi satu kamera di sana mewakili satu lantai. Kamera berbentuk kubah cocok untuk lorong karena badannya pendek dan tidak mudah tersenggol barang pindahan.",
+        {
+          type: "figure", file: "kamera-kubah-di-sudut-plafon-lorong.webp", width: 960, height: 576,
+          alt: "Kamera CCTV berbentuk kubah terpasang di sudut plafon",
+          caption: "Kamera kubah di sudut plafon, hasil pemasangan tim kami.",
+        },
+        "Jalan samping yang menuju jemuran atau pintu belakang juga perlu dilihat. Sisi ini jarang dilewati, tetapi sering tidak dikunci.",
+        {
+          type: "figure", file: "rekaman-cctv-lorong-samping-bangunan.webp", width: 960, height: 481,
+          alt: "Rekaman CCTV lorong berlantai keramik di samping bangunan pada malam hari",
+          caption: "Lorong samping yang terang mudah dipantau dengan satu kamera. Contoh dari pekerjaan kami di Jabodetabek.",
+        },
+      ],
+    },
+    {
+      id: "aturan",
+      title: "Aturan rekaman untuk penghuni",
+      blocks: [
+        "Masukkan soal CCTV ke perjanjian sewa. Penghuni yang sudah membacanya jarang mempermasalahkan kamera. Isinya cukup singkat.",
+        { type: "list", items: [
+          "Daftar area yang direkam, ditulis satu per satu.",
+          "Siapa yang bisa membuka rekaman. Sebaiknya hanya pemilik dan satu penjaga.",
+          "Cara meminta rekaman kalau ada barang hilang, dengan menyebut tanggal dan perkiraan jam.",
+          "Pernyataan bahwa kamar dan kamar mandi tidak direkam.",
+        ] },
+        "Jangan membagikan akses langsung ke semua penghuni. Rekaman itu juga memuat jam pulang orang lain, dan informasi seperti itu bisa disalahgunakan.",
+        "Paket Loewix bisa merekam suara. Untuk lorong kos, kami menyarankan fitur itu dimatikan supaya percakapan penghuni tidak ikut tersimpan.",
+      ],
+    },
+    {
+      id: "dvr-internet",
+      title: "Tempat DVR dan internet",
+      blocks: [
+        "Simpan DVR di ruang penjaga atau lemari yang terkunci. Jangan di dapur bersama atau di bawah tangga yang terbuka. Listriknya sebaiknya tidak satu sakelar dengan lampu lorong, karena lampu itu dimatikan setiap pagi.",
+        "Supaya bisa dilihat dari rumah Anda, DVR perlu internet. Pakai kabel LAN ke router, dan jangan mengandalkan WiFi penghuni yang kata sandinya sering diganti. Langkahnya ada di [[/blog/cara-melihat-cctv-dari-hp/|cara melihat CCTV dari HP]].",
+      ],
+    },
+    {
+      id: "harga",
+      title: "Harga paket untuk rumah kos",
+      blocks: [
+        { type: "prices", counts: [4, 6, 8] },
+        `Kos dua lantai dengan satu tangga biasanya cukup di kisaran ini. Kelebihan kabel ${coaxial.priceFormatted} per meter, dan lorong yang panjang bisa menambah pemakaiannya. Rincian lain ada di [[/harga-pasang-cctv/|harga pasang CCTV]].`,
+        "Pembayaran dilakukan setelah CCTV terpasang. Garansi pemasangan 3 bulan, dan garansi unitnya ada di tabel.",
+        "Punya beberapa rumah kos? Sampaikan semuanya sekaligus. Perekam di tiap lokasi umumnya bisa dimasukkan ke satu akun di HP Anda.",
+      ],
+    },
+    {
+      id: "tidak-perlu-jasa",
+      title: "Kapan Anda tidak perlu jasa kami",
+      blocks: [
+        "Kos dengan dua atau tiga kamar yang menempel di rumah Anda sendiri mungkin cukup diawasi satu kamera WiFi di teras. Anda ada di tempat setiap hari, jadi rekaman lengkap di DVR belum tentu terpakai.",
+      ],
+    },
+  ],
+  faqTitle: "Pertanyaan pemilik kos",
+  faq: [
+    { question: "Bolehkah memasang CCTV di lorong kos?", answer: "Boleh, selama hanya merekam area bersama dan penghuni diberi tahu. Atur sudutnya supaya isi kamar tidak terlihat saat pintu terbuka." },
+    { question: "Berapa kamera untuk kos dua lantai?", answer: "Umumnya mulai dari 4: gerbang, parkir, tangga, dan lorong. Tambah kamera kalau ada pintu belakang atau lantai yang punya jalan keluar sendiri." },
+    { question: "Apakah CCTV kos bisa dilihat dari luar kota?", answer: "Bisa, selama DVR menyala dan tersambung ke internet. Setting ke HP sudah termasuk di paket kami." },
+    { question: "Bagaimana kalau penghuni meminta rekaman?", answer: "Minta tanggal dan perkiraan jamnya, lalu Anda yang membuka dan memeriksanya. Hindari memberi akses langsung ke aplikasi." },
+  ],
+  closing: {
+    title: "Survei gratis untuk rumah kos",
+    text: "Untuk pasang CCTV kos, kirim jumlah lantai, jumlah kamar, dan foto gerbang lewat WhatsApp. Survei bisa dijadwalkan saat penjaga ada di tempat.",
+  },
+};
+
+export const SEKOLAH: AreaCity = {
+  id: "sekolah",
+  pageKey: "pasangSekolah",
+  name: "Sekolah",
+  areaServed: JABODETABEK,
+  headingAccent: "Gerbang, Tangga, dan Halaman",
+  place: {
+    heading: "Pasang CCTV Sekolah",
+    service: "Pasang CCTV Sekolah",
+    whatsapp: "Halo, saya dari pihak sekolah dan ingin minta survei pasang CCTV.",
+  },
+  intro: [
+    "CCTV sekolah sebaiknya dimulai dari tempat anak berpindah: gerbang, tangga, koridor, dan halaman. Ruang kelas bisa menyusul setelah aturannya disepakati.",
+    `Paket 8 kamera Loewix 2MP ${loewix(8)} dan 16 kamera ${loewix(16)}, sudah terpasang. Jumlah yang cocok untuk sekolah Anda ditentukan lewat survei gratis.`,
+  ],
+  sections: [
+    {
+      id: "gerbang",
+      title: "Gerbang dan area antar jemput",
+      blocks: [
+        "Jam masuk dan jam pulang adalah waktu yang paling ramai. Kamera di sini harus menjawab satu pertanyaan: anak ini pulang dengan siapa. Karena itu arahkan ke tempat anak bertemu penjemputnya, bukan hanya ke pintu pagar.",
+        {
+          type: "figure", file: "rekaman-cctv-area-turun-penumpang-di-depan-gedung.webp", width: 960, height: 407,
+          alt: "Rekaman CCTV area turun penumpang di depan gedung pada malam hari dengan satu mobil melintas",
+          caption: "Area turun penumpang yang terlihat utuh dari satu kamera. Contoh sudut kamera, bukan sekolah. Orang diburamkan.",
+        },
+        "Jalan di depan sekolah layak mendapat kamera kedua. Dari sana terlihat kendaraan yang berhenti lama dan anak yang menyeberang. Atur sudutnya supaya rumah warga di seberang tidak ikut terekam.",
+        {
+          type: "figure", file: "rekaman-cctv-jalan-di-depan-gerbang.webp", width: 960, height: 493,
+          alt: "Rekaman CCTV jalan lingkungan di depan pagar kayu dengan satu mobil terparkir",
+          caption: "Kamera yang sejajar dengan pagar melihat jalan sampai ke ujung. Contoh dari pekerjaan kami di lingkungan perumahan.",
+        },
+      ],
+    },
+    {
+      id: "tangga-koridor",
+      title: "Tangga, koridor, dan sudut yang sepi",
+      blocks: [
+        "Perselisihan antarsiswa jarang terjadi di depan guru. Tempatnya di tangga, belakang gedung, atau lorong menuju kantin. Tanyakan ke guru piket dan penjaga sekolah, karena mereka tahu sudut mana yang sering kosong.",
+        {
+          type: "figure", file: "monitor-cctv-tangga-dan-ruangan-kosong.webp", width: 960, height: 286,
+          alt: "Monitor CCTV menampilkan beberapa tangga dan ruangan kosong",
+          caption: "Tangga dilihat dari dua arah, dan ruangan kosong tetap dipantau setelah jam pulang. Contoh dari pekerjaan kami di Jabodetabek, bukan sekolah.",
+        },
+        "Untuk selasar yang terbuka, pilih titik di bawah atap. Hujan yang tertiup angin bisa membasahi lensa, dan cahaya siang yang kuat dari luar membuat orang di selasar tampak gelap. Pilihan bentuk kameranya ada di [[/blog/cctv-indoor-dan-outdoor/|CCTV indoor dan outdoor]].",
+        {
+          type: "figure", file: "rekaman-cctv-selasar-dengan-pagar-dan-taman.webp", width: 960, height: 376,
+          alt: "Rekaman CCTV selasar terbuka dengan pagar besi, dinding batu, dan tanaman",
+          caption: "Selasar terbuka di samping taman. Contoh sudut kamera dari pekerjaan kami, lokasinya tidak kami sebutkan.",
+        },
+        "Kamera di lorong menuju toilet boleh dipasang, asalkan pintu toilet hanya terlihat dari luar. Di dalam toilet, ruang ganti, dan ruang UKS tidak boleh ada kamera.",
+      ],
+    },
+    {
+      id: "ruang",
+      title: "Laboratorium, perpustakaan, dan ruang tata usaha",
+      blocks: [
+        "Ruangan yang berisi komputer, alat praktik, atau uang didahulukan sebelum ruang kelas. Satu kamera menghadap pintu biasanya cukup, karena yang perlu diketahui adalah siapa yang masuk di luar jam pelajaran.",
+        "Kamera di kelas adalah keputusan sekolah, bukan keputusan teknisi. Bahas dulu dengan guru dan komite: untuk apa rekamannya, siapa yang menonton, dan berapa lama disimpan. Tanpa kesepakatan itu, kamera kelas mudah menimbulkan masalah baru.",
+      ],
+    },
+    {
+      id: "akses",
+      title: "Siapa yang boleh melihat rekaman",
+      blocks: [
+        "Rekaman sekolah berisi anak-anak, jadi aksesnya harus lebih ketat daripada di toko atau kantor.",
+        { type: "steps", items: [
+          "Tunjuk dua orang, misalnya kepala sekolah dan satu staf. Hanya mereka yang memegang kata sandi.",
+          "Orang tua yang membutuhkan rekaman mengajukan permintaan tertulis dengan tanggal dan jam.",
+          "Rekaman ditonton bersama di sekolah, tidak dikirim lewat WhatsApp.",
+          "Setiap permintaan dicatat di buku, lengkap dengan alasannya.",
+          "Kata sandi diganti setiap ada pergantian petugas.",
+        ] },
+        "Pasang tulisan kecil di gerbang bahwa area ini dipantau CCTV. Tulisan itu juga membantu saat ada tamu yang bertanya.",
+      ],
+    },
+    {
+      id: "jadwal",
+      title: "Pemasangan di luar jam belajar",
+      blocks: [
+        "Pengeboran dan tangga tidak cocok dengan halaman yang penuh anak. Pilih akhir pekan atau masa libur, karena teknisi kami juga bekerja pada Sabtu dan Minggu. Minta satu orang dari sekolah mendampingi dan membukakan ruangan. Yang dicek saat kunjungan pertama dijelaskan di [[/survei-lokasi-gratis/|survei lokasi gratis]].",
+        "Siapkan denah gedung dan letak panel listrik. Untuk sekolah dengan beberapa gedung, jarak antargedung menentukan jenis kabel dan biayanya, jadi bagian ini diukur lebih dulu saat survei.",
+      ],
+    },
+    {
+      id: "harga",
+      title: "Harga paket dan pembayaran",
+      blocks: [
+        { type: "prices", counts: [8, 12, 16] },
+        `Harga sudah termasuk pemasangan di seluruh Jabodetabek. Kabel tambahan ${coaxial.priceFormatted} per meter. Kebutuhan di atas 16 kamera ditawarkan terpisah, dan gambarannya ada di [[/harga-pasang-cctv-16-kamera/|harga pasang CCTV 16 kamera]].`,
+        "Paket 8 kamera dibayar setelah terpasang. Paket 12 dan 16 kamera memakai uang muka 50 persen. Kalau sekolah butuh penawaran tertulis untuk yayasan atau komite, sampaikan saat survei.",
+      ],
+    },
+    {
+      id: "tidak-perlu-jasa",
+      title: "Kapan Anda tidak perlu jasa kami",
+      blocks: [
+        "Tempat les di rumah dengan satu ruang belajar cukup memakai satu kamera WiFi yang menghadap pintu. Paket dengan DVR baru berguna kalau ada gerbang, halaman, atau lebih dari satu ruangan.",
+      ],
+    },
+  ],
+  faqTitle: "Pertanyaan pihak sekolah",
+  faq: [
+    { question: "Di mana CCTV sekolah sebaiknya dipasang lebih dulu?", answer: "Di gerbang dan area penjemputan, lalu tangga, koridor, dan halaman. Ruang kelas menyusul setelah ada kesepakatan dengan guru dan komite." },
+    { question: "Bolehkah orang tua melihat CCTV sekolah dari HP?", answer: "Sebaiknya tidak, karena rekaman memuat anak orang lain. Buat prosedur permintaan rekaman lewat petugas yang ditunjuk." },
+    { question: "Bisakah dipasang saat libur sekolah?", answer: "Bisa. Teknisi kami bekerja setiap hari, termasuk akhir pekan. Pastikan ada petugas sekolah yang mendampingi." },
+    { question: "Berapa kamera untuk sekolah?", answer: "Tergantung jumlah gerbang, tangga, dan gedung. Survei gratis menentukan angkanya sebelum Anda memutuskan." },
+  ],
+  closing: {
+    title: "Minta survei untuk sekolah Anda",
+    text: "Untuk pasang CCTV sekolah, kirim alamat, jumlah gedung dan lantai, serta hari yang memungkinkan untuk survei.",
+  },
+};

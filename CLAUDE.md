@@ -9,7 +9,7 @@ Halaman saat ini:
 - Kontak (`/kontak/`)
 - Tentang (`/tentang/`)
 - Harga pasang CCTV (`/harga-pasang-cctv/`) dan per jumlah kamera: `/harga-pasang-cctv-2-kamera/`, `/harga-pasang-cctv-4-kamera/`, `/harga-pasang-cctv-8-kamera/`, `/harga-pasang-cctv-16-kamera/`
-- Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`, `/pasang-cctv-kantor/`, `/pasang-cctv-gudang/`, `/pasang-cctv-restoran-cafe/`, `/pasang-cctv-perumahan/`
+- Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`, `/pasang-cctv-kantor/`, `/pasang-cctv-gudang/`, `/pasang-cctv-restoran-cafe/`, `/pasang-cctv-perumahan/`, `/pasang-cctv-kos-kosan/`, `/pasang-cctv-sekolah/`
 - Survei lokasi gratis (`/survei-lokasi-gratis/`)
 - Layanan: `/jasa-service-cctv/`, `/tambah-kamera-cctv/`, `/pindah-lokasi-cctv/`
 - Area per lokasi: `/jasa-pasang-cctv-ciledug/`, `/jasa-pasang-cctv-jakarta-utara/`, `-selatan/`, `-timur/`, `-barat/`, `-pusat/`, `/jasa-pasang-cctv-bogor/`, `-depok/`, `-bekasi/`, `-tangerang/`, `-tangerang-selatan/`
@@ -170,7 +170,7 @@ Semua seri kamera (Loewix, HiLook, Hikvision) memakai komponen `PackageSeriesCar
 | `content/packages.ts` | Semua paket dan harga (turunan dari `stats.md`). Harga diformat otomatis |
 | `content/seo.ts` | Title, description, canonical, Open Graph, dan tanggal ubah per halaman |
 | `content/faq.ts` | FAQ beranda dan halaman paket (turunan dari `faq-bank.md`) |
-| `content/place-pages.ts` | Isi halaman restoran dan perumahan, memakai kerangka `AreaCityPage.tsx` |
+| `content/place-pages.ts` | Isi halaman restoran, perumahan, kos, dan sekolah, memakai kerangka `AreaCityPage.tsx` |
 | `content/area-cities.ts`, `content/area-cities-bodetabek.ts` | Isi halaman kota Jakarta dan Bodetabek, ditampilkan oleh `components/AreaCityPage.tsx`. Tiap kota wajib punya bahasan sendiri |
 
 Urutan saat harga atau fakta berubah: ubah `references/stats.md`, lalu `content/*.ts`, lalu build ulang dan jalankan pemeriksa SEO. Jangan menulis harga langsung di `page.tsx` atau `layout.tsx`.

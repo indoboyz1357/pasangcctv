@@ -344,3 +344,23 @@ Rekaman lingkungan RW berasal dari foto berbingkai lama: bingkainya dipotong, pa
 | `kotak-perekam-dan-kamera-hikvision.webp` | `stok-kamera-cctv-hikvision-nvr-switch-poe.webp` | /blog/dvr-cctv-bunyi-terus/ |
 | `ilustrasi-melihat-gambar-kamera-dari-hp.webp` | `rekomendasi-cctv-wifi.webp` | /blog/cara-melihat-cctv-dari-hp/ |
 | `monitor-cctv-di-meja-untuk-cek-sebelum-ke-hp.webp` | `harga paket cctv 3 kamera.webp` | /blog/cara-melihat-cctv-dari-hp/ |
+
+
+## Kos, sekolah, dan tiga artikel (2026-12-31)
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `rekaman-cctv-lorong-samping-bangunan.webp` | `rekaman cctv baca plat nomor.webp` | /pasang-cctv-kos-kosan/ |
+| `monitor-cctv-lorong-dan-tangga-bangunan.webp` | `52-pasang-cctv-dahua-8-channel-lorong-tangga-gedung.webp` | /pasang-cctv-kos-kosan/ |
+| `rekaman-cctv-parkir-motor-di-tepi-jalan-malam.webp` | `Hasil Gambar Hikvison 5mp.webp` | /pasang-cctv-kos-kosan/ |
+| `kamera-kubah-di-sudut-plafon-lorong.webp` | `foto ongkos pasang cctv per titik.webp` | /pasang-cctv-kos-kosan/ |
+| `monitor-cctv-tangga-dan-ruangan-kosong.webp` | `CCTVGO-Foto-12.webp` | /pasang-cctv-sekolah/ |
+| `rekaman-cctv-jalan-di-depan-gerbang.webp` | `Hasil Jasa Pasang CCTV (14).webp` | /pasang-cctv-sekolah/ |
+| `rekaman-cctv-selasar-dengan-pagar-dan-taman.webp` | `CCTV View of Landscaped Walkway.webp` | /pasang-cctv-sekolah/ |
+| `rekaman-cctv-area-turun-penumpang-di-depan-gedung.webp` | `21-jasa-pasang-cctv-lobi-pintu-masuk-gedung.webp` | /pasang-cctv-sekolah/ |
+| `monitor-cctv-menampilkan-gambar-langsung.webp` | `penyebab cctv tidak merekam.webp` | /blog/cctv-tidak-merekam/ |
+| `ilustrasi-perekam-cctv-dan-sambungan-kabel.webp` | `Whisk_ac5f9b73b59f888ac054c7542c0d79b7dr.webp` | /blog/cctv-tidak-merekam/ |
+| `teknisi-memeriksa-kamera-luar-dengan-tangga.webp` | `58-teknisi-pasang-cctv-outdoor-pagar-rumah.webp` | /blog/cara-merawat-cctv/ |
+| `rekaman-cctv-ranting-bunga-mulai-menutupi-gambar.webp` | `Hasil Jasa Pasang CCTV (5).webp` | /blog/cara-merawat-cctv/ |
+| `ilustrasi-memasang-kamera-wifi-sendiri.webp` | `jasa-pasang-cctv-apartemen.webp` | /blog/pasang-cctv-sendiri/ |
+| `teknisi-menarik-kabel-kamera-di-plafon.webp` | `teknisi-pasang-cctv-dome-plafon-rumah.webp` | /blog/pasang-cctv-sendiri/ |

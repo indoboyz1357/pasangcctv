@@ -193,6 +193,22 @@ export const PAGES = {
     ogAlt: "PasangCCTV, jasa pasang CCTV perumahan dan lingkungan RW",
     lastModified: "2026-12-31",
   },
+  pasangKos: {
+    path: "/pasang-cctv-kos-kosan/",
+    title: `Pasang CCTV Kos: Gerbang, Parkir, dan Lorong | ${SITE.name}`,
+    description: `Pasang CCTV kos di Jabodetabek mulai ${LOEWIX_4.priceFormatted} untuk 4 kamera terpasang. Titik gerbang, parkir, tangga, dan lorong. Minta survei gratis via WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV rumah kos",
+    lastModified: "2026-12-31",
+  },
+  pasangSekolah: {
+    path: "/pasang-cctv-sekolah/",
+    title: `Pasang CCTV Sekolah: Titik, Aturan, dan Harga | ${SITE.name}`,
+    description: `Pasang CCTV sekolah di Jabodetabek: titik gerbang, tangga, dan koridor, aturan akses rekaman, serta harga paket 8 sampai 16 kamera. Survei lokasi gratis.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV sekolah",
+    lastModified: "2026-12-31",
+  },
   pasangKantor: {
     path: "/pasang-cctv-kantor/",
     title: `Pasang CCTV Kantor: Titik Kamera dan Harga | ${SITE.name}`,

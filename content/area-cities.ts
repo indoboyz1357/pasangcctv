@@ -16,7 +16,7 @@ export interface AreaCity {
   id: string;
   pageKey: "areaJakartaUtara" | "areaJakartaSelatan" | "areaJakartaTimur" | "areaJakartaBarat" | "areaJakartaPusat"
     | "areaBogor" | "areaDepok" | "areaBekasi" | "areaTangerang" | "areaTangerangSelatan"
-    | "pasangRestoran" | "pasangPerumahan";
+    | "pasangRestoran" | "pasangPerumahan" | "pasangKos" | "pasangSekolah";
   // Hanya untuk halaman jenis tempat (content/place-pages.ts).
   place?: { heading: string; service: string; whatsapp: string };
   name: string;
@@ -448,7 +448,7 @@ export const JAKARTA_BARAT: AreaCity = {
           alt: "Monitor CCTV di dinding menampilkan empat belas sudut gedung dan halaman",
           caption: "Monitor di ruang penjaga memudahkan pengecekan tanpa HP. Contoh pekerjaan kami di Jabodetabek, bukan rumah kos di Jakarta Barat.",
         },
-        "Letakkan DVR di ruang penjaga yang terkunci, jangan di lorong. Semua rekaman tersimpan di alat itu, jadi kalau DVR hilang, buktinya ikut hilang.",
+        "Letakkan DVR di ruang penjaga yang terkunci, jangan di lorong. Semua rekaman tersimpan di alat itu, jadi kalau DVR hilang, buktinya ikut hilang. Pembahasan lain ada di [[/pasang-cctv-kos-kosan/|CCTV untuk rumah kos]].",
       ],
     },
     {

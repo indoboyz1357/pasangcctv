@@ -35,6 +35,426 @@ export type BlogArticle = DraftArticle | PublishedArticle;
 // Materi yang belum siap dibaca publik tidak disimpan di rute draf ini.
 export const ARTICLES: readonly BlogArticle[] = [
   {
+    slug: "cctv-tidak-merekam",
+    title: "CCTV Tidak Merekam: Penyebab dan Solusinya",
+    summary: "CCTV tidak merekam walaupun gambarnya tampil? Periksa hard disk, jadwal rekam, dan pilihan timpa otomatis. Ikuti urutan ini sebelum memanggil teknisi.",
+    category: "Perawatan",
+    status: "published",
+    keyword: "cctv tidak merekam",
+    breadcrumbLabel: "Tidak merekam",
+    date: "2026-12-31",
+    image: {
+      src: "/images/monitor-cctv-menampilkan-gambar-langsung.webp",
+      alt: "Monitor CCTV menampilkan gambar langsung dari satu ruangan besar dan beberapa kamera kecil",
+      width: 960,
+      height: 477,
+      caption: "Gambar langsung yang normal belum berarti rekamannya tersimpan. Contoh pekerjaan kami di Jabodetabek. Orang diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "bedakan",
+        title: "Gambar tampil, tetapi rekaman kosong",
+        paragraphs: [
+          "Menampilkan gambar dan menyimpan rekaman adalah dua pekerjaan yang berbeda. Kamera mengirim gambar ke monitor lewat DVR, sedangkan rekamannya ditulis ke hard disk. Kalau hard disk berhenti bekerja, layar tetap menyala seperti biasa.",
+          "Itu sebabnya masalah ini sering baru ketahuan setelah ada kejadian. Putar ulang rekaman kemarin sekarang juga. Kalau kosong, lanjutkan dengan urutan di bawah, dari yang paling mudah.",
+        ],
+      },
+      {
+        id: "cari-dulu",
+        title: "Pastikan mencarinya di tempat yang benar",
+        paragraphs: [
+          "Periksa tanggal dan jam di DVR. Kalau jamnya salah, rekaman sebenarnya ada, tetapi tersimpan di tanggal lain. Ini mudah terjadi setelah listrik lama padam. Betulkan jamnya, lalu cari lagi di tanggal yang keliru tadi.",
+          "Periksa juga kanalnya. Di menu putar ulang, kamera dipilih satu per satu, dan pilihan bawaannya kadang hanya kamera pertama. Coba buka dari monitor DVR, jangan hanya dari HP, karena aplikasi bisa gagal memuat rekaman saat internet lambat.",
+          "Catat hasilnya: semua kamera kosong, atau hanya satu. Jawaban itu menentukan langkah berikutnya.",
+        ],
+      },
+      {
+        id: "hard-disk",
+        title: "Semua kamera kosong: periksa hard disk",
+        paragraphs: [
+          "Buka menu penyimpanan atau HDD di DVR. Ada tiga kemungkinan. Hard disk tidak muncul, muncul dengan status tidak normal, atau muncul normal tetapi ruang kosongnya nol.",
+          "Kalau tidak muncul, kabel di dalam DVR mungkin longgar atau hard disk sudah mati. Kalau statusnya tidak normal, salin rekaman yang masih bisa dibuka sebelum melakukan apa pun. Memformat bisa membuat hard disk terbaca lagi, tetapi semua isinya hilang.",
+          "Kalau penuh, cari pilihan timpa otomatis atau overwrite. Pilihan ini membuat DVR menghapus rekaman paling lama saat ruangnya habis. Kalau dimatikan, perekaman berhenti begitu hard disk penuh.",
+        ],
+        image: {
+          src: "/images/ilustrasi-perekam-cctv-dan-sambungan-kabel.webp",
+          alt: "Beberapa perekam CCTV bertumpuk dengan kabel di bagian depan dan satu kamera di atasnya",
+          width: 800,
+          height: 708,
+          caption: "Ilustrasi. Periksa kabel dan lampu perekam sebelum membuka menu.",
+        },
+        links: [
+          {
+            href: "/blog/dvr-cctv-bunyi-terus/",
+            label: "DVR yang berbunyi terus",
+          },
+        ],
+      },
+      {
+        id: "jadwal",
+        title: "Hanya jam tertentu yang kosong: periksa jadwal",
+        paragraphs: [
+          "DVR merekam menurut jadwal. Ada yang diatur terus-menerus, ada yang hanya saat ada gerakan. Kalau rekaman terputus-putus, buka menu jadwal rekam dan lihat warnanya di setiap jam. Bagian yang kosong berarti tidak direkam.",
+          "Mode gerakan menghemat hard disk, tetapi bisa melewatkan kejadian kalau area deteksinya terlalu kecil. Untuk pintu dan kasir, rekaman terus-menerus lebih aman. Mode gerakan lebih cocok untuk gudang yang jarang dimasuki.",
+          "Setelah mengubah jadwal, tekan simpan atau terapkan. Tunggu sepuluh menit, lalu putar ulang untuk membuktikannya.",
+        ],
+      },
+      {
+        id: "satu-kamera",
+        title: "Hanya satu kamera yang kosong",
+        paragraphs: [
+          "Kalau kamera lain normal, hard disk Anda baik-baik saja. Lihat gambar langsung kamera itu. Kalau tertulis NO VIDEO, masalahnya ada di listrik, konektor, atau kabelnya, sehingga memang tidak ada yang bisa direkam.",
+          "Kalau gambar langsungnya ada, periksa jadwal rekam untuk kanal itu. Jadwal diatur per kamera, dan kamera yang baru ditambahkan bisa saja belum diberi jadwal.",
+        ],
+        links: [
+          {
+            href: "/blog/penyebab-gambar-cctv-buram/",
+            label: "Memeriksa kabel dan konektor",
+          },
+        ],
+      },
+      {
+        id: "durasi",
+        title: "Rekaman ada, tetapi cepat hilang",
+        paragraphs: [
+          "Ini bukan kerusakan. Hard disk punya batas, dan rekaman lama ditimpa oleh yang baru. Semakin banyak kamera dan semakin tinggi resolusinya, semakin pendek waktu simpannya.",
+          "Pilihannya ada tiga: memakai hard disk yang lebih besar, menurunkan kualitas kamera yang kurang penting, atau memakai mode gerakan di area yang sepi. Yang tidak boleh dilupakan, salin rekaman kejadian hari itu juga. Jangan menunggu sampai laporan selesai ditulis.",
+        ],
+      },
+      {
+        id: "teknisi",
+        title: "Kapan perlu bantuan",
+        paragraphs: [
+          "Mengatur jam, jadwal, dan timpa otomatis bisa dikerjakan sendiri dari menu. Panggil teknisi kalau hard disk tidak terbaca, statusnya tidak normal, atau DVR mati sendiri. Kirim foto menu HDD supaya kami bisa memperkirakan penyebabnya.",
+          "Setelah diperbaiki, biasakan memutar ulang rekaman minggu lalu sebulan sekali. CCTV tidak merekam jauh lebih ringan akibatnya kalau diketahui pada hari biasa, bukan pada hari kejadian.",
+        ],
+        links: [
+          {
+            href: "/jasa-service-cctv/",
+            label: "Jasa service CCTV",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Kenapa CCTV menyala tetapi tidak ada rekamannya?",
+        answer: "Biasanya karena hard disk bermasalah, penuh tanpa timpa otomatis, atau jadwal rekamnya kosong. Mulai dari menu HDD di DVR.",
+      },
+      {
+        question: "Apakah rekaman CCTV yang sudah tertimpa bisa dikembalikan?",
+        answer: "Umumnya tidak bisa diandalkan. Karena itu salin rekaman penting ke flashdisk secepatnya.",
+      },
+      {
+        question: "Apakah CCTV tetap merekam saat internet mati?",
+        answer: "Ya. Rekaman disimpan di hard disk DVR, jadi internet hanya diperlukan untuk melihat dari HP.",
+      },
+    ],
+    sources: [
+      {
+        label: "Uniview: memeriksa perekam yang tidak menyimpan rekaman",
+        href: "https://global.uniview.com/res/202311/23/20231123_1892490_How%20to%20Troubleshoot%20When%20There%20is%20No%20Recording%20on%20My%20NVR_974474_168459_0.pdf",
+      },
+      {
+        label: "Reolink: perekam tidak merekam",
+        href: "https://support.reolink.com/hc/en-us/articles/900002122343-Reolink-NVR-Not-Recording",
+      },
+    ],
+    relatedSlugs: [
+      "dvr-cctv-bunyi-terus",
+      "cara-merawat-cctv",
+    ],
+  },
+  {
+    slug: "cara-merawat-cctv",
+    title: "Cara Merawat CCTV Sendiri supaya Tetap Jelas",
+    summary: "Cara merawat CCTV cukup beberapa menit sebulan: lap kaca kamera, potong ranting, cek jam, dan putar ulang rekaman. Simak jadwal dan batas amannya.",
+    category: "Perawatan",
+    status: "published",
+    keyword: "cara merawat cctv",
+    breadcrumbLabel: "Merawat CCTV",
+    date: "2026-12-31",
+    image: {
+      src: "/images/teknisi-memeriksa-kamera-luar-dengan-tangga.webp",
+      alt: "Teknisi berdiri di tangga dan memegang kamera CCTV di atas pagar rumah",
+      width: 960,
+      height: 557,
+      caption: "Kamera luar yang tinggi sebaiknya diperiksa dengan tangga yang kokoh dan satu orang di bawah. Wajah diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "jadwal",
+        title: "Yang dilakukan sebulan sekali",
+        paragraphs: [
+          "Cara merawat CCTV yang paling berguna justru tidak memerlukan alat: duduk di depan monitor dan lihat setiap kamera selama setengah menit. Cari gambar yang kusam, bergeser, tertutup, atau mati. Catat nomornya.",
+          "Setelah itu putar ulang rekaman minggu lalu. Pilih jam malam, karena masalah lebih mudah terlihat dalam gelap. Terakhir, cocokkan jam di DVR dengan jam di HP. Selisih beberapa menit saja bisa membingungkan saat rekaman dipakai sebagai bukti.",
+        ],
+      },
+      {
+        id: "membersihkan",
+        title: "Membersihkan kaca kamera",
+        paragraphs: [
+          "Tiup atau sikat debunya dulu dengan kuas halus. Kalau debu langsung dilap, butirannya menggores kaca. Lanjutkan dengan kain mikrofiber yang sedikit lembap, lalu keringkan dengan sisi yang bersih.",
+          "Jangan memakai tisu kasar, sabun colek, atau semprotan pembersih yang keras. Jangan juga menyemprotkan air langsung ke kamera. Kamera luar memang tahan hujan, tetapi sambungan di belakangnya belum tentu tertutup rapat.",
+          "Kamera kubah gampang meninggalkan bekas jari. Pegang bagian badannya, dan lap kubahnya terakhir. Setelah selesai, lihat lagi di malam hari untuk memastikan tidak ada bekas yang memantulkan cahaya.",
+        ],
+        links: [
+          {
+            href: "/blog/penyebab-gambar-cctv-buram/",
+            label: "Kalau gambar tetap buram",
+          },
+        ],
+      },
+      {
+        id: "tanaman",
+        title: "Ranting, sarang laba-laba, dan cahaya baru",
+        paragraphs: [
+          "Pohon tumbuh pelan-pelan, jadi pemiliknya jarang sadar bahwa sebagian gambar sudah tertutup. Bandingkan gambar hari ini dengan tangkapan layar saat CCTV baru dipasang. Potong ranting sebelum menyentuh kamera.",
+          "Laba-laba menyukai kamera malam karena cahayanya mengundang serangga. Bersihkan sarangnya dengan sapu bergagang panjang. Jangan menyemprotkan obat serangga ke kaca, sebab cairannya meninggalkan lapisan.",
+          "Perhatikan juga lampu baru, spanduk, atau kanopi tetangga. Benda yang tidak ada saat pemasangan bisa mengubah gambar secara tiba-tiba.",
+        ],
+        image: {
+          src: "/images/rekaman-cctv-ranting-bunga-mulai-menutupi-gambar.webp",
+          alt: "Rekaman CCTV jalan lingkungan dengan tanaman berbunga merah muda di sisi kanan gambar",
+          width: 960,
+          height: 405,
+          caption: "Tanaman berbunga mulai mengisi sisi kanan gambar. Potong sebelum menutupi jalan. Contoh dari pekerjaan kami di Depok.",
+        },
+      },
+      {
+        id: "dvr",
+        title: "Merawat DVR",
+        paragraphs: [
+          "DVR menyala sepanjang hari, jadi musuhnya adalah panas dan debu. Beri jarak di sekelilingnya, jangan ditumpuk dengan alat lain, dan jangan ditutup kain. Bersihkan lubang anginnya dengan kuas kering setiap beberapa bulan.",
+          "Kalau badan DVR terasa jauh lebih panas dari biasanya atau kipasnya berisik, pindahkan ke tempat yang lebih terbuka. Panas yang terus-menerus memperpendek umur hard disk, dan hard disk adalah tempat semua rekaman Anda.",
+          "Jangan mematikan DVR dengan mencabut kabelnya. Matikan lewat menu supaya hard disk berhenti dengan benar.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-tidak-merekam/",
+            label: "CCTV yang tidak merekam",
+          },
+        ],
+      },
+      {
+        id: "kabel",
+        title: "Kabel, konektor, dan listrik",
+        paragraphs: [
+          "Dua kali setahun, telusuri kabel yang terlihat. Cari bagian yang terkelupas, terjepit pintu, atau digigit tikus. Lihat juga kotak sambungan di luar rumah, apakah tutupnya masih rapat.",
+          "Konektor yang berkarat ditandai warna kehijauan atau putih. Gambarnya biasanya bergaris sebelum akhirnya hilang. Jangan memotong atau menyambung kabel kalau Anda tidak yakin mana yang membawa listrik.",
+          "Pasang DVR dan router di stopkontak yang sama-sama tidak dimatikan pada malam hari. Kalau listrik di rumah sering padam, tanyakan soal UPS supaya DVR tidak mati mendadak.",
+        ],
+      },
+      {
+        id: "keamanan",
+        title: "Kata sandi dan akses",
+        paragraphs: [
+          "Merawat CCTV juga berarti menjaga siapa yang bisa membukanya. Lihat daftar pengguna di aplikasi setiap beberapa bulan. Hapus akses mantan karyawan, penyewa lama, atau HP yang sudah dijual.",
+          "Ganti kata sandi kalau pernah dibagikan. Kalau aplikasi atau DVR menawarkan pembaruan resmi, lakukan saat Anda punya waktu untuk mengecek hasilnya, jangan menjelang bepergian.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-melihat-cctv-dari-hp/",
+            label: "Mengatur akses di HP",
+          },
+        ],
+      },
+      {
+        id: "batas",
+        title: "Yang sebaiknya tidak dikerjakan sendiri",
+        paragraphs: [
+          "Jangan membuka badan kamera, membongkar DVR yang masih bergaransi, atau memanjat ke titik yang tinggi tanpa bantuan. Kalau kamera berembun di dalam kaca, membersihkan luarnya tidak menolong.",
+          "Panggil teknisi kalau gambar tetap bergaris setelah konektornya diperiksa, hard disk tidak terbaca, atau beberapa kamera mati bersamaan. Selain itu, perawatan CCTV rumah tidak memerlukan langganan apa pun.",
+        ],
+        links: [
+          {
+            href: "/jasa-service-cctv/",
+            label: "Jasa service CCTV kami",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Berapa bulan sekali kamera CCTV dibersihkan?",
+        answer: "Periksa sebulan sekali. Kamera luar di tepi jalan atau dekat dapur lebih cepat kotor daripada kamera di dalam rumah.",
+      },
+      {
+        question: "Apakah kamera CCTV boleh dilap dengan alkohol?",
+        answer: "Kain mikrofiber lembap sudah cukup untuk debu biasa. Untuk noda berminyak, ikuti anjuran pembersih di buku panduan kamera Anda.",
+      },
+      {
+        question: "Apakah DVR perlu dimatikan secara berkala?",
+        answer: "Tidak perlu. DVR dibuat untuk menyala terus. Matikan lewat menu hanya saat dipindahkan atau diperbaiki.",
+      },
+    ],
+    sources: [
+      {
+        label: "Axis: daftar perawatan kamera keamanan",
+        href: "https://newsroom.axis.com/blog/security-camera-maintenance",
+      },
+      {
+        label: "Reolink: perawatan kamera CCTV",
+        href: "https://reolink.com/blog/cctv-camera-maintenance/",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-tidak-merekam",
+      "penyebab-gambar-cctv-buram",
+    ],
+  },
+  {
+    slug: "pasang-cctv-sendiri",
+    title: "Pasang CCTV Sendiri atau Pakai Jasa? Cek Ini",
+    summary: "Pasang CCTV sendiri cukup untuk satu kamera WiFi di dalam rumah. Untuk kamera berkabel dengan DVR, bandingkan dulu waktu, alat, dan risikonya di sini.",
+    category: "Persiapan pasang",
+    status: "published",
+    keyword: "pasang cctv sendiri",
+    breadcrumbLabel: "Pasang sendiri",
+    date: "2026-12-31",
+    image: {
+      src: "/images/ilustrasi-memasang-kamera-wifi-sendiri.webp",
+      alt: "Tangan memasang kamera WiFi kecil di atas meja dapur",
+      width: 800,
+      height: 484,
+      caption: "Ilustrasi. Kamera WiFi di dalam rumah umumnya bisa dipasang tanpa bantuan teknisi.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "jawaban",
+        title: "Jawaban singkatnya",
+        paragraphs: [
+          "Pasang CCTV sendiri masuk akal kalau Anda hanya butuh satu atau dua kamera WiFi, titiknya mudah dijangkau, dan ada stopkontak di dekatnya. Anda menghemat ongkos pasang, dan hasilnya tidak jauh berbeda.",
+          "Pakai jasa kalau kameranya berkabel, jumlahnya tiga atau lebih, atau titiknya di luar dan tinggi. Bagian yang sulit dari pekerjaan itu adalah menarik kabel dengan rapi, dan itu tidak terlihat di video tutorial.",
+        ],
+      },
+      {
+        id: "cocok-sendiri",
+        title: "Pekerjaan yang aman dikerjakan sendiri",
+        paragraphs: [
+          "Kamera WiFi untuk ruang keluarga, kamar bayi, atau meja kasir kecil biasanya selesai dalam satu sore. Anda membuka kotaknya, memasukkan kartu memori, menyambungkan ke WiFi lewat aplikasi, lalu meletakkannya di rak.",
+          "Uji dulu sebelum mengebor apa pun. Letakkan kamera di titik yang Anda inginkan dengan selotip atau tumpukan buku, lalu biarkan semalam. Kalau sinyalnya putus atau gambarnya silau, Anda tinggal menggesernya.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-wifi-vs-kabel/",
+            label: "Beda CCTV WiFi dan kabel",
+          },
+        ],
+      },
+      {
+        id: "alat",
+        title: "Kalau tetap ingin memasang CCTV berkabel",
+        paragraphs: [
+          "Bisa saja, dan sebagian orang menikmatinya. Siapkan bor dengan mata yang sesuai dinding, tangga yang kokoh, tang, penarik kabel, dan alat ukur panjang. Konektor BNC juga butuh latihan, karena sambungan yang longgar membuat gambar bergaris.",
+          "Urutannya: tentukan titik, uji semua kamera di lantai bersama DVR, tarik kabel, pasang kamera, lalu atur DVR dan HP. Jangan membalik urutan kedua dan ketiga. Kamera yang ternyata rusak setelah kabel tertanam akan menguras tenaga dua kali.",
+          "Sisihkan satu akhir pekan penuh untuk empat kamera, dan jangan memulainya sendirian. Satu orang memegang tangga, satu orang bekerja di atas.",
+        ],
+        links: [
+          {
+            href: "/blog/persiapan-sebelum-pasang-cctv/",
+            label: "Persiapan sebelum pasang",
+          },
+        ],
+      },
+      {
+        id: "sulit",
+        title: "Bagian yang sering diremehkan",
+        paragraphs: [
+          "Plafon adalah yang pertama. Tidak semua plafon bisa diinjak, dan rangka kayunya tidak selalu terlihat. Yang kedua adalah listrik: mengebor dinding tanpa tahu jalur kabelnya berbahaya. Matikan listrik di panel sebelum mengebor di dekat sakelar dan stopkontak.",
+          "Yang ketiga adalah sudut kamera. Titik yang tampak bagus dari bawah belum tentu bagus di layar. Teknisi memeriksa gambarnya sambil kamera masih dipegang, dan Anda bisa meniru cara itu dengan membuka aplikasi di HP.",
+        ],
+        image: {
+          src: "/images/teknisi-menarik-kabel-kamera-di-plafon.webp",
+          alt: "Teknisi di atas tangga menarik kabel kamera lewat lubang plafon",
+          width: 960,
+          height: 615,
+          caption: "Menarik kabel lewat plafon butuh tangga, alat, dan orang kedua. Dokumentasi pekerjaan tim kami.",
+        },
+      },
+      {
+        id: "biaya",
+        title: "Membandingkan biayanya dengan jujur",
+        paragraphs: [
+          "Hitung semuanya, bukan hanya harga kamera. Untuk memasang sendiri, tambahkan bor kalau belum punya, konektor cadangan, kabel yang terbuang, dan waktu Anda. Untuk memakai jasa, tanyakan apa saja yang sudah termasuk.",
+          "Ada jalan tengahnya. Beli perangkat sendiri, lalu bayar jasa pasangnya saja. Cocokkan dulu kamera dan DVR sebelum membeli, karena teknisi tidak bisa memperbaiki perangkat yang memang tidak saling mendukung.",
+        ],
+        links: [
+          {
+            href: "/harga-pasang-cctv/",
+            label: "Harga paket dan jasa pasang saja",
+          },
+          {
+            href: "/paket-cctv/",
+            label: "Isi paket yang sudah terpasang",
+          },
+        ],
+      },
+      {
+        id: "garansi",
+        title: "Siapa yang bertanggung jawab nanti",
+        paragraphs: [
+          "Kalau Anda memasang sendiri, garansi perangkat tetap ada di penjualnya. Namun kerusakan karena salah sambung atau air yang masuk ke konektor umumnya tidak ditanggung. Simpan kotak dan notanya.",
+          "Kalau memakai jasa, tanyakan garansi pemasangannya secara tertulis. Di tempat kami, pemasangan bergaransi 3 bulan, terpisah dari garansi unit. Pertanyaan lain yang perlu diajukan ke penyedia mana pun kami kumpulkan di artikel terpisah.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-memilih-jasa-pasang-cctv/",
+            label: "Cara memilih jasa pasang CCTV",
+          },
+        ],
+      },
+      {
+        id: "putuskan",
+        title: "Tiga pertanyaan untuk memutuskan",
+        paragraphs: [
+          "Pertama, apakah semua titik bisa dijangkau tanpa naik ke atap? Kedua, apakah Anda siap memperbaikinya sendiri kalau ada kamera yang mati bulan depan? Ketiga, apakah Anda butuh rekaman yang tersimpan berhari-hari?",
+          "Kalau dua jawaban pertama ya dan yang ketiga tidak, kerjakan sendiri. Kalau sebaliknya, minta survei dulu. Survei kami gratis di Jabodetabek dan tidak mewajibkan Anda memesan, jadi hasilnya tetap bisa dipakai sebagai bahan pertimbangan.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah pasang CCTV sendiri lebih murah?",
+        answer: "Untuk satu kamera WiFi, ya. Untuk empat kamera berkabel, selisihnya mengecil setelah alat, kabel terbuang, dan waktu ikut dihitung.",
+      },
+      {
+        question: "Bisakah saya beli kamera sendiri lalu dipasangkan?",
+        answer: "Bisa. Kami menerima jasa pasang saja, dengan bahan dihitung terpisah. Kirim tipe kamera dan DVR sebelum membeli.",
+      },
+      {
+        question: "Alat apa yang dibutuhkan untuk memasang CCTV berkabel?",
+        answer: "Bor, tangga, tang, penarik kabel, konektor cadangan, dan monitor untuk mengecek gambar. Sebaiknya dikerjakan dua orang.",
+      },
+    ],
+    sources: [
+      {
+        label: "eufy: memasang sendiri atau memakai teknisi",
+        href: "https://www.eufy.com/au/blogs/security-camera/professional-security-camera-installers",
+      },
+      {
+        label: "Vivint: kelebihan dan kekurangan kamera pasang sendiri",
+        href: "https://www.vivint.com/resources/article/pros-cons-diy-home-security-camera-system",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-wifi-vs-kabel",
+      "cara-memilih-jasa-pasang-cctv",
+    ],
+  },
+  {
     slug: "berapa-kamera-cctv-untuk-rumah",
     title: "Berapa Kamera CCTV untuk Rumah? Ini Hitungannya",
     summary: "Berapa kamera CCTV untuk rumah? Umumnya 2 sampai 4 untuk satu lantai dan 4 sampai 8 untuk dua lantai. Hitung sendiri dari pintu dan jalur masuk rumah.",
@@ -731,10 +1151,7 @@ export const ARTICLES: readonly BlogArticle[] = [
         href: "https://bobvila.com/articles/how-to-install-security-cameras",
       },
     ],
-    relatedSlugs: [
-      "cara-memilih-jasa-pasang-cctv",
-      "kabel-cctv-coaxial-vs-utp",
-    ],
+    relatedSlugs: ["cara-memilih-jasa-pasang-cctv", "kabel-cctv-coaxial-vs-utp", "pasang-cctv-sendiri"],
   },
   {
     slug: "cctv-tanpa-internet",
@@ -1138,10 +1555,7 @@ export const ARTICLES: readonly BlogArticle[] = [
         href: "https://www.eufy.com/blogs/security-camera/wired-vs-wireless-security-systems",
       },
     ],
-    relatedSlugs: [
-      "cctv-tanpa-internet",
-      "cctv-indoor-dan-outdoor",
-    ],
+    relatedSlugs: ["cctv-tanpa-internet", "cctv-indoor-dan-outdoor", "pasang-cctv-sendiri"],
   },
   {
     slug: "kabel-cctv-coaxial-vs-utp",
