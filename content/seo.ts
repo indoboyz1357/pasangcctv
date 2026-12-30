@@ -8,6 +8,7 @@ import { MIN_PRICE_FORMATTED, seriesMinPriceFormatted, getPackage } from "@/cont
 // Paket 2 kamera termurah, dipakai di meta description /harga-pasang-cctv-2-kamera/.
 const LOEWIX_2 = getPackage("loewix-2mp", 2);
 const LOEWIX_8 = getPackage("loewix-2mp", 8);
+const LOEWIX_16 = getPackage("loewix-2mp", 16);
 
 export interface PageSeo {
   path: string;
@@ -26,7 +27,7 @@ export const PAGES = {
     description: `Jasa pasang CCTV Jabodetabek untuk rumah, ruko, kantor, dan gudang. Paket 2 sampai 16 kamera mulai ${MIN_PRICE_FORMATTED}, sudah termasuk pasang. Tanya via WhatsApp.`,
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
-    lastModified: "2026-12-20",
+    lastModified: "2026-12-30",
   },
   paket: {
     path: "/paket-cctv/",
@@ -35,7 +36,7 @@ export const PAGES = {
       "Daftar harga paket CCTV 2 sampai 16 kamera: Loewix, HiLook, Hikvision. Sudah termasuk DVR, hard disk, kabel, dan pasang. Tanya paket via WhatsApp.",
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, daftar harga paket CCTV terpasang",
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-30",
   },
   tentang: {
     path: "/tentang/",
@@ -53,7 +54,7 @@ export const PAGES = {
       "Cakupan area pasang CCTV dan survei gratis di Jakarta, Bogor, Depok, Tangerang, dan Bekasi. Teknisi datang cek denah dan jalur kabel. Hubungi kami.",
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, cakupan area pasang CCTV dan survei gratis Jabodetabek",
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-30",
   },
   blog: {
     path: "/blog/",
@@ -74,43 +75,43 @@ export const PAGES = {
   },
   loewix2mp: {
     path: "/paket-cctv/loewix-2mp/",
-    title: `Paket CCTV Loewix 2MP ColorVu Audio | ${SITE.name}`,
+    title: `Harga Paket CCTV Loewix 2MP ColorVu Audio | ${SITE.name}`,
     description: `Harga paket CCTV Loewix 2MP ColorVu 2 sampai 16 kamera terpasang mulai ${seriesMinPriceFormatted("loewix-2mp")}. Rekam suara, gambar berwarna malam hari, gratis survei. Hubungi kami.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, paket CCTV Loewix 2MP ColorVu Audio terpasang",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-30",
   },
   hilook2mp: {
     path: "/paket-cctv/hilook-2mp/",
-    title: `Paket CCTV HiLook 2MP Full HD | ${SITE.name}`,
+    title: `Harga Paket CCTV HiLook 2MP Full HD | ${SITE.name}`,
     description: `Harga paket CCTV HiLook 2MP Full HD 2 sampai 16 kamera terpasang mulai ${seriesMinPriceFormatted("hilook-2mp")}. Garansi unit 2 tahun, gratis survei Jabodetabek. Hubungi kami via WA.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, paket CCTV HiLook 2MP Full HD terpasang",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-30",
   },
   hikvision2mp: {
     path: "/paket-cctv/hikvision-2mp/",
-    title: `Paket CCTV Hikvision 2MP Full HD | ${SITE.name}`,
+    title: `Harga Paket CCTV Hikvision 2MP Full HD | ${SITE.name}`,
     description: `Harga paket CCTV Hikvision 2MP Full HD 2 sampai 16 kamera terpasang mulai ${seriesMinPriceFormatted("hikvision-2mp")}. Garansi unit 2 tahun, gratis survei Jabodetabek. Tanya kami via WA.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, paket CCTV Hikvision 2MP Full HD terpasang",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-30",
   },
   hilook5mp: {
     path: "/paket-cctv/hilook-5mp/",
-    title: `Paket CCTV HiLook 5MP Ultra HD | ${SITE.name}`,
+    title: `Harga Paket CCTV HiLook 5MP Ultra HD | ${SITE.name}`,
     description: `Harga paket CCTV HiLook 5MP Ultra HD 2 sampai 16 kamera terpasang mulai ${seriesMinPriceFormatted("hilook-5mp")}. Resolusi 3K, garansi 2 tahun, gratis survei Jabodetabek. WA kami.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, paket CCTV HiLook 5MP Ultra HD terpasang",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-30",
   },
   hikvision5mp: {
     path: "/paket-cctv/hikvision-5mp/",
-    title: `Paket CCTV Hikvision 5MP Ultra HD | ${SITE.name}`,
+    title: `Harga Paket CCTV Hikvision 5MP Ultra HD | ${SITE.name}`,
     description: `Harga paket CCTV Hikvision 5MP Ultra HD 2 sampai 16 kamera terpasang mulai ${seriesMinPriceFormatted("hikvision-5mp")}. Resolusi 3K, garansi 2 tahun, gratis survei Jabodetabek. WA kami.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, paket CCTV Hikvision 5MP Ultra HD terpasang",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-30",
   },
   // Tahun di title wajib diganti setiap awal tahun (keputusan pemilik 2026-12-20).
   hargaPasang: {
@@ -119,7 +120,7 @@ export const PAGES = {
     description: `Harga pasang CCTV di Jabodetabek mulai ${MIN_PRICE_FORMATTED}, sudah termasuk kamera, DVR, hard disk, kabel, dan pemasangan. Harga 2 sampai 16 kamera, survei gratis.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, harga pasang CCTV 2 sampai 16 kamera",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-30",
   },
   // Tahun di title wajib diganti setiap awal tahun.
   hargaPasang2Kamera: {
@@ -136,7 +137,15 @@ export const PAGES = {
     description: `Harga pasang CCTV 8 kamera mulai ${LOEWIX_8.priceFormatted}, termasuk perangkat, kabel, dan pemasangan. Bayar setelah pemasangan. Minta survei gratis di Jabodetabek.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, harga pasang CCTV 8 kamera terpasang",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-30",
+  },
+  hargaPasang16Kamera: {
+    path: "/harga-pasang-cctv-16-kamera/",
+    title: `Harga Pasang CCTV 16 Kamera, Termasuk Alat | ${SITE.name}`,
+    description: `Harga pasang CCTV 16 kamera mulai ${LOEWIX_16.priceFormatted}, sudah termasuk alat, kabel, dan pemasangan. DP 50 persen. Minta survei gratis di Jabodetabek via WhatsApp.`,
+    ogImage: "/og/paket.png",
+    ogAlt: "PasangCCTV, harga pasang CCTV 16 kamera terpasang",
+    lastModified: "2026-12-30",
   },
 } as const satisfies Record<string, PageSeo>;
 

@@ -15,7 +15,7 @@ export const metadata = buildMetadata(PAGES.paket);
 const pageUrl = `${SITE.url}${PAGES.paket.path}`;
 
 // Schema JSON-LD halaman paket.
-// Setiap paket yang tampil di tabel menjadi satu Product dengan satu Offer.
+// Halaman ini daftar seri, jadi memakai ItemList. Product ada di halaman tiap seri.
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -34,23 +34,16 @@ const jsonLd = {
         acceptedAnswer: { "@type": "Answer", text: item.answer },
       })),
     },
-    ...SERIES.flatMap((series) =>
-      series.packages.map((pkg) => ({
-        "@type": "Product",
-        name: `Paket CCTV ${series.title} ${pkg.cameras} Kamera`,
-        description: series.hasSpecs
-          ? `Paket ${pkg.cameras} kamera ${series.title}, DVR ${pkg.dvr}, hard disk ${pkg.hdd}, kabel ${pkg.cable}. Sudah termasuk pemasangan.`
-          : `Paket ${pkg.cameras} kamera ${series.title}. Sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP.`,
-        brand: { "@type": "Brand", name: series.brand },
-        offers: {
-          "@type": "Offer",
-          url: `${pageUrl}#${series.id}-${pkg.cameras}-kamera`,
-          price: pkg.price,
-          priceCurrency: "IDR",
-          seller: { "@id": `${SITE.url}/#localbusiness` },
-        },
-      }))
-    ),
+    {
+      "@type": "ItemList",
+      name: "Paket CCTV per seri",
+      itemListElement: SERIES.map((series, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: `Paket CCTV ${series.title}`,
+        url: `${SITE.url}/paket-cctv/${series.id}/`,
+      })),
+    },
   ],
 };
 

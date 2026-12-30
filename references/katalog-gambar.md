@@ -165,7 +165,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 145 | `41-pemasangan-cctv-sekolah-12-kamera-halaman-koridor.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 172 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 146 | `42-jasa-ganti-cctv-lama-bongkar-pasang-kamera.webp` | Kumpulan kamera bekas dan kabel | 1200x675, 119 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 147 | `43-pasang-cctv-ip-camera-dinding-gudang-kabel-rapi.webp` | Kamera di dinding gudang dengan jalur kabel | 1200x675, 29 KB | terpakai (/harga-pasang-cctv-8-kamera/, watermark diganti) | - |
-| 148 | `44-pasang-cctv-gudang-logistik-16-kamera-monitor.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 116 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 148 | `44-pasang-cctv-gudang-logistik-16-kamera-monitor.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 116 KB | terpakai (/harga-pasang-cctv-16-kamera/, 2026-12-30) | - |
 | 149 | `45-instalasi-cctv-gudang-dahua-16-channel.webp` | Perangkat atau rekaman bermerek | 1200x675, 129 KB | tidak cocok (merek di luar daftar terlihat) | - |
 | 150 | `46-pemasangan-cctv-area-gudang-rak-pallet.webp` | Rak gudang dan kipas | 1200x675, 63 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
 | 151 | `47-pasang-cctv-rumah-perumahan-carport-motor.webp` | Orang dalam foto atau rekaman | 1200x675, 165 KB | tidak cocok (orang terlihat) | - |

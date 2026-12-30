@@ -240,9 +240,9 @@ export default function Home() {
                 id="hero-heading"
                 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-white"
               >
-                Jasa Pasang CCTV Jabodetabek
+                Jasa Pasang CCTV Jabodetabek{" "}
                 <br />
-                <span className="text-accent">untuk Rumah, Ruko,</span>
+                <span className="text-accent">untuk Rumah, Ruko,</span>{" "}
                 <br />
                 dan Kantor
               </h1>

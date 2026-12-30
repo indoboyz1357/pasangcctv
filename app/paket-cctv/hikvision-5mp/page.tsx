@@ -33,19 +33,23 @@ const jsonLd = {
         acceptedAnswer: { "@type": "Answer", text: item.answer },
       })),
     },
-    ...HIKVISION_5MP_ITEMIZED.map((item) => ({
+    // Satu seri adalah satu produk. Jumlah kamera menjadi rentang harga.
+    {
       "@type": "Product",
-      name: `Paket CCTV Hikvision 5MP ${item.cameras} Kamera`,
-      description: `Paket ${item.cameras} kamera Hikvision 5MP Ultra HD, ${item.dvr}, hard disk ${item.hdd}, ${item.psu}, kabel ${item.cableMeters}m. Sudah termasuk instalasi teknisi dan garansi ${WARRANTY.hikvision}.`,
+      "@id": `${pageUrl}#produk`,
+      name: "Paket CCTV Hikvision 5MP Ultra HD",
+      description: `Paket Hikvision 5MP Ultra HD untuk 2 sampai 16 kamera. Sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP. Garansi unit ${WARRANTY.hikvision}.`,
       brand: { "@type": "Brand", name: "Hikvision" },
       offers: {
-        "@type": "Offer",
-        url: `${pageUrl}#paket-${item.cameras}-kamera`,
-        price: item.price,
+        "@type": "AggregateOffer",
+        url: pageUrl,
+        lowPrice: Math.min(...HIKVISION_5MP_ITEMIZED.map((item) => item.price)),
+        highPrice: Math.max(...HIKVISION_5MP_ITEMIZED.map((item) => item.price)),
+        offerCount: HIKVISION_5MP_ITEMIZED.length,
         priceCurrency: "IDR",
         seller: { "@id": `${SITE.url}/#localbusiness` },
       },
-    })),
+    },
   ],
 };
 

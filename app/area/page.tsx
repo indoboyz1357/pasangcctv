@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SITE } from "@/content/site";
 import { AREA_FAQ } from "@/content/faq";
-import { AREAS, areaPath } from "@/content/areas";
+import { AREAS } from "@/content/areas";
 import { PAGES, buildMetadata } from "@/content/seo";
 import { ContentFigure } from "@/components/ContentFigure";
 
@@ -95,7 +95,7 @@ export default function AreaLayanan() {
           <h1 className="section-title text-4xl sm:text-5xl">
             Area Pasang CCTV Jabodetabek:
             <br className="hidden sm:block" />
-            <span className="text-accent"> Jangkauan Survei dan Pemasangan Gratis</span>
+            <span className="text-accent"> Jangkauan Layanan dan Survei Gratis</span>
           </h1>
           <p className="mt-4 text-text-secondary leading-relaxed">
             Halaman area pasang CCTV ini memuat peta cakupan wilayah survei dan
@@ -142,13 +142,12 @@ export default function AreaLayanan() {
       <section id="daftar-wilayah" className="section-padding pt-0" aria-labelledby="judul-daftar-wilayah">
         <div className="container-max">
           <h2 id="judul-daftar-wilayah" className="text-2xl font-extrabold text-white">Daftar wilayah layanan</h2>
-          <p className="mt-3 max-w-3xl text-text-secondary">Rincian cakupan tetap tersedia di bawah. Untuk Bekasi, Anda juga bisa membuka pratinjau direktori Kota Bekasi.</p>
+          <p className="mt-3 max-w-3xl text-text-secondary">Rincian cakupan tiap wilayah tersedia di bawah.</p>
           <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {AREAS.map(({ name, slug, description, preview }) => (
+            {AREAS.map(({ name, slug, description }) => (
               <li key={slug} className="card">
                 <h3 className="text-lg font-bold text-white">{name}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-text-secondary">{description}</p>
-                {preview && <Link href={areaPath(slug)} className="mt-3 inline-block text-sm text-accent hover:underline">Pratinjau area {preview.name}</Link>}
               </li>
             ))}
           </ul>
@@ -173,9 +172,8 @@ export default function AreaLayanan() {
                 Kota Tangerang & Tangerang Selatan
               </h3>
               <p className="text-text-secondary text-sm leading-relaxed mb-4">
-                Sebagai lokasi basis operasional kami di Ciledug, teknisi kami memiliki
-                waktu respons tercepat untuk area Tangerang Raya. Kami melayani survei
-                rutin untuk perumahan cluster, ruko, dan tempat usaha di:
+                Kantor kami ada di Ciledug, Kota Tangerang. Kami melayani survei
+                untuk perumahan cluster, ruko, dan tempat usaha di:
               </p>
               <ul className="space-y-1.5 text-sm text-text-secondary">
                 <li className="flex items-start gap-2">

@@ -14,7 +14,9 @@ Tidak ada. Biaya lain selain kabel (misalnya bongkar tembok) tidak ditulis di si
 
 ## E. Fase 1 roadmap URL (ditanyakan 2026-12-20)
 
-Dijawab 2026-12-20 dan dicatat: 1, 2 (`keywords.md`), 3 sampai 5, 8, 11, 15 (`stats.md`), 7 (`claims.md`), 18, 19 (`images.md`). Dilewati pemilik, jangan ditulis: 6, 7, 9, 10. Masih terbuka: 12 (menunda halaman 19), 13 dan 14 (pakai yang sudah ada), 16 (menunda halaman 12), 17 (menunda halaman 20).
+Dijawab 2026-12-20 dan dicatat: 1, 2 (`keywords.md`), 3 sampai 5, 8, 11, 15 (`stats.md`), 7 (`claims.md`), 18, 19 (`images.md`). Dilewati pemilik, jangan ditulis: 6, 7, 9, 10. Masih terbuka: 12 (menunda halaman 19), 13 dan 14 (pakai yang sudah ada), 17 (menunda halaman 20).
+
+Nomor 16 dijawab 2026-12-30: perbedaan yang disebut pemilik adalah garansi, Loewix 1 tahun, HiLook dan Hikvision 2 tahun. Sudah ada di `stats.md`. Jangan menulis perbedaan kualitas lain antar merek.
 
 Halaman yang terdampak: lihat `references/roadmap-url.md` nomor 11 sampai 20. Nomor pertanyaan sama dengan pesan ke pemilik.
 
@@ -100,3 +102,9 @@ Pemilik memilih Kota Bekasi, Bekasi Barat, dan Bekasi Timur. Pengalaman, titik s
 1. Konfirmasi pilot **Kota Bekasi** dan pilih dua kecamatan yang punya bahan berbeda. Usulan awal dari halaman `/area/`: Bekasi Barat dan Bekasi Timur. Jangan mencampur Kota Bekasi dengan Kabupaten Bekasi atau menganggap nama perumahan sebagai kecamatan.
 2. Untuk masing-masing kecamatan, berikan pengalaman atau kebutuhan yang benar-benar ditemui: jenis tempat, tujuan pantauan, kendala atau pertimbangan di lokasi, dan perubahan yang tim sarankan. Tanpa nama pelanggan, alamat lengkap, atau klaim jumlah proyek. Jika hanya satu kecamatan punya data, nyatakan yang satunya belum siap.
 3. Berikan nama file atau nomor katalog foto yang boleh digunakan serta sebutkan lokasi yang boleh ditulis. Untuk halaman kota siapkan empat gambar berbeda; untuk pilot usulkan empat gambar berbeda per halaman kecamatan dengan standar halaman lokal yang sama. Foto umum boleh diusulkan sebagai ilustrasi bila tidak diklaim sebagai proyek setempat. Jangan memakai ulang foto atau foto dengan wajah dan pelat nomor terlihat.
+
+## I. Halaman Ciledug (ditanyakan 2026-12-30)
+
+1. Satu atau dua contoh pekerjaan di Ciledug: jenis bangunan, jumlah kamera, dan alasan titiknya. Tanpa nama pelanggan dan alamat.
+2. Kelurahan di Ciledug yang benar-benar pernah dikerjakan.
+3. Apakah pelanggan boleh datang langsung ke kantor di Paninggilan, dan apa yang bisa dilakukan di sana (konsultasi, lihat barang, klaim garansi)?

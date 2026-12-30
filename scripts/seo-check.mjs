@@ -30,6 +30,7 @@ const pages = [
   { file: "harga-pasang-cctv/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv/", keyword: "harga pasang cctv" },
   { file: "harga-pasang-cctv-2-kamera/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv-2-kamera/", keyword: "harga pasang cctv 2 kamera" },
   { file: "harga-pasang-cctv-8-kamera/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv-8-kamera/", keyword: "harga pasang cctv 8 kamera" },
+  { file: "harga-pasang-cctv-16-kamera/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv-16-kamera/", keyword: "harga pasang cctv 16 kamera" },
 ];
 
 // Bawaan jumlah gambar isi minimal per halaman. Halaman jenis tempat dan area per kota memakai minImages: 4, artikel minImages: 2.

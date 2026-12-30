@@ -33,19 +33,23 @@ const jsonLd = {
         acceptedAnswer: { "@type": "Answer", text: item.answer },
       })),
     },
-    ...LOEWIX_ITEMIZED.map((item) => ({
+    // Satu seri adalah satu produk. Jumlah kamera menjadi rentang harga.
+    {
       "@type": "Product",
-      name: `Paket CCTV Loewix 2MP ColorVu ${item.cameras} Kamera`,
-      description: `Paket ${item.cameras} kamera Loewix 2MP ColorVu audio, ${item.dvr}, hard disk ${item.hdd}, kabel ${item.cableMeters}m. Sudah termasuk pemasangan.`,
+      "@id": `${pageUrl}#produk`,
+      name: "Paket CCTV Loewix 2MP ColorVu Audio",
+      description: `Paket Loewix 2MP ColorVu dengan rekam suara untuk 2 sampai 16 kamera. Sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP. Garansi unit ${WARRANTY.loewix}.`,
       brand: { "@type": "Brand", name: "Loewix" },
       offers: {
-        "@type": "Offer",
-        url: `${pageUrl}#paket-${item.cameras}-kamera`,
-        price: item.price,
+        "@type": "AggregateOffer",
+        url: pageUrl,
+        lowPrice: Math.min(...LOEWIX_ITEMIZED.map((item) => item.price)),
+        highPrice: Math.max(...LOEWIX_ITEMIZED.map((item) => item.price)),
+        offerCount: LOEWIX_ITEMIZED.length,
         priceCurrency: "IDR",
         seller: { "@id": `${SITE.url}/#localbusiness` },
       },
-    })),
+    },
   ],
 };
 

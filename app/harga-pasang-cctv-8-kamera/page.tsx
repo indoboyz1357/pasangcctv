@@ -144,7 +144,7 @@ export default function HargaPasangCCTV8Kamera() {
           <section id="cara-bayar">
             <h2 className={headingStyle}>Bayar setelah pemasangan</h2>
             <div className={copyStyle}>
-              <p>Untuk paket 8 kamera, pembayaran dilakukan setelah pemasangan. Ketentuan ini berlaku untuk ketiga merek. Aturannya berbeda jika Anda memilih paket 9 sampai 16 kamera: uang muka 50 persen, lalu sisanya dibayar setelah pemasangan.</p>
+              <p>Untuk paket 8 kamera, pembayaran dilakukan setelah pemasangan. Ketentuan ini berlaku untuk ketiga merek. Aturannya berbeda jika Anda memilih paket 9 sampai 16 kamera: uang muka 50 persen, lalu sisanya dibayar setelah pemasangan. Contohnya ada di halaman <Link href={PAGES.hargaPasang16Kamera.path} className={linkStyle}>harga pasang CCTV 16 kamera</Link>.</p>
               <p>Kalau sebelum survei Anda sedang membandingkan paket 8 kamera dengan paket di atasnya, perhatikan dua hal yang terpisah: total harga paket dan kapan pembayarannya dilakukan. Perbedaan aturan bayar bukan alasan untuk menambah atau mengurangi titik kamera. Pilih jumlah titik sesuai area yang perlu dipantau, lalu cocokkan ketentuan bayar dengan paket yang Anda ambil.</p>
             </div>
           </section>

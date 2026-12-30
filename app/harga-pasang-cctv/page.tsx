@@ -152,6 +152,10 @@ export default function HargaPasangCCTV() {
                 <Link href="/harga-pasang-cctv-8-kamera/" className="text-accent hover:underline">
                   rincian paket CCTV 8 kamera
                 </Link>
+                . Untuk gudang, pabrik, atau bangunan luas, lihat{" "}
+                <Link href="/harga-pasang-cctv-16-kamera/" className="text-accent hover:underline">
+                  rincian paket CCTV 16 kamera
+                </Link>
                 .
               </p>
             </ScrollReveal>

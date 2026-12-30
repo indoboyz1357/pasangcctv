@@ -16,7 +16,7 @@ export const AREAS: readonly Area[] = [
   {
     name: "Bekasi",
     slug: "bekasi",
-    description: "Pratinjau direktori kecamatan di Kota Bekasi. Cakupan Kabupaten Bekasi tetap tercantum di bawah.",
+    description: "Lihat rincian Kota Bekasi dan Kabupaten Bekasi pada daftar layanan di bawah.",
     preview: {
       name: "Kota Bekasi",
       guideSlugs: ["perbedaan-cctv-2mp-dan-5mp"],

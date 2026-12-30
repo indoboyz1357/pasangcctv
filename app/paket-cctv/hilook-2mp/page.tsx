@@ -33,19 +33,23 @@ const jsonLd = {
         acceptedAnswer: { "@type": "Answer", text: item.answer },
       })),
     },
-    ...HILOOK_2MP_ITEMIZED.map((item) => ({
+    // Satu seri adalah satu produk. Jumlah kamera menjadi rentang harga.
+    {
       "@type": "Product",
-      name: `Paket CCTV HiLook 2MP ${item.cameras} Kamera`,
-      description: `Paket ${item.cameras} kamera HiLook 2MP Full HD, ${item.dvr}, hard disk ${item.hdd}, ${item.psu}, kabel ${item.cableMeters}m. Sudah termasuk instalasi teknisi dan garansi ${WARRANTY.hilook}.`,
+      "@id": `${pageUrl}#produk`,
+      name: "Paket CCTV HiLook 2MP Full HD",
+      description: `Paket HiLook 2MP Full HD untuk 2 sampai 16 kamera. Sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP. Garansi unit ${WARRANTY.hilook}.`,
       brand: { "@type": "Brand", name: "HiLook" },
       offers: {
-        "@type": "Offer",
-        url: `${pageUrl}#paket-${item.cameras}-kamera`,
-        price: item.price,
+        "@type": "AggregateOffer",
+        url: pageUrl,
+        lowPrice: Math.min(...HILOOK_2MP_ITEMIZED.map((item) => item.price)),
+        highPrice: Math.max(...HILOOK_2MP_ITEMIZED.map((item) => item.price)),
+        offerCount: HILOOK_2MP_ITEMIZED.length,
         priceCurrency: "IDR",
         seller: { "@id": `${SITE.url}/#localbusiness` },
       },
-    })),
+    },
   ],
 };
 

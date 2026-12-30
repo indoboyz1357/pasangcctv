@@ -29,7 +29,6 @@ Setiap anchor dipakai satu kali per halaman. Perbarui file ini setiap kali menam
 
 | Halaman asal | Anchor | Tujuan |
 |---|---|---|
-| /area/ | Pratinjau area Kota Bekasi | /area/bekasi/ |
 | /area/bekasi/ | Bekasi Barat | /area/bekasi/bekasi-barat/ |
 | /area/bekasi/ | Bekasi Timur | /area/bekasi/bekasi-timur/ |
 | /area/bekasi/ dan kedua kecamatan | cakupan layanan Jabodetabek | /area/ |
@@ -126,6 +125,20 @@ Bagian ini baru memuat anchor yang ditambahkan pada 2026-12-20. Anchor lama di h
 | /harga-pasang-cctv-8-kamera/ | rincian paket Loewix 2MP | /paket-cctv/loewix-2mp/ |
 | /harga-pasang-cctv-8-kamera/ | area survei pasang CCTV | /area/ |
 | /harga-pasang-cctv-8-kamera/ | hubungi tim kami | /kontak/ |
+
+## Harga pasang CCTV 16 kamera (/harga-pasang-cctv-16-kamera/)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /harga-pasang-cctv/ | rincian paket CCTV 16 kamera | /harga-pasang-cctv-16-kamera/ |
+| /harga-pasang-cctv-8-kamera/ | harga pasang CCTV 16 kamera | /harga-pasang-cctv-16-kamera/ |
+| /harga-pasang-cctv-16-kamera/ | harga pasang CCTV 8 kamera | /harga-pasang-cctv-8-kamera/ |
+| /harga-pasang-cctv-16-kamera/ | harga untuk jumlah kamera lain | /harga-pasang-cctv/ |
+| /harga-pasang-cctv-16-kamera/ | rincian paket Loewix 2MP | /paket-cctv/loewix-2mp/ |
+| /harga-pasang-cctv-16-kamera/ | area survei pasang CCTV | /area/ |
+| /harga-pasang-cctv-16-kamera/ | Jadwalkan survei | /kontak/ |
+
+Catatan 2026-12-30: tautan dari /area/ ke pratinjau Kota Bekasi dilepas sampai halaman itu siap diindeks.
 
 ## Aturan
 - Dari beranda ke paket: anchor memakai variasi "paket cctv". Dari paket ke beranda: anchor memakai variasi "pasang cctv".

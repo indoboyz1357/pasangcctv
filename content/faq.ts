@@ -179,9 +179,9 @@ export const AREA_FAQ: FaqItem[] = [
       "Tidak ada. Survei lokasi gratis tanpa biaya transport tambahan untuk seluruh area Jabodetabek, mulai dari perumahan di Bogor hingga kawasan industri Cikarang.",
   },
   {
-    question: "Berapa lama teknisi bisa datang ke lokasi setelah kami menghubungi?",
+    question: "Bagaimana menentukan jadwal kunjungan teknisi?",
     answer:
-      `Waktu kunjungan teknisi disepakati bersama melalui WhatsApp di ${CONTACT.phone}. Untuk sebagian besar wilayah Jabodetabek, survei dapat dijadwalkan pada hari yang sama atau hari berikutnya.`,
+      `Waktu kunjungan disepakati bersama melalui WhatsApp di ${CONTACT.phone}. Sebutkan lokasi dan waktu yang Anda inginkan, lalu kami cocokkan dengan jadwal teknisi.`,
   },
   {
     question: "Bagaimana jika jalur kabel di rumah melebihi kuota bawaan paket?",
@@ -408,5 +408,28 @@ export const EIGHT_CAMERA_FAQ: FaqItem[] = [
   {
     question: "Berapa jumlah kamera yang tepat untuk ruko atau kantor?",
     answer: "Acuan kami untuk ruko dua lantai adalah 4 kamera, sedangkan kantor 6 sampai 8 kamera. Jumlah yang tepat bisa dibahas saat survei lokasi.",
+  },
+];
+
+export const SIXTEEN_CAMERA_FAQ: FaqItem[] = [
+  {
+    question: "Apa yang termasuk dalam paket CCTV?",
+    answer: "Harga paket sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP. Ini berlaku untuk kelima seri di tabel.",
+  },
+  {
+    question: "Bagaimana cara pembayaran?",
+    answer: "Paket 16 kamera memakai uang muka 50 persen. Sisanya dibayar setelah pemasangan. Ketentuan ini berlaku untuk Loewix, HiLook, dan Hikvision.",
+  },
+  {
+    question: "Berapa biaya kabel di luar paket?",
+    answer: `Kabel coaxial RG59+P di luar jatah paket dikenakan ${coaxial.priceFormatted} per meter. Untuk paket Loewix 16 kamera, jatah kabelnya ${getPackage("loewix-2mp", 16).cable}.`,
+  },
+  {
+    question: "Apakah survei lokasi gratis?",
+    answer: "Ya. Survei lokasi gratis untuk wilayah Jabodetabek, termasuk untuk gudang dan pabrik.",
+  },
+  {
+    question: "Berapa lama garansi kamera CCTV?",
+    answer: "Garansi unit Loewix 1 tahun, sedangkan HiLook dan Hikvision 2 tahun. Pemasangan oleh tim kami bergaransi 3 bulan.",
   },
 ];
