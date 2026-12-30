@@ -34,13 +34,13 @@ const PACKAGE_LINKS = [
   {
     href: "/paket-cctv/hilook-5mp/",
     title: "HiLook 5MP Ultra HD",
-    desc: "2–16 kamera, resolusi 3K super tajam",
+    desc: "2–16 kamera, untuk area lebih luas",
     highlight: false,
   },
   {
     href: "/paket-cctv/hikvision-5mp/",
     title: "Hikvision 5MP Ultra HD",
-    desc: "2–16 kamera, kualitas visual maksimal",
+    desc: "2–16 kamera, garansi 2 tahun",
     highlight: false,
   },
 ];

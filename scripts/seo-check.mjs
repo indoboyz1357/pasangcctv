@@ -45,6 +45,10 @@ const pages = [
   { file: "blog/cctv-tanpa-internet/index.html", url: "https://pasangcctv.my.id/blog/cctv-tanpa-internet/", keyword: "cctv tanpa internet", minImages: 2 },
   { file: "blog/penyebab-gambar-cctv-buram/index.html", url: "https://pasangcctv.my.id/blog/penyebab-gambar-cctv-buram/", keyword: "gambar cctv buram", minImages: 2 },
   { file: "blog/cctv-wifi-vs-kabel/index.html", url: "https://pasangcctv.my.id/blog/cctv-wifi-vs-kabel/", keyword: "cctv wifi vs kabel", minImages: 2 },
+  { file: "jasa-pasang-cctv-ciledug/index.html", url: "https://pasangcctv.my.id/jasa-pasang-cctv-ciledug/", keyword: "jasa pasang cctv ciledug", minImages: 4 },
+  { file: "jasa-service-cctv/index.html", url: "https://pasangcctv.my.id/jasa-service-cctv/", keyword: "jasa service cctv", minImages: 2 },
+  { file: "tambah-kamera-cctv/index.html", url: "https://pasangcctv.my.id/tambah-kamera-cctv/", keyword: "tambah kamera cctv", minImages: 2 },
+  { file: "pindah-lokasi-cctv/index.html", url: "https://pasangcctv.my.id/pindah-lokasi-cctv/", keyword: "jasa pindah kamera cctv", minImages: 2 },
 ];
 
 // Bawaan jumlah gambar isi minimal per halaman. Halaman jenis tempat dan area per kota memakai minImages: 4, artikel minImages: 2.

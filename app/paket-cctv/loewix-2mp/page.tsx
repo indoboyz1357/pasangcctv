@@ -118,11 +118,9 @@ export default function Loewix2mpPage() {
             DC, kabel coaxial, jasa pemasangan, hingga setting pemantauan ke smartphone Anda.
           </p>
           <p className="mt-3 text-text-secondary leading-relaxed">
-            Seri Loewix 2MP unggul berkat dua fitur eksklusif yang tidak ditemukan pada kamera
-            konvensional sekelasnya: pertama, teknologi <strong className="text-white">ColorVu 24 jam</strong> yang
-            mempertahankan rekaman berwarna terang bahkan di kondisi minim cahaya; kedua,
-            kemampuan <strong className="text-white">1-Way Audio</strong> melalui mikrofon built-in pada setiap
-            unit kamera untuk merekam suara satu arah secara jernih langsung ke hard disk DVR.
+            Ada dua hal yang membedakan seri Loewix 2MP dari seri lain di situs ini. Pertama, <strong className="text-white">ColorVu 24 jam</strong> yang
+            membuat rekaman tetap berwarna di malam hari. Kedua, <strong className="text-white">1-Way Audio</strong> melalui mikrofon built-in pada setiap
+            unit kamera yang merekam suara satu arah ke hard disk DVR.
           </p>
           <p className="mt-3 text-sm text-text-secondary">
             Ingin membandingkan dengan seri lain? Lihat{" "}
@@ -237,13 +235,11 @@ export default function Loewix2mpPage() {
         <div className="container-max max-w-3xl">
           <ScrollReveal>
             <h2 className="text-2xl font-extrabold text-white mb-4">
-              Keunggulan kamera Loewix 2MP ColorVu untuk hunian dan usaha
+              Fitur kamera Loewix 2MP ColorVu
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed">
               <p>
-                Kamera Loewix 2MP ColorVu dirancang untuk mengatasi kelemahan utama kamera
-                pengawas konvensional. Berikut dua fitur pembeda utama yang menjadikannya
-                pilihan favorit pelanggan di Jabodetabek:
+                Kamera Loewix 2MP ColorVu punya dua fitur berikut:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
@@ -284,12 +280,7 @@ export default function Loewix2mpPage() {
                 lebih lama sebelum tertimpa secara otomatis.
               </p>
               <p>
-                Kombinasi ColorVu dan 1-Way Audio menjadikan kamera Loewix 2MP sebagai
-                solusi pengawasan yang lebih informatif dibanding kamera standar: rekaman
-                video tidak hanya memperlihatkan <em>apa</em> yang terjadi, tetapi juga
-                merekam <em>percakapan atau suara</em> yang berlangsung di lokasi tersebut.
-                Hal ini sangat membantu saat memutar ulang rekaman untuk keperluan investigasi
-                atau konfirmasi kejadian.
+                Karena suaranya ikut terekam, beri tahu orang yang bekerja atau tinggal di sana. Kalau ada ruangan yang percakapannya tidak perlu direkam, sampaikan saat survei.
               </p>
             </div>
           </ScrollReveal>
@@ -354,7 +345,7 @@ export default function Loewix2mpPage() {
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed text-sm">
               <p>
-                Kami mengutamakan keamanan dan kenyamanan transaksi Anda:
+                Ini ketentuan yang berlaku untuk semua paket Loewix 2MP:
               </p>
 
               <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-3">
@@ -375,14 +366,13 @@ export default function Loewix2mpPage() {
                 <p>
                   Setiap paket sudah menyertakan kuota kabel coaxial RG59 plus power yang cukup
                   (misalnya 80 meter pada paket 4 kamera). Jika denah bangunan Anda memanjang dan
-                  membutuhkan kabel tambahan di atas jatah paket, kelebihannya dikenakan biaya
-                  transparan sebesar {coaxial.priceFormatted} per meter.
+                  membutuhkan kabel tambahan di atas jatah paket, kelebihannya dihitung {coaxial.priceFormatted} per meter.
                 </p>
               </div>
 
               <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-3">
                 <h3 className="font-bold text-white text-base">
-                  Sistem Pembayaran Aman
+                  Cara pembayaran
                 </h3>
                 <p>
                   Untuk paket 2 sampai 8 kamera, Anda baru membayar setelah seluruh kamera

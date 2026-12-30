@@ -198,6 +198,38 @@ export const PAGES = {
     ogAlt: "PasangCCTV, survei lokasi CCTV gratis di Jabodetabek",
     lastModified: "2026-12-30",
   },
+  areaCiledug: {
+    path: "/jasa-pasang-cctv-ciledug/",
+    title: `Jasa Pasang CCTV Ciledug, Survei Gratis | ${SITE.name}`,
+    description: `Jasa pasang CCTV Ciledug dengan kantor di Paninggilan. Paket 2 kamera mulai ${MIN_PRICE_FORMATTED} terpasang, survei gratis tanpa wajib pesan. Tanya via WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV di Ciledug",
+    lastModified: "2026-12-30",
+  },
+  service: {
+    path: "/jasa-service-cctv/",
+    title: `Jasa Service CCTV Jabodetabek: Kamera dan DVR | ${SITE.name}`,
+    description: "Jasa service CCTV di Jabodetabek untuk kamera mati, gambar bergaris, DVR tidak merekam, dan gagal dibuka di HP. Kirim foto layarnya lewat WhatsApp.",
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa service CCTV di Jabodetabek",
+    lastModified: "2026-12-30",
+  },
+  tambahKamera: {
+    path: "/tambah-kamera-cctv/",
+    title: `Tambah Kamera CCTV: Cek DVR dan Biayanya | ${SITE.name}`,
+    description: "Tambah kamera CCTV tanpa ganti semua perangkat. Cek kanal kosong, kecocokan DVR, dan ongkos pasang per kamera di Jabodetabek. Kirim foto DVR Anda.",
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, tambah kamera CCTV di Jabodetabek",
+    lastModified: "2026-12-30",
+  },
+  pindahKamera: {
+    path: "/pindah-lokasi-cctv/",
+    title: `Jasa Pindah Kamera CCTV di Jabodetabek | ${SITE.name}`,
+    description: "Jasa pindah kamera CCTV di Jabodetabek: geser titik di tempat yang sama atau bongkar pasang ke rumah baru. Minta penawaran lewat WhatsApp sekarang.",
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pindah kamera CCTV di Jabodetabek",
+    lastModified: "2026-12-30",
+  },
 } as const satisfies Record<string, PageSeo>;
 
 export function buildMetadata(page: PageSeo): Metadata {

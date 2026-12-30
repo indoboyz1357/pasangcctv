@@ -115,14 +115,11 @@ export default function Hilook2mpPage() {
             2 hingga 16 titik kamera untuk bangunan rumah tinggal, ruko pertokoan, kantor operasional,
             maupun area pergudangan di kawasan Jabodetabek. Seluruh banderol harga yang tertera
             sudah meliputi perangkat kamera indoor dome dan outdoor bullet, mesin perekam DVR, hard disk,
-            central power supply, konektor BNC dan DC, supporting device, kabel CCTV, jasa instalasi rapi,
+            central power supply, konektor BNC dan DC, supporting device, kabel CCTV, jasa pemasangan,
             hingga pengaturan pemantauan online ke smartphone Anda.
           </p>
           <p className="mt-3 text-text-secondary leading-relaxed">
-            HiLook adalah lini produk resmi di bawah naungan pabrikan Hikvision. Seri ini sangat
-            populer bagi pemilik properti yang menginginkan
-            kejernihan sensor 1080p serta perlindungan garansi unit selama {WARRANTY.hilook} dengan
-            anggaran investasi yang tetap ramah di kantong.
+            HiLook adalah merek di bawah Hikvision. Resolusinya 1080p dengan garansi unit {WARRANTY.hilook}. Harganya berada di antara Loewix 2MP dan Hikvision 2MP.
           </p>
           <p className="mt-3 text-sm text-text-secondary">
             Ingin melihat seri lain dengan fitur rekam suara bawaan? Kunjungi halaman{" "}
@@ -237,44 +234,35 @@ export default function Hilook2mpPage() {
         <div className="container-max max-w-3xl">
           <ScrollReveal>
             <h2 className="text-2xl font-extrabold text-white mb-4">
-              Karakteristik dan keunggulan kamera pengawas HiLook 2MP
+              Yang perlu diketahui tentang kamera HiLook 2MP
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed">
               <p>
-                HiLook hadir sebagai jawaban bagi pelanggan yang menginginkan kamera bermutu
-                tinggi dengan keandalan operasional tanpa henti 24 jam sehari. Mengadopsi teknologi
-                dari induk perusahaannya, Hikvision, seri ini membawa sejumlah kelebihan mendasar:
+                Dua hal ini yang paling sering ditanyakan sebelum memilih HiLook:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
                   <h3 className="font-bold text-white text-base">
-                    Sensor EXIR Infrared Malam Hari
+                    Rekaman di malam hari
                   </h3>
                   <p className="text-sm">
-                    Teknologi infra-red EXIR pada kamera outdoor bullet HiLook menghasilkan sebaran
-                    cahaya inframerah yang rata dan jauh ke depan tanpa efek silau di tengah frame,
-                    sehingga lingkungan gelap gulita tetap tertangkap tajam dan jelas.
+                    Tanyakan model kameranya saat memesan, karena cara merekam di malam hari bisa berbeda antar model. Kalau gambar berwarna di malam hari penting bagi Anda, bandingkan dengan Loewix ColorVu.
                   </p>
                 </div>
 
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
                   <h3 className="font-bold text-white text-base">
-                    Daya Tahan Fisik Standar Pabrikan
+                    Kamera untuk luar ruangan
                   </h3>
                   <p className="text-sm">
-                    Kamera outdoor HiLook memiliki peringkat proteksi tahan air hujan dan debu panas.
-                    Casing kokoh menjamin perangkat tahan terhadap cuaca ekstrem tropis Jabodetabek
-                    untuk perlindungan aset jangka panjang.
+                    Paket ini berisi kamera indoor dan outdoor. Pakai kamera outdoor untuk pagar, carport, dan dinding luar. Sambungan kabelnya tetap perlu dilindungi dari air.
                   </p>
                 </div>
               </div>
 
               <p>
-                Resolusi 2MP Full HD 1080p memberikan jarak pengenalan wajah dan plat kendaraan yang
-                cukup tajam hingga radius 10 meter. Selain itu, manajemen kompresi video pada mesin DVR
-                HiLook membuat penyimpanan rekaman di hard disk menjadi sangat efisien, sehingga rekaman
-                beberapa minggu ke belakang tetap tersimpan aman.
+                Resolusi 2MP Full HD 1080p jernih sampai sekitar 10 meter ke depan, menurut perkiraan kami di lapangan. Rekaman 2MP juga memakai ruang hard disk lebih sedikit daripada 5MP. Untuk halaman yang panjang, pertimbangkan seri 5MP.
               </p>
             </div>
           </ScrollReveal>
@@ -291,7 +279,7 @@ export default function Hilook2mpPage() {
             <div className="space-y-4 text-text-secondary leading-relaxed">
               <p>
                 Banyak calon pelanggan menanyakan perbedaan mendasar antara kedua seri 2MP ini.
-                Keduanya memiliki keunggulan spesifik sesuai kebutuhan pengawasan Anda:
+                Ringkasannya seperti ini:
               </p>
 
               <div className="border border-border rounded-lg overflow-hidden my-4 bg-surface text-sm">
@@ -300,10 +288,10 @@ export default function Hilook2mpPage() {
                     <span className="text-accent font-bold text-base block">HiLook 2MP</span>
                     <p className="text-white font-medium">Fokus: Ketahanan perangkat & reputasi merek</p>
                     <ul className="space-y-1.5 text-xs text-text-secondary pt-2">
-                      <li>• Garansi unit 2 tahun penuh</li>
-                      <li>• Sub-brand resmi Hikvision</li>
-                      <li>• Penerangan malam infra-red EXIR</li>
-                      <li>• Cocok untuk area outdoor keras dan kantor resmi</li>
+                      <li>• Garansi unit 2 tahun</li>
+                      <li>• Merek di bawah Hikvision</li>
+                      <li>• Harga lebih tinggi dari Loewix 2MP</li>
+                      <li>• Cocok kalau garansi lebih panjang yang Anda cari</li>
                     </ul>
                   </div>
                   <div className="p-5 space-y-2 bg-bg/40">
@@ -320,8 +308,7 @@ export default function Hilook2mpPage() {
               </div>
 
               <p className="text-sm">
-                Jika target utama Anda adalah garansi lebih panjang (2 tahun) dan nama besar Hikvision,
-                HiLook adalah pilihan terbaik. Bila Anda lebih memprioritaskan rekaman berwarna saat malam
+                Kalau garansi 2 tahun lebih penting bagi Anda, pilih HiLook. Bila Anda lebih memprioritaskan rekaman berwarna saat malam
                 serta suara percakapan di area pintu masuk, pertimbangkan seri Loewix ColorVu.
               </p>
             </div>
@@ -334,7 +321,7 @@ export default function Hilook2mpPage() {
         <div className="container-max max-w-3xl">
           <ScrollReveal>
             <h2 className="text-2xl font-extrabold text-white mb-4">
-              Rekomendasi jumlah kamera untuk efektivitas keamanan
+              Berapa kamera yang Anda butuhkan
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed">
               <p>
@@ -386,29 +373,27 @@ export default function Hilook2mpPage() {
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed text-sm">
               <p>
-                Kami menjalankan prosedur kerja yang transparan tanpa biaya tersembunyi:
+                Ini ketentuan yang berlaku untuk semua paket HiLook 2MP:
               </p>
 
               <div className="bg-surface p-5 rounded-lg border border-border space-y-3">
                 <h3 className="font-bold text-white text-base">
-                  Garansi Unit 2 Tahun Penuh
+                  Garansi unit 2 tahun
                 </h3>
                 <p>
                   Unit kamera dan mesin DVR HiLook pada paket ini dilindungi garansi selama 2 tahun.
-                  Bila ditemukan kerusakan cacat pabrik atau gangguan fungsi selama masa garansi, tim
-                  kami siap membantu penanganan servis hingga tuntas.
+                  Bila ditemukan kerusakan cacat pabrik atau gangguan fungsi selama masa garansi, hubungi kami untuk pengecekan.
                 </p>
               </div>
 
               <div className="bg-surface p-5 rounded-lg border border-border space-y-3">
                 <h3 className="font-bold text-white text-base">
-                  Kabel Coaxial Ekstra Transparan
+                  Kabel di luar jatah paket
                 </h3>
                 <p>
                   Setiap paket telah dilengkapi jatah kabel coaxial RG59 plus power yang cukup panjang
                   (misal 80 meter untuk paket 4 titik). Apabila denah lokasi Anda berukuran luas dan
-                  memerlukan tarikan kabel melebihi batas jatah paket, kelebihannya dihitung secara
-                  transparan sebesar {coaxial.priceFormatted} per meter.
+                  memerlukan tarikan kabel melebihi batas jatah paket, kelebihannya dihitung {coaxial.priceFormatted} per meter.
                 </p>
               </div>
 
@@ -436,7 +421,7 @@ export default function Hilook2mpPage() {
               Kapan Anda sebaiknya tidak membeli paket CCTV kabel ini?
             </h2>
             <p className="text-text-secondary leading-relaxed mb-4 text-sm">
-              Kami selalu mengutamakan kejujuran solusi bagi kebutuhan setiap pemilik properti:
+              Tidak semua tempat butuh sistem kabel dengan DVR:
             </p>
             <div className="space-y-3 text-text-secondary leading-relaxed text-sm">
               <p>
@@ -447,8 +432,7 @@ export default function Hilook2mpPage() {
               </p>
               <p>
                 Namun, bila tujuan Anda adalah sistem pengawasan permanen yang tahan lama, tidak membebani
-                bandwidth WiFi rumah, serta memiliki rekaman fisik terlindungi di dalam brankas DVR, maka
-                instalasi kabel terstruktur dari HiLook ini adalah solusi yang tepat dan bernilai jangka panjang.
+                bandwidth WiFi rumah, serta memiliki rekaman fisik terlindungi di dalam brankas DVR, paket kabel ini lebih cocok.
               </p>
             </div>
           </ScrollReveal>

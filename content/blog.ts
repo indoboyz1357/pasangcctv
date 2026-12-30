@@ -549,6 +549,7 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Membersihkan lensa, memotong ranting, dan mengubah pengaturan aplikasi tidak perlu teknisi. Kerjakan itu dulu. Matikan listrik kamera sebelum menyentuh sambungannya, dan jangan memanjat sendirian.",
           "Minta bantuan kalau air masuk ke kamera, kabel di dalam dinding bermasalah, atau titiknya terlalu tinggi. Gambar CCTV buram tidak otomatis berarti kamera harus diganti. Kalau pemasangannya masih dalam masa garansi, hubungi pemasangnya lebih dulu.",
         ],
+        links: [{ href: "/jasa-service-cctv/", label: "Jasa service CCTV kami" }],
       },
     ],
     faq: [

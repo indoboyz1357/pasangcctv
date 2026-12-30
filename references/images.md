@@ -248,3 +248,21 @@ Enam foto pekerjaan, 800x450. Keterangan hanya menyebut yang terlihat di foto. W
 | `monitor-cctv-taman-dan-kolam-saat-dicek.webp` | `24-pemasangan-cctv-area-kolam-renang-taman.webp` |
 | `sudut-kamera-teras-dan-pagar-rumah.webp` | `WhatsApp Image 2018-10-12 at 03.42.39.webp` |
 | `sudut-kamera-dapur-terhalang-barang-tinggi.webp` | `01-hasil-pasang-cctv-dapur-restoran.webp` |
+
+
+## Ciledug dan tiga halaman layanan (2026-12-30)
+
+Foto Ciledug dipotong supaya dua orang di foto tidak tampil. Foto lain di halaman itu diberi keterangan bukan dari Ciledug.
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `monitor-dan-perekam-cctv-pekerjaan-ciledug.webp` | `foto jasa pasang cctv ciledug.webp` | /jasa-pasang-cctv-ciledug/ |
+| `rekaman-cctv-jalan-lingkungan-dan-gang.webp` | `berbagai jenis kabel cctv.webp` | /jasa-pasang-cctv-ciledug/ |
+| `monitor-cctv-jalan-dan-halaman-bangunan.webp` | `03-pemasangan-cctv-16-kamera-hikvision.webp` | /jasa-pasang-cctv-ciledug/ |
+| `monitor-cctv-rumah-banyak-ruangan.webp` | `Crisp 16-Tile CCTV Monitor Display.webp` | /jasa-pasang-cctv-ciledug/ |
+| `kamera-cctv-lama-hasil-bongkaran.webp` | `42-jasa-ganti-cctv-lama-bongkar-pasang-kamera.webp` | /jasa-service-cctv/ |
+| `rekaman-cctv-dengan-warna-tidak-normal.webp` | `hasil gambar cctv bergelombang.webp` | /jasa-service-cctv/ |
+| `monitor-cctv-dua-kamera-dua-kanal-kosong.webp` | `rincian biaya listrik cctv per bulan.webp` | /tambah-kamera-cctv/ |
+| `monitor-cctv-12-kamera-4-kanal-kosong.webp` | `05-instalasi-cctv-12-kamera-hikvision-nvr.webp` | /tambah-kamera-cctv/ |
+| `memasang-ulang-kamera-di-balok-kayu.webp` | `proses jasa pasang cctv kuningan.webp` | /pindah-lokasi-cctv/ |
+| `ilustrasi-perangkat-cctv-yang-ikut-dipindah.webp` | `Security_camera_system_installat…_2b47add1.webp` | /pindah-lokasi-cctv/ |

@@ -31,8 +31,12 @@ Pemilik 2026-12-30: halaman boleh dikerjakan beberapa sekaligus, tanpa brief. Pa
 | 89 | /blog/kabel-cctv-coaxial-vs-utp/ | kabel cctv coaxial vs utp | selesai, di-push 2026-12-30 (commit a111eca) |
 | 91 | /blog/cctv-malam-hari/ | cctv malam hari | selesai, di-push 2026-12-30 (commit a111eca) |
 | 77, 78 | /blog/cctv-indoor-dan-outdoor/ | cctv indoor dan outdoor | selesai, di-push 2026-12-30 (commit a111eca) |
-| 82 | /blog/cara-memilih-jasa-pasang-cctv/ | cara memilih jasa pasang cctv | selesai (belum commit) 2026-12-30 |
-| 94 | /blog/persiapan-sebelum-pasang-cctv/ | persiapan sebelum pasang cctv | selesai (belum commit) 2026-12-30 |
-| 93 | /blog/cctv-tanpa-internet/ | cctv tanpa internet | selesai (belum commit) 2026-12-30 |
-| 92 | /blog/penyebab-gambar-cctv-buram/ | gambar cctv buram | selesai (belum commit) 2026-12-30 |
-| 98 | /blog/cctv-wifi-vs-kabel/ | cctv wifi vs kabel | selesai (belum commit) 2026-12-30 |
+| 82 | /blog/cara-memilih-jasa-pasang-cctv/ | cara memilih jasa pasang cctv | selesai, di-push 2026-12-30 (commit 29bf5c2) |
+| 94 | /blog/persiapan-sebelum-pasang-cctv/ | persiapan sebelum pasang cctv | selesai, di-push 2026-12-30 (commit 29bf5c2) |
+| 93 | /blog/cctv-tanpa-internet/ | cctv tanpa internet | selesai, di-push 2026-12-30 (commit 29bf5c2) |
+| 92 | /blog/penyebab-gambar-cctv-buram/ | gambar cctv buram | selesai, di-push 2026-12-30 (commit 29bf5c2) |
+| 98 | /blog/cctv-wifi-vs-kabel/ | cctv wifi vs kabel | selesai, di-push 2026-12-30 (commit 29bf5c2) |
+| 34 | /jasa-pasang-cctv-ciledug/ | jasa pasang cctv ciledug | selesai (belum commit) 2026-12-30. Pemilik minta memakai foto yang ada |
+| 49 | /jasa-service-cctv/ | jasa service cctv | selesai (belum commit) 2026-12-30 |
+| 50 | /tambah-kamera-cctv/ | tambah kamera cctv | selesai (belum commit) 2026-12-30 |
+| 51 | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | selesai (belum commit) 2026-12-30 |

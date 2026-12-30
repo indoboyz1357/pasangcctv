@@ -229,6 +229,17 @@ Beranda menautkan semua halaman harga, paket, jenis tempat, survei, area, dan ti
 
 Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan bagian artikel terbaru di beranda.
 
+## Ciledug dan layanan (2026-12-30)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /, /area/, /kontak/ | Ciledug | /jasa-pasang-cctv-ciledug/ |
+| /, /jasa-pasang-cctv-ciledug/, /pindah-lokasi-cctv/ | servis CCTV | /jasa-service-cctv/ |
+| /blog/penyebab-gambar-cctv-buram/ | Jasa service CCTV kami | /jasa-service-cctv/ |
+| /, /jasa-pasang-cctv-ciledug/ | tambah kamera | /tambah-kamera-cctv/ |
+| /harga-pasang-cctv/ | cara tambah kamera CCTV | /tambah-kamera-cctv/ |
+| /, /jasa-pasang-cctv-ciledug/ | pindah kamera | /pindah-lokasi-cctv/ |
+
 Catatan 2026-12-30: tautan dari /area/ ke pratinjau Kota Bekasi dilepas sampai halaman itu siap diindeks.
 
 ## Aturan

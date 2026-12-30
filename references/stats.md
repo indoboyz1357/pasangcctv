@@ -20,6 +20,8 @@ Terakhir diperbarui: 2026-12-20 (harga semua paket berubah, lihat "Riwayat harga
 - Semua paket "terima beres": harga sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP. Frasa "terima beres" sendiri tidak dipakai di teks situs (lihat voice.md).
 - Rekomendasi jumlah kamera di halaman paket (rumah satu lantai 2 sampai 4, rumah dua lantai 4 sampai 8, ruko dua lantai 4, kantor 6 sampai 8) disetujui pemilik 2026-10-31.
 
+- Layanan selain pasang baru: servis CCTV, tambah kamera, dan pindah kamera (dikonfirmasi pemilik 2026-12-30). Tarif servis, tarif kunjungan, dan tarif pindah kamera belum diberikan, jadi jangan ditulis angkanya.
+
 ## Pengalaman (dinyatakan pemilik 2026-10-31)
 - Tim PasangCCTV bekerja sejak 2020.
 - Jenis proyek yang pernah dikerjakan: skala lingkungan RW, instansi pemerintah dan kementerian, hotel, proyek dengan kabel fiber optik point to point, kamera thermal PTZ, DarkFighter dengan heat detector dan alarm di pabrik minyak goreng di Bekasi.

@@ -116,12 +116,9 @@ export default function Hikvision5mpPage() {
             pengaturan pemantauan online ke smartphone Anda.
           </p>
           <p className="mt-3 text-text-secondary leading-relaxed">
-            Hikvision adalah produsen perangkat keamanan dan pengawas video nomor satu di dunia
-            yang digunakan secara luas pada perbankan, bandara, instansi pemerintah, dan pusat
-            perbelanjaan. Seri 5MP membawa resolusi{" "}
+            Ini seri dengan harga paling tinggi di situs kami. Seri 5MP membawa resolusi{" "}
             <strong className="text-white">2,5 kali lebih tinggi dari 2MP Full HD</strong>, sehingga
-            detail rekaman seperti nomor plat kendaraan dan wajah dapat dikenali lebih jauh dan
-            lebih akurat. Seluruh komponen pada paket ini dilindungi garansi unit selama {WARRANTY.hikvision}.
+            rekaman yang diperbesar menyimpan lebih banyak detail. Seluruh komponen pada paket ini dilindungi garansi unit selama {WARRANTY.hikvision}.
           </p>
           <p className="mt-3 text-sm text-text-secondary">
             Ingin membandingkan dengan seri 2MP? Kunjungi halaman{" "}
@@ -214,57 +211,47 @@ export default function Hikvision5mpPage() {
         <div className="container-max max-w-3xl">
           <ScrollReveal>
             <h2 className="text-2xl font-extrabold text-white mb-4">
-              Keunggulan kamera Hikvision 5MP untuk pengawasan area luas
+              Kamera Hikvision 5MP untuk area yang luas
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed">
               <p>
-                Hikvision 5MP menggabungkan reputasi merek nomor satu dunia dengan resolusi
-                tinggi yang cocok untuk identifikasi jarak jauh. Berikut keunggulan utamanya:
+                Ini yang perlu Anda pertimbangkan sebelum memilih seri ini:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
                   <h3 className="font-bold text-white text-base">Resolusi 5MP Ultra HD (3K)</h3>
                   <p className="text-sm">
-                    Resolusi 2960 x 1665 piksel menghasilkan sekitar 2,5 kali lebih banyak detail
-                    dibanding 2MP Full HD. Identifikasi nomor plat kendaraan, wajah tamu, dan
-                    detail aktivitas dapat dilakukan lebih akurat dari rekaman DVR.
+                    Resolusi 2960 x 1665 piksel menghasilkan sekitar 2,5 kali jumlah piksel 2MP Full HD. Hasilnya tetap bergantung pada jarak, sudut, dan cahaya.
                   </p>
                 </div>
 
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
-                  <h3 className="font-bold text-white text-base">Merek Nomor 1 Dunia</h3>
+                  <h3 className="font-bold text-white text-base">Jarak pandang</h3>
                   <p className="text-sm">
-                    Hikvision digunakan secara luas oleh institusi keuangan, bandara internasional,
-                    dan pemerintah di lebih dari 180 negara. Reputasi ini menjamin kualitas sensor,
-                    keandalan komponen, dan dukungan ekosistem jangka panjang.
+                    Menurut perkiraan kami di lapangan, kamera 5MP jernih sampai sekitar 15 sampai 20 meter ke depan. Kamera 2MP sekitar 10 meter.
                   </p>
                 </div>
 
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
-                  <h3 className="font-bold text-white text-base">Infrared EXIR Malam Hari</h3>
+                  <h3 className="font-bold text-white text-base">Rekaman di malam hari</h3>
                   <p className="text-sm">
-                    Teknologi EXIR pada kamera outdoor bullet Hikvision 5MP menghasilkan penerangan
-                    infrared yang merata ke seluruh frame tanpa efek silau di tengah, sehingga
-                    rekaman malam hari tetap jernih dan seimbang.
+                    Resolusi tinggi tidak otomatis membuat rekaman malam lebih jelas. Cahaya di lokasi lebih berpengaruh. Minta contoh rekaman malam sebelum memutuskan.
                   </p>
                 </div>
 
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
-                  <h3 className="font-bold text-white text-base">Garansi Unit 2 Tahun Penuh</h3>
+                  <h3 className="font-bold text-white text-base">Garansi unit 2 tahun</h3>
                   <p className="text-sm">
                     Seluruh komponen kamera dan DVR Hikvision 5MP pada paket ini dilindungi garansi
-                    unit selama {WARRANTY.hikvision}. Tim kami siap membantu penanganan jika terdapat
-                    gangguan fungsi selama masa garansi.
+                    unit selama {WARRANTY.hikvision}. Hubungi kami kalau ada gangguan selama masa garansi.
                   </p>
                 </div>
               </div>
 
               <p>
-                Paket CCTV Hikvision 5MP ini sangat direkomendasikan untuk area parkir luas,
-                gerbang komplek perumahan, lorong gudang panjang, area loading dock, serta
-                fasilitas komersial dan industri yang membutuhkan rekaman berkualitas tinggi
-                untuk keperluan audit keamanan dan investigasi insiden.
+                Paket CCTV Hikvision 5MP ini lebih berguna untuk area parkir luas,
+                gerbang komplek perumahan, lorong gudang panjang, area loading dock, dan tempat lain yang jarak kameranya jauh dari objek.
               </p>
             </div>
           </ScrollReveal>
@@ -291,8 +278,8 @@ export default function Hikvision5mpPage() {
                     <ul className="space-y-1.5 text-xs text-text-secondary pt-1">
                       <li className="flex items-start gap-1.5"><IconCheck /><span>Area parkir atau gerbang yang perlu terbaca plat nomor</span></li>
                       <li className="flex items-start gap-1.5"><IconCheck /><span>Gudang atau loading dock dengan jarak pandang jauh</span></li>
-                      <li className="flex items-start gap-1.5"><IconCheck /><span>Fasilitas komersial, industri, atau institusi resmi</span></li>
-                      <li className="flex items-start gap-1.5"><IconCheck /><span>Butuh detail zoom rekaman yang tetap tajam</span></li>
+                      <li className="flex items-start gap-1.5"><IconCheck /><span>Halaman, gerbang, atau lorong yang panjang</span></li>
+                      <li className="flex items-start gap-1.5"><IconCheck /><span>Sering memperbesar rekaman untuk melihat detail</span></li>
                     </ul>
                   </div>
                   <div className="p-5 space-y-2 bg-bg/40">
@@ -333,8 +320,7 @@ export default function Hikvision5mpPage() {
                   <IconCheck />
                   <span>
                     <strong className="text-white">Rumah 1 lantai (2 sampai 4 kamera):</strong> Mengawasi
-                    akses pintu pagar depan, garasi kendaraan, dan area belakang. Resolusi 5MP memastikan
-                    plat nomor kendaraan tamu dapat terbaca jelas dari rekaman.
+                    akses pintu pagar depan, garasi kendaraan, dan area belakang. Resolusi 5MP berguna kalau pagarnya jauh dari kamera.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -342,7 +328,7 @@ export default function Hikvision5mpPage() {
                   <span>
                     <strong className="text-white">Rumah 2 lantai (4 sampai 8 kamera):</strong> Penambahan
                     titik pada area balkon atas, tangga dalam, ruang keluarga utama, dan jalur perimeter
-                    rumah untuk pengawasan menyeluruh 24 jam.
+                    rumah supaya semua sisi terpantau.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -350,7 +336,7 @@ export default function Hikvision5mpPage() {
                   <span>
                     <strong className="text-white">Ruko dan tempat usaha (4 sampai 8 kamera):</strong> Menghadap
                     area parkir pembeli, kasir dan meja transaksi, koridor display barang, dan gudang stok.
-                    Resolusi tinggi memudahkan identifikasi saat terjadi insiden.
+                    Untuk kasir yang dekat, 2MP biasanya sudah cukup.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -358,8 +344,7 @@ export default function Hikvision5mpPage() {
                   <span>
                     <strong className="text-white">Kantor, gudang, dan fasilitas industri (8 sampai 16 kamera):</strong> Pemantauan
                     area bongkar muat, pintu loading dock, ruang server, lobi penerimaan tamu, area
-                    parkir luas, dan seluruh perimeter bangunan. Paket ini ideal untuk keamanan korporat
-                    dan kebutuhan audit.
+                    parkir luas, dan seluruh perimeter bangunan. Jumlah akhirnya ditentukan saat survei.
                   </span>
                 </li>
               </ul>
@@ -376,14 +361,14 @@ export default function Hikvision5mpPage() {
               Ketentuan garansi, kabel tambahan, dan pembayaran
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed text-sm">
-              <p>Kami menjalankan prosedur kerja yang transparan tanpa biaya tersembunyi:</p>
+              <p>Ini ketentuan yang berlaku untuk semua paket Hikvision 5MP:</p>
 
               <div className="bg-surface p-5 rounded-lg border border-border space-y-3">
-                <h3 className="font-bold text-white text-base">Garansi Unit 2 Tahun Penuh</h3>
+                <h3 className="font-bold text-white text-base">Garansi unit 2 tahun</h3>
                 <p>
                   Unit kamera dan mesin DVR Hikvision 5MP pada paket ini dilindungi garansi
                   selama {WARRANTY.hikvision}. Bila ditemukan kerusakan cacat pabrik atau gangguan
-                  fungsi selama masa garansi, tim kami siap membantu penanganan servis hingga tuntas.
+                  fungsi selama masa garansi, hubungi kami untuk pengecekan.
                 </p>
               </div>
 
@@ -393,8 +378,7 @@ export default function Hikvision5mpPage() {
                   Setiap paket telah dilengkapi jatah kabel coaxial RG59 plus power yang cukup
                   panjang sesuai jumlah kamera (contoh: 80 meter untuk paket 4 kamera, 160 meter
                   untuk paket 8 kamera). Apabila denah lokasi Anda berukuran luas dan memerlukan
-                  kabel tambahan melebihi batas jatah paket, kelebihannya dihitung secara transparan
-                  sebesar {coaxial.priceFormatted} per meter.
+                  kabel tambahan melebihi batas jatah paket, kelebihannya dihitung {coaxial.priceFormatted} per meter.
                 </p>
               </div>
 
@@ -420,7 +404,7 @@ export default function Hikvision5mpPage() {
               Kapan Anda sebaiknya mempertimbangkan paket lain?
             </h2>
             <p className="text-text-secondary leading-relaxed mb-4 text-sm">
-              Kami selalu mengutamakan rekomendasi yang jujur sesuai kebutuhan nyata:
+              Seri 5MP tidak selalu perlu:
             </p>
             <div className="space-y-3 text-text-secondary leading-relaxed text-sm">
               <p>
@@ -430,11 +414,7 @@ export default function Hikvision5mpPage() {
                 5MP tidak memberikan perbedaan signifikan untuk jarak pandang di bawah 5 meter.
               </p>
               <p>
-                Paket CCTV Hikvision 5MP ini paling bernilai ketika Anda membutuhkan kualitas
-                gambar tinggi untuk identifikasi akurat di area terbuka luas, rekaman yang tetap
-                detail saat di-zoom, serta sistem pengawasan premium bergaransi panjang dari merek
-                dengan rekam jejak terpercaya secara global. Ini adalah investasi tepat untuk
-                properti komersial dan fasilitas skala menengah hingga besar.
+                Seri ini paling bernilai ketika area yang dipantau luas, rekamannya sering diperbesar, dan Anda memang menginginkan merek Hikvision.
               </p>
             </div>
           </ScrollReveal>

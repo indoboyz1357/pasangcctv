@@ -172,7 +172,7 @@ export default function AreaLayanan() {
                 Kota Tangerang & Tangerang Selatan
               </h3>
               <p className="text-text-secondary text-sm leading-relaxed mb-4">
-                Kantor kami ada di Ciledug, Kota Tangerang. Kami melayani survei
+                Kantor kami ada di <Link href="/jasa-pasang-cctv-ciledug/" className="text-accent hover:underline">Ciledug</Link>, Kota Tangerang. Kami melayani survei
                 untuk perumahan cluster, ruko, dan tempat usaha di:
               </p>
               <ul className="space-y-1.5 text-sm text-text-secondary">

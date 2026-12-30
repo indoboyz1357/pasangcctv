@@ -102,7 +102,7 @@ export const HIKVISION_5MP_FAQ: FaqItem[] = [
   {
     question: "Apa keunggulan utama kamera Hikvision 5MP dibanding 2MP?",
     answer:
-      "Resolusi 5MP menghasilkan sekitar 2,5 kali jumlah piksel lebih banyak dibanding 2MP Full HD. Hasilnya, detail wajah dan nomor plat kendaraan dapat terbaca lebih jauh dan lebih tajam, cocok untuk area parkir luas, gerbang komplek, atau gudang besar yang membutuhkan identifikasi akurat dari rekaman.",
+      "Resolusi 5MP menghasilkan sekitar 2,5 kali jumlah piksel lebih banyak dibanding 2MP Full HD. Rekaman yang diperbesar menyimpan lebih banyak detail, jadi 5MP lebih cocok untuk area parkir luas, gerbang, atau lorong gudang yang panjang.",
   },
   {
     question: "Apakah komposisi kamera indoor dan outdoor bisa disesuaikan?",
@@ -237,7 +237,7 @@ export const HILOOK_2MP_FAQ: FaqItem[] = [
   {
     question: "Apa keunggulan kamera HiLook dibanding merek lain?",
     answer:
-      "HiLook adalah lini produk dari Hikvision yang terkenal dengan durabilitas tinggi dan kualitas sensor gambar yang tajam dan stabil untuk pemantauan jangka panjang.",
+      "HiLook adalah merek di bawah Hikvision. Garansi unitnya 2 tahun, sama dengan Hikvision, dengan harga paket yang lebih rendah.",
   },
   {
     question: "Apakah komposisi kamera indoor dan outdoor bebas disesuaikan?",
@@ -265,7 +265,7 @@ export const HILOOK_5MP_FAQ: FaqItem[] = [
   {
     question: "Apa perbedaan utama kamera HiLook 5MP dibanding 2MP?",
     answer:
-      "Resolusi 5MP atau 3K (2960×1665 piksel) menghasilkan sekitar 2,5 kali jumlah piksel lebih banyak dibanding 2MP Full HD. Hasilnya, detail wajah dan nomor plat kendaraan dapat terbaca lebih jauh dan lebih tajam, sehingga paket ini cocok untuk area parkir luas, halaman usaha, atau gudang besar.",
+      "Resolusi 5MP atau 3K (2960×1665 piksel) menghasilkan sekitar 2,5 kali jumlah piksel lebih banyak dibanding 2MP Full HD. Rekaman yang diperbesar menyimpan lebih banyak detail, sehingga paket ini cocok untuk area parkir luas, halaman usaha, atau gudang.",
   },
   {
     question: "Apakah komposisi kamera indoor dan outdoor bisa disesuaikan?",
@@ -293,7 +293,7 @@ export const HIKVISION_2MP_FAQ: FaqItem[] = [
   {
     question: "Mengapa memilih brand Hikvision dibanding merek kamera lainnya?",
     answer:
-      "Hikvision merupakan produsen perangkat pengawas nomor satu di dunia yang digunakan secara luas pada perbankan, instansi, bandara, dan perkantoran karena ketahanan sensor dan keandalan sistemnya yang telah teruji bertahun-tahun.",
+      "Pilih Hikvision kalau Anda memang menginginkan merek ini, misalnya karena sudah memakainya di tempat lain. Kalau harga lebih penting, HiLook punya garansi unit yang sama, yaitu 2 tahun.",
   },
   {
     question: "Apakah paket Hikvision 2MP ini sudah termasuk hard disk dan pemasangan?",
@@ -303,7 +303,7 @@ export const HIKVISION_2MP_FAQ: FaqItem[] = [
   {
     question: "Bagaimana jika denah bangunan saya membutuhkan kabel melebihi jatah paket?",
     answer:
-      "Setiap paket sudah dibekali kuota kabel coaxial yang cukup. Jika terdapat kebutuhan kabel tambahan di lapangan, biayanya dihitung transparan sebesar Rp6.000 per meter untuk kabel coaxial RG59+P.",
+      "Setiap paket sudah dibekali kuota kabel coaxial yang cukup. Jika terdapat kebutuhan kabel tambahan di lapangan, biayanya dihitung Rp6.000 per meter untuk kabel coaxial RG59+P.",
   },
   {
     question: "Kapan pembayaran paket pasang Hikvision 2MP dilakukan?",
@@ -569,5 +569,81 @@ export const SURVEY_FAQ: FaqItem[] = [
   {
     question: "Apakah jumlah kamera bisa berubah setelah survei?",
     answer: "Bisa. Paket 2 kamera, misalnya, sering dinaikkan menjadi 4 kamera supaya tidak ada area yang luput. Keputusannya tetap di tangan Anda.",
+  },
+];
+
+export const CILEDUG_FAQ: FaqItem[] = [
+  {
+    question: "Di mana kantor PasangCCTV di Ciledug?",
+    answer: "Di Mulya IV RT 001/RW018 No. 43A, Paninggilan, Kecamatan Ciledug, Kota Tangerang. Kirim pesan dulu sebelum datang.",
+  },
+  {
+    question: "Berapa harga pasang CCTV di Ciledug?",
+    answer: `Paket Loewix 2MP 2 kamera ${getPackage("loewix-2mp", 2).priceFormatted} dan 4 kamera ${getPackage("loewix-2mp", 4).priceFormatted}, sudah termasuk pemasangan. Harganya sama di seluruh Jabodetabek.`,
+  },
+  {
+    question: "Apakah survei di Ciledug berbayar?",
+    answer: "Tidak. Survei lokasi gratis, tanpa biaya transport, dan Anda tidak wajib memesan setelahnya.",
+  },
+  {
+    question: "Apakah melayani servis CCTV di Ciledug?",
+    answer: "Ya. Selain pemasangan baru, kami melayani servis, tambah kamera, dan pindah kamera.",
+  },
+];
+
+export const SERVICE_FAQ: FaqItem[] = [
+  {
+    question: "Berapa biaya servis CCTV?",
+    answer: "Tergantung kerusakan dan barang yang diganti. Kirim foto layar dan label DVR lewat WhatsApp, lalu tanyakan biaya kunjungannya sebelum teknisi berangkat.",
+  },
+  {
+    question: "Kenapa satu kamera CCTV tiba-tiba mati?",
+    answer: "Umumnya karena masalah daya, konektor, atau kabel di kamera itu. Periksa adaptor dan konektornya dulu sebelum menyimpulkan kameranya rusak.",
+  },
+  {
+    question: "Apakah rekaman hilang saat DVR diservis?",
+    answer: "Rekaman bisa hilang kalau hard disk diformat atau diganti. Salin dulu rekaman yang penting ke flashdisk sebelum perbaikan.",
+  },
+  {
+    question: "Wilayah mana yang dilayani untuk servis?",
+    answer: "Jabodetabek: Jakarta, Bogor, Depok, Tangerang, dan Bekasi.",
+  },
+];
+
+export const ADD_CAMERA_FAQ: FaqItem[] = [
+  {
+    question: "Apakah menambah kamera harus ganti DVR?",
+    answer: "Tidak, kalau DVR masih punya kanal kosong dan mendukung kamera barunya. DVR baru diperlukan kalau semua kanalnya sudah terpakai.",
+  },
+  {
+    question: "Bolehkah kamera beda merek di satu DVR?",
+    answer: "Bisa, kalau format sinyal dan resolusinya didukung DVR. Periksa tipe keduanya sebelum membeli.",
+  },
+  {
+    question: "Berapa ongkos pasang satu kamera tambahan?",
+    answer: `${LABOR_ONLY_PER_CAMERA_FORMATTED} per kamera kalau perangkatnya sudah Anda punya. Kabel, konektor, dan bahan lain dihitung terpisah.`,
+  },
+  {
+    question: "Apakah rekaman lama terhapus saat kamera ditambah?",
+    answer: "Tidak, selama hard disk tidak diganti atau diformat. Ruang simpannya akan lebih cepat penuh karena kameranya bertambah.",
+  },
+];
+
+export const MOVE_CAMERA_FAQ: FaqItem[] = [
+  {
+    question: "Apakah CCTV lama bisa dipasang di rumah baru?",
+    answer: "Bisa, selama kamera dan DVR masih berfungsi. Kabelnya sering perlu ditarik baru karena denah rumahnya berbeda.",
+  },
+  {
+    question: "Berapa biaya memindahkan kamera CCTV?",
+    answer: "Tergantung jumlah kamera, panjang kabel, dan pembongkaran di tempat lama. Kirim keterangannya lewat WhatsApp untuk mendapat penawaran.",
+  },
+  {
+    question: "Apakah rekaman ikut pindah?",
+    answer: "Ya, rekaman tersimpan di hard disk DVR. Tetap salin bagian yang penting sebelum perangkat dibawa.",
+  },
+  {
+    question: "Bisakah hanya menggeser satu kamera?",
+    answer: "Bisa. Sebutkan letak lama, letak baru, dan perkiraan jaraknya supaya kebutuhan kabelnya bisa dihitung.",
   },
 ];

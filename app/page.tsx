@@ -412,6 +412,12 @@ export default function Home() {
               </ScrollReveal>
             ))}
           </div>
+          <p className="mt-8 max-w-3xl text-text-secondary leading-relaxed">
+            CCTV Anda sudah terpasang? Kami juga melayani{" "}
+            <Link href="/jasa-service-cctv/" className="text-accent hover:underline">servis CCTV</Link>,{" "}
+            <Link href="/tambah-kamera-cctv/" className="text-accent hover:underline">tambah kamera</Link>, dan{" "}
+            <Link href="/pindah-lokasi-cctv/" className="text-accent hover:underline">pindah kamera</Link>.
+          </p>
         </div>
       </section>
 
@@ -620,7 +626,7 @@ export default function Home() {
                 {CITIES.map((city) => <li key={city} className="rounded-full border border-border bg-bg px-4 py-2 text-sm font-semibold text-white">{city}</li>)}
               </ul>
               <p className="mt-6 text-text-secondary leading-relaxed">
-                Kantor kami di Ciledug, Kota Tangerang. Survei gratis dan tanpa biaya transport
+                Kantor kami di <Link href="/jasa-pasang-cctv-ciledug/" className="text-accent hover:underline">Ciledug</Link>, Kota Tangerang. Survei gratis dan tanpa biaya transport
                 di lima wilayah itu. Anda juga tidak wajib memesan setelahnya. Lihat{" "}
                 <Link href="/area/" className="text-accent hover:underline">daftar area layanan</Link> atau baca{" "}
                 <Link href="/survei-lokasi-gratis/" className="text-accent hover:underline">persiapan sebelum survei</Link>.

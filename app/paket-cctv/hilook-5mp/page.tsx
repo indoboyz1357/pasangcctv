@@ -116,12 +116,10 @@ export default function Hilook5mpPage() {
             pengaturan pemantauan online ke smartphone Anda.
           </p>
           <p className="mt-3 text-text-secondary leading-relaxed">
-            Seri HiLook 5MP adalah pilihan tepat ketika detail gambar menjadi prioritas utama.
+            Seri HiLook 5MP cocok ketika Anda perlu melihat detail dari jarak yang lebih jauh.
             Resolusi 5MP atau sekitar 3K menghasilkan sekitar{" "}
             <strong className="text-white">2,5 kali jumlah piksel</strong> dibanding kamera 2MP
-            Full HD. Perbedaan ini terasa nyata saat memutar ulang rekaman: nomor plat kendaraan
-            terbaca lebih jauh, wajah terlihat lebih jelas, dan detail sekitar area parkir atau
-            pintu masuk usaha tampil lebih tajam. Komponen DVR dan kamera HiLook 5MP pada paket
+            Full HD. Bedanya paling terasa saat rekaman diperbesar, misalnya untuk melihat area parkir atau pintu masuk usaha. Komponen DVR dan kamera HiLook 5MP pada paket
             ini dilindungi garansi unit selama {WARRANTY.hilook}.
           </p>
           <p className="mt-3 text-sm text-text-secondary">
@@ -219,52 +217,42 @@ export default function Hilook5mpPage() {
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed">
               <p>
-                Kamera HiLook 5MP atau resolusi 3K (2960 x 1665 piksel) menghadirkan detail
-                gambar yang jauh melampaui seri 2MP. Berikut keunggulan utama yang membuat seri
-                ini dipilih untuk kebutuhan pengawasan area luas dan tempat usaha:
+                Kamera HiLook 5MP atau resolusi 3K (2960 x 1665 piksel) punya lebih banyak piksel daripada seri 2MP. Ini yang perlu Anda pertimbangkan:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
                   <h3 className="font-bold text-white text-base">Resolusi 5MP Ultra HD (3K)</h3>
                   <p className="text-sm">
-                    Dengan 2960 x 1665 piksel, kamera HiLook 5MP menghasilkan gambar sekitar
-                    2,5 kali lebih detail dibanding 2MP Full HD. Nomor plat kendaraan dapat
-                    terbaca pada jarak lebih jauh, dan fitur digital zoom pada rekaman masih
-                    mempertahankan ketajaman gambar yang memadai untuk identifikasi.
+                    Dengan 2960 x 1665 piksel, kamera HiLook 5MP menghasilkan sekitar 2,5 kali jumlah piksel 2MP Full HD. Rekaman yang diperbesar menyimpan lebih banyak detail. Hasilnya tetap bergantung pada jarak, sudut, dan cahaya.
                   </p>
                 </div>
 
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
-                  <h3 className="font-bold text-white text-base">Infrared EXIR Malam Hari</h3>
+                  <h3 className="font-bold text-white text-base">Rekaman di malam hari</h3>
                   <p className="text-sm">
-                    Teknologi penerangan infra-red EXIR pada kamera outdoor bullet HiLook 5MP
-                    menghasilkan sebaran cahaya yang rata dan merata ke seluruh frame, sehingga
-                    rekaman malam hari tetap jernih tanpa silau berlebihan di bagian tengah gambar.
+                    Resolusi tinggi tidak otomatis membuat rekaman malam lebih jelas. Cahaya di lokasi lebih berpengaruh. Minta contoh rekaman malam sebelum memutuskan.
                   </p>
                 </div>
 
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
-                  <h3 className="font-bold text-white text-base">Tahan Air dan Debu</h3>
+                  <h3 className="font-bold text-white text-base">Kamera untuk luar ruangan</h3>
                   <p className="text-sm">
-                    Kamera outdoor HiLook 5MP memiliki rating proteksi tahan air dan debu,
-                    dirancang untuk operasional tanpa henti 24 jam di kondisi cuaca tropis
-                    Jabodetabek yang lembap dan panas sepanjang tahun.
+                    Paket ini berisi kamera indoor dan outdoor. Pakai kamera outdoor untuk pagar, parkir, dan dinding luar. Sambungan kabelnya tetap perlu dilindungi dari air.
                   </p>
                 </div>
 
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
-                  <h3 className="font-bold text-white text-base">Garansi Unit 2 Tahun Penuh</h3>
+                  <h3 className="font-bold text-white text-base">Garansi unit 2 tahun</h3>
                   <p className="text-sm">
                     Seluruh komponen kamera dan DVR HiLook 5MP pada paket ini dilindungi garansi
-                    unit selama {WARRANTY.hilook}. Bila terjadi gangguan fungsi dalam masa garansi,
-                    tim kami siap membantu penanganan hingga tuntas.
+                    unit selama {WARRANTY.hilook}. Bila terjadi gangguan fungsi dalam masa garansi, hubungi kami untuk pengecekan.
                   </p>
                 </div>
               </div>
 
               <p>
-                Resolusi tinggi 5MP sangat direkomendasikan untuk area parkir luar, pintu
+                Resolusi tinggi 5MP lebih berguna untuk area parkir luar, pintu
                 gerbang komplek, lorong gudang panjang, atau area bongkar muat barang di mana
                 identifikasi kendaraan dan orang sangat penting. Untuk pemantauan dalam
                 ruangan standar seperti ruang kerja, ruang tamu, atau teras rumah, seri 2MP
@@ -296,7 +284,7 @@ export default function Hilook5mpPage() {
                       <li className="flex items-start gap-1.5"><IconCheck /><span>Area parkir luas yang perlu terbaca plat nomor</span></li>
                       <li className="flex items-start gap-1.5"><IconCheck /><span>Pintu gerbang komplek atau toko dengan lalu lintas padat</span></li>
                       <li className="flex items-start gap-1.5"><IconCheck /><span>Gudang atau area loading dock dengan jarak pandang jauh</span></li>
-                      <li className="flex items-start gap-1.5"><IconCheck /><span>Ingin kemampuan digital zoom rekaman yang tetap tajam</span></li>
+                      <li className="flex items-start gap-1.5"><IconCheck /><span>Ingin memperbesar rekaman dengan detail lebih banyak</span></li>
                     </ul>
                   </div>
                   <div className="p-5 space-y-2 bg-bg/40">
@@ -338,8 +326,7 @@ export default function Hilook5mpPage() {
                   <IconCheck />
                   <span>
                     <strong className="text-white">Rumah 1 lantai (2 sampai 4 kamera):</strong> Mengawasi
-                    akses pintu pagar depan, garasi kendaraan, dan area belakang. Dengan resolusi 5MP,
-                    plat nomor kendaraan tamu dapat terbaca lebih jelas dari rekaman.
+                    akses pintu pagar depan, garasi kendaraan, dan area belakang. Resolusi 5MP berguna kalau pagarnya jauh dari kamera.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -355,7 +342,7 @@ export default function Hilook5mpPage() {
                   <span>
                     <strong className="text-white">Ruko dan tempat usaha (4 sampai 8 kamera):</strong> Menghadap
                     area parkir pembeli, kasir dan meja transaksi, koridor display barang, serta gudang stok.
-                    Resolusi 5MP memastikan wajah pelanggan dan aktivitas kasir terekam jernih.
+                    Untuk kasir yang dekat, 2MP biasanya sudah cukup.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -363,7 +350,7 @@ export default function Hilook5mpPage() {
                   <span>
                     <strong className="text-white">Kantor dan gudang besar (8 sampai 16 kamera):</strong> Pemantauan
                     area bongkar muat, pintu loading dock, ruang server, lobi penerimaan tamu, dan area
-                    parkir luas. Paket ini sangat ideal untuk kebutuhan pengawasan korporat.
+                    parkir luas. Jumlah akhirnya ditentukan saat survei.
                   </span>
                 </li>
               </ul>
@@ -380,14 +367,14 @@ export default function Hilook5mpPage() {
               Ketentuan garansi, kabel tambahan, dan pembayaran
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed text-sm">
-              <p>Kami menjalankan prosedur kerja yang transparan tanpa biaya tersembunyi:</p>
+              <p>Ini ketentuan yang berlaku untuk semua paket HiLook 5MP:</p>
 
               <div className="bg-surface p-5 rounded-lg border border-border space-y-3">
-                <h3 className="font-bold text-white text-base">Garansi Unit 2 Tahun Penuh</h3>
+                <h3 className="font-bold text-white text-base">Garansi unit 2 tahun</h3>
                 <p>
                   Unit kamera dan mesin DVR HiLook 5MP pada paket ini dilindungi garansi
                   selama {WARRANTY.hilook}. Bila ditemukan kerusakan cacat pabrik atau gangguan
-                  fungsi selama masa garansi, tim kami siap membantu penanganan servis hingga tuntas.
+                  fungsi selama masa garansi, hubungi kami untuk pengecekan.
                 </p>
               </div>
 
@@ -397,8 +384,7 @@ export default function Hilook5mpPage() {
                   Setiap paket telah dilengkapi jatah kabel coaxial RG59 plus power yang cukup
                   panjang sesuai jumlah kamera (contoh: 80 meter untuk paket 4 kamera, 160 meter
                   untuk paket 8 kamera). Apabila denah lokasi Anda berukuran luas dan memerlukan
-                  tarikan kabel melebihi batas jatah paket, kelebihannya dihitung secara transparan
-                  sebesar {coaxial.priceFormatted} per meter.
+                  tarikan kabel melebihi batas jatah paket, kelebihannya dihitung {coaxial.priceFormatted} per meter.
                 </p>
               </div>
 
@@ -424,7 +410,7 @@ export default function Hilook5mpPage() {
               Kapan Anda sebaiknya mempertimbangkan paket lain?
             </h2>
             <p className="text-text-secondary leading-relaxed mb-4 text-sm">
-              Kami selalu mengutamakan rekomendasi yang jujur sesuai kebutuhan nyata setiap pelanggan:
+              Seri 5MP tidak selalu perlu:
             </p>
             <div className="space-y-3 text-text-secondary leading-relaxed text-sm">
               <p>
@@ -436,9 +422,7 @@ export default function Hilook5mpPage() {
               </p>
               <p>
                 Paket CCTV HiLook 5MP ini paling bernilai ketika Anda membutuhkan detail gambar
-                tinggi untuk identifikasi kendaraan atau orang di area terbuka yang luas, resolusi
-                zoom digital yang tetap tajam saat memutar rekaman, serta sistem pengawasan
-                permanen bergaransi panjang yang tidak membebani bandwidth internet rumah atau kantor.
+                lebih banyak di area terbuka yang luas dan sering memperbesar rekaman.
               </p>
             </div>
           </ScrollReveal>

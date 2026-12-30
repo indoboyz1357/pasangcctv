@@ -181,7 +181,7 @@ export default function Kontak() {
                   Kantor & Workshop
                 </h2>
                 <p className="text-text-secondary text-sm leading-relaxed mb-4">
-                  Pusat koordinasi teknisi dan perlengkapan kami berada di Ciledug, Kota
+                  Pusat koordinasi teknisi dan perlengkapan kami berada di <Link href="/jasa-pasang-cctv-ciledug/" className="text-accent hover:underline">Ciledug</Link>, Kota
                   Tangerang, dan beroperasi selama 24 jam penuh setiap hari.
                 </p>
                 <p className="text-white text-sm font-medium mb-4">

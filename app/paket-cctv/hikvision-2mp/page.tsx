@@ -112,16 +112,13 @@ export default function Hikvision2mpPage() {
           </h1>
           <p className="mt-4 text-text-secondary leading-relaxed">
             Halaman ini memuat daftar lengkap paket CCTV Hikvision 2MP Full HD mulai dari
-            2 hingga 16 titik kamera untuk kebutuhan rumah tinggal eksklusif, ruko komersial, gedung perkantoran,
-            hingga fasilitas pergudangan di seluruh area Jabodetabek. Seluruh rincian biaya yang tercantum
+            2 hingga 16 titik kamera untuk kebutuhan rumah, ruko, kantor, dan gudang di seluruh area Jabodetabek. Seluruh rincian biaya yang tercantum
             di bawah sudah mencakup unit kamera indoor dan outdoor Hikvision, mesin DVR Turbo HD, hard disk pengawasan,
-            power supply sentral, konektor BNC dan DC, supporting device, kabel CCTV, jasa instalasi rapi oleh teknisi,
+            power supply sentral, konektor BNC dan DC, supporting device, kabel CCTV, jasa pemasangan,
             serta konfigurasi pemantauan ke smartphone Anda.
           </p>
           <p className="mt-3 text-text-secondary leading-relaxed">
-            Hikvision adalah produsen perangkat sistem keamanan terbesar dan paling diakui di dunia. Seri 2MP Full HD
-            menjadi tolok ukur industri untuk kestabilan sinyal video, ketahanan fisik kamera di berbagai kondisi cuaca,
-            serta masa pakai perangkat yang panjang dengan dukungan garansi unit selama {WARRANTY.hikvision}.
+            Di antara tiga seri 2MP kami, Hikvision yang harganya paling tinggi. Garansi unitnya {WARRANTY.hikvision}, sama dengan HiLook. Pilih seri ini kalau Anda memang menginginkan merek Hikvision.
           </p>
           <p className="mt-3 text-sm text-text-secondary">
             Mencari opsi yang lebih ekonomis atau fitur warna malam hari? Bandingkan dengan{" "}
@@ -240,43 +237,35 @@ export default function Hikvision2mpPage() {
         <div className="container-max max-w-3xl">
           <ScrollReveal>
             <h2 className="text-2xl font-extrabold text-white mb-4">
-              Kualitas perangkat dan reputasi global Hikvision
+              Yang perlu diketahui tentang kamera Hikvision 2MP
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed">
               <p>
-                Hikvision dipercaya oleh jutaan institusi perbankan, fasilitas militer, bandara internasional,
-                serta kompleks pergudangan di seluruh dunia. Memilih seri kamera pengawas Hikvision 2MP memberikan
-                sejumlah keunggulan teknis jangka panjang:
+                Dua hal ini membantu Anda menilai apakah seri ini sesuai kebutuhan:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
                   <h3 className="font-bold text-white text-base">
-                    Sensor Gambar Berpresisi Tinggi
+                    Jarak pandang
                   </h3>
                   <p className="text-sm">
-                    Sensor CMOS bawaan Hikvision menghasilkan reproduksi warna yang sangat natural di siang hari
-                    dan kontras tajam saat malam. Detail plat nomor kendaraan dan garis wajah terlihat tegas
-                    tanpa distorsi berlebih pada jarak pengawasan efektif hingga 10 meter.
+                    Kamera 2MP jernih sampai sekitar 10 meter ke depan, menurut perkiraan kami di lapangan. Angka ini sama untuk semua seri 2MP di situs kami. Untuk jarak lebih jauh, lihat seri 5MP.
                   </p>
                 </div>
 
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
                   <h3 className="font-bold text-white text-base">
-                    Kompresi Cerdas H.265+
+                    Ruang penyimpanan
                   </h3>
                   <p className="text-sm">
-                    Mesin perekam DVR Turbo HD Hikvision didukung algoritma kompresi H.265+ yang menghemat
-                    kapasitas hard disk hingga 70 persen dibanding format rekaman standar. Hal ini membuat
-                    riwayat rekaman tersimpan lebih lama sebelum tertimpa data baru.
+                    Rekaman 2MP memakai ruang hard disk lebih sedikit daripada 5MP. Lama penyimpanannya tetap bergantung pada jumlah kamera dan pengaturan perekaman.
                   </p>
                 </div>
               </div>
 
               <p>
-                Casing kamera outdoor Hikvision dirancang dengan material tahan cuaca ekstrem berstandar IP67,
-                sehingga mampu menahan semburan hujan deras, kelembapan tinggi, dan panas matahari terik tanpa
-                penurunan kualitas lensa atau kebocoran uap air.
+                Paket ini berisi kamera indoor dan outdoor. Pakai kamera outdoor untuk pagar, carport, dan dinding luar, lalu lindungi sambungan kabelnya dari air.
               </p>
             </div>
           </ScrollReveal>
@@ -292,29 +281,25 @@ export default function Hikvision2mpPage() {
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed">
               <p>
-                Agar investasi keamanan Anda tepat sasaran, berikut perbandingan objektif antara tiga seri 2MP
-                yang kami sediakan:
+                Ini perbandingan tiga seri 2MP yang kami pasang:
               </p>
 
               <div className="space-y-3 my-4">
                 <div className="p-4 rounded-lg bg-surface border border-border">
                   <h3 className="font-bold text-white text-base mb-1">
-                    Hikvision 2MP (Pilihan Standar Utama & Bisnis)
+                    Hikvision 2MP
                   </h3>
                   <p className="text-sm text-text-secondary">
-                    Ditujukan untuk pemilik rumah tinggal prestisius, ruko niaga ramai, perkantoran, dan tempat
-                    usaha yang memprioritaskan ketahanan perangkat teruji, sensor minim noise, dan nilai investasi
-                    jangka panjang dengan garansi 2 tahun.
+                    Harga paling tinggi di antara ketiganya, garansi unit 2 tahun. Cocok kalau Anda memang menginginkan merek ini.
                   </p>
                 </div>
 
                 <div className="p-4 rounded-lg bg-surface border border-border">
                   <h3 className="font-bold text-white text-base mb-1">
-                    HiLook 2MP (Pilihan Efisien dari Hikvision)
+                    HiLook 2MP
                   </h3>
                   <p className="text-sm text-text-secondary">
-                    Lini produk di bawah Hikvision yang menawarkan keandalan sensor serupa dan garansi 2 tahun,
-                    namun dengan harga paket yang lebih terjangkau untuk anggaran proyek yang terukur.
+                    Merek di bawah Hikvision, garansi unit juga 2 tahun, dengan harga paket yang lebih rendah.
                   </p>
                 </div>
 
@@ -323,8 +308,7 @@ export default function Hikvision2mpPage() {
                     Loewix 2MP ColorVu (Pilihan Rekam Suara & Gambar Malam Berwarna)
                   </h3>
                   <p className="text-sm text-text-secondary">
-                    Pilihan terbaik jika kebutuhan utama Anda adalah rekaman video yang tetap berwarna terang
-                    sepanjang malam serta mikrofon bawaan untuk mendengar suara percakapan satu arah di area kasir
+                    Harga paling rendah, garansi unit 1 tahun. Cocok kalau Anda mengutamakan rekaman berwarna di malam hari serta mikrofon bawaan untuk mendengar suara percakapan satu arah di area kasir
                     atau gerbang masuk rumah.
                   </p>
                 </div>
@@ -343,7 +327,7 @@ export default function Hikvision2mpPage() {
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed">
               <p>
-                Berdasarkan survei teknisi kami di lapangan, berikut acuan komposisi jumlah kamera yang paling efektif:
+                Acuan jumlah kamera yang biasa kami sarankan:
               </p>
 
               <ul className="space-y-3 text-sm text-text-secondary">
@@ -365,7 +349,7 @@ export default function Hikvision2mpPage() {
                   <IconCheck />
                   <span>
                     <strong className="text-white">Ruko komersial 2 sampai 3 lantai (4 sampai 8 titik):</strong> Pengawasan
-                    ketat di area kasir kasir pembayaran, display rak produk, pintu loading barang, dan parkir luar.
+                    di area kasir, display rak produk, pintu loading barang, dan parkir luar.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -390,12 +374,12 @@ export default function Hikvision2mpPage() {
             </h2>
             <div className="space-y-4 text-text-secondary leading-relaxed text-sm">
               <p>
-                Prinsip kerja tim PasangCCTV bertumpu pada kejelasan kesepakatan dan rasa aman pelanggan:
+                Ini ketentuan yang berlaku untuk semua paket Hikvision 2MP:
               </p>
 
               <div className="bg-surface p-5 rounded-lg border border-border space-y-3">
                 <h3 className="font-bold text-white text-base">
-                  Garansi Unit 2 Tahun Penuh
+                  Garansi unit 2 tahun
                 </h3>
                 <p>
                   Seluruh kamera dan DVR Hikvision pada paket ini dijamin garansi selama 2 tahun.
@@ -406,24 +390,24 @@ export default function Hikvision2mpPage() {
 
               <div className="bg-surface p-5 rounded-lg border border-border space-y-3">
                 <h3 className="font-bold text-white text-base">
-                  Kabel Coaxial Ekstra Transparan
+                  Kabel di luar jatah paket
                 </h3>
                 <p>
                   Setiap paket telah menyertakan jatah tarikan kabel coaxial RG59 plus power yang memadai.
                   Jika denah bangunan Anda memiliki jarak bentang yang panjang dan memerlukan kabel tambahan
-                  di atas kuota paket, biayanya dikenakan secara terbuka sebesar {coaxial.priceFormatted} per meter.
+                  di atas kuota paket, kelebihannya dihitung {coaxial.priceFormatted} per meter.
                 </p>
               </div>
 
               <div className="bg-surface p-5 rounded-lg border border-border space-y-3">
                 <h3 className="font-bold text-white text-base">
-                  Alur Pembayaran Aman & Nyaman
+                  Cara pembayaran
                 </h3>
                 <p>
                   Untuk paket 2 sampai 8 kamera, Anda baru melakukan pelunasan setelah semua kamera terpasang
                   rapi dan aplikasi live view di smartphone Anda telah aktif serta diverifikasi bersama teknisi.
                   Untuk paket 9 sampai 16 kamera, berlaku uang muka 50 persen saat pekerjaan dimulai dan pelunasan
-                  diselesaikan setelah serah terima tuntas.
+                  diselesaikan setelah pemasangan.
                 </p>
               </div>
             </div>
@@ -439,7 +423,7 @@ export default function Hikvision2mpPage() {
               Kapan Anda sebaiknya tidak memilih paket CCTV kabel ini?
             </h2>
             <p className="text-text-secondary leading-relaxed mb-4 text-sm">
-              Kami selalu memberi saran objektif agar pengeluaran Anda sebanding dengan kebutuhan nyata:
+              Tidak semua tempat butuh sistem kabel dengan DVR:
             </p>
             <div className="space-y-3 text-text-secondary leading-relaxed text-sm">
               <p>
@@ -450,7 +434,7 @@ export default function Hikvision2mpPage() {
               <p>
                 Namun, apabila prioritas Anda adalah sistem keamanan terpusat yang bekerja tanpa henti, tidak
                 menggantungkan rekaman pada koneksi WiFi ruangan, dan memiliki kabel terlindung rapi di dalam plafon,
-                paket instalasi kabel Hikvision 2MP ini adalah pilihan yang paling teruji dan tahan lama.
+                paket kabel ini lebih cocok.
               </p>
             </div>
           </ScrollReveal>

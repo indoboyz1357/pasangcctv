@@ -435,7 +435,11 @@ export default function HargaPasangCCTV() {
                 Di paket kami, setiap kamera memakai 2 konektor. Jumlah kabel
                 dan ukuran power supply mengikuti jarak dan jumlah kamera.
                 Pemasangan oleh tim kami bergaransi 3 bulan, baik untuk paket
-                maupun jasa pasang saja.
+                maupun jasa pasang saja. Menambah titik di CCTV yang sudah ada? Baca{" "}
+                <Link href="/tambah-kamera-cctv/" className="text-accent hover:underline">
+                  cara tambah kamera CCTV
+                </Link>
+                .
               </p>
             </ScrollReveal>
           </div>

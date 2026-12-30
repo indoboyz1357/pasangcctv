@@ -1,6 +1,6 @@
 # Brief halaman 34: Jasa pasang CCTV Ciledug
 
-Status: menunggu jawaban pemilik (bagian 11), lalu persetujuan. Disusun 2026-12-30.
+Status: dibuat 2026-12-30 tanpa jawaban bagian 11. Pemilik meminta memakai foto yang tersedia. Disusun 2026-12-30.
 
 ## 1. Dasar halaman
 - URL: `/jasa-pasang-cctv-ciledug/`, sesuai roadmap nomor 34. Halaman kota berikutnya memakai pola yang sama, bukan `/area/[kota]/`, supaya tidak ada dua halaman untuk satu tempat.
