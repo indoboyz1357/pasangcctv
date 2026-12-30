@@ -56,6 +56,6 @@ FAQ di `content/faq.ts` hanya boleh berisi pertanyaan dari file ini yang statusn
 | Apakah teknisi mengajarkan cara melihat rekaman? | Tentang | Pemilik 2026-10-31 (setting ke HP dan cara lihat playback) |
 
 
-## FAQ halaman Jakarta (2026-12-31)
+## FAQ halaman kota (2026-12-31)
 
-Empat pertanyaan per wilayah ada di `content/area-cities.ts`. Sumber: `stats.md` (jumlah kamera, garansi, pembayaran, survei, kabel, jasa pasang saja, jenis proyek) dan pengetahuan umum CCTV.
+Empat pertanyaan per kota ada di `content/area-cities.ts` dan `content/area-cities-bodetabek.ts`. Sumber: `stats.md` (jumlah kamera, garansi, pembayaran, survei, kabel, jasa pasang saja, jenis proyek) dan pengetahuan umum CCTV.

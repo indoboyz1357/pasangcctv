@@ -86,7 +86,7 @@ export function AreaCityPage({ city }: { city: AreaCity }) {
         serviceType: "Pemasangan CCTV",
         description: page.description,
         url: pageUrl,
-        areaServed: { "@type": "AdministrativeArea", name: `Kota Administrasi ${city.name}` },
+        areaServed: city.areaServed.map((name) => ({ "@type": "AdministrativeArea", name })),
         provider: { "@id": `${SITE.url}/#localbusiness` },
       },
       {

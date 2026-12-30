@@ -14,8 +14,11 @@ export type AreaBlock =
 
 export interface AreaCity {
   id: string;
-  pageKey: "areaJakartaUtara" | "areaJakartaSelatan" | "areaJakartaTimur" | "areaJakartaBarat" | "areaJakartaPusat";
+  pageKey: "areaJakartaUtara" | "areaJakartaSelatan" | "areaJakartaTimur" | "areaJakartaBarat" | "areaJakartaPusat"
+    | "areaBogor" | "areaDepok" | "areaBekasi" | "areaTangerang" | "areaTangerangSelatan";
   name: string;
+  // Nama wilayah administratif untuk schema.
+  areaServed: readonly string[];
   headingAccent: string;
   intro: readonly string[];
   sections: readonly { id: string; title: string; blocks: readonly AreaBlock[] }[];
@@ -31,6 +34,7 @@ export const JAKARTA_UTARA: AreaCity = {
   id: "jakarta-utara",
   pageKey: "areaJakartaUtara",
   name: "Jakarta Utara",
+  areaServed: ["Kota Administrasi Jakarta Utara"],
   headingAccent: "Ruko sampai Gudang",
   intro: [
     `Kami memasang CCTV di Jakarta Utara untuk rumah, ruko, kantor, dan gudang. Paket 4 kamera Loewix 2MP ${loewix(4)}, sudah termasuk kamera, DVR, hard disk, kabel, dan pemasangan.`,
@@ -149,6 +153,7 @@ export const JAKARTA_SELATAN: AreaCity = {
   id: "jakarta-selatan",
   pageKey: "areaJakartaSelatan",
   name: "Jakarta Selatan",
+  areaServed: ["Kota Administrasi Jakarta Selatan"],
   headingAccent: "Rumah dan Tempat Makan",
   intro: [
     `Pasang CCTV di Jakarta Selatan mulai ${loewix(2)} untuk 2 kamera. Rumah dua lantai umumnya butuh 4 sampai 8 kamera, dan paket 6 kamera Loewix 2MP ${loewix(6)}.`,
@@ -262,6 +267,7 @@ export const JAKARTA_TIMUR: AreaCity = {
   id: "jakarta-timur",
   pageKey: "areaJakartaTimur",
   name: "Jakarta Timur",
+  areaServed: ["Kota Administrasi Jakarta Timur"],
   headingAccent: "dari Gang sampai Gudang",
   intro: [
     `Biaya pasang CCTV di Jakarta Timur mulai ${loewix(2)} untuk 2 kamera dan ${loewix(8)} untuk 8 kamera Loewix 2MP, sudah terpasang. Kami menerima rumah, toko, bengkel, dan gudang.`,
@@ -383,6 +389,7 @@ export const JAKARTA_BARAT: AreaCity = {
   id: "jakarta-barat",
   pageKey: "areaJakartaBarat",
   name: "Jakarta Barat",
+  areaServed: ["Kota Administrasi Jakarta Barat"],
   headingAccent: "Rumah, Toko, dan Kos",
   intro: [
     `Untuk pasang CCTV di Jakarta Barat, paket 4 kamera Loewix 2MP ${loewix(4)} dan 8 kamera ${loewix(8)}. Harga itu sudah termasuk alat, kabel, pemasangan, dan setting ke HP.`,
@@ -498,6 +505,7 @@ export const JAKARTA_PUSAT: AreaCity = {
   id: "jakarta-pusat",
   pageKey: "areaJakartaPusat",
   name: "Jakarta Pusat",
+  areaServed: ["Kota Administrasi Jakarta Pusat"],
   headingAccent: "Kantor, Kios, dan Rumah",
   intro: [
     `Kami memasang CCTV di Jakarta Pusat untuk kantor, kios, tempat makan, dan rumah. Kantor umumnya memakai 6 sampai 8 kamera. Paket 8 kamera Loewix 2MP ${loewix(8)}, sudah termasuk pemasangan.`,

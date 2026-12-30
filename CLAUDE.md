@@ -12,7 +12,7 @@ Halaman saat ini:
 - Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`, `/pasang-cctv-kantor/`, `/pasang-cctv-gudang/`
 - Survei lokasi gratis (`/survei-lokasi-gratis/`)
 - Layanan: `/jasa-service-cctv/`, `/tambah-kamera-cctv/`, `/pindah-lokasi-cctv/`
-- Area per lokasi: `/jasa-pasang-cctv-ciledug/`, `/jasa-pasang-cctv-jakarta-utara/`, `-selatan/`, `-timur/`, `-barat/`, `-pusat/`
+- Area per lokasi: `/jasa-pasang-cctv-ciledug/`, `/jasa-pasang-cctv-jakarta-utara/`, `-selatan/`, `-timur/`, `-barat/`, `-pusat/`, `/jasa-pasang-cctv-bogor/`, `-depok/`, `-bekasi/`, `-tangerang/`, `-tangerang-selatan/`
 - Blog (`/blog/`): artikel dari `content/blog.ts`
 
 Bahasa: semua teks yang dibaca pengunjung dan semua dokumen di `references/` ditulis dalam Bahasa Indonesia. Nama variabel dan kode memakai bahasa Inggris. Komentar kode memakai Bahasa Indonesia.
@@ -170,7 +170,7 @@ Semua seri kamera (Loewix, HiLook, Hikvision) memakai komponen `PackageSeriesCar
 | `content/packages.ts` | Semua paket dan harga (turunan dari `stats.md`). Harga diformat otomatis |
 | `content/seo.ts` | Title, description, canonical, Open Graph, dan tanggal ubah per halaman |
 | `content/faq.ts` | FAQ beranda dan halaman paket (turunan dari `faq-bank.md`) |
-| `content/area-cities.ts` | Isi halaman kota, ditampilkan oleh `components/AreaCityPage.tsx`. Tiap kota wajib punya bahasan sendiri |
+| `content/area-cities.ts`, `content/area-cities-bodetabek.ts` | Isi halaman kota Jakarta dan Bodetabek, ditampilkan oleh `components/AreaCityPage.tsx`. Tiap kota wajib punya bahasan sendiri |
 
 Urutan saat harga atau fakta berubah: ubah `references/stats.md`, lalu `content/*.ts`, lalu build ulang dan jalankan pemeriksa SEO. Jangan menulis harga langsung di `page.tsx` atau `layout.tsx`.
 

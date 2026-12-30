@@ -17,6 +17,7 @@ import {
   LABOR_ONLY_PER_CAMERA_FORMATTED,
   getPackage,
 } from "@/content/packages";
+import { AREAS } from "@/content/areas";
 import { HOME_FAQ } from "@/content/faq";
 import { PAGES, buildMetadata, localPages } from "@/content/seo";
 import { articlePath, publishedArticles } from "@/content/blog";
@@ -627,8 +628,8 @@ export default function Home() {
                 {CITIES.map((city) => <li key={city} className="rounded-full border border-border bg-bg px-4 py-2 text-sm font-semibold text-white">{city}</li>)}
               </ul>
               <p className="mt-6 text-text-secondary leading-relaxed">
-                Penjelasan per wilayah Jakarta:{" "}
-                {localPages("jakarta").map((page, index, list) => (
+                Penjelasan per wilayah:{" "}
+                {AREAS.flatMap(({ slug }) => localPages(slug)).filter(({ path }) => path !== PAGES.areaCiledug.path).map((page, index, list) => (
                   <Fragment key={page.path}>
                     {index > 0 && (index === list.length - 1 ? ", dan " : ", ")}
                     <Link href={page.path} className="text-accent hover:underline">{page.name}</Link>

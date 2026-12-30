@@ -242,6 +242,8 @@ Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan ba
 | / (otomatis), /kontak/ | Jakarta Utara, Selatan, Timur, Barat, Pusat | /jasa-pasang-cctv-jakarta-[wilayah]/ |
 | /area/ (otomatis) | Pasang CCTV di Jakarta [wilayah] | /jasa-pasang-cctv-jakarta-[wilayah]/ |
 | antarhalaman Jakarta | pasang CCTV di Jakarta [wilayah] | wilayah yang berbatasan |
+| / (otomatis), /kontak/, /area/ (otomatis) | nama kota | halaman Bogor, Depok, Bekasi, Tangerang, Tangerang Selatan |
+| antarhalaman Bodetabek | pasang CCTV di [kota] | kota yang berbatasan |
 
 ## Ciledug dan layanan (2026-12-30)
 

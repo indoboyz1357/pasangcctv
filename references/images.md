@@ -294,3 +294,31 @@ Foto dipotong atau diburamkan supaya orang, pelat, merek lain, dan nama tempat t
 | `rak-dinding-berisi-kabel-jaringan-kamera.webp` | `CCTVGO-Foto-16.webp` | /jasa-pasang-cctv-jakarta-pusat/ |
 | `rekaman-cctv-meja-panjang-ruang-makan-privat.webp` | `35-jasa-pasang-cctv-vip-room-restoran.webp` | /jasa-pasang-cctv-jakarta-pusat/ |
 | `rekaman-cctv-ruang-kerja-kantor-kecil.webp` | `69-pasang-cctv-ruang-finance-kantor-jernih.webp` | /jasa-pasang-cctv-jakarta-pusat/ |
+
+
+## Lima halaman Bodetabek (2026-12-31)
+
+Aturan sama dengan halaman Jakarta. Foto Karawaci dan Cibitung memakai lokasi dari nama file pemilik. Foto lain diberi keterangan bukan foto khusus kota itu.
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `rekaman-cctv-jalan-setapak-di-lereng.webp` | `CCTV View of Tropical Curving Walkway.webp` | /jasa-pasang-cctv-bogor/ |
+| `rekaman-cctv-jalur-taman-berundak.webp` | `CCTV View of Terraced Garden Walkway.webp` | /jasa-pasang-cctv-bogor/ |
+| `monitor-cctv-rumah-dengan-taman-dalam.webp` | `62-pasang-cctv-rumah-12-kamera-live-view.webp` | /jasa-pasang-cctv-bogor/ |
+| `monitor-cctv-malam-area-berpohon.webp` | `CCTVGO-Foto-19.webp` | /jasa-pasang-cctv-bogor/ |
+| `rekaman-cctv-jalan-samping-dan-taman-rumah.webp` | `CCTVGO-Foto-03.webp` | /jasa-pasang-cctv-depok/ |
+| `monitor-cctv-rumah-baru-belum-ditempati.webp` | `CCTVGO-Foto-26.webp` | /jasa-pasang-cctv-depok/ |
+| `rekaman-cctv-area-bermain-anak.webp` | `HiView CCTV Monitor Playground Grid.webp` | /jasa-pasang-cctv-depok/ |
+| `monitor-cctv-rumah-ruang-makan-dan-jalan.webp` | `CCTVGO-Foto-11.webp` | /jasa-pasang-cctv-depok/ |
+| `monitor-cctv-kantor-ekspedisi-pekerjaan-cibitung.webp` | `monitor hasil jasa pasang cctv cibitung.webp` | /jasa-pasang-cctv-bekasi/ |
+| `monitor-cctv-ruang-produksi-dan-halaman.webp` | `26-pasang-cctv-30-channel-area-produksi-dan-taman.webp` | /jasa-pasang-cctv-bekasi/ |
+| `monitor-cctv-bangunan-baru-saat-pemasangan.webp` | `CCTVGO-Foto-06.webp` | /jasa-pasang-cctv-bekasi/ |
+| `panel-dinding-berisi-kabel-dan-switch.webp` | `CCTVGO-Foto-13.webp` | /jasa-pasang-cctv-bekasi/ |
+| `rekaman-cctv-ruang-luas-pekerjaan-karawaci.webp` | `Jasa Pasang CCTV Karawaci Tangerang - Bergaransi Resmi & Tanpa DP.webp` | /jasa-pasang-cctv-tangerang/ |
+| `rekaman-cctv-halaman-tertutup-saat-malam.webp` | `CCTVGO-Foto-07.webp` | /jasa-pasang-cctv-tangerang/ |
+| `monitor-cctv-koridor-dan-halaman-siang-malam.webp` | `CCTVGO-Foto-17.webp` | /jasa-pasang-cctv-tangerang/ |
+| `monitor-cctv-ruang-makan-banyak-sudut.webp` | `CCTVGO-Foto-18.webp` | /jasa-pasang-cctv-tangerang/ |
+| `rekaman-cctv-lobi-dan-meja-resepsionis.webp` | `hilook 5mp.webp` | /jasa-pasang-cctv-tangerang-selatan/ |
+| `monitor-cctv-kafe-kasir-dan-halaman-parkir.webp` | `28-pasang-cctv-cafe-restoran-12-kamera-hikvision.webp` | /jasa-pasang-cctv-tangerang-selatan/ |
+| `monitor-cctv-kantor-dengan-garasi-dan-lorong.webp` | `CCTVGO-Foto-27.webp` | /jasa-pasang-cctv-tangerang-selatan/ |
+| `monitor-cctv-carport-dan-ruang-dalam-rumah.webp` | `CCTVGO-Foto-21.webp` | /jasa-pasang-cctv-tangerang-selatan/ |

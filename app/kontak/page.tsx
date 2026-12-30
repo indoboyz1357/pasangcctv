@@ -256,9 +256,11 @@ export default function Kontak() {
               Wilayah jangkauan survei dan pemasangan teknisi kami mencakup{" "}
               <Link href={PAGES.areaJakartaBarat.path} className="text-accent hover:underline">Jakarta Barat</Link>, <Link href={PAGES.areaJakartaSelatan.path} className="text-accent hover:underline">Jakarta Selatan</Link>,{" "}
               <Link href={PAGES.areaJakartaPusat.path} className="text-accent hover:underline">Jakarta Pusat</Link>, <Link href={PAGES.areaJakartaTimur.path} className="text-accent hover:underline">Jakarta Timur</Link>,{" "}
-              <Link href={PAGES.areaJakartaUtara.path} className="text-accent hover:underline">Jakarta Utara</Link>, Kota dan Kabupaten
-              Tangerang, Tangerang Selatan, Depok, Kota dan Kabupaten Bogor, serta Kota dan
-              Kabupaten Bekasi.
+              <Link href={PAGES.areaJakartaUtara.path} className="text-accent hover:underline">Jakarta Utara</Link>,{" "}
+              <Link href={PAGES.areaTangerang.path} className="text-accent hover:underline">Kota dan Kabupaten Tangerang</Link>,{" "}
+              <Link href={PAGES.areaTangerangSelatan.path} className="text-accent hover:underline">Tangerang Selatan</Link>, <Link href={PAGES.areaDepok.path} className="text-accent hover:underline">Depok</Link>,{" "}
+              <Link href={PAGES.areaBogor.path} className="text-accent hover:underline">Kota dan Kabupaten Bogor</Link>, serta{" "}
+              <Link href={PAGES.areaBekasi.path} className="text-accent hover:underline">Kota dan Kabupaten Bekasi</Link>.
             </p>
           </ScrollReveal>
         </div>
