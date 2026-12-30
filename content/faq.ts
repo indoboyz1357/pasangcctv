@@ -525,3 +525,49 @@ export const OFFICE_FAQ: FaqItem[] = [
     answer: "Penawarannya ditentukan setelah survei lokasi. Survei gratis untuk wilayah Jabodetabek.",
   },
 ];
+
+export const WAREHOUSE_FAQ: FaqItem[] = [
+  {
+    question: "Berapa kamera yang dibutuhkan untuk gudang?",
+    answer: "Tergantung hasil survei. Luas yang sama bisa butuh jumlah kamera berbeda, karena susunan rak, sekat, dan pintunya tidak sama.",
+  },
+  {
+    question: "Berapa harga pasang CCTV untuk gudang?",
+    answer: `Untuk seri Loewix 2MP, paket 8 kamera ${getPackage("loewix-2mp", 8).priceFormatted} dan paket 16 kamera ${getPackage("loewix-2mp", 16).priceFormatted}, sudah termasuk pemasangan. Kabel di luar jatah paket dihitung per meter.`,
+  },
+  {
+    question: "Apa saja yang diperiksa saat survei gudang?",
+    answer: "Ketinggian pemasangan, jarak dan jalur kabel, sumber listrik, titik buta, dan jaringan internet.",
+  },
+  {
+    question: "Bagaimana kalau gudang butuh lebih dari 16 kamera?",
+    answer: "Penawarannya ditentukan setelah survei lokasi. Survei gratis untuk wilayah Jabodetabek.",
+  },
+  {
+    question: "Bagaimana cara pembayarannya?",
+    answer: "Paket 2 sampai 8 kamera dibayar setelah pemasangan. Paket 9 sampai 16 kamera memakai uang muka 50 persen, sisanya setelah pemasangan.",
+  },
+];
+
+export const SURVEY_FAQ: FaqItem[] = [
+  {
+    question: "Apakah wajib memesan setelah disurvei?",
+    answer: "Tidak wajib. Anda boleh memakai hasil survei untuk menimbang dulu jumlah kamera dan paketnya.",
+  },
+  {
+    question: "Apakah ada biaya transport untuk lokasi yang jauh?",
+    answer: "Tidak ada, selama lokasinya masih di Jabodetabek: Jakarta, Bogor, Depok, Tangerang, dan Bekasi.",
+  },
+  {
+    question: "Apa yang perlu dikirim lewat WhatsApp?",
+    answer: "Alamat, jenis bangunan, jumlah lantai, dan area yang ingin dipantau. Foto lokasi atau denah sederhana membantu, tetapi tidak wajib.",
+  },
+  {
+    question: "Apakah penghuni atau pengelola perlu ada di lokasi?",
+    answer: "Sebaiknya ada orang yang bisa membuka semua ruangan dan boleh memutuskan letak kamera. Tanpa itu, beberapa titik hanya bisa dikira-kira.",
+  },
+  {
+    question: "Apakah jumlah kamera bisa berubah setelah survei?",
+    answer: "Bisa. Paket 2 kamera, misalnya, sering dinaikkan menjadi 4 kamera supaya tidak ada area yang luput. Keputusannya tetap di tangan Anda.",
+  },
+];

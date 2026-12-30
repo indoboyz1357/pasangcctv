@@ -35,6 +35,430 @@ export type BlogArticle = DraftArticle | PublishedArticle;
 // Materi yang belum siap dibaca publik tidak disimpan di rute draf ini.
 export const ARTICLES: readonly BlogArticle[] = [
   {
+    slug: "kabel-cctv-coaxial-vs-utp",
+    title: "Kabel CCTV Coaxial vs UTP: Mana yang Dipakai?",
+    summary: "Kabel CCTV coaxial vs UTP: coaxial untuk kamera analog ke DVR, UTP untuk kamera IP. Kenali konektornya dan cek kabel lama sebelum membeli kamera.",
+    category: "Memilih perekam",
+    status: "published",
+    keyword: "kabel cctv coaxial vs utp",
+    breadcrumbLabel: "Kabel coaxial dan UTP",
+    date: "2026-12-30",
+    image: {
+      src: "/images/sambungan-kabel-di-belakang-monitor-cctv.webp",
+      alt: "Kabel jaringan kuning dan deretan konektor BNC di perangkat CCTV di bawah monitor",
+      width: 780,
+      height: 435,
+      caption: "Dua jenis kabel di satu lokasi: kabel jaringan berwarna kuning di kiri, konektor BNC untuk coaxial di tengah.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "jawaban-singkat",
+        title: "Jenis kamera menentukan kabelnya",
+        paragraphs: [
+          "Kamera analog yang tersambung ke DVR umumnya memakai kabel coaxial. Kamera IP memakai kabel jaringan, yang biasa disebut kabel LAN atau UTP. Jadi pertanyaan pertama bukan kabel mana yang lebih bagus, tetapi kamera apa yang akan dipasang.",
+          "Kalau Anda belum membeli apa pun, pilih dulu kamera dan perekamnya. Kalau kabel sudah tertanam di dinding, urutannya terbalik. Cari tahu dulu jenis kabelnya, karena mengganti jalur di dalam dinding lebih merepotkan daripada mengganti kamera.",
+        ],
+        links: [
+          {
+            href: "/blog/perbedaan-dvr-dan-nvr/",
+            label: "Beda DVR dan NVR",
+          },
+        ],
+      },
+      {
+        id: "coaxial",
+        title: "Coaxial: satu kabel untuk satu kamera",
+        paragraphs: [
+          "Kabel coaxial punya satu inti tembaga di tengah yang dibungkus isolasi dan anyaman pelindung. Ujungnya memakai konektor BNC, yaitu konektor bulat yang diputar untuk mengunci. Setiap kamera menarik kabelnya sendiri sampai ke DVR.",
+          "Untuk CCTV, jenis yang umum adalah RG59. Tulisan RG59+P berarti ada kabel daya yang ikut dalam satu tarikan, sehingga video dan listrik kamera lewat jalur yang sama. Cara ini membuat pemasangan lebih rapi karena tidak perlu stopkontak di dekat setiap kamera.",
+          "Tidak semua coaxial sama. Kabel antena TV bentuknya mirip, tetapi bahan intinya bisa berbeda. Jangan memakai sisa kabel antena untuk kamera hanya karena konektornya bisa dipasang.",
+        ],
+      },
+      {
+        id: "utp",
+        title: "UTP: untuk kamera IP dan jaringan",
+        paragraphs: [
+          "UTP berisi beberapa pasang kabel kecil yang dipilin. Ujungnya memakai konektor kotak yang sama dengan kabel internet di rumah. Kamera IP mengirim video digital lewat kabel ini ke NVR atau ke perangkat jaringan.",
+          "Kelebihannya ada pada daya. Kalau kamera dan perangkat jaringannya sama-sama mendukung PoE, satu kabel UTP membawa data dan listrik sekaligus. Kalau salah satunya tidak mendukung, kamera tetap butuh adaptor sendiri.",
+          "UTP juga bisa dipakai untuk kamera analog dengan bantuan alat kecil bernama balun di kedua ujungnya. Ini berguna kalau kabel UTP sudah terpasang di dinding dan kameranya analog. Balun menambah sambungan, jadi uji satu titik dulu sebelum mengerjakan semuanya.",
+        ],
+      },
+      {
+        id: "jarak",
+        title: "Jarak dan gangguan sinyal",
+        paragraphs: [
+          "Makin panjang kabel, makin besar kemungkinan gambarnya melemah atau tegangan listriknya turun. Batasnya berbeda menurut jenis kabel, kualitas bahan, dan kameranya. Karena itu, minta angka batas dari spesifikasi kabel yang benar-benar akan dipakai.",
+          "Gambar bergaris atau berbayang sering berasal dari sambungan, bukan dari kamera. Konektor yang longgar, sambungan di tengah jalur, dan kabel yang menempel ke kabel listrik rumah adalah tiga hal yang mudah diperiksa lebih dulu.",
+          "Di luar ruangan, bagian yang paling rawan adalah sambungannya. Konektor kamera sebaiknya masuk ke dalam kotak tertutup, tidak dibiarkan menggantung. Kabel yang terpapar matahari terus-menerus juga lebih cepat getas.",
+        ],
+        image: {
+          src: "/images/kamera-outdoor-dan-kabel-di-dinding-luar.webp",
+          alt: "Kamera CCTV outdoor di dinding luar bangunan dengan kabel menggantung ke arah atap",
+          width: 600,
+          height: 460,
+          caption: "Kabel yang menggantung di luar ruangan terkena panas dan hujan. Jalurnya lebih aman kalau dilindungi dan menempel ke dinding.",
+        },
+      },
+      {
+        id: "kabel-lama",
+        title: "Kabel lama masih bisa dipakai atau tidak?",
+        paragraphs: [
+          "Lihat ujung kabelnya di belakang perekam tanpa mencabutnya. Konektor bulat berarti coaxial, konektor kotak seperti kabel internet berarti UTP. Foto bagian itu, lalu cocokkan dengan kamera yang ingin dibeli.",
+          "Coaxial lama yang masih baik bisa dipakai lagi untuk kamera analog baru. Perhatikan apakah ada kabel yang terkelupas, tertekuk tajam, atau pernah disambung. Uji dengan satu kamera sebelum memutuskan untuk memakai semuanya.",
+          "Saat menarik kabel baru, beri label di kedua ujungnya, misalnya pagar, dapur, atau tangga. Tanpa label, mencari kabel kamera yang bermasalah berarti mencabut satu per satu di belakang DVR. Foto juga jalurnya sebelum plafon ditutup. Foto itu berguna kalau suatu hari ada orang yang ingin mengebor dinding atau memasang lampu di tempat yang sama.",
+          "Kalau ingin pindah ke kamera IP, jalur coaxial tidak otomatis bisa dipakai. Ada alat pengubahnya, tetapi biayanya perlu dibandingkan dengan menarik UTP baru.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Minta kabel lama diperiksa saat survei",
+          },
+        ],
+      },
+      {
+        id: "paket-kami",
+        title: "Kabel yang dipakai di paket kami",
+        paragraphs: [
+          "Semua paket di situs ini memakai kamera analog, jadi kabelnya coaxial RG59+P. Paket sudah memuat jatah kabel. Kelebihannya dihitung per meter, dan tarifnya ada di halaman harga. Paket kamera IP belum kami tawarkan.",
+          "Saran kami: ukur jarak kabel dulu sebelum memilih paket. Ukur mengikuti jalurnya, dari kamera naik ke plafon, menyusuri ruangan, lalu turun ke DVR. Hasilnya hampir selalu lebih panjang daripada jarak lurus di denah.",
+        ],
+        links: [
+          {
+            href: "/harga-pasang-cctv/",
+            label: "Tarif kabel tambahan di halaman harga",
+          },
+          {
+            href: "/paket-cctv/loewix-2mp/",
+            label: "Jatah kabel paket Loewix 2MP",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan Anda tidak perlu memikirkan kabel ini?",
+        paragraphs: [
+          "Kalau hanya butuh satu kamera di dalam ruangan dan tidak perlu rekaman di DVR, kamera WiFi sudah cukup. Kamera itu hanya perlu kabel daya ke stopkontak terdekat.",
+          "Kalau CCTV lama Anda masih merekam dengan baik, kabelnya juga tidak perlu diganti. Pilihan kabel CCTV coaxial vs UTP baru penting saat Anda memasang sistem baru, menambah titik, atau berganti jenis kamera.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah kabel UTP bisa dipakai untuk kamera analog?",
+        answer: "Bisa, dengan balun di kedua ujung kabel. Uji satu titik dulu, karena hasilnya bergantung pada panjang dan kualitas kabelnya.",
+      },
+      {
+        question: "Apakah kabel antena TV bisa untuk CCTV?",
+        answer: "Sebaiknya tidak. Bentuknya mirip coaxial CCTV, tetapi bahan inti dan pelindungnya bisa berbeda sehingga gambar kurang stabil.",
+      },
+      {
+        question: "Kabel apa yang dipakai di paket PasangCCTV?",
+        answer: "Coaxial RG59+P, karena semua paket memakai kamera analog. Panjang di luar jatah paket dihitung per meter.",
+      },
+    ],
+    sources: [
+      {
+        label: "Pelco: jenis kabel untuk kamera keamanan",
+        href: "https://www.pelco.com/blog/security-camera-wiring",
+      },
+      {
+        label: "CCTV Camera Pros: memilih kabel coaxial untuk CCTV",
+        href: "https://videos.cctvcamerapros.com/surveillance-systems/best-coax-cable-for-cctv-camera-installations.html",
+      },
+    ],
+    relatedSlugs: [
+      "perbedaan-dvr-dan-nvr",
+      "cctv-indoor-dan-outdoor",
+    ],
+  },
+  {
+    slug: "cctv-malam-hari",
+    title: "CCTV Malam Hari: Inframerah atau ColorVu?",
+    summary: "CCTV malam hari merekam hitam putih dengan inframerah atau tetap berwarna dengan ColorVu. Simak bedanya, letak yang cocok, dan cara mengujinya.",
+    category: "Memilih kamera",
+    status: "published",
+    keyword: "cctv malam hari",
+    breadcrumbLabel: "CCTV malam hari",
+    date: "2026-12-30",
+    image: {
+      src: "/images/rekaman-berwarna-jalan-taman-malam.webp",
+      alt: "Rekaman CCTV berwarna jalan taman pada malam hari dengan lampu jalan dan tanaman hijau",
+      width: 870,
+      height: 570,
+      caption: "Rekaman malam yang tetap berwarna di area yang punya lampu jalan. Orang di kejauhan diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "beda",
+        title: "Beda inframerah dan ColorVu",
+        paragraphs: [
+          "Kamera inframerah menyalakan lampu yang hampir tidak terlihat mata, lalu merekam hitam putih. Kamera ColorVu merekam berwarna dengan lensa yang menangkap lebih banyak cahaya, dibantu lampu berwarna hangat saat sekitarnya gelap.",
+          "Akibatnya terasa saat Anda mencari sesuatu di rekaman. Dari gambar hitam putih, Anda tahu ada orang memakai jaket. Dari gambar berwarna, Anda tahu jaketnya merah. Untuk menjelaskan kejadian ke tetangga atau petugas, warna sering lebih mudah dipakai.",
+          "Ada juga kamera dengan lampu gabungan. Kamera jenis ini memakai inframerah dalam keadaan biasa, lalu menyalakan lampu putih dan merekam berwarna ketika ada kejadian. Tidak semua model punya fitur itu, jadi periksa lembar spesifikasinya.",
+        ],
+      },
+      {
+        id: "inframerah",
+        title: "Kapan inframerah sudah cukup?",
+        paragraphs: [
+          "Inframerah cocok untuk tempat yang memang ingin dibiarkan gelap, misalnya kamar anak, gudang yang jarang dimasuki, atau halaman yang berhadapan dengan jendela tetangga. Tidak ada cahaya putih yang mengganggu.",
+          "Gambarnya juga cukup untuk melihat ada orang lewat atau pintu terbuka. Yang hilang adalah warna. Benda yang dekat dengan kamera juga bisa tampak terlalu putih karena memantulkan lampu inframerah.",
+        ],
+        image: {
+          src: "/images/rekaman-inframerah-hitam-putih-gang-malam.webp",
+          alt: "Rekaman CCTV hitam putih gang sempit pada malam hari dengan sepeda motor yang tampak sangat terang",
+          width: 590,
+          height: 328,
+          caption: "Rekaman hitam putih di sebuah gang. Motor yang dekat dengan kamera tampak terlalu terang. Pelat dan orang diburamkan.",
+        },
+      },
+      {
+        id: "colorvu",
+        title: "Kapan memilih ColorVu?",
+        paragraphs: [
+          "Saran kami, pakai ColorVu untuk pintu depan dan carport. Di sana Anda paling sering perlu mengenali kendaraan dan pakaian orang yang datang. Lampu hangatnya juga membuat area itu tidak gelap total.",
+          "Pertimbangkan letaknya. Lampu yang menyala semalaman bisa mengganggu kalau kamera menghadap kamar tidur atau rumah di seberang. Serangga juga suka mendekati cahaya, jadi sarang laba-laba di depan lensa perlu dibersihkan sesekali.",
+        ],
+        links: [
+          {
+            href: "/paket-cctv/loewix-2mp/",
+            label: "Paket Loewix 2MP dengan kamera ColorVu",
+          },
+          {
+            href: "/pasang-cctv-rumah/",
+            label: "Titik kamera di pintu depan dan carport",
+          },
+        ],
+      },
+      {
+        id: "penyebab",
+        title: "Kenapa rekaman malam buram atau terlalu putih?",
+        paragraphs: [
+          "Penyebab yang paling mudah dicek adalah pantulan. Kamera yang menempel terlalu dekat ke dinding, plafon, atau daun akan memotret pantulan lampunya sendiri. Geser sedikit, lalu lihat hasilnya malam itu juga.",
+          "Kamera yang dipasang di balik kaca jendela juga sering gagal di malam hari, karena cahaya lampunya kembali ke lensa. Pindahkan kamera ke luar atau pakai lampu teras sebagai penerangan.",
+          "Orang yang bergerak bisa tampak berbayang saat cahaya kurang. Menambah lampu di area itu kadang lebih membantu daripada mengganti kamera. Lensa yang berdebu dan jarak yang terlalu jauh juga membuat gambar kurang jelas.",
+        ],
+      },
+      {
+        id: "resolusi",
+        title: "Apakah 5MP lebih bagus di malam hari?",
+        paragraphs: [
+          "Tidak otomatis. Resolusi menambah detail kalau cahayanya cukup. Dalam gelap, kemampuan lensa dan sensor menangkap cahaya lebih berpengaruh. Kamera 2MP yang baik di malam hari bisa lebih berguna daripada 5MP yang gambarnya gelap.",
+          "Kalau halaman Anda panjang, bandingkan keduanya dengan contoh rekaman malam, bukan contoh siang. Jarak pandang yang ditulis penjual juga sebaiknya ditanyakan: apakah itu di siang hari atau di malam hari.",
+        ],
+        links: [
+          {
+            href: "/blog/perbedaan-cctv-2mp-dan-5mp/",
+            label: "Memilih 2MP atau 5MP",
+          },
+        ],
+      },
+      {
+        id: "uji",
+        title: "Cara menguji sebelum memilih",
+        paragraphs: [
+          "Datangi titiknya pada jam yang paling Anda khawatirkan. Catat lampu mana yang menyala dan mana yang biasanya dimatikan. Hasil uji dengan semua lampu menyala tidak mewakili keadaan jam dua pagi.",
+          "Minta contoh rekaman malam dari tempat yang mirip. Perhatikan orang yang berjalan, bukan hanya benda diam. Setelah kamera terpasang, buka rekaman malam pertama dan periksa apakah wajah di dekat pintu masih terbaca.",
+          "Kalau hasilnya kurang, coba ubah arah kamera dulu. Teknisi bisa membahas arah cahaya ini waktu survei, sebelum letak kamera diputuskan.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Yang diperiksa saat survei lokasi",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan tidak perlu mengganti kamera?",
+        paragraphs: [
+          "Kalau rekaman hitam putih Anda sudah cukup untuk melihat siapa yang masuk, kamera itu tidak perlu diganti. Coba dulu membersihkan lensa, menggeser arah, atau menyalakan lampu teras.",
+          "Untuk satu ruangan di dalam rumah tanpa rekaman di DVR, kamera WiFi sudah memadai. Kebutuhan CCTV malam hari baru perlu dibahas lebih jauh untuk pintu depan, carport, halaman, dan tempat usaha yang kosong setelah tutup.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah CCTV tetap merekam saat gelap total?",
+        answer: "Bisa, kalau kameranya punya lampu sendiri, baik inframerah maupun lampu hangat. Kamera tanpa lampu bantu butuh cahaya dari sekitarnya.",
+      },
+      {
+        question: "Apakah ColorVu selalu berwarna?",
+        answer: "Kamera ColorVu dirancang untuk merekam berwarna sepanjang hari. Pada model dengan lampu gabungan, mode malamnya bisa diatur, jadi periksa pengaturannya.",
+      },
+      {
+        question: "Paket mana yang memakai ColorVu?",
+        answer: "Paket Loewix 2MP di situs ini memakai kamera ColorVu. Untuk seri lain, tanyakan model kameranya sebelum memilih.",
+      },
+    ],
+    sources: [
+      {
+        label: "Hikvision Indonesia: cara kerja ColorVu",
+        href: "https://www.hikvision.com/id/newsroom/blog/colorvu-from-hikvision--bringing-the-colors-of-day-to-video-at-n/",
+      },
+      {
+        label: "Hikvision: kamera dengan lampu gabungan",
+        href: "https://www.hikvision.com/ph/core-technologies/low-light-imaging/smart-hybrid-light",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-indoor-dan-outdoor",
+      "perbedaan-cctv-2mp-dan-5mp",
+    ],
+  },
+  {
+    slug: "cctv-indoor-dan-outdoor",
+    title: "CCTV Indoor dan Outdoor: Beda dan Cara Memilih",
+    summary: "CCTV indoor dan outdoor berbeda di perlindungan air, bentuk, dan letaknya. Cek arti IP66, beda dome dan bullet, serta kapan teras butuh outdoor.",
+    category: "Memilih kamera",
+    status: "published",
+    keyword: "cctv indoor dan outdoor",
+    breadcrumbLabel: "Kamera indoor dan outdoor",
+    date: "2026-12-30",
+    image: {
+      src: "/images/ilustrasi-kamera-bullet-outdoor-di-dinding.webp",
+      alt: "Ilustrasi kamera bullet HiLook hitam terpasang di dinding luar dengan latar langit",
+      width: 505,
+      height: 350,
+      caption: "Ilustrasi kamera bullet di dinding luar. Bagian atasnya menjorok untuk menahan hujan dan silau.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "beda",
+        title: "Beda utamanya ada di perlindungan",
+        paragraphs: [
+          "Kamera outdoor dibuat untuk menahan hujan, debu, dan panas. Kamera indoor tidak selalu punya perlindungan itu, jadi bisa rusak kalau dipasang di tempat yang terkena air. Kemampuan merekamnya sendiri bisa sama.",
+          "Kamera outdoor boleh dipasang di dalam ruangan. Sebaliknya tidak disarankan, kecuali spesifikasi kameranya memang menyebut perlindungan untuk luar ruangan. Kalau ragu, lihat dulu angka IP di kotak atau lembar spesifikasinya.",
+        ],
+      },
+      {
+        id: "ip66",
+        title: "Arti IP66 dan IP67",
+        paragraphs: [
+          "IP di sini adalah tingkat perlindungan, bukan kamera IP. Angka pertama menunjukkan ketahanan terhadap debu, angka kedua terhadap air. Makin besar angkanya, makin kuat perlindungannya.",
+          "IP66 umumnya cukup untuk teras, pagar, dan dinding luar yang terkena hujan. IP67 menambah ketahanan kalau kamera sempat terendam sebentar, misalnya di titik rendah yang rawan genangan.",
+          "Angka itu berlaku untuk badan kamera, bukan untuk sambungan kabelnya. Konektor yang dibiarkan terbuka tetap bisa kemasukan air walaupun kameranya tahan hujan. Pastikan sambungan masuk ke kotak pelindung.",
+        ],
+        links: [
+          {
+            href: "/blog/kabel-cctv-coaxial-vs-utp/",
+            label: "Kabel dan sambungan di luar ruangan",
+          },
+        ],
+      },
+      {
+        id: "dome-bullet",
+        title: "Dome atau bullet?",
+        paragraphs: [
+          "Dome berbentuk kubah dan biasanya menempel di plafon. Bentuknya tidak mencolok, dan arah lensanya tidak mudah ditebak dari jauh. Karena itu dome sering dipakai di ruang tamu, kantor, dan toko.",
+          "Bullet berbentuk tabung memanjang dan mudah terlihat dari jalan. Ada pelindung di atas lensanya, dan arahnya gampang diatur ke pagar atau carport. Bentuk yang terlihat jelas juga memberi tahu orang bahwa tempat itu dipantau.",
+          "Bentuk tidak menentukan tahan air atau tidak. Ada dome untuk luar ruangan, ada juga bullet untuk dalam ruangan. Tetap lihat angka IP-nya, jangan hanya bentuknya.",
+        ],
+        image: {
+          src: "/images/kamera-dome-di-plafon-dalam-ruangan.webp",
+          alt: "Kamera CCTV dome putih kecil terpasang di plafon dalam ruangan dekat kusen pintu",
+          width: 720,
+          height: 450,
+          caption: "Kamera dome di plafon dalam ruangan. Ukurannya kecil dan warnanya menyatu dengan plafon.",
+        },
+      },
+      {
+        id: "letak",
+        title: "Memilih menurut letaknya",
+        paragraphs: [
+          "Untuk ruang tamu, lorong, kasir, dan ruang kerja, kamera indoor sudah cukup. Untuk pagar, dinding luar, halaman, dan parkir terbuka, pakai kamera outdoor.",
+          "Teras dan carport yang beratap sering membingungkan. Atap menahan hujan dari atas, tetapi air tetap bisa terbawa angin dari samping. Kamera outdoor lebih aman untuk kedua tempat itu.",
+          "Dapur, kamar mandi luar, dan tempat cuci juga perlu dipikirkan. Uap dan percikan air bisa sampai ke kamera walaupun tempatnya di dalam bangunan. Pilih kamera dengan perlindungan air untuk titik seperti ini, dan jangan arahkan ke area pribadi.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-rumah/",
+            label: "Contoh titik kamera di rumah",
+          },
+          {
+            href: "/pasang-cctv-ruko/",
+            label: "Contoh titik kamera di ruko",
+          },
+        ],
+      },
+      {
+        id: "pembagian",
+        title: "Berapa indoor, berapa outdoor?",
+        paragraphs: [
+          "Mulai dari jalur orang masuk. Rumah dengan dua pintu keluar dan carport terbuka lebih banyak butuh kamera luar. Kios dengan satu pintu dan barang di dalam justru lebih butuh kamera di dalam.",
+          "Tulis titiknya satu per satu, lalu beri tanda mana yang bisa terkena air. Daftar itu langsung menunjukkan pembagiannya. Di paket Loewix, kamera indoor dan outdoor bebas dicampur sesuai kebutuhan dengan harga paket yang sama.",
+        ],
+        links: [
+          {
+            href: "/paket-cctv/loewix-2mp/",
+            label: "Isi paket Loewix 2MP",
+          },
+          {
+            href: "/harga-pasang-cctv-4-kamera/",
+            label: "Pembagian titik untuk 4 kamera",
+          },
+        ],
+      },
+      {
+        id: "malam",
+        title: "Kamera luar perlu dicek malam hari",
+        paragraphs: [
+          "Kamera outdoor lebih sering bekerja dalam gelap. Selain tahan air, periksa cara kameranya merekam malam: hitam putih atau berwarna. Lihat contoh rekamannya di tempat yang pencahayaannya mirip.",
+          "Perhatikan juga arah matahari pagi dan sore. Kamera luar yang menghadap matahari rendah akan merekam orang sebagai bayangan gelap. Menggeser kamera ke sisi lain pintu sering cukup untuk mengatasinya.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-malam-hari/",
+            label: "Inframerah atau ColorVu",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan Anda tidak perlu kamera outdoor?",
+        paragraphs: [
+          "Kalau yang ingin dipantau hanya satu ruangan, misalnya ruang keluarga, tidak perlu membeli kamera outdoor atau paket dengan DVR. Kamera WiFi untuk dalam ruangan sudah cukup kalau Anda bisa mengaturnya sendiri.",
+          "Kalau semua titiknya di dalam dan kering, kamera indoor juga cukup. Pilihan CCTV indoor dan outdoor sebaiknya mengikuti letak kamera, bukan karena salah satunya terdengar lebih kuat.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah kamera outdoor bisa dipasang di dalam ruangan?",
+        answer: "Bisa. Kamera outdoor tetap bekerja normal di dalam ruangan. Yang perlu dipertimbangkan hanya bentuk dan ukurannya.",
+      },
+      {
+        question: "Apakah kamera indoor boleh dipasang di teras?",
+        answer: "Tidak disarankan, kecuali spesifikasinya menyebut perlindungan untuk luar ruangan. Teras beratap masih bisa terkena air dari samping.",
+      },
+      {
+        question: "Apakah harga paket berubah kalau semua kameranya outdoor?",
+        answer: "Untuk paket Loewix 2MP, kamera indoor atau outdoor bebas dipilih tanpa perbedaan harga.",
+      },
+    ],
+    sources: [
+      {
+        label: "TP-Link: beda IP66 dan IP67 pada kamera CCTV",
+        href: "https://www.tp-link.com/ph/blog/2307/",
+      },
+      {
+        label: "Kisi: jenis bentuk kamera CCTV",
+        href: "https://www.getkisi.com/blog/types-of-cctv-security-cameras",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-malam-hari",
+      "kabel-cctv-coaxial-vs-utp",
+      "perbedaan-cctv-2mp-dan-5mp",
+    ],
+  },
+  {
     slug: "perbedaan-dvr-dan-nvr",
     title: "DVR dan NVR Bedanya Apa? Panduan Perekam CCTV",
     summary: "DVR dan NVR bedanya di jenis kamera dan sambungan video. Kenali perangkat Anda dan cek apakah kamera serta kabel lama bisa dipakai sebelum membeli.",
@@ -117,7 +541,7 @@ export const ARTICLES: readonly BlogArticle[] = [
       { label: "Axis: dokumentasi perekam jaringan dan sambungan PoE", href: "https://help.axis.com/en-us/axis-s3008" },
       { label: "Hikvision Indonesia: contoh dukungan DVR untuk kamera IP", href: "https://hikvision-indonesia.com/solusi-praktis-dvr-untuk-ip-camera-hikvision-dan-switch-dvr/" },
     ],
-    relatedSlugs: ["perbedaan-cctv-2mp-dan-5mp"],
+    relatedSlugs: ["kabel-cctv-coaxial-vs-utp", "perbedaan-cctv-2mp-dan-5mp"],
   },
   {
     slug: "perbedaan-cctv-2mp-dan-5mp",

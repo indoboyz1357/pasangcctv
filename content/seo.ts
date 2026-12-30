@@ -64,7 +64,7 @@ export const PAGES = {
     description: "Blog CCTV PasangCCTV membahas cara memilih titik pantau, membandingkan isi paket, dan menyiapkan survei. Baca panduan sebelum memilih kamera CCTV.",
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-30",
   },
   kontak: {
     path: "/kontak/",
@@ -179,6 +179,23 @@ export const PAGES = {
     description: `Pasang CCTV kantor di Jabodetabek, 6 kamera mulai ${LOEWIX_6.priceFormatted} terpasang. Titik lobi, parkir, dan ruang kerja. Minta survei gratis lewat WhatsApp.`,
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV kantor di Jabodetabek",
+    lastModified: "2026-12-30",
+  },
+  pasangGudang: {
+    path: "/pasang-cctv-gudang/",
+    title: `Pasang CCTV Gudang: Titik Kamera dan Harga | ${SITE.name}`,
+    description: `Pasang CCTV gudang di Jabodetabek, 8 kamera mulai ${LOEWIX_8.priceFormatted} terpasang. Jumlah titik mengikuti rak dan pintu. Minta survei gratis lewat WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV gudang di Jabodetabek",
+    lastModified: "2026-12-30",
+  },
+  surveiLokasi: {
+    path: "/survei-lokasi-gratis/",
+    title: `Survei Lokasi CCTV Gratis di Jabodetabek | ${SITE.name}`,
+    description:
+      "Survei lokasi CCTV gratis di Jabodetabek, tanpa kewajiban memesan. Teknisi memeriksa titik kamera, jalur kabel, dan listrik. Atur jadwal lewat WhatsApp.",
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, survei lokasi CCTV gratis di Jabodetabek",
     lastModified: "2026-12-30",
   },
 } as const satisfies Record<string, PageSeo>;

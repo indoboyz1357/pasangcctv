@@ -130,7 +130,7 @@ export default function HargaPasangCCTV16Kamera() {
             <div className={copyStyle}>
               <p>Paket ini masuk akal kalau area yang perlu dipantau memang banyak dan terpisah. Contohnya pintu bongkar muat, lorong rak, ruang kerja, tangga, dan halaman parkir yang berada dalam satu lokasi. Satu kamera tidak bisa melihat ke balik tembok atau rak tinggi.</p>
               <p>Sebagai pembanding, acuan kami untuk rumah satu lantai adalah 2 sampai 4 kamera dan rumah dua lantai 4 sampai 8. Ruko dua lantai cukup dengan 4 kamera, dan kantor 6 sampai 8. Kalau tempat Anda masuk salah satu kelompok itu, mulai dari jumlah yang lebih kecil.</p>
-              <p>Untuk gudang dan pabrik, kami tidak memberi angka patokan. Luas yang sama bisa butuh jumlah berbeda karena susunan rak, sekat, dan pintunya tidak sama.</p>
+              <p>Untuk gudang dan pabrik, kami tidak memberi angka patokan. Luas yang sama bisa butuh jumlah berbeda karena susunan rak, sekat, dan pintunya tidak sama. Titik yang biasa dibahas ada di <Link href={PAGES.pasangGudang.path} className={linkStyle}>titik kamera di gudang</Link>.</p>
             </div>
           </section>
 

@@ -467,7 +467,12 @@ export default function HargaPasangCCTV() {
               </h2>
               <p className="text-text-secondary leading-relaxed mb-4">
                 Teknisi datang untuk melihat denah dan jalur kabel sebelum
-                pemasangan, tanpa biaya. Daftar kota yang kami datangi ada di
+                pemasangan, tanpa biaya. Yang diperiksa dan yang perlu disiapkan
+                kami tulis di{" "}
+                <Link href="/survei-lokasi-gratis/" className="text-accent hover:underline">
+                  halaman survei lokasi
+                </Link>
+                . Daftar kota yang kami datangi ada di
                 halaman{" "}
                 <Link href="/area/" className="text-accent hover:underline">
                   area survei pasang CCTV

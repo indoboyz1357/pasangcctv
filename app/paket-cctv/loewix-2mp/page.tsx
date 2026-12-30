@@ -137,6 +137,14 @@ export default function Loewix2mpPage() {
             <Link href="/area/" className="text-accent hover:underline">
               halaman area layanan Jabodetabek
             </Link>
+            . Belum yakin dengan jenis kameranya? Baca{" "}
+            <Link href="/blog/cctv-malam-hari/" className="text-accent hover:underline">
+              beda inframerah dan ColorVu
+            </Link>{" "}
+            serta{" "}
+            <Link href="/blog/cctv-indoor-dan-outdoor/" className="text-accent hover:underline">
+              CCTV indoor dan outdoor
+            </Link>
             .
           </p>
           <ContentFigure

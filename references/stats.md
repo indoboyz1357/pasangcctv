@@ -189,7 +189,7 @@ Harga per 2026-12-20: total rincian daftar harga pemilik + Rp100.000 per paket (
 - Rincian harga per item dari paket tidak ditampilkan di situs (pemilik 2026-12-20). Pengecualian: harga satuan di atas boleh ditulis di bagian jasa pasang saja.
 - Survei gudang atau pabrik mengecek ketinggian pemasangan, jarak dan jalur kabel, sumber listrik, titik buta, dan jaringan internet. (Ketinggian boleh disebut sebagai hal yang dicek saat survei, bukan sebagai faktor harga.)
 - Kapan pelanggan tidak perlu jasa kami: pakai alasan yang sudah ada di beranda (satu kamera di dalam ruangan, tanpa kebutuhan rekaman di DVR). Jangan menambah alasan baru.
-- Tidak ditulis (dilewati pemilik): lama rekaman di hard disk, cicilan atau marketplace, lama pengerjaan, jumlah teknisi, lama dari kontak ke survei atau pemasangan, rekomendasi jumlah kamera untuk gudang, ruko 3 sampai 4 lantai, dan kantor lebih dari satu lantai.
+- Tidak ditulis (dilewati pemilik): lama rekaman di hard disk, cicilan atau marketplace, lama pengerjaan, jumlah teknisi, lama dari kontak ke survei atau pemasangan, rekomendasi jumlah kamera untuk gudang (tulis "tergantung survei", pemilik 2026-12-30), ruko 3 sampai 4 lantai, dan kantor lebih dari satu lantai.
 
 ## Belum diketahui, jangan ditulis di situs
 Jumlah proyek selesai, waktu respons, sertifikasi, klaim "Dealer Resmi Hikvision" atau "garansi resmi" (belum dikonfirmasi), testimoni pelanggan, tautan profil Google Bisnis dan media sosial (pemilik akan memperbarui bila sudah ada).

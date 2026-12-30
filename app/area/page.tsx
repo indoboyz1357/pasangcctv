@@ -336,7 +336,8 @@ export default function AreaLayanan() {
                   lorong, gerbang bongkar muat logistik, dan area parkir karyawan. Untuk gudang
                   terbuka luas, kami menyarankan resolusi 5MP dengan jarak pandang 15 sampai 20
                   meter. Untuk kantor, baca{" "}
-                  <Link href="/pasang-cctv-kantor/" className="text-accent hover:underline">panduan pasang CCTV kantor</Link>.
+                  <Link href="/pasang-cctv-kantor/" className="text-accent hover:underline">panduan pasang CCTV kantor</Link>. Untuk gudang, baca{" "}
+                  <Link href="/pasang-cctv-gudang/" className="text-accent hover:underline">panduan pasang CCTV gudang</Link>.
                 </p>
               </div>
             </div>
@@ -357,7 +358,8 @@ export default function AreaLayanan() {
                 ditentukan oleh survei langsung, bukan sekadar tebakan denah di atas
                 kertas. Saat survei gratis, teknisi kami memeriksa sudut pantau cahaya,
                 jarak pandang, potensi titik buta (blind spot), serta letak stopkontak
-                untuk adaptor DVR.
+                untuk adaptor DVR. Persiapannya ada di halaman{" "}
+                <Link href="/survei-lokasi-gratis/" className="text-accent hover:underline">survei lokasi CCTV</Link>.
               </p>
               <p>
                 Teknisi juga mengukur jarak tarikan kabel coaxial secara akurat. Seluruh

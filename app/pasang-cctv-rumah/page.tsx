@@ -194,7 +194,7 @@ export default function PasangCCTVRumah() {
           <section id="survei-dan-garansi">
             <h2 className={headingStyle}>Survei gratis dan garansi</h2>
             <div className={copyStyle}>
-              <p>Survei gratis untuk wilayah Jabodetabek. Teknisi melihat titik masuk, jalur kabel, dan tempat DVR, lalu menyarankan jumlah kamera. Cek <Link href={PAGES.area.path} className={linkStyle}>area survei pasang CCTV</Link> atau <Link href={PAGES.kontak.path} className={linkStyle}>hubungi tim kami</Link>.</p>
+              <p><Link href={PAGES.surveiLokasi.path} className={linkStyle}>Survei lokasi gratis</Link> untuk wilayah Jabodetabek. Teknisi melihat titik masuk, jalur kabel, dan tempat DVR, lalu menyarankan jumlah kamera. Cek <Link href={PAGES.area.path} className={linkStyle}>area survei pasang CCTV</Link> atau <Link href={PAGES.kontak.path} className={linkStyle}>hubungi tim kami</Link>.</p>
               <p>Garansi unit 1 tahun untuk Loewix dan 2 tahun untuk HiLook serta Hikvision. Pemasangan oleh tim kami bergaransi 3 bulan.</p>
             </div>
           </section>

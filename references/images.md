@@ -198,3 +198,23 @@ Pemilik meminta gambar dari daftar ini dipakai. Dari bagian A dipilih 3 foto pro
 | `dua-kamera-dome-hilook.webp` | `cctvgo_4.webp` (nama diganti, wajib bebas "cctvgo") | Dua kamera dome CCTV HiLook |
 
 Tidak dipakai: foto di meja toko (mirip foto pertama), foto kamera di tiang (belum jelas hasil pemasangan siapa), semua tangkapan layar rekaman (ada orang atau interior pihak lain), bagian C (buatan AI), bagian D (merek di luar stats.md).
+
+
+## Gudang, survei, dan tiga artikel (2026-12-30)
+
+Watermark lama diganti atau terpotong. Orang dan pelat diburamkan atau dipotong keluar dari gambar.
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `rak-pallet-dan-jalur-pipa-di-gudang.webp` | `46-pemasangan-cctv-area-gudang-rak-pallet.webp` | /pasang-cctv-gudang/ |
+| `sudut-kamera-ruang-simpan-peralatan.webp` | `02-jasa-pasang-cctv-gudang-peralatan.webp` | /pasang-cctv-gudang/ |
+| `monitor-cctv-halaman-pabrik-malam-hari.webp` | `51-pemasangan-cctv-pabrik-workshop-outdoor-malam.webp` | /pasang-cctv-gudang/ |
+| `monitor-cctv-gudang-malam-hari.webp` | `kamera cctv ptz.webp` | /pasang-cctv-gudang/ |
+| `sudut-kamera-halaman-luas-dan-taman.webp` | `hasil jasa pasang cctv karawaci.webp` | /survei-lokasi-gratis/ |
+| `kamera-di-sudut-plafon-dengan-jalur-kabel.webp` | `foto teknisi cctv panggilan.webp` | /survei-lokasi-gratis/ |
+| `sambungan-kabel-di-belakang-monitor-cctv.webp` | `monitoring jasa pasang cctv cakung.webp` | /blog/kabel-cctv-coaxial-vs-utp/ |
+| `kamera-outdoor-dan-kabel-di-dinding-luar.webp` | `59-jasa-pasang-cctv-outdoor-tiang-pagar-bullet-camera.webp` | /blog/kabel-cctv-coaxial-vs-utp/ |
+| `rekaman-berwarna-jalan-taman-malam.webp` | `22-pasang-cctv-outdoor-taman-samping-malam-hari.webp` | /blog/cctv-malam-hari/ |
+| `rekaman-inframerah-hitam-putih-gang-malam.webp` | `65-pasang-cctv-gang-perumahan-night-vision-malam.webp` | /blog/cctv-malam-hari/ |
+| `ilustrasi-kamera-bullet-outdoor-di-dinding.webp` | `cctv-outdoor-tahan-hujan-terbaik.webp` | /blog/cctv-indoor-dan-outdoor/ |
+| `kamera-dome-di-plafon-dalam-ruangan.webp` | `foto jasa tarik kabel cctv.webp` | /blog/cctv-indoor-dan-outdoor/ |

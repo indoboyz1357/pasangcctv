@@ -35,6 +35,11 @@ const pages = [
   { file: "pasang-cctv-rumah/index.html", url: "https://pasangcctv.my.id/pasang-cctv-rumah/", keyword: "pasang cctv rumah", minImages: 4 },
   { file: "pasang-cctv-ruko/index.html", url: "https://pasangcctv.my.id/pasang-cctv-ruko/", keyword: "pasang cctv ruko", minImages: 4 },
   { file: "pasang-cctv-kantor/index.html", url: "https://pasangcctv.my.id/pasang-cctv-kantor/", keyword: "pasang cctv kantor", minImages: 4 },
+  { file: "pasang-cctv-gudang/index.html", url: "https://pasangcctv.my.id/pasang-cctv-gudang/", keyword: "pasang cctv gudang", minImages: 4 },
+  { file: "survei-lokasi-gratis/index.html", url: "https://pasangcctv.my.id/survei-lokasi-gratis/", keyword: "survei lokasi cctv gratis", minImages: 2 },
+  { file: "blog/kabel-cctv-coaxial-vs-utp/index.html", url: "https://pasangcctv.my.id/blog/kabel-cctv-coaxial-vs-utp/", keyword: "kabel cctv coaxial vs utp", minImages: 2 },
+  { file: "blog/cctv-malam-hari/index.html", url: "https://pasangcctv.my.id/blog/cctv-malam-hari/", keyword: "cctv malam hari", minImages: 2 },
+  { file: "blog/cctv-indoor-dan-outdoor/index.html", url: "https://pasangcctv.my.id/blog/cctv-indoor-dan-outdoor/", keyword: "cctv indoor dan outdoor", minImages: 2 },
 ];
 
 // Bawaan jumlah gambar isi minimal per halaman. Halaman jenis tempat dan area per kota memakai minImages: 4, artikel minImages: 2.

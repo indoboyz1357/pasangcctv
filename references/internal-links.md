@@ -197,6 +197,24 @@ Bagian ini baru memuat anchor yang ditambahkan pada 2026-12-20. Anchor lama di h
 | /pasang-cctv-kantor/ | area survei pasang CCTV | /area/ |
 | /pasang-cctv-kantor/ | hubungi tim kami | /kontak/ |
 
+## Gudang, survei, dan tiga artikel (2026-12-30)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| / | gudang | /pasang-cctv-gudang/ |
+| / | survei lokasi gratis | /survei-lokasi-gratis/ |
+| /area/ | panduan pasang CCTV gudang | /pasang-cctv-gudang/ |
+| /area/ | survei lokasi CCTV | /survei-lokasi-gratis/ |
+| /harga-pasang-cctv-16-kamera/ | titik kamera di gudang | /pasang-cctv-gudang/ |
+| /harga-pasang-cctv/ | halaman survei lokasi | /survei-lokasi-gratis/ |
+| /pasang-cctv-rumah/, /pasang-cctv-ruko/, /pasang-cctv-kantor/ | Survei lokasi gratis | /survei-lokasi-gratis/ |
+| /pasang-cctv-gudang/ | survei lokasi gratis | /survei-lokasi-gratis/ |
+| /survei-lokasi-gratis/ | beda kabel coaxial dan UTP | /blog/kabel-cctv-coaxial-vs-utp/ |
+| /paket-cctv/loewix-2mp/ | beda inframerah dan ColorVu | /blog/cctv-malam-hari/ |
+| /paket-cctv/loewix-2mp/ | CCTV indoor dan outdoor | /blog/cctv-indoor-dan-outdoor/ |
+
+Tautan keluar dari artikel tercatat di `content/blog.ts` (kolom `links` dan `relatedSlugs`).
+
 Catatan 2026-12-30: tautan dari /area/ ke pratinjau Kota Bekasi dilepas sampai halaman itu siap diindeks.
 
 ## Aturan

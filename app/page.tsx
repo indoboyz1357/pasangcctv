@@ -312,7 +312,7 @@ export default function Home() {
                 Kami mengerjakan pemasangan CCTV di Jabodetabek untuk{" "}
                 <Link href="/pasang-cctv-rumah/" className="text-accent hover:underline">rumah tinggal</Link>,{" "}
                 <Link href="/pasang-cctv-ruko/" className="text-accent hover:underline">ruko</Link>,{" "}
-                <Link href="/pasang-cctv-kantor/" className="text-accent hover:underline">kantor</Link>, dan gudang. Teknisi datang ke lokasi Anda,
+                <Link href="/pasang-cctv-kantor/" className="text-accent hover:underline">kantor</Link>, dan <Link href="/pasang-cctv-gudang/" className="text-accent hover:underline">gudang</Link>. Teknisi datang ke lokasi Anda,
                 memasang kamera di titik yang disepakati, menarik kabel, dan
                 mengonfigurasi DVR (alat perekam CCTV) hingga pemantauan dari HP aktif.
               </p>
@@ -406,8 +406,8 @@ export default function Home() {
             <p className="text-text-secondary leading-relaxed">
               Pernah ada pelanggan yang awalnya meminta 2 kamera. Setelah survei,
               jumlahnya kami naikkan menjadi 4 supaya tidak ada area yang luput
-              dari kamera. Karena itu jumlah kamera kami tentukan setelah melihat
-              lokasi, dan disesuaikan dengan budget Anda.
+              dari kamera. Karena itu jumlah kamera kami tentukan setelah{" "}
+              <Link href="/survei-lokasi-gratis/" className="text-accent hover:underline">survei lokasi gratis</Link>, dan disesuaikan dengan budget Anda.
             </p>
           </ScrollReveal>
         </div>
