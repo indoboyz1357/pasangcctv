@@ -28,7 +28,7 @@ function PriceTable({ counts, city }: { counts: readonly number[]; city: string 
   return (
     <div className="overflow-x-auto rounded-lg border border-border">
       <table className="w-full min-w-[520px] text-left text-sm">
-        <caption className="sr-only">Harga paket CCTV terpasang di {city} per seri kamera</caption>
+        <caption className="sr-only">Harga paket CCTV terpasang per seri kamera, {city}</caption>
         <thead className="bg-surface text-white">
           <tr>
             <th scope="col" className="px-3 py-3 sm:px-4">Seri</th>
@@ -73,7 +73,7 @@ export function AreaCityPage({ city }: { city: AreaCity }) {
   const pageUrl = `${SITE.url}${page.path}`;
   const breadcrumbs = [
     { name: "Beranda", path: "/" },
-    { name: "Area layanan", path: PAGES.area.path },
+    ...(city.place ? [] : [{ name: "Area layanan", path: PAGES.area.path }]),
     { name: city.name, path: page.path },
   ];
   const schema = {
@@ -82,7 +82,7 @@ export function AreaCityPage({ city }: { city: AreaCity }) {
       {
         "@type": "Service",
         "@id": `${pageUrl}#layanan`,
-        name: `Jasa Pasang CCTV ${city.name}`,
+        name: city.place?.service ?? `Jasa Pasang CCTV ${city.name}`,
         serviceType: "Pemasangan CCTV",
         description: page.description,
         url: pageUrl,
@@ -122,7 +122,7 @@ export function AreaCityPage({ city }: { city: AreaCity }) {
       <article className="container-max max-w-3xl px-4 sm:px-6 lg:px-8 pb-16">
         <header className="pt-8 pb-10">
           <div className="label-tag">{city.name}</div>
-          <h1 className="section-title">Jasa Pasang CCTV {city.name}, <span className="text-accent">{city.headingAccent}</span></h1>
+          <h1 className="section-title">{city.place ? `${city.place.heading}:` : `Jasa Pasang CCTV ${city.name},`} <span className="text-accent">{city.headingAccent}</span></h1>
           <div className={`mt-5 ${copyStyle}`}>
             {city.intro.map((text) => <p key={text}>{withLinks(text)}</p>)}
           </div>
@@ -146,7 +146,7 @@ export function AreaCityPage({ city }: { city: AreaCity }) {
           <section className="card" aria-labelledby="ajakan">
             <h2 id="ajakan" className={headingStyle}>{city.closing.title}</h2>
             <p className={copyStyle}>{city.closing.text}</p>
-            <WhatsAppButton id={`${city.id}-cta-whatsapp-btn`} message={`Halo, saya di ${city.name} dan ingin minta survei pasang CCTV.`} className="btn-primary mt-5">Tanya via WhatsApp</WhatsAppButton>
+            <WhatsAppButton id={`${city.id}-cta-whatsapp-btn`} message={city.place?.whatsapp ?? `Halo, saya di ${city.name} dan ingin minta survei pasang CCTV.`} className="btn-primary mt-5">Tanya via WhatsApp</WhatsAppButton>
           </section>
         </div>
       </article>

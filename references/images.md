@@ -322,3 +322,25 @@ Aturan sama dengan halaman Jakarta. Foto Karawaci dan Cibitung memakai lokasi da
 | `monitor-cctv-kafe-kasir-dan-halaman-parkir.webp` | `28-pasang-cctv-cafe-restoran-12-kamera-hikvision.webp` | /jasa-pasang-cctv-tangerang-selatan/ |
 | `monitor-cctv-kantor-dengan-garasi-dan-lorong.webp` | `CCTVGO-Foto-27.webp` | /jasa-pasang-cctv-tangerang-selatan/ |
 | `monitor-cctv-carport-dan-ruang-dalam-rumah.webp` | `CCTVGO-Foto-21.webp` | /jasa-pasang-cctv-tangerang-selatan/ |
+
+
+## Restoran, perumahan, dan tiga artikel (2026-12-31)
+
+Rekaman lingkungan RW berasal dari foto berbingkai lama: bingkainya dipotong, papan nama diburamkan. Lokasi Depok terbaca di papan pos jaga.
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `rekaman-cctv-meja-kasir-dan-ruang-makan-restoran.webp` | `57-pasang-cctv-restoran-area-bar-kasir-nvr.webp` | /pasang-cctv-restoran-cafe/ |
+| `rekaman-cctv-dapur-restoran-dengan-meja-stainless.webp` | `06-paket-pasang-cctv-restoran-area-dapur.webp` | /pasang-cctv-restoran-cafe/ |
+| `rekaman-cctv-area-ambil-pesanan-dan-bakery.webp` | `23-pasang-cctv-area-bakery-dapur-nvr-32-channel.webp` | /pasang-cctv-restoran-cafe/ |
+| `rekaman-cctv-pintu-kaca-ruang-makan-restoran.webp` | `34-pasang-cctv-ruang-makan-restoran-pintu-dining.webp` | /pasang-cctv-restoran-cafe/ |
+| `rekaman-cctv-pos-jaga-lingkungan-rw-malam-hari.webp` | `Hasil Jasa Pasang CCTV (10).webp` | /pasang-cctv-perumahan/ |
+| `rekaman-cctv-portal-jalan-lingkungan-malam-hari.webp` | `Hasil Jasa Pasang CCTV (12).webp` | /pasang-cctv-perumahan/ |
+| `rekaman-cctv-jalan-lingkungan-pagi-hari.webp` | `Hasil Jasa Pasang CCTV (13).webp` | /pasang-cctv-perumahan/ |
+| `rekaman-cctv-jalan-lurus-di-antara-rumah-warga.webp` | `Hasil Jasa Pasang CCTV (4).webp` | /pasang-cctv-perumahan/ |
+| `monitor-cctv-rumah-8-kamera-pagar-dan-halaman.webp` | `14-pasang-cctv-rumah-tinggal-8-kamera.webp` | /blog/berapa-kamera-cctv-untuk-rumah/ |
+| `monitor-cctv-rumah-3-kamera-garasi-dan-teras.webp` | `56-pasang-cctv-rumah-garasi-ruang-tamu-4-kamera.webp` | /blog/berapa-kamera-cctv-untuk-rumah/ |
+| `ilustrasi-dvr-cctv-dengan-lampu-indikator.webp` | `DVR Beeping_ Causes and Fixes.webp` | /blog/dvr-cctv-bunyi-terus/ |
+| `kotak-perekam-dan-kamera-hikvision.webp` | `stok-kamera-cctv-hikvision-nvr-switch-poe.webp` | /blog/dvr-cctv-bunyi-terus/ |
+| `ilustrasi-melihat-gambar-kamera-dari-hp.webp` | `rekomendasi-cctv-wifi.webp` | /blog/cara-melihat-cctv-dari-hp/ |
+| `monitor-cctv-di-meja-untuk-cek-sebelum-ke-hp.webp` | `harga paket cctv 3 kamera.webp` | /blog/cara-melihat-cctv-dari-hp/ |

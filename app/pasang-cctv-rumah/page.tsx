@@ -127,6 +127,7 @@ export default function PasangCCTVRumah() {
                 <li><strong className="text-white">Rumah satu lantai: 2 sampai 4 kamera.</strong> Pintu depan, carport, dan pintu belakang biasanya sudah tercakup. Pembagiannya ada di <Link href={PAGES.hargaPasang4Kamera.path} className={linkStyle}>rincian paket CCTV 4 kamera</Link>.</li>
                 <li><strong className="text-white">Rumah dua lantai: 4 sampai 8 kamera.</strong> Tambahan titiknya antara lain balkon, tangga dalam, dan samping rumah. Bandingkan dengan <Link href={PAGES.hargaPasang8Kamera.path} className={linkStyle}>paket CCTV 8 kamera</Link>.</li>
               </ul>
+              <p>Belum yakin angkanya? Ikuti cara menghitung di <Link href="/blog/berapa-kamera-cctv-untuk-rumah/" className={linkStyle}>berapa kamera CCTV untuk rumah</Link>.</p>
               <p>Kamera 2MP cukup untuk kebanyakan rumah. Jarak pandang jernihnya sekitar 10 meter ke depan, menurut perkiraan kami dari lapangan. Kalau halaman Anda lebih panjang dari itu, kamera 5MP bisa menjangkau sekitar 15 sampai 20 meter.</p>
             </div>
           </section>

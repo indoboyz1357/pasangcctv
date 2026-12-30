@@ -167,7 +167,7 @@ export const PAGES = {
     description: `Pasang CCTV rumah di Jabodetabek mulai ${LOEWIX_2.priceFormatted} untuk 2 kamera, sudah termasuk alat dan pemasangan. Lihat titik kamera dan minta survei gratis via WA.`,
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV rumah di Jabodetabek",
-    lastModified: "2026-12-30",
+    lastModified: "2026-12-31",
   },
   pasangRuko: {
     path: "/pasang-cctv-ruko/",
@@ -176,6 +176,22 @@ export const PAGES = {
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV ruko di Jabodetabek",
     lastModified: "2026-12-30",
+  },
+  pasangRestoran: {
+    path: "/pasang-cctv-restoran-cafe/",
+    title: `Pasang CCTV Restoran dan Kafe: Titik dan Harga | ${SITE.name}`,
+    description: `Pasang CCTV restoran dan kafe di Jabodetabek, 4 kamera mulai ${LOEWIX_4.priceFormatted} terpasang. Titik kasir, dapur, dan ruang makan. Survei gratis lewat WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV restoran dan kafe",
+    lastModified: "2026-12-31",
+  },
+  pasangPerumahan: {
+    path: "/pasang-cctv-perumahan/",
+    title: `Pasang CCTV Perumahan dan RW, Survei Gratis | ${SITE.name}`,
+    description: "Pasang CCTV perumahan, cluster, dan RW di Jabodetabek. Titik gerbang, portal, dan jalan ditentukan lewat survei gratis. Minta penawaran untuk rapat warga.",
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV perumahan dan lingkungan RW",
+    lastModified: "2026-12-31",
   },
   pasangKantor: {
     path: "/pasang-cctv-kantor/",
@@ -307,7 +323,7 @@ export const PAGES = {
     description: "Jasa service CCTV di Jabodetabek untuk kamera mati, gambar bergaris, DVR tidak merekam, dan gagal dibuka di HP. Kirim foto layarnya lewat WhatsApp.",
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa service CCTV di Jabodetabek",
-    lastModified: "2026-12-30",
+    lastModified: "2026-12-31",
   },
   tambahKamera: {
     path: "/tambah-kamera-cctv/",

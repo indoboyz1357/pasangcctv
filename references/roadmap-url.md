@@ -47,6 +47,11 @@ Pemilik 2026-12-30: halaman boleh dikerjakan beberapa sekaligus, tanpa brief. Pa
 | 43 | /jasa-pasang-cctv-bekasi/ | jasa pasang cctv bekasi | selesai, di-push 2026-12-31 |
 | 33 | /jasa-pasang-cctv-tangerang/ | jasa pasang cctv tangerang | selesai, di-push 2026-12-31 |
 | 35 | /jasa-pasang-cctv-tangerang-selatan/ | jasa pasang cctv tangerang selatan | selesai, di-push 2026-12-31 |
+| 58 | /pasang-cctv-restoran-cafe/ | pasang cctv restoran | selesai, di-push 2026-12-31 |
+| 60 | /pasang-cctv-perumahan/ | pasang cctv perumahan | selesai, di-push 2026-12-31 |
+| 83 | /blog/berapa-kamera-cctv-untuk-rumah/ | berapa kamera cctv untuk rumah | selesai, di-push 2026-12-31 |
+| - | /blog/dvr-cctv-bunyi-terus/ | dvr cctv bunyi | selesai, di-push 2026-12-31 |
+| 86 | /blog/cara-melihat-cctv-dari-hp/ | cara melihat cctv dari hp | selesai, di-push 2026-12-31 |
 | 49 | /jasa-service-cctv/ | jasa service cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 50 | /tambah-kamera-cctv/ | tambah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 51 | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |

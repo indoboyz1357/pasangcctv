@@ -110,9 +110,9 @@ export default function JasaServiceCCTV() {
             />
             <div className={`mt-6 ${copyStyle}`}>
               <h3 className={subheadingStyle}>DVR berbunyi atau tidak menyimpan rekaman</h3>
-              <p>DVR sering berbunyi saat hard disk bermasalah atau tidak terbaca. Jangan memformat hard disk sebelum rekaman yang penting disalin, karena isinya akan terhapus.</p>
+              <p>DVR sering berbunyi saat hard disk bermasalah atau tidak terbaca. Jangan memformat hard disk sebelum rekaman yang penting disalin, karena isinya akan terhapus. Langkah pengecekannya ada di <Link href="/blog/dvr-cctv-bunyi-terus/" className={linkStyle}>DVR CCTV bunyi terus</Link>.</p>
               <h3 className={subheadingStyle}>Tidak bisa dibuka dari HP</h3>
-              <p>Kalau di monitor normal, masalahnya ada di internet, akun, atau pengaturan jaringan. Rekaman di DVR biasanya tetap aman. Lihat <Link href="/blog/cctv-tanpa-internet/" className={linkStyle}>yang tetap jalan tanpa internet</Link>.</p>
+              <p>Kalau di monitor normal, masalahnya ada di internet, akun, atau pengaturan jaringan. Rekaman di DVR biasanya tetap aman. Lihat <Link href="/blog/cctv-tanpa-internet/" className={linkStyle}>yang tetap jalan tanpa internet</Link> dan <Link href="/blog/cara-melihat-cctv-dari-hp/" className={linkStyle}>cara menyambungkannya ke HP</Link>.</p>
             </div>
           </section>
 

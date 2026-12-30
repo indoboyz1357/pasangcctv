@@ -35,6 +35,429 @@ export type BlogArticle = DraftArticle | PublishedArticle;
 // Materi yang belum siap dibaca publik tidak disimpan di rute draf ini.
 export const ARTICLES: readonly BlogArticle[] = [
   {
+    slug: "berapa-kamera-cctv-untuk-rumah",
+    title: "Berapa Kamera CCTV untuk Rumah? Ini Hitungannya",
+    summary: "Berapa kamera CCTV untuk rumah? Umumnya 2 sampai 4 untuk satu lantai dan 4 sampai 8 untuk dua lantai. Hitung sendiri dari pintu dan jalur masuk rumah.",
+    category: "Persiapan pasang",
+    status: "published",
+    keyword: "berapa kamera cctv untuk rumah",
+    breadcrumbLabel: "Jumlah kamera",
+    date: "2026-12-31",
+    image: {
+      src: "/images/monitor-cctv-rumah-8-kamera-pagar-dan-halaman.webp",
+      alt: "Monitor CCTV rumah dengan gambar pagar depan yang besar dan beberapa kamera lain di sekelilingnya",
+      width: 960,
+      height: 467,
+      caption: "Rumah dengan 8 kamera. Pagar depan ditampilkan paling besar karena paling sering dilihat. Contoh pekerjaan kami di Jabodetabek.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "jawaban-singkat",
+        title: "Patokan awal",
+        paragraphs: [
+          "Rumah satu lantai umumnya memakai 2 sampai 4 kamera, dan rumah dua lantai 4 sampai 8 kamera. Itu acuan yang kami pakai sebelum survei. Angka akhirnya bisa berubah setelah melihat bentuk rumahnya.",
+          "Luas rumah ternyata bukan penentu utama. Rumah kecil di sudut jalan bisa butuh lebih banyak kamera daripada rumah besar yang diapit tetangga, karena sisi yang terbuka lebih banyak. Yang dihitung adalah jalan masuknya.",
+        ],
+      },
+      {
+        id: "hitung",
+        title: "Hitung dalam sepuluh menit",
+        paragraphs: [
+          "Ambil kertas, gambar denah kasar rumah Anda, lalu berjalan mengelilinginya dari luar. Beri tanda silang di setiap tempat yang bisa dilewati orang untuk masuk: pagar, pintu depan, pintu dapur, pintu garasi, dan jendela rendah yang tidak berteralis.",
+          "Setelah itu, gabungkan tanda yang berdekatan. Pagar dan carport biasanya bisa dilihat dari satu titik. Pintu dapur dan tempat jemur juga sering muat dalam satu gambar. Jumlah kelompok yang tersisa adalah jumlah kamera luar Anda.",
+          "Terakhir, tambahkan satu kamera di dalam, di tempat yang dilewati semua orang. Pilihannya ruang keluarga, kaki tangga, atau lorong menuju kamar. Kalau ada orang yang lolos dari kamera luar, kamera ini yang mencatatnya.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-rumah/",
+            label: "Titik kamera di rumah",
+          },
+        ],
+      },
+      {
+        id: "dua-kamera",
+        title: "Kapan 2 kamera sudah cukup",
+        paragraphs: [
+          "Dua kamera cukup untuk rumah kontrakan, rumah petak, dan rumah kecil yang hanya punya satu pintu. Satu menghadap pintu depan, satu di dalam ruangan. Rumah deret yang bagian belakangnya menempel ke rumah lain juga termasuk di sini.",
+          "Batasnya jelas: begitu ada pintu kedua, dua kamera mulai kurang. Dari pengalaman kami, paket 2 kamera sering dinaikkan menjadi 4 setelah survei supaya tidak ada sisi yang luput.",
+        ],
+        links: [
+          {
+            href: "/harga-pasang-cctv-2-kamera/",
+            label: "Harga dan isi paket 2 kamera",
+          },
+        ],
+      },
+      {
+        id: "empat-kamera",
+        title: "Pembagian untuk 3 dan 4 kamera",
+        paragraphs: [
+          "Dengan tiga kamera, dahulukan garasi, teras, dan ruang tamu. Susunan ini cocok untuk rumah yang mobil dan motornya diparkir di depan. Sisi belakang belum terpantau, jadi pastikan pintu dapur punya kunci yang baik.",
+          "Kamera keempat hampir selalu lebih berguna di belakang. Pintu dapur dan tempat jemur jarang dilihat orang, dan dari sana seseorang bisa masuk tanpa terlihat dari jalan.",
+        ],
+        image: {
+          src: "/images/monitor-cctv-rumah-3-kamera-garasi-dan-teras.webp",
+          alt: "Monitor CCTV menampilkan garasi, ruang tamu, dan teras rumah, dengan satu kanal bertuliskan NO VIDEO",
+          width: 960,
+          height: 469,
+          caption: "Tiga kamera di garasi, ruang tamu, dan teras. Kanal keempat masih kosong untuk ditambah nanti. Pelat dan orang diburamkan.",
+        },
+        links: [
+          {
+            href: "/harga-pasang-cctv-4-kamera/",
+            label: "Harga pasang CCTV 4 kamera",
+          },
+        ],
+      },
+      {
+        id: "delapan-kamera",
+        title: "Kapan perlu 6 sampai 8 kamera",
+        paragraphs: [
+          "Tambahan kamera masuk akal kalau rumah punya dua lantai dengan balkon, halaman samping, garasi terpisah, atau usaha di bagian depan. Setiap tambahan harus menjawab satu pertanyaan yang belum terjawab. Kalau Anda tidak bisa menyebutkan pertanyaannya, kamera itu belum diperlukan.",
+          "Ingat juga bahwa lebih banyak kamera berarti hard disk lebih cepat penuh dan lebih banyak gambar yang harus dilihat. Delapan kamera yang letaknya tepat lebih berguna daripada dua belas kamera yang saling tumpang tindih.",
+        ],
+        links: [
+          {
+            href: "/harga-pasang-cctv-8-kamera/",
+            label: "Paket CCTV 8 kamera",
+          },
+        ],
+      },
+      {
+        id: "kesalahan",
+        title: "Kesalahan yang membuat jumlahnya salah",
+        paragraphs: [
+          "Kesalahan pertama adalah menghitung per ruangan. Satu kamera tidak bisa menembus dinding, tetapi tidak semua ruangan perlu dipantau. Kamar tidur dan kamar mandi jelas tidak perlu, dan ruang makan sering bisa dilewati.",
+          "Kesalahan kedua adalah mengandalkan satu kamera untuk area yang terlalu panjang. Kamera 2MP kami perkirakan jernih sampai sekitar 10 meter. Halaman yang lebih panjang butuh kamera kedua di tengah atau kamera 5MP.",
+          "Kesalahan ketiga adalah membeli perekam yang pas-pasan. DVR 4 kanal dengan 4 kamera tidak menyisakan tempat. Kalau ada kemungkinan menambah garasi atau lantai dua, pilih perekam dengan kanal lebih banyak sejak awal.",
+        ],
+        links: [
+          {
+            href: "/blog/perbedaan-cctv-2mp-dan-5mp/",
+            label: "Kapan perlu 5MP",
+          },
+          {
+            href: "/tambah-kamera-cctv/",
+            label: "Menambah kamera ke DVR lama",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kalau ternyata cukup satu",
+        paragraphs: [
+          "Sebagian orang hanya ingin melihat bayi, hewan peliharaan, atau orang tua di satu ruangan. Untuk itu Anda tidak perlu paket dan tidak perlu teknisi. Satu kamera WiFi yang dipasang sendiri sudah menjawab kebutuhannya.",
+          "Kalau Anda masih bimbang soal jumlah kamera di rumah, kirim foto depan, samping, dan belakang rumah. Dari tiga foto itu biasanya sudah terlihat jumlah awalnya, lalu survei yang memastikan.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah satu CCTV bisa untuk dua ruangan?",
+        answer: "Hanya kalau kedua ruangan terbuka satu sama lain, misalnya ruang tamu dan ruang makan tanpa sekat. Kamera tidak bisa melihat menembus dinding.",
+      },
+      {
+        question: "Lebih baik menambah kamera atau memilih 5MP?",
+        answer: "Tambah kamera kalau ada sisi rumah yang belum terlihat. Pilih 5MP kalau satu area sudah terlihat tetapi jaraknya terlalu jauh.",
+      },
+      {
+        question: "Bisakah mulai dari 2 kamera lalu ditambah?",
+        answer: "Bisa, selama DVR masih punya kanal kosong. Pilih DVR dengan kanal lebih banyak kalau Anda sudah berencana menambah.",
+      },
+    ],
+    sources: [
+      {
+        label: "detikProperti: titik pemasangan CCTV di rumah",
+        href: "https://www.detik.com/properti/berita/d-7091727/6-titik-terbaik-pasang-cctv-di-rumah",
+      },
+      {
+        label: "Bob Vila: langkah memasang kamera keamanan",
+        href: "https://bobvila.com/articles/how-to-install-security-cameras",
+      },
+    ],
+    relatedSlugs: [
+      "persiapan-sebelum-pasang-cctv",
+      "cctv-indoor-dan-outdoor",
+    ],
+  },
+  {
+    slug: "dvr-cctv-bunyi-terus",
+    title: "DVR CCTV Bunyi Terus: Penyebab dan Solusi",
+    summary: "DVR CCTV bunyi terus berarti ada peringatan, paling sering soal hard disk. Kenali penyebabnya, simpan rekaman dulu, lalu matikan bunyinya dengan aman.",
+    category: "Perawatan",
+    status: "published",
+    keyword: "dvr cctv bunyi",
+    breadcrumbLabel: "DVR berbunyi",
+    date: "2026-12-31",
+    image: {
+      src: "/images/ilustrasi-dvr-cctv-dengan-lampu-indikator.webp",
+      alt: "DVR CCTV hitam dengan lampu POWER menyala dan tulisan HDD serta ALARM di panel depan",
+      width: 800,
+      height: 240,
+      caption: "Ilustrasi. Perhatikan lampu HDD dan ALARM di panel depan saat DVR berbunyi.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "arti-bunyi",
+        title: "Bunyi itu peringatan, bukan kerusakan speaker",
+        paragraphs: [
+          "DVR CCTV bunyi terus karena alat itu menemukan masalah dan ingin Anda memeriksanya. Yang paling perlu dicurigai adalah hard disk, karena kalau hard disk bermasalah, rekaman bisa berhenti tanpa Anda sadari.",
+          "Jadi jangan langsung mencari cara membungkamnya. Kamera di layar bisa tampak normal walaupun tidak ada satu pun yang tersimpan. Cek dulu apakah rekaman hari ini bisa diputar ulang.",
+        ],
+      },
+      {
+        id: "langkah-pertama",
+        title: "Yang dilakukan dalam lima menit pertama",
+        paragraphs: [
+          "Buka menu putar ulang di DVR, lalu cari rekaman satu jam yang lalu. Kalau ada, hard disk masih bekerja dan masalahnya mungkin di tempat lain. Kalau kosong, anggap rekaman sudah berhenti sejak bunyi itu mulai.",
+          "Salin rekaman yang penting ke flashdisk sebelum mencoba apa pun. Setelah itu baru matikan DVR lewat menu, tunggu sebentar, dan nyalakan lagi. Kalau bunyinya hilang lalu muncul lagi keesokan harinya, penyebabnya belum selesai.",
+          "Catat pesan yang tampil di layar. Satu foto pesan itu lebih membantu teknisi daripada penjelasan panjang.",
+        ],
+      },
+      {
+        id: "hard-disk",
+        title: "Penyebab 1: hard disk",
+        paragraphs: [
+          "Buka menu penyimpanan atau HDD, lalu lihat statusnya. Kalau hard disk tidak muncul sama sekali, kabel di dalam DVR mungkin longgar atau hard disk sudah mati. Kalau muncul tetapi berstatus tidak normal, Hikvision menyarankan mematikan alat dan memasang ulang kabelnya sebelum mencoba memformat.",
+          "Berhati-hatilah dengan tombol format atau inisialisasi. Keduanya menghapus seluruh rekaman. Pakai hanya setelah rekaman penting disalin, atau kalau hard disk memang baru dan masih kosong.",
+          "DVR yang belum dipasangi hard disk juga bisa berbunyi terus. Ini wajar pada alat baru. Bunyinya berhenti setelah hard disk dipasang dan disiapkan lewat menu.",
+        ],
+        image: {
+          src: "/images/kotak-perekam-dan-kamera-hikvision.webp",
+          alt: "Tumpukan kotak kamera dan satu kotak perekam Hikvision",
+          width: 800,
+          height: 696,
+          caption: "Tipe perekam tertulis di kotaknya. Siapkan nomor itu saat menanyakan hard disk yang cocok.",
+        },
+        links: [
+          {
+            href: "/jasa-service-cctv/",
+            label: "Jasa service CCTV",
+          },
+        ],
+      },
+      {
+        id: "jaringan",
+        title: "Penyebab 2: jaringan dan percobaan masuk",
+        paragraphs: [
+          "Sebagian DVR berbunyi saat kabel internet terlepas, saat dua alat memakai alamat jaringan yang sama, atau saat ada yang salah memasukkan kata sandi berkali-kali. Rekaman biasanya tetap jalan dalam keadaan ini.",
+          "Periksa kabel dari DVR ke router dan lampu di kedua ujungnya. Kalau router baru saja diganti, alamat jaringannya mungkin berubah. Kalau pesannya tentang percobaan masuk, ganti kata sandi DVR dan jangan memakai kata sandi bawaan.",
+        ],
+      },
+      {
+        id: "kamera",
+        title: "Penyebab 3: gambar dari kamera hilang",
+        paragraphs: [
+          "DVR juga bisa memberi tahu ketika satu kamera berhenti mengirim gambar. Lihat layar: kanal yang bertuliskan NO VIDEO adalah sumbernya. Periksa adaptor dan konektor kamera itu lebih dulu.",
+          "Kalau semua kamera hilang bersamaan, curigai power supply yang memberi listrik ke semuanya. Satu alat itu lebih mungkin rusak daripada empat kamera pada saat yang sama.",
+        ],
+        links: [
+          {
+            href: "/blog/penyebab-gambar-cctv-buram/",
+            label: "Gambar bergaris atau NO VIDEO",
+          },
+        ],
+      },
+      {
+        id: "mematikan",
+        title: "Mematikan bunyi dengan benar",
+        paragraphs: [
+          "Setelah penyebabnya jelas, bunyi bisa diatur di menu DVR. Nama menunya berbeda per merek. Cari bagian Exception, Event, atau Alarm, lalu pilih jenis peringatannya dan hilangkan tanda di pilihan bunyi.",
+          "Matikan satu jenis saja, misalnya peringatan jaringan kalau DVR memang tidak disambungkan ke internet. Biarkan peringatan hard disk tetap menyala. Itu satu-satunya cara DVR memberi tahu bahwa rekaman berhenti ketika tidak ada orang yang melihat layar.",
+        ],
+      },
+      {
+        id: "kapan-teknisi",
+        title: "Kapan perlu memanggil teknisi",
+        paragraphs: [
+          "Kerjakan sendiri hal yang tidak perlu membuka alat: memutar ulang rekaman, memeriksa kabel jaringan, mengganti kata sandi, dan mengatur bunyi. Kalau hard disk perlu dilepas atau diganti dan Anda belum pernah melakukannya, minta bantuan.",
+          "DVR yang masih bergaransi sebaiknya tidak dibuka. Hubungi pemasangnya dulu. Kalau DVR CCTV bunyi lagi setelah hard disk diganti, masalahnya bisa ada di kabel atau papan alatnya, dan itu perlu diuji satu per satu.",
+          "Sebagai pencegahan, putar ulang rekaman secara acak sekali sebulan. Pilih tanggal minggu lalu, bukan hari ini. Cara ini menemukan hard disk yang mulai lemah sebelum Anda benar-benar membutuhkan rekamannya.",
+        ],
+        links: [
+          {
+            href: "/kontak/",
+            label: "Hubungi tim kami",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah DVR yang berbunyi masih merekam?",
+        answer: "Belum tentu. Putar ulang rekaman satu jam terakhir. Kalau kosong, hard disk kemungkinan bermasalah dan perekaman sudah berhenti.",
+      },
+      {
+        question: "Bolehkah bunyi DVR dimatikan saja?",
+        answer: "Boleh setelah penyebabnya diketahui. Biarkan peringatan hard disk tetap menyala, supaya Anda tahu kalau perekaman berhenti.",
+      },
+      {
+        question: "Apakah memformat hard disk menghapus rekaman?",
+        answer: "Ya, semuanya. Salin rekaman yang penting ke flashdisk sebelum memformat atau melakukan inisialisasi.",
+      },
+    ],
+    sources: [
+      {
+        label: "Hikvision: arti peringatan kesalahan hard disk",
+        href: "https://supportusa.hikvision.com/support/solutions/articles/17000128918-audible-warning-is-saying-there-is-a-hdd-error",
+      },
+      {
+        label: "Swann: DVR yang terus berbunyi",
+        href: "https://support.swann.com/hc/en-us/articles/19750284545561-DVR-keeps-on-beeping-SwannView-Plus-recorders",
+      },
+      {
+        label: "EZVIZ: perekam berbunyi tanpa hard disk",
+        href: "https://support.ezviz.com/faq/article/Wired-kit-X5-keeps-beeping",
+      },
+    ],
+    relatedSlugs: [
+      "penyebab-gambar-cctv-buram",
+      "perbedaan-dvr-dan-nvr",
+    ],
+  },
+  {
+    slug: "cara-melihat-cctv-dari-hp",
+    title: "Cara Melihat CCTV dari HP lewat Aplikasi DVR",
+    summary: "Cara melihat CCTV dari HP: sambungkan DVR ke internet, aktifkan layanan awannya, lalu pindai kode QR di aplikasi. Lengkap dengan solusi kalau offline.",
+    category: "Pemakaian",
+    status: "published",
+    keyword: "cara melihat cctv dari hp",
+    breadcrumbLabel: "CCTV di HP",
+    date: "2026-12-31",
+    image: {
+      src: "/images/ilustrasi-melihat-gambar-kamera-dari-hp.webp",
+      alt: "Tangan memegang HP yang menampilkan gambar ruang tamu dari kamera",
+      width: 960,
+      height: 508,
+      caption: "Ilustrasi. Gambar di HP berasal dari kamera yang tersambung ke internet.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "syarat",
+        title: "Tiga hal yang harus siap",
+        paragraphs: [
+          "CCTV bisa dibuka dari HP kalau DVR tersambung ke internet, layanan jarak jauhnya aktif, dan aplikasinya sesuai merek. HP Anda tidak perlu berada di jaringan WiFi yang sama. Data seluler juga bisa.",
+          "Yang tersambung ke internet adalah DVR, bukan kameranya. Jadi Anda cukup menarik satu kabel LAN dari DVR ke router. Kalau router jauh, bicarakan jalurnya dengan pemasang sebelum membeli alat penguat sinyal.",
+          "Pastikan dulu semua kamera tampil normal di monitor. Aplikasi hanya meneruskan apa yang ada di DVR. Kamera yang mati di monitor akan mati juga di HP.",
+        ],
+        image: {
+          src: "/images/monitor-cctv-di-meja-untuk-cek-sebelum-ke-hp.webp",
+          alt: "Monitor CCTV di atas meja menampilkan satu gambar besar dan beberapa kamera kecil",
+          width: 960,
+          height: 459,
+          caption: "Cek semua kanal di monitor sebelum mengatur HP. Orang di rekaman diburamkan.",
+        },
+      },
+      {
+        id: "aplikasi",
+        title: "Pilih aplikasi menurut merek",
+        paragraphs: [
+          "Perekam Hikvision memakai aplikasi Hik-Connect. Perekam HiLook memakai aplikasi HiLook, yang dulu bernama HiLookVision. Untuk merek lain, lihat nama aplikasinya di buku panduan atau di stiker DVR.",
+          "Unduh hanya dari Play Store atau App Store, dan cek nama pengembangnya. Hindari berkas aplikasi yang dikirim lewat pesan, karena aplikasi itu akan memegang akses ke kamera rumah Anda.",
+        ],
+      },
+      {
+        id: "langkah",
+        title: "Langkah menyambungkan DVR ke HP",
+        paragraphs: [
+          "Pertama, sambungkan DVR ke router dengan kabel LAN dan nyalakan. Buka menu jaringan di DVR lewat monitor, lalu cari bagian Platform Access. Aktifkan layanan Hik-Connect atau layanan sejenis di merek Anda, dan tunggu statusnya menjadi online.",
+          "Kedua, buat kode verifikasi ketika diminta. Kode ini berbeda dengan kata sandi DVR. Tulis dan simpan, karena aplikasi akan menanyakannya.",
+          "Ketiga, buat akun di aplikasi dengan nomor HP atau email yang aktif. Tekan tanda tambah, lalu pindai kode QR di stiker DVR atau di menu jaringan tadi. Kalau kodenya tidak terbaca, ketik nomor serinya.",
+          "Keempat, masukkan kode verifikasi dan beri nama perangkat, misalnya Rumah atau Toko. Setelah gambar muncul, matikan WiFi di HP dan coba lagi dengan data seluler. Kalau tetap terbuka, sambungannya sudah benar.",
+        ],
+      },
+      {
+        id: "rekaman",
+        title: "Membuka rekaman lama",
+        paragraphs: [
+          "Pilih kamera, lalu cari menu putar ulang atau playback. Pilih tanggalnya dan geser garis waktu ke jam yang dicari. Rekaman ini diambil dari hard disk DVR, jadi DVR harus menyala dan tersambung.",
+          "Untuk menyimpan bukti, jangan hanya merekam layar HP. Unduh potongannya dari aplikasi, atau salin langsung dari DVR ke flashdisk supaya kualitasnya tidak turun. Lakukan secepatnya, sebab rekaman lama akan tertimpa ketika hard disk penuh.",
+        ],
+      },
+      {
+        id: "keluarga",
+        title: "Berbagi akses dengan keluarga",
+        paragraphs: [
+          "Pakai fitur berbagi di aplikasi, dan minta anggota keluarga membuat akunnya sendiri. Dengan begitu Anda bisa mencabut akses satu orang tanpa mengganti semuanya.",
+          "Jangan membagikan kata sandi utama DVR. Satu DVR umumnya hanya bisa terikat ke satu akun pemilik, jadi buat akun itu atas nama pemilik rumah. Akun atas nama teknisi atau karyawan akan menyulitkan Anda kalau orangnya sudah tidak bisa dihubungi.",
+        ],
+      },
+      {
+        id: "offline",
+        title: "Kalau tertulis offline",
+        paragraphs: [
+          "Mulai dari yang sederhana. Buka internet di HP lain yang memakai WiFi rumah. Kalau tidak jalan, masalahnya ada di internet, bukan di CCTV. Nyalakan ulang router, tunggu beberapa menit, lalu cek lagi.",
+          "Kalau internet normal, lihat lampu di lubang kabel LAN DVR. Lampu yang mati berarti kabel longgar atau rusak. Setelah itu, periksa menu Platform Access dan pastikan statusnya masih online.",
+          "Gambar yang tersendat biasanya karena unggah internet di rumah lambat. Pilih kualitas gambar yang lebih rendah di aplikasi, dan buka satu kamera saja. CCTV tetap merekam ke hard disk walaupun HP sedang tidak bisa membukanya.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-tanpa-internet/",
+            label: "CCTV saat internet mati",
+          },
+          {
+            href: "/jasa-service-cctv/",
+            label: "Bantuan servis CCTV",
+          },
+        ],
+      },
+      {
+        id: "aman",
+        title: "Jaga aksesnya",
+        paragraphs: [
+          "Ganti kata sandi bawaan DVR, dan pakai kata sandi yang berbeda dari akun lain. Hapus akses dari HP lama sebelum dijual. Kalau HP hilang, masuk dari HP lain dan ganti kata sandi akunnya hari itu juga.",
+          "Di paket kami, setting ke HP sudah termasuk dan teknisi mengajarkan cara membuka rekaman. Jadi langkah di halaman ini berguna terutama kalau Anda mengganti HP, mengganti router, atau memasang CCTV sendiri.",
+        ],
+        links: [
+          {
+            href: "/paket-cctv/",
+            label: "Isi paket CCTV kami",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah CCTV bisa dilihat dari HP tanpa WiFi?",
+        answer: "HP boleh memakai data seluler, tetapi DVR di lokasi tetap harus tersambung ke internet.",
+      },
+      {
+        question: "Aplikasi apa untuk melihat CCTV Hikvision?",
+        answer: "Hik-Connect untuk Hikvision dan HiLook untuk perekam HiLook. Keduanya ada di Play Store dan App Store.",
+      },
+      {
+        question: "Kenapa CCTV di HP tertulis offline?",
+        answer: "Biasanya internet di lokasi mati, kabel LAN DVR longgar, atau layanan jarak jauh di DVR tidak aktif. Periksa menurut urutan itu.",
+      },
+    ],
+    sources: [
+      {
+        label: "Hikvision: mengaktifkan layanan Hik-Connect di perangkat",
+        href: "https://www.hikvision.com/content/dam/hikvision/en/support/faq/How-to-Enable-Hik-Connect-Service-in-Device.pdf",
+      },
+      {
+        label: "Hikvision Indonesia: aplikasi HiLook",
+        href: "https://www.hikvision.com/id/support/download/software/hilook-app/",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-tanpa-internet",
+      "perbedaan-dvr-dan-nvr",
+    ],
+  },
+  {
     slug: "cara-memilih-jasa-pasang-cctv",
     title: "Cara Memilih Jasa Pasang CCTV yang Jelas",
     summary: "Cara memilih jasa pasang CCTV: minta rincian isi paket, cek garansi tertulis, dan tanyakan biaya kabel. Simak pertanyaan sebelum Anda setuju memesan.",

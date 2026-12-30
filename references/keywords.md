@@ -45,6 +45,11 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Bekasi | /jasa-pasang-cctv-bekasi/ | jasa pasang cctv bekasi | pasang cctv bekasi, teknisi cctv bekasi | Jasa lokal | belum dicek |
 | Tangerang | /jasa-pasang-cctv-tangerang/ | jasa pasang cctv tangerang | pasang cctv tangerang, teknisi cctv tangerang | Jasa lokal | belum dicek |
 | Tangerang Selatan | /jasa-pasang-cctv-tangerang-selatan/ | jasa pasang cctv tangerang selatan | pasang cctv tangerang selatan, teknisi cctv tangerang selatan | Jasa lokal | belum dicek |
+| Restoran | /pasang-cctv-restoran-cafe/ | pasang cctv restoran | pasang cctv kafe | Jasa | belum dicek |
+| Perumahan | /pasang-cctv-perumahan/ | pasang cctv perumahan | cctv rw, cctv lingkungan | Jasa | belum dicek |
+| Artikel jumlah kamera | /blog/berapa-kamera-cctv-untuk-rumah/ | berapa kamera cctv untuk rumah | jumlah cctv rumah | Informasional | belum dicek |
+| Artikel DVR bunyi | /blog/dvr-cctv-bunyi-terus/ | dvr cctv bunyi | dvr bunyi beep | Informasional | belum dicek |
+| Artikel CCTV di HP | /blog/cara-melihat-cctv-dari-hp/ | cara melihat cctv dari hp | setting cctv ke hp | Informasional | belum dicek |
 | Servis CCTV | /jasa-service-cctv/ | jasa service cctv | servis cctv, perbaikan cctv, service dvr | Mencari jasa | belum dicek |
 | Tambah kamera | /tambah-kamera-cctv/ | tambah kamera cctv | ongkos pasang kamera cctv, dvr penuh | Mencari jasa | belum dicek |
 | Pindah kamera | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | bongkar pasang cctv, pindah cctv rumah | Mencari jasa | belum dicek |

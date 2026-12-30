@@ -15,7 +15,10 @@ export type AreaBlock =
 export interface AreaCity {
   id: string;
   pageKey: "areaJakartaUtara" | "areaJakartaSelatan" | "areaJakartaTimur" | "areaJakartaBarat" | "areaJakartaPusat"
-    | "areaBogor" | "areaDepok" | "areaBekasi" | "areaTangerang" | "areaTangerangSelatan";
+    | "areaBogor" | "areaDepok" | "areaBekasi" | "areaTangerang" | "areaTangerangSelatan"
+    | "pasangRestoran" | "pasangPerumahan";
+  // Hanya untuk halaman jenis tempat (content/place-pages.ts).
+  place?: { heading: string; service: string; whatsapp: string };
   name: string;
   // Nama wilayah administratif untuk schema.
   areaServed: readonly string[];
@@ -87,7 +90,7 @@ export const JAKARTA_UTARA: AreaCity = {
       id: "lingkungan",
       title: "Perumahan dengan pos jaga",
       blocks: [
-        "Kami pernah mengerjakan CCTV skala lingkungan RW. Untuk kebutuhan seperti ini, titik pertama ada di gerbang masuk, baru persimpangan di dalam. Sepakati dulu di pengurus siapa yang memegang akses rekaman.",
+        "Kami pernah mengerjakan CCTV skala lingkungan RW. Untuk kebutuhan seperti ini, titik pertama ada di gerbang masuk, baru persimpangan di dalam. Sepakati dulu di pengurus siapa yang memegang akses rekaman. Pembahasan lengkapnya ada di [[/pasang-cctv-perumahan/|pasang CCTV perumahan dan RW]].",
         {
           type: "figure", file: "rekaman-cctv-pos-jaga-dan-palang-parkir.webp", width: 960, height: 448,
           alt: "Rekaman CCTV pos jaga dengan palang parkir dan kerucut lalu lintas",
@@ -198,7 +201,7 @@ export const JAKARTA_SELATAN: AreaCity = {
           alt: "Rekaman CCTV lorong ruang makan restoran dengan dua deret meja kayu dan lampu gantung",
           caption: "Kamera di ujung lorong melihat pintu dan deretan meja. Contoh dari pekerjaan kami, lokasinya tidak kami sebutkan.",
         },
-        "Perhatikan lampu gantung. Lampu yang tepat di depan lensa membuat bagian lain ruangan gelap. Sebaiknya tentukan titik kamera setelah semua lampu interior terpasang, bukan dari gambar denah saja.",
+        "Perhatikan lampu gantung. Lampu yang tepat di depan lensa membuat bagian lain ruangan gelap. Sebaiknya tentukan titik kamera setelah semua lampu interior terpasang, bukan dari gambar denah saja. Dapur dan kasir dibahas di [[/pasang-cctv-restoran-cafe/|pasang CCTV restoran dan kafe]].",
         {
           type: "figure", file: "rekaman-cctv-teras-kayu-di-samping-taman.webp", width: 960, height: 695,
           alt: "Rekaman CCTV teras berlantai kayu yang melengkung di samping taman",

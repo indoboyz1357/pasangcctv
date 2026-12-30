@@ -191,6 +191,7 @@ export const DEPOK: AreaCity = {
           alt: "Dua rekaman CCTV rumah: jalan lingkungan di samping pagar dan taman dengan unit AC luar",
           caption: "Kiri: jalan di sepanjang pagar. Kanan: taman samping dan unit AC. Contoh dari pekerjaan kami di Jabodetabek.",
         },
+        "Untuk satu lingkungan sekaligus, lihat contoh pekerjaan kami di RW di Depok pada halaman [[/pasang-cctv-perumahan/|CCTV perumahan dan RW]].",
         "Untuk titik yang gelap, kami menyarankan ColorVu, karena warnanya tetap terlihat pada malam hari. Cara kerja kamera malam dijelaskan di [[/blog/cctv-malam-hari/|CCTV malam hari]].",
       ],
     },
@@ -404,7 +405,7 @@ export const TANGERANG: AreaCity = {
       id: "tempat-usaha",
       title: "Rumah makan, katering, dan toko",
       blocks: [
-        "Dapur butuh perhatian khusus. Uap dan minyak menempel di kaca, jadi pasang kamera menjauh dari kompor dan mudah dijangkau untuk dibersihkan. Ruang makan lebih mudah, asalkan kamera tidak langsung menghadap jendela.",
+        "Dapur butuh perhatian khusus. Uap dan minyak menempel di kaca, jadi pasang kamera menjauh dari kompor dan mudah dijangkau untuk dibersihkan. Ruang makan lebih mudah, asalkan kamera tidak langsung menghadap jendela. Selengkapnya di [[/pasang-cctv-restoran-cafe/|CCTV untuk restoran]].",
         {
           type: "figure", file: "monitor-cctv-ruang-makan-banyak-sudut.webp", width: 960, height: 400,
           alt: "Monitor CCTV menampilkan ruang makan, dapur, pintu masuk, dan meja panjang",

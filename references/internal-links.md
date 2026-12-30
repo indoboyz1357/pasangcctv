@@ -245,6 +245,16 @@ Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan ba
 | / (otomatis), /kontak/, /area/ (otomatis) | nama kota | halaman Bogor, Depok, Bekasi, Tangerang, Tangerang Selatan |
 | antarhalaman Bodetabek | pasang CCTV di [kota] | kota yang berbatasan |
 
+## Restoran, perumahan, dan tiga artikel (2026-12-31)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /, /area/, Jakarta Selatan, Tangerang | restoran dan kafe | /pasang-cctv-restoran-cafe/ |
+| /, /area/, Jakarta Utara, Depok | perumahan dan RW | /pasang-cctv-perumahan/ |
+| /pasang-cctv-rumah/ | berapa kamera CCTV untuk rumah | /blog/berapa-kamera-cctv-untuk-rumah/ |
+| /jasa-service-cctv/ | DVR CCTV bunyi terus | /blog/dvr-cctv-bunyi-terus/ |
+| /jasa-service-cctv/ | cara menyambungkannya ke HP | /blog/cara-melihat-cctv-dari-hp/ |
+
 ## Ciledug dan layanan (2026-12-30)
 
 | Halaman asal | Anchor | Tujuan |
