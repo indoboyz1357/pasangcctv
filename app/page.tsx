@@ -641,7 +641,7 @@ export default function Home() {
                 <p className="text-text-secondary leading-relaxed">
                   Kalau Anda hanya butuh satu kamera di dalam ruangan dan tidak
                   keberatan mengatur sendiri, kamera WiFi yang dijual di
-                  marketplace sudah cukup. Tidak perlu teknisi, tidak perlu
+                  marketplace sudah cukup (lihat <Link href="/blog/cctv-wifi-vs-kabel/" className="text-accent hover:underline">beda CCTV WiFi dan kabel</Link>). Tidak perlu teknisi, tidak perlu
                   kabel. Jasa kami lebih masuk akal jika Anda memasang beberapa
                   titik kamera, membutuhkan rekaman tersimpan di DVR, atau tidak
                   ingin berurusan dengan konfigurasi sendiri.

@@ -35,6 +35,691 @@ export type BlogArticle = DraftArticle | PublishedArticle;
 // Materi yang belum siap dibaca publik tidak disimpan di rute draf ini.
 export const ARTICLES: readonly BlogArticle[] = [
   {
+    slug: "cara-memilih-jasa-pasang-cctv",
+    title: "Cara Memilih Jasa Pasang CCTV yang Jelas",
+    summary: "Cara memilih jasa pasang CCTV: minta rincian isi paket, cek garansi tertulis, dan tanyakan biaya kabel. Simak pertanyaan sebelum Anda setuju memesan.",
+    category: "Persiapan pasang",
+    status: "published",
+    keyword: "cara memilih jasa pasang cctv",
+    breadcrumbLabel: "Memilih jasa pasang",
+    date: "2026-12-30",
+    image: {
+      src: "/images/kotak-kamera-dan-dvr-hikvision-sebelum-dipasang.webp",
+      alt: "Tumpukan kotak kamera Hikvision 2MP, DVR, power supply, dan konektor sebelum dipasang",
+      width: 860,
+      height: 675,
+      caption: "Perangkat sebelum dipasang. Merek dan tipe di kotak bisa dicocokkan dengan penawaran.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "minta-rincian",
+        title: "Mulai dari rincian, bukan dari harga termurah",
+        paragraphs: [
+          "Dua penawaran dengan jumlah kamera sama bisa berbeda isinya. Satu sudah memuat hard disk dan kabel, yang lain belum. Karena itu, minta rinciannya dulu sebelum membandingkan angka totalnya.",
+          "Penawaran yang baik menyebut merek dan tipe kamera, jenis perekam, kapasitas hard disk, panjang kabel, dan ongkos pasang. Kalau yang tertulis hanya jumlah kamera dan harga, Anda belum tahu apa yang dibeli. Mintalah versi tertulis, cukup lewat WhatsApp.",
+          "Perhatikan juga kata yang kabur, misalnya kamera setara atau DVR standar. Tanyakan tipe pastinya. Tipe itu nanti bisa Anda cocokkan dengan kotak barang yang datang.",
+          "Waspadai penawaran yang meminta keputusan hari itu juga. Kamera yang sama masih bisa dibeli minggu depan. Pakai waktunya untuk menanyakan hal yang belum tertulis, misalnya apakah harga sudah termasuk pengaturan di HP dan apakah monitor ikut di dalam paket.",
+        ],
+        links: [
+          {
+            href: "/paket-cctv/",
+            label: "Contoh rincian isi paket CCTV",
+          },
+        ],
+      },
+      {
+        id: "pertanyaan-biaya",
+        title: "Tanyakan biaya yang bisa bertambah",
+        paragraphs: [
+          "Kabel adalah tambahan yang paling umum. Tanyakan berapa meter yang sudah termasuk dan berapa tarif per meter kalau kurang. Tanyakan juga siapa yang mengukur dan kapan, supaya angkanya tidak baru muncul setelah pemasangan selesai.",
+          "Lalu tanyakan cara bayarnya. Untuk pekerjaan kecil, ada yang dibayar setelah pemasangan. Untuk jumlah kamera yang banyak, uang muka itu wajar. Yang perlu jelas adalah jumlahnya, kapan sisanya dibayar, dan apa yang terjadi kalau Anda membatalkan.",
+          "Sebagai pembanding, paket 2 sampai 8 kamera di tempat kami dibayar setelah pemasangan. Mulai 9 kamera, ada uang muka 50 persen.",
+        ],
+        links: [
+          {
+            href: "/harga-pasang-cctv/",
+            label: "Faktor yang menentukan harga pasang",
+          },
+        ],
+      },
+      {
+        id: "survei",
+        title: "Lihat cara mereka menentukan jumlah kamera",
+        paragraphs: [
+          "Jumlah kamera ditentukan oleh survei, bukan tebakan. Orang yang langsung menyebut angka tanpa bertanya soal denah, pintu, dan lampu sedang menjual paket, belum menjawab kebutuhan Anda.",
+          "Saat survei, perhatikan apakah mereka menanyakan apa yang ingin Anda lihat di rekaman. Perhatikan juga apakah mereka berani menyarankan jumlah yang lebih sedikit. Tanyakan apakah surveinya berbayar dan apakah Anda wajib memesan setelahnya.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Yang diperiksa saat survei kami",
+          },
+        ],
+      },
+      {
+        id: "garansi",
+        title: "Bedakan garansi barang dan garansi pemasangan",
+        paragraphs: [
+          "Garansi barang menanggung kerusakan perangkat. Garansi pemasangan menanggung pekerjaan teknisi, misalnya konektor yang longgar atau kamera yang bergeser. Dua hal ini sering disebut dengan satu kata, padahal masa berlakunya bisa berbeda.",
+          "Tanyakan berapa lama masing-masing, siapa yang dihubungi, dan apa yang tidak ditanggung. Tanyakan juga siapa yang menanggung ongkos kunjungan dan bongkar pasang kalau kamera harus dikirim untuk diperbaiki. Bagian ini jarang disebut di awal, padahal bisa menjadi biaya kedua setelah barangnya sendiri diganti gratis. Minta jawabannya tertulis bersama lama garansinya. Simpan nota dan foto kotak perangkatnya. Di tempat kami, garansi unit Loewix 1 tahun, HiLook dan Hikvision 2 tahun, sedangkan garansi pemasangan 3 bulan.",
+        ],
+      },
+      {
+        id: "cek-identitas",
+        title: "Cek siapa yang akan datang",
+        paragraphs: [
+          "Pastikan ada alamat dan nomor telepon yang bisa dihubungi. Cocokkan alamat di situs dengan yang ada di peta. Kalau mereka menunjukkan foto pekerjaan, tanyakan tempat seperti apa itu dan masalah apa yang diselesaikan. Orang yang mengerjakannya sendiri biasanya bisa bercerita.",
+          "Ulasan membantu, tetapi baca isinya, bukan hanya jumlah bintangnya. Ulasan yang menyebut jenis bangunan dan masalahnya lebih berguna daripada pujian pendek.",
+          "Tanyakan juga apa yang terjadi setelah pemasangan. Kalau ada kamera mati tiga bulan kemudian, nomor mana yang dihubungi dan apa yang perlu Anda kirim? Jawaban yang jelas untuk pertanyaan ini lebih menenangkan daripada janji bahwa barangnya tidak akan rusak.",
+        ],
+        links: [
+          {
+            href: "/tentang/",
+            label: "Siapa tim PasangCCTV",
+          },
+        ],
+      },
+      {
+        id: "serah-terima",
+        title: "Yang harus Anda terima di hari pemasangan",
+        paragraphs: [
+          "Sebelum teknisi pulang, buka semua kamera satu per satu di layar. Minta seseorang berjalan melewati setiap titik, lalu putar ulang rekamannya. Gambar langsung yang bagus belum membuktikan rekamannya tersimpan.",
+          "Pastikan Anda memegang sendiri akun dan kata sandinya. Ganti kata sandi bawaan. Minta teknisi menunjukkan cara mencari rekaman menurut tanggal dan jam, lalu coba sendiri sekali di depan mereka.",
+          "Catat letak setiap kamera dan jalur kabelnya, atau foto sebelum plafon ditutup. Catatan itu akan dibutuhkan kalau suatu hari Anda merenovasi rumah atau meminta orang lain memperbaiki sistemnya.",
+        ],
+        image: {
+          src: "/images/monitor-cctv-taman-dan-kolam-saat-dicek.webp",
+          alt: "Monitor menampilkan delapan rekaman CCTV taman, area kolam renang, dan ruang dalam",
+          width: 960,
+          height: 290,
+          caption: "Memeriksa semua kamera di satu layar sebelum serah terima. Titik yang salah arah langsung terlihat.",
+        },
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan Anda tidak perlu memakai jasa?",
+        paragraphs: [
+          "Kalau hanya butuh satu kamera di dalam ruangan dan tidak perlu rekaman di DVR, kamera WiFi yang dipasang sendiri sudah cukup. Uang untuk jasa pasang lebih baik disimpan.",
+          "Kalau butuh beberapa titik dan kabelnya harus rapi, pakai daftar di atas sebagai cara memilih jasa pasang CCTV. Tanyakan hal yang sama ke dua atau tiga tempat, termasuk ke kami, lalu bandingkan jawabannya.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah harga termurah selalu buruk?",
+        answer: "Tidak selalu. Bandingkan dulu isinya: tipe kamera, hard disk, panjang kabel, dan garansinya. Harga murah dengan isi yang jelas lebih aman daripada harga mahal tanpa rincian.",
+      },
+      {
+        question: "Apakah wajar kalau diminta uang muka?",
+        answer: "Wajar untuk jumlah kamera yang banyak. Pastikan jumlahnya, waktu pelunasan, dan aturan pembatalannya tertulis.",
+      },
+      {
+        question: "Apa yang harus diminta setelah pemasangan?",
+        answer: "Nota, keterangan garansi, akun dan kata sandi, serta penjelasan cara membuka rekaman.",
+      },
+    ],
+    sources: [
+      {
+        label: "NEREJ: pertanyaan untuk penyedia CCTV",
+        href: "https://nerej.com/make-sure-you-get-the-most-out-of-your-video-surveillance-investment-and-your-installer",
+      },
+      {
+        label: "Midland Fire: tanda bahaya saat memilih pemasang CCTV",
+        href: "https://www.midlandfiresecurity.co.uk/security-insights/how-to-choose-the-right-commercial-cctv-installer-for-your-business/",
+      },
+    ],
+    relatedSlugs: [
+      "persiapan-sebelum-pasang-cctv",
+      "cctv-wifi-vs-kabel",
+    ],
+  },
+  {
+    slug: "persiapan-sebelum-pasang-cctv",
+    title: "Persiapan Sebelum Pasang CCTV di Rumah dan Toko",
+    summary: "Persiapan sebelum pasang CCTV: tentukan area yang dipantau, ukur jalur kabel, siapkan stopkontak dan internet, lalu bereskan izin sebelum teknisi datang.",
+    category: "Persiapan pasang",
+    status: "published",
+    keyword: "persiapan sebelum pasang cctv",
+    breadcrumbLabel: "Persiapan pasang CCTV",
+    date: "2026-12-30",
+    image: {
+      src: "/images/sudut-kamera-teras-dan-pagar-rumah.webp",
+      alt: "Rekaman CCTV teras rumah dengan pilar, pagar besi, dan jalan di depannya",
+      width: 960,
+      height: 540,
+      caption: "Satu sudut yang mencakup teras, pagar, dan jalan di depan rumah. Orang di jalan diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "tujuan",
+        title: "Tulis dulu apa yang ingin dilihat",
+        paragraphs: [
+          "Tulis kejadian yang ingin Anda ketahui, bukan nama ruangannya. Contohnya siapa yang membuka pagar, kapan paket diletakkan di teras, atau siapa yang masuk gudang. Dari kalimat itu, letak dan arah kamera jadi lebih mudah ditentukan.",
+          "Urutkan dari yang paling penting. Kalau anggaran hanya cukup untuk sebagian, Anda sudah tahu titik mana yang didahulukan. Pintu masuk hampir selalu berada di urutan atas.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-rumah/",
+            label: "Titik kamera yang umum di rumah",
+          },
+        ],
+      },
+      {
+        id: "denah",
+        title: "Buat denah sederhana",
+        paragraphs: [
+          "Denah tidak perlu rapi. Gambar kotak untuk tiap ruangan, lalu tandai pintu, jendela besar, tangga, dan pagar. Beri tanda di titik yang ingin dipasangi kamera dan arah hadapnya.",
+          "Berdirilah di titik itu dan lihat sekeliling. Catat apa yang menghalangi pandangan, seperti lemari tinggi, tirai, tanaman, atau tiang. Barang yang sering berpindah juga perlu dicatat, karena bisa menutup kamera di kemudian hari.",
+        ],
+        image: {
+          src: "/images/sudut-kamera-dapur-terhalang-barang-tinggi.webp",
+          alt: "Rekaman CCTV sudut dapur dengan tangga lipat, lemari pendingin, dan keranjang di lantai",
+          width: 960,
+          height: 540,
+          caption: "Lemari dan tangga yang bersandar menutup sebagian ruangan. Cek hal seperti ini sebelum menentukan letak kamera.",
+        },
+      },
+      {
+        id: "kabel-listrik",
+        title: "Ukur kabel dan cari tempat perekam",
+        paragraphs: [
+          "Saran kami, ukur jarak kabel dulu sebelum memilih paket. Ikuti jalurnya: dari kamera naik ke plafon, menyusuri ruangan, lalu turun ke tempat perekam. Tambahkan sedikit kelebihan untuk belokan dan sambungan.",
+          "Tempat perekam sebaiknya kering, punya sirkulasi udara, dekat stopkontak, dan tidak mudah dijangkau tamu. Di dalam lemari yang tertutup rapat, perekam bisa kepanasan. Di dekat pintu depan, perekam mudah dibawa pergi.",
+          "Cek juga apakah stopkontaknya ikut mati saat sakelar tertentu dimatikan. Hal ini sering terjadi di toko yang mematikan semua listrik ketika tutup.",
+        ],
+        links: [
+          {
+            href: "/blog/kabel-cctv-coaxial-vs-utp/",
+            label: "Jenis kabel untuk kamera Anda",
+          },
+        ],
+      },
+      {
+        id: "internet",
+        title: "Siapkan internet kalau ingin dipantau dari HP",
+        paragraphs: [
+          "Rekaman di DVR tetap berjalan tanpa internet, tetapi melihatnya dari luar rumah butuh sambungan. Catat letak router dan pastikan masih ada lubang LAN yang kosong. Siapkan juga nama dan kata sandi WiFi untuk mengatur HP Anda.",
+          "Tentukan siapa saja yang boleh melihat kamera. Lebih baik memutuskan hal ini sebelum hari pemasangan daripada membagikan satu akun ke semua orang.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-tanpa-internet/",
+            label: "Yang tetap jalan tanpa internet",
+          },
+        ],
+      },
+      {
+        id: "izin",
+        title: "Bereskan izin dan beri tahu penghuni",
+        paragraphs: [
+          "Kalau bangunannya sewa, minta izin pemilik untuk mengebor dan menarik kabel. Di apartemen, ruko sewa, atau gedung kantor, tanyakan aturan pengelola dan jam kerja yang diperbolehkan.",
+          "Beri tahu orang yang tinggal atau bekerja di sana. Jangan arahkan kamera ke kamar mandi, kamar tidur orang lain, atau bagian dalam rumah tetangga. Kalau jalan di depan rumah ikut terekam, cukupkan sampai bagian yang Anda perlukan.",
+        ],
+      },
+      {
+        id: "hari-h",
+        title: "Persiapan di hari pemasangan",
+        paragraphs: [
+          "Kosongkan area di bawah titik kamera supaya tangga bisa berdiri dengan aman. Tutup barang yang mudah kena debu bor. Pastikan ada orang yang bisa membuka semua ruangan dan memutuskan kalau letak kamera perlu digeser.",
+          "Tunjukkan jalur pipa air dan kabel listrik di dinding kalau Anda tahu. Sediakan waktu di akhir pemasangan untuk mencoba rekaman dan mengatur HP. Bagian ini jangan dilewati meskipun hari sudah sore.",
+          "Simpan kotak, nota, dan kartu garansi di satu tempat. Nomor seri di kotak sering ditanyakan saat mengajukan garansi, jadi foto juga labelnya sebelum kotaknya dibuang.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Minta survei lokasi",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan persiapan ini tidak diperlukan?",
+        paragraphs: [
+          "Kalau Anda hanya memasang satu kamera WiFi di dalam ruangan tanpa DVR, cukup siapkan stopkontak dan sinyal WiFi yang kuat. Anda tidak perlu denah, survei, atau jasa pasang.",
+          "Untuk beberapa kamera dengan perekam, persiapan sebelum pasang CCTV seperti ini membuat pembicaraan dengan teknisi lebih singkat. Anda juga lebih mudah menilai apakah sarannya masuk akal.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah harus punya denah bangunan?",
+        answer: "Tidak harus denah resmi. Sketsa tangan yang menandai pintu, tangga, dan tempat perekam sudah cukup untuk pembicaraan awal.",
+      },
+      {
+        question: "Apakah internet harus sudah terpasang?",
+        answer: "Tidak. DVR tetap merekam tanpa internet. Sambungan dibutuhkan kalau Anda ingin melihat kamera dari HP saat berada di luar.",
+      },
+      {
+        question: "Bolehkah memasang CCTV di rumah kontrakan?",
+        answer: "Boleh kalau pemiliknya mengizinkan pengeboran dan penarikan kabel. Minta izinnya sebelum membeli paket.",
+      },
+    ],
+    sources: [
+      {
+        label: "detikProperti: titik pemasangan CCTV di rumah",
+        href: "https://www.detik.com/properti/berita/d-7091727/6-titik-terbaik-pasang-cctv-di-rumah",
+      },
+      {
+        label: "Bob Vila: langkah memasang kamera keamanan",
+        href: "https://bobvila.com/articles/how-to-install-security-cameras",
+      },
+    ],
+    relatedSlugs: [
+      "cara-memilih-jasa-pasang-cctv",
+      "kabel-cctv-coaxial-vs-utp",
+    ],
+  },
+  {
+    slug: "cctv-tanpa-internet",
+    title: "CCTV Tanpa Internet: Apa yang Tetap Jalan?",
+    summary: "CCTV tanpa internet tetap bisa merekam ke DVR dan dilihat di monitor. Yang berhenti adalah pantauan dari HP dan notifikasi. Simak cara menyiapkannya.",
+    category: "Memilih perekam",
+    status: "published",
+    keyword: "cctv tanpa internet",
+    breadcrumbLabel: "CCTV tanpa internet",
+    date: "2026-12-30",
+    image: {
+      src: "/images/monitor-cctv-di-dudukan-dalam-ruangan.webp",
+      alt: "Monitor di dudukan menampilkan 16 rekaman CCTV dari dalam dan luar bangunan",
+      width: 960,
+      height: 733,
+      caption: "Dengan monitor yang tersambung ke perekam, semua kamera bisa dilihat di lokasi tanpa internet.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "jawaban",
+        title: "Rekaman jalan terus, pantauan jarak jauh berhenti",
+        paragraphs: [
+          "Pada sistem kabel dengan DVR, gambar dari kamera langsung masuk ke perekam di tempat Anda dan disimpan di hard disk. Jalur itu tidak melewati internet. Selama listrik menyala dan perangkatnya sehat, rekaman tetap berjalan.",
+          "Yang berhenti adalah semua hal yang membutuhkan sambungan ke luar. Anda tidak bisa membuka kamera dari kantor, dan notifikasi ke HP tidak terkirim. Setelah internet kembali, fungsi itu biasanya aktif lagi, dan rekaman selama gangguan tetap ada di hard disk.",
+        ],
+      },
+      {
+        id: "tetap-jalan",
+        title: "Yang masih bisa dilakukan di lokasi",
+        paragraphs: [
+          "Anda bisa melihat semua kamera di monitor atau TV yang tersambung ke DVR. Rekaman lama bisa dicari menurut tanggal dan jam dengan tetikus. Kalau perlu bukti, potongan rekaman bisa disalin ke flashdisk dari menu perekam.",
+          "Latih langkah itu sebelum ada kejadian. Cari rekaman kemarin sore, putar, lalu salin satu menit ke flashdisk dan buka di laptop. Saat benar-benar dibutuhkan, Anda tidak perlu belajar dari awal dalam keadaan panik.",
+          "Pengaturan juga tetap bisa diubah, misalnya jadwal merekam atau nama kamera. Karena itu monitor kecil di dekat DVR berguna untuk tempat yang internetnya sering putus.",
+        ],
+        links: [
+          {
+            href: "/blog/perbedaan-dvr-dan-nvr/",
+            label: "Cara kerja DVR dan NVR",
+          },
+        ],
+      },
+      {
+        id: "berhenti",
+        title: "Yang membutuhkan internet",
+        paragraphs: [
+          "Pantauan dari luar rumah, pemberitahuan gerakan ke HP, penyimpanan di cloud, dan pembaruan aplikasi semuanya memerlukan sambungan. Berbagi akses ke anggota keluarga lewat aplikasi juga begitu.",
+          "Untuk rumah yang sering kosong, fungsi ini penting. Rekaman yang tersimpan memang berguna setelah kejadian, tetapi Anda baru tahu ada masalah ketika pulang. Pertimbangkan hal ini sebelum memutuskan tidak memasang internet.",
+        ],
+        image: {
+          src: "/images/ilustrasi-pantau-cctv-lewat-aplikasi-hp.webp",
+          alt: "Ilustrasi layar HP yang menampilkan empat kamera lewat aplikasi pemantau",
+          width: 960,
+          height: 524,
+          caption: "Ilustrasi pantauan lewat aplikasi di HP. Bagian inilah yang membutuhkan internet.",
+        },
+      },
+      {
+        id: "kamera-wifi",
+        title: "Kamera WiFi berbeda ceritanya",
+        paragraphs: [
+          "Banyak kamera WiFi bergantung pada aplikasi dan akun daring. Saat internet putus, sebagian masih merekam ke kartu memori, sebagian lagi berhenti merekam. Perilakunya berbeda menurut model.",
+          "Sebelum membeli, cari di buku panduan bagian tentang rekaman saat luring. Setelah terpasang, uji sendiri: cabut kabel internet dari router selama beberapa menit, sambungkan lagi, lalu lihat apakah bagian itu terekam.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-wifi-vs-kabel/",
+            label: "Beda CCTV WiFi dan kabel",
+          },
+        ],
+      },
+      {
+        id: "jam",
+        title: "Hal kecil yang sering terlupa: jam perekam",
+        paragraphs: [
+          "Perekam yang tidak pernah tersambung ke internet memakai jam di dalam perangkatnya. Jam itu bisa meleset sedikit demi sedikit. Akibatnya, rekaman kejadian jam sembilan bisa tercatat di jam yang berbeda.",
+          "Cocokkan jam di layar DVR dengan jam di HP secara berkala, terutama setelah listrik padam lama. Kalau pernah berbeda, catat selisihnya sebelum menyalin rekaman untuk orang lain.",
+        ],
+      },
+      {
+        id: "pilihan-lokasi",
+        title: "Pilihan untuk tempat tanpa jaringan",
+        paragraphs: [
+          "Untuk gudang, kebun, atau rumah yang belum dipasangi internet, sistem kabel dengan DVR dan monitor sudah cukup untuk merekam. Datang ke lokasi, buka rekaman, lalu salin yang diperlukan.",
+          "Kalau kadang perlu melihat dari jauh, router dengan kartu seluler bisa menjadi jalan tengah. Cek dulu kekuatan sinyal di tempat DVR berada. Perhatikan juga kuotanya, karena menonton video terus-menerus menghabiskan banyak data.",
+          "Yang tidak bisa digantikan adalah listrik. CCTV dengan DVR mati ketika listrik padam, kecuali perangkatnya tersambung ke sumber daya cadangan.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-gudang/",
+            label: "CCTV untuk gudang",
+          },
+          {
+            href: "/paket-cctv/",
+            label: "Paket kamera dengan DVR",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan Anda tidak perlu DVR?",
+        paragraphs: [
+          "Kalau tujuan Anda hanya sesekali melihat satu ruangan dari HP dan rekaman tidak penting, kamera WiFi lebih sederhana. Tentu saja kamera itu butuh internet.",
+          "CCTV tanpa internet lebih cocok kalau yang Anda utamakan adalah rekaman yang tersimpan di tempat sendiri. Tentukan dulu mana yang lebih penting, melihat dari jauh atau menyimpan rekaman, baru pilih alatnya.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah DVR butuh internet untuk merekam?",
+        answer: "Tidak. DVR menyimpan rekaman ke hard disk di dalamnya. Internet dipakai untuk melihat kamera dari luar dan menerima notifikasi.",
+      },
+      {
+        question: "Apakah rekaman hilang saat internet putus?",
+        answer: "Tidak pada sistem dengan DVR, selama perangkat tetap menyala. Pada kamera WiFi, periksa modelnya, karena ada yang berhenti merekam.",
+      },
+      {
+        question: "Bisakah melihat CCTV dari HP tanpa internet di rumah?",
+        answer: "Dari luar rumah tidak bisa. Saat Anda berada di jaringan lokal yang sama dengan perekam, sebagian perangkat masih bisa dibuka.",
+      },
+    ],
+    sources: [
+      {
+        label: "Swann: fungsi DVR dan NVR tanpa internet",
+        href: "https://support.swann.com/hc/en-us/articles/12818916191897",
+      },
+      {
+        label: "CCTV Camera World: kamera keamanan tanpa internet",
+        href: "https://www.cctvcameraworld.com/security-camera-systems/security-cameras-without-wifi/",
+      },
+    ],
+    relatedSlugs: [
+      "perbedaan-dvr-dan-nvr",
+      "cctv-wifi-vs-kabel",
+    ],
+  },
+  {
+    slug: "penyebab-gambar-cctv-buram",
+    title: "Penyebab Gambar CCTV Buram dan Cara Mengeceknya",
+    summary: "Gambar CCTV buram paling sering karena lensa kotor, pantulan cahaya, atau sambungan kabel. Ikuti urutan pengecekan ini sebelum membeli kamera baru.",
+    category: "Perawatan",
+    status: "published",
+    keyword: "gambar cctv buram",
+    breadcrumbLabel: "Gambar buram",
+    date: "2026-12-30",
+    image: {
+      src: "/images/rekaman-cctv-buram-karena-pantulan-cahaya.webp",
+      alt: "Rekaman CCTV halaman pada malam hari yang tampak berkabut dengan bintik pantulan lampu",
+      width: 960,
+      height: 540,
+      caption: "Contoh gambar yang tampak berkabut di malam hari. Lampu di sekitar memantul di depan lensa.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "kenali-pola",
+        title: "Kenali polanya dulu",
+        paragraphs: [
+          "Sebelum naik tangga, jawab tiga pertanyaan. Apakah buram di semua kamera atau hanya satu? Apakah siang dan malam sama saja? Apakah buramnya mendadak atau pelan-pelan?",
+          "Kalau hanya satu kamera, masalahnya ada di kamera itu, kabelnya, atau letaknya. Kalau semua kamera buram bersamaan, periksa monitor, pengaturan perekam, dan listriknya. Kalau hanya buram di malam hari, penyebabnya hampir selalu cahaya.",
+          "Simpan satu tangkapan gambar saat kamera masih jernih. Dengan pembanding itu, Anda bisa tahu apakah gambarnya memang menurun atau sejak awal seperti itu. Tangkapan yang sama juga berguna untuk ditunjukkan ke teknisi.",
+        ],
+      },
+      {
+        id: "lensa",
+        title: "Lensa kotor atau berembun",
+        paragraphs: [
+          "Debu, percikan hujan, dan sarang laba-laba di depan lensa membuat gambar tampak berkabut. Ini penyebab yang paling umum dan paling murah diperbaiki. Bersihkan dengan kain mikrofiber yang sedikit lembap, jangan dengan tisu kasar atau cairan pembersih yang keras.",
+          "Kalau embunnya ada di sisi dalam kaca, membersihkan luarnya tidak menolong. Air sudah masuk ke badan kamera. Periksa masa garansinya dan jangan membuka kamera sendiri, karena segelnya bisa rusak.",
+        ],
+      },
+      {
+        id: "pantulan",
+        title: "Pantulan lampu di malam hari",
+        paragraphs: [
+          "Kamera malam menyalakan lampunya sendiri. Kalau ada dinding, talang, atau daun yang terlalu dekat, cahayanya memantul kembali ke lensa. Gambar jadi putih, berkabut, atau penuh bintik.",
+          "Coba geser arah kamera sedikit menjauh dari benda itu. Singkirkan ranting yang menjulur. Lampu jalan atau lampu teras yang menyorot langsung ke lensa juga perlu dihindari.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-malam-hari/",
+            label: "Kamera untuk malam hari",
+          },
+        ],
+      },
+      {
+        id: "kabel",
+        title: "Bergaris, berkedip, atau NO VIDEO",
+        paragraphs: [
+          "Gambar yang bergaris atau berkedip berbeda dengan gambar yang tidak fokus. Pada sistem analog, tanda itu mengarah ke konektor longgar, sambungan yang lembap, kabel yang terjepit, atau daya yang kurang.",
+          "Tulisan NO VIDEO berarti perekam tidak menerima gambar sama sekali. Periksa apakah kamera mendapat listrik, lalu lihat konektornya. Cara mudah untuk menguji: tukar sambungan kamera itu dengan kamera yang normal di belakang DVR. Kalau masalahnya ikut pindah, sumbernya ada di kamera atau kabelnya. Kalau tidak, periksa kanal perekamnya.",
+        ],
+        image: {
+          src: "/images/monitor-cctv-dengan-dua-kanal-tanpa-gambar.webp",
+          alt: "Monitor CCTV 16 kanal dengan dua kotak bertuliskan NO VIDEO",
+          width: 960,
+          height: 540,
+          caption: "Dua kanal menampilkan NO VIDEO, artinya perekam tidak menerima gambar di kanal itu. Ini bukan masalah lensa. Orang di rekaman diburamkan.",
+        },
+        links: [
+          {
+            href: "/blog/kabel-cctv-coaxial-vs-utp/",
+            label: "Mengenali kabel dan konektor",
+          },
+        ],
+      },
+      {
+        id: "pengaturan",
+        title: "Jernih saat live, buram saat diputar ulang",
+        paragraphs: [
+          "Kalau gambar langsung jernih tetapi rekamannya kasar, periksa pengaturan perekam. Resolusi atau kualitas rekaman mungkin diatur rendah untuk menghemat ruang. Menaikkannya membuat hard disk lebih cepat penuh, jadi ubah untuk kamera yang penting saja.",
+          "Di HP, aplikasi sering menampilkan versi ringan supaya tidak tersendat. Cari pilihan kualitas tinggi atau HD di layar pemutar. Bandingkan juga dengan tampilan di monitor yang tersambung langsung ke DVR.",
+        ],
+      },
+      {
+        id: "jarak",
+        title: "Kamera sehat, tetapi objeknya terlalu jauh",
+        paragraphs: [
+          "Wajah di ujung halaman tampak pecah karena hanya mengisi sebagian kecil gambar. Memperbesar rekaman tidak menambah detail. Kamera 2MP kami perkirakan jernih sampai sekitar 10 meter, dan 5MP sekitar 15 sampai 20 meter.",
+          "Dekatkan kamera ke titik yang penting atau persempit arahnya. Ganti resolusi kalau letaknya memang tidak bisa diubah.",
+        ],
+        links: [
+          {
+            href: "/blog/perbedaan-cctv-2mp-dan-5mp/",
+            label: "Kapan perlu 5MP",
+          },
+        ],
+      },
+      {
+        id: "panggil",
+        title: "Kapan cukup dikerjakan sendiri?",
+        paragraphs: [
+          "Membersihkan lensa, memotong ranting, dan mengubah pengaturan aplikasi tidak perlu teknisi. Kerjakan itu dulu. Matikan listrik kamera sebelum menyentuh sambungannya, dan jangan memanjat sendirian.",
+          "Minta bantuan kalau air masuk ke kamera, kabel di dalam dinding bermasalah, atau titiknya terlalu tinggi. Gambar CCTV buram tidak otomatis berarti kamera harus diganti. Kalau pemasangannya masih dalam masa garansi, hubungi pemasangnya lebih dulu.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Kenapa CCTV hanya buram di malam hari?",
+        answer: "Biasanya karena pantulan lampu kamera pada dinding, daun, atau debu di lensa. Bersihkan lensa dan geser arah kamera, lalu cek lagi malam itu.",
+      },
+      {
+        question: "Apa arti NO VIDEO di layar CCTV?",
+        answer: "Perekam tidak menerima gambar dari kamera di kanal itu. Periksa listrik kamera, konektor, dan kabelnya.",
+      },
+      {
+        question: "Apakah gambar buram bisa dijernihkan setelah direkam?",
+        answer: "Sangat terbatas. Detail yang tidak terekam tidak bisa dimunculkan kembali, jadi perbaiki sumbernya untuk rekaman berikutnya.",
+      },
+    ],
+    sources: [
+      {
+        label: "Reolink: masalah gambar kamera dan solusinya",
+        href: "https://reolink.com/blog/security-camera-picture-problems-and-solutions/",
+      },
+      {
+        label: "Pro-Vigil: masalah umum gambar CCTV",
+        href: "https://pro-vigil.com/blog/cctv-camera-image-problems/",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-malam-hari",
+      "kabel-cctv-coaxial-vs-utp",
+    ],
+  },
+  {
+    slug: "cctv-wifi-vs-kabel",
+    title: "CCTV WiFi vs Kabel: Mana yang Cocok?",
+    summary: "CCTV WiFi vs kabel: WiFi cukup untuk satu titik di dalam ruangan, kabel lebih stabil untuk beberapa titik dan rekaman di DVR. Simak cara memilihnya.",
+    category: "Memilih kamera",
+    status: "published",
+    keyword: "cctv wifi vs kabel",
+    breadcrumbLabel: "CCTV WiFi dan kabel",
+    date: "2026-12-30",
+    image: {
+      src: "/images/ilustrasi-kamera-wifi-di-meja-ruang-tamu.webp",
+      alt: "Ilustrasi kamera WiFi putih di meja ruang tamu dan HP yang menampilkan gambarnya",
+      width: 870,
+      height: 655,
+      caption: "Ilustrasi kamera WiFi di dalam ruangan. Untuk satu titik seperti ini, Anda bisa memasangnya sendiri.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "jawaban",
+        title: "Jawaban singkat menurut jumlah titik",
+        paragraphs: [
+          "Untuk satu titik di dalam ruangan, kamera WiFi sudah cukup. Untuk beberapa titik, area luar, atau rekaman yang harus tersimpan terus, sistem kabel dengan DVR lebih masuk akal.",
+          "Bedanya ada di cara video dikirim. Kamera WiFi mengirim lewat sinyal router. Kamera kabel mengirim lewat jalur khusus ke perekam, sehingga tidak berebut dengan HP dan TV di rumah.",
+        ],
+      },
+      {
+        id: "wifi",
+        title: "Kelebihan dan batas kamera WiFi",
+        paragraphs: [
+          "Kamera WiFi mudah dipasang dan dipindah. Anda tinggal mencolokkan dayanya dan mengikuti petunjuk aplikasi. Ini cocok untuk rumah sewa yang tidak boleh dibor.",
+          "Batasnya ada di sinyal. Dinding tebal, jarak, dan jaringan yang ramai membuat gambar tersendat atau terputus. Makin banyak kamera di satu router, makin berat bebannya.",
+          "Kebanyakan kamera WiFi juga tetap butuh kabel daya. Jadi tanpa kabel di sini berarti tanpa kabel data, bukan tanpa kabel sama sekali. Model berbaterai memang ada, tetapi perlu diisi ulang.",
+        ],
+        image: {
+          src: "/images/kamera-wifi-di-sudut-plafon.webp",
+          alt: "Kamera WiFi bulat putih terpasang terbalik di sudut plafon dekat kusen",
+          width: 960,
+          height: 540,
+          caption: "Kamera WiFi yang bisa berputar, dipasang di sudut plafon. Kabel dayanya tetap perlu jalur.",
+        },
+      },
+      {
+        id: "kabel",
+        title: "Kelebihan dan batas kamera kabel",
+        paragraphs: [
+          "Kamera kabel tidak bergantung pada sinyal WiFi. Gambarnya stabil dan rekamannya terkumpul di satu perekam. Kalau internet putus, sistem dengan DVR tetap merekam.",
+          "Kekurangannya ada di pemasangan. Kabel harus ditarik ke setiap titik, kadang lewat plafon atau menembus dinding. Setelah terpasang, memindahkan kamera berarti memindahkan kabelnya juga.",
+          "Kabel yang putus atau dipotong akan mematikan kamera itu. Jalur di luar rumah sebaiknya terlindung dan tidak mudah dijangkau dari jalan.",
+          "Menambah titik juga perlu dipikirkan dari awal. Perekam punya jumlah kanal tertentu, misalnya empat atau delapan. Kalau semua kanalnya sudah terisi, kamera berikutnya butuh perekam yang lebih besar.",
+        ],
+        links: [
+          {
+            href: "/blog/kabel-cctv-coaxial-vs-utp/",
+            label: "Jenis kabel CCTV",
+          },
+        ],
+      },
+      {
+        id: "rekaman",
+        title: "Di mana rekamannya disimpan?",
+        paragraphs: [
+          "Kamera WiFi biasanya menyimpan ke kartu memori di badan kamera atau ke cloud berbayar. Kalau kameranya diambil orang, kartunya ikut hilang. Langganan cloud mengatasi hal itu, tetapi ada biaya bulanannya.",
+          "Sistem kabel menyimpan semua rekaman di hard disk DVR yang bisa diletakkan di tempat terpisah. Anda tidak perlu berlangganan untuk membukanya. Sebagai gantinya, tempat DVR harus dijaga supaya tidak mudah ditemukan.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-tanpa-internet/",
+            label: "Merekam tanpa internet",
+          },
+        ],
+      },
+      {
+        id: "biaya",
+        title: "Membandingkan biayanya dengan adil",
+        paragraphs: [
+          "Harga satu kamera WiFi memang lebih rendah daripada satu paket dengan DVR. Perbandingannya berubah kalau titiknya bertambah, karena setiap kamera WiFi butuh kartu memori, stopkontak, dan sinyal yang cukup.",
+          "Untuk sistem kabel, hitung sebagai satu paket: kamera, DVR, hard disk, kabel, dan pemasangan. Bandingkan untuk jumlah titik yang sama, lalu tambahkan biaya langganan kalau kamera WiFi pilihan Anda memerlukannya.",
+        ],
+        links: [
+          {
+            href: "/harga-pasang-cctv-2-kamera/",
+            label: "Harga paket 2 kamera terpasang",
+          },
+        ],
+      },
+      {
+        id: "campur",
+        title: "Bolehkah memakai keduanya?",
+        paragraphs: [
+          "Boleh. Misalnya sistem kabel untuk pintu, pagar, dan halaman, lalu satu kamera WiFi untuk ruang keluarga atau kamar bayi. Keduanya memakai aplikasi yang berbeda, jadi Anda membuka dua aplikasi.",
+          "Yang perlu dihindari adalah mengandalkan WiFi untuk titik terpenting yang sinyalnya lemah. Uji dulu dengan HP: berdiri di titik kamera, putar video, dan lihat apakah tersendat.",
+        ],
+      },
+      {
+        id: "keputusan",
+        title: "Kapan Anda tidak perlu jasa kami?",
+        paragraphs: [
+          "Kalau kebutuhan Anda satu kamera di dalam ruangan dan rekaman di DVR tidak penting, beli kamera WiFi dan pasang sendiri. Kami tidak menjual paket kamera WiFi, jadi saran ini tidak menguntungkan kami.",
+          "Kalau setelah membandingkan CCTV WiFi vs kabel ternyata Anda butuh beberapa titik dan rekaman yang terkumpul, barulah survei berguna untuk menentukan letak dan jalur kabelnya.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah CCTV WiFi bisa merekam terus-menerus?",
+        answer: "Tergantung modelnya. Ada yang hanya merekam saat ada gerakan, ada yang bisa terus merekam ke kartu memori. Periksa spesifikasinya.",
+      },
+      {
+        question: "Apakah CCTV kabel tetap bisa dilihat dari HP?",
+        answer: "Bisa. DVR disambungkan ke internet, lalu kamera dibuka lewat aplikasi. Setting ke HP sudah termasuk di paket kami.",
+      },
+      {
+        question: "Mana yang lebih cocok untuk rumah sewa?",
+        answer: "Kamera WiFi, kalau pemilik tidak mengizinkan pengeboran. Untuk pagar dan halaman, pastikan sinyalnya cukup dan kameranya tahan hujan.",
+      },
+    ],
+    sources: [
+      {
+        label: "Verkada: perbandingan kamera kabel, nirkabel, dan WiFi",
+        href: "https://www.verkada.com/blog/wired-vs-wireless-vs-wifi-security-cameras/",
+      },
+      {
+        label: "eufy: kelebihan dan kekurangan sistem kabel dan nirkabel",
+        href: "https://www.eufy.com/blogs/security-camera/wired-vs-wireless-security-systems",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-tanpa-internet",
+      "cctv-indoor-dan-outdoor",
+    ],
+  },
+  {
     slug: "kabel-cctv-coaxial-vs-utp",
     title: "Kabel CCTV Coaxial vs UTP: Mana yang Dipakai?",
     summary: "Kabel CCTV coaxial vs UTP: coaxial untuk kamera analog ke DVR, UTP untuk kamera IP. Kenali konektornya dan cek kabel lama sebelum membeli kamera.",
@@ -306,6 +991,7 @@ export const ARTICLES: readonly BlogArticle[] = [
       },
     ],
     relatedSlugs: [
+      "penyebab-gambar-cctv-buram",
       "cctv-indoor-dan-outdoor",
       "perbedaan-cctv-2mp-dan-5mp",
     ],
@@ -541,7 +1227,7 @@ export const ARTICLES: readonly BlogArticle[] = [
       { label: "Axis: dokumentasi perekam jaringan dan sambungan PoE", href: "https://help.axis.com/en-us/axis-s3008" },
       { label: "Hikvision Indonesia: contoh dukungan DVR untuk kamera IP", href: "https://hikvision-indonesia.com/solusi-praktis-dvr-untuk-ip-camera-hikvision-dan-switch-dvr/" },
     ],
-    relatedSlugs: ["kabel-cctv-coaxial-vs-utp", "perbedaan-cctv-2mp-dan-5mp"],
+    relatedSlugs: ["kabel-cctv-coaxial-vs-utp", "cctv-tanpa-internet", "perbedaan-cctv-2mp-dan-5mp"],
   },
   {
     slug: "perbedaan-cctv-2mp-dan-5mp",

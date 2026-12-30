@@ -40,6 +40,11 @@ const pages = [
   { file: "blog/kabel-cctv-coaxial-vs-utp/index.html", url: "https://pasangcctv.my.id/blog/kabel-cctv-coaxial-vs-utp/", keyword: "kabel cctv coaxial vs utp", minImages: 2 },
   { file: "blog/cctv-malam-hari/index.html", url: "https://pasangcctv.my.id/blog/cctv-malam-hari/", keyword: "cctv malam hari", minImages: 2 },
   { file: "blog/cctv-indoor-dan-outdoor/index.html", url: "https://pasangcctv.my.id/blog/cctv-indoor-dan-outdoor/", keyword: "cctv indoor dan outdoor", minImages: 2 },
+  { file: "blog/cara-memilih-jasa-pasang-cctv/index.html", url: "https://pasangcctv.my.id/blog/cara-memilih-jasa-pasang-cctv/", keyword: "cara memilih jasa pasang cctv", minImages: 2 },
+  { file: "blog/persiapan-sebelum-pasang-cctv/index.html", url: "https://pasangcctv.my.id/blog/persiapan-sebelum-pasang-cctv/", keyword: "persiapan sebelum pasang cctv", minImages: 2 },
+  { file: "blog/cctv-tanpa-internet/index.html", url: "https://pasangcctv.my.id/blog/cctv-tanpa-internet/", keyword: "cctv tanpa internet", minImages: 2 },
+  { file: "blog/penyebab-gambar-cctv-buram/index.html", url: "https://pasangcctv.my.id/blog/penyebab-gambar-cctv-buram/", keyword: "gambar cctv buram", minImages: 2 },
+  { file: "blog/cctv-wifi-vs-kabel/index.html", url: "https://pasangcctv.my.id/blog/cctv-wifi-vs-kabel/", keyword: "cctv wifi vs kabel", minImages: 2 },
 ];
 
 // Bawaan jumlah gambar isi minimal per halaman. Halaman jenis tempat dan area per kota memakai minImages: 4, artikel minImages: 2.

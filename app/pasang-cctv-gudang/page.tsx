@@ -136,7 +136,7 @@ export default function PasangCCTVGudang() {
                 <li><strong className="text-white">Jarak dan jalur kabel.</strong> Setiap kamera menarik kabelnya sendiri ke DVR.</li>
                 <li><strong className="text-white">Sumber listrik.</strong> DVR dan power supply perlu tempat yang listriknya tidak ikut dimatikan saat gudang tutup.</li>
                 <li><strong className="text-white">Titik buta.</strong> Bagian di balik rak, tumpukan palet, dan sudut dekat pintu.</li>
-                <li><strong className="text-white">Jaringan internet.</strong> Dibutuhkan kalau Anda ingin membuka rekaman dari HP.</li>
+                <li><strong className="text-white">Jaringan internet.</strong> Dibutuhkan kalau Anda ingin membuka rekaman dari HP. Tanpa itu, <Link href="/blog/cctv-tanpa-internet/" className={linkStyle}>DVR tetap merekam</Link>.</li>
               </ul>
               <p>Survei tidak dipungut biaya untuk wilayah Jabodetabek. Yang perlu disiapkan ada di halaman <Link href={PAGES.surveiLokasi.path} className={linkStyle}>survei lokasi gratis</Link>.</p>
             </div>

@@ -26,7 +26,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 13 | `Rainy Night Security Camera.webp` | Kamera bullet Hikvision di tiang, malam hujan, render | 1200x675, 70 KB | terpakai (hero beranda, ilustrasi AI) | - |
 | 14 | `Rekomendasi CCTV Terbaik untuk Awasi Toko dan Minimarket 2026.webp` | Rak toko kamera CCTV dengan logo toko tak dikenal, render | 1200x655, 112 KB | ragu (logo toko pihak lain, bisa dikira toko kami) | - |
 | 15 | `Rekomendasi CCTV Terbaik untuk Awasi Toko dan Minimarket.webp` | Ruang teknisi, beberapa orang di meja kerja | 1200x614, 121 KB | tidak cocok: wajah terlihat | - |
-| 16 | `Tampilan aplikasi Hik-Connect untuk monitoring CCTV dari HP.webp` | HP menampilkan aplikasi Hik-Connect 4 kamera, render | 1200x655, 32 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Bagian pantau dari HP |
+| 16 | `Tampilan aplikasi Hik-Connect untuk monitoring CCTV dari HP.webp` | HP menampilkan aplikasi Hik-Connect 4 kamera, render | 1200x655, 32 KB | terpakai (blog, 2026-12-30) | Bagian pantau dari HP |
 | 17 | `Tim teknisi profesional memasang kamera CCTV outdoor.webp` | Dua teknisi memasang kamera di dinding gedung | 1200x655, 85 KB | tidak cocok: wajah terlihat | - |
 | 18 | `Whisk_088b5785edd98ac85f5460989878fe55dr.webp` | Pria merapikan kabel di rak jaringan | 1200x655, 63 KB | tidak cocok: wajah terlihat | - |
 | 19 | `Whisk_093e8e73da5622d990c4ba84656d3e1fdr.webp` | Etalase kamera dengan tulisan SecureSight | 1200x655, 35 KB | tidak cocok: merek pihak lain | - |
@@ -39,7 +39,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 26 | `Whisk_68545d5794c13f7aa05473fdd7ca9410dr.webp` | Kolase teknisi, rak DVR berlabel ANALOG dan IP, HP 4 kanal | 1200x655, 63 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Ilustrasi umum, wajah tidak jelas |
 | 27 | `Whisk_6e513ff38006950a991490bfdc11c2fddr.webp` | Teknisi berseragam biru memasang kamera di dinding | 1200x655, 27 KB | tidak cocok: wajah terlihat | - |
 | 28 | `Whisk_7db216a3f22786e9ab04f310c87006b3dr.webp` | Showroom bertulisan "CCTV Solutions" | 1200x655, 52 KB | ragu (bisa dikira toko kami) | - |
-| 29 | `Whisk_9307773427568b4b2384bd3fe419f320dr.webp` | Tangan memegang HP, kamera WiFi di meja | 1200x655, 28 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Bagian "kapan tidak perlu jasa kami" (kamera WiFi) |
+| 29 | `Whisk_9307773427568b4b2384bd3fe419f320dr.webp` | Tangan memegang HP, kamera WiFi di meja | 1200x655, 28 KB | terpakai (blog, 2026-12-30) | Bagian "kapan tidak perlu jasa kami" (kamera WiFi) |
 | 30 | `Whisk_9592fce422452c3b7c749e4f7961e8cadr.webp` | Rak berlabel ANALOG dan IP dengan kabel | 1200x655, 49 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Ilustrasi analog vs IP |
 | 31 | `Whisk_9ff620138cf792eb4d245ea6c80c241ddr.webp` | Teknisi di tangga di kantor terbuka, orang kecil di kejauhan | 1200x655, 53 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Halaman kantor |
 | 32 | `Whisk_a527d2fcc2c1144bd8c4f3f46f2224e8dr.webp` | Power supply, adaptor, dan kabel di latar putih | 1200x655, 61 KB | terpakai (/paket-cctv/loewix-2mp/, 2026-12-21) | - |
@@ -61,7 +61,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 48 | `foto jasa pasang cctv kalideres.webp` | Monitor 16 kanal, satu kanal NO VIDEO | 1200x675, 134 KB | ragu (watermark diganti, lalu NO VIDEO bisa dikira rusak | - |
 | 49 | `foto jasa pasang cctv karawaci.webp` | Kamera bullet di tiang teras bertanaman | 1200x675, 21 KB, kompresi berat | terpakai (/harga-pasang-cctv-2-kamera/, dipotong tanpa watermark) | - |
 | 50 | `foto jasa pasang cctv kebayoran baru.webp` | Monitor 4 kanal toko, orang kecil di rekaman | 1200x675, 53 KB | tidak cocok (orang di rekaman, merek monitor SPC; dicek 2026-12-21) | - |
-| 51 | `foto jasa pasang cctv kemang.webp` | Kamera dome di bawah atap | 1200x675, 17 KB, kompresi berat, cek ketajaman | ragu (kamera WiFi pan-tilt, bukan kamera paket analog; watermark sudah bisa diganti; dicek 2026-12-21) | - |
+| 51 | `foto jasa pasang cctv kemang.webp` | Kamera dome di bawah atap | 1200x675, 17 KB, kompresi berat, cek ketajaman | terpakai (blog, 2026-12-30) | - |
 | 52 | `foto jasa pasang cctv kemayoran.webp` | Kamera box di dinding atas | 1200x675, 19 KB, kompresi berat, cek ketajaman | terpakai (/area/, 2026-12-21) | - |
 | 53 | `foto jasa pasang cctv kembangan.webp` | Kamera dome kecil di dinding dekat AC | 1200x675, 10 KB, kompresi berat, cek ketajaman | terpakai (/pasang-cctv-rumah/, 2026-12-30) | Halaman kantor |
 | 54 | `foto jasa pasang cctv menteng.webp` | Monitor 16 kanal rumah dan taman | 1200x675, 163 KB | tidak cocok (logo EZVIZ di layar dan merek SHARP di bingkai TV, di luar daftar merek; dicek ukuran penuh 2026-12-20) | - |
@@ -85,7 +85,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 72 | `hasil kamera cctv ptz.webp` | Monitor rekaman garasi dengan mobil | 1200x675, 148 KB | ragu (watermark diganti, lalu cek pelat mobil | - |
 | 73 | `hero-gudang.webp` | Pekerja menurunkan jeriken dari truk | 1200x655, 67 KB | tidak cocok: wajah terlihat | - |
 | 74 | `instalasi-nvr-hikvision-monitor-kantor.webp` | Monitor di atas NVR di meja | 1200x675, 107 KB | terpakai (/pasang-cctv-kantor/, 2026-12-30) | Halaman kantor |
-| 75 | `jasa pasang cctv kuningan.webp` | Monitor 16 kanal, dua kanal NO VIDEO | 1200x675, 110 KB | ragu (watermark diganti, lalu NO VIDEO | - |
+| 75 | `jasa pasang cctv kuningan.webp` | Monitor 16 kanal, dua kanal NO VIDEO | 1200x675, 110 KB | terpakai (blog, 2026-12-30) | - |
 | 76 | `jasa pasang cctv pulo gadung.webp` | Kamera dome di sudut plafon krem | 1200x675, 12 KB, kompresi berat | terpakai (/blog/perbedaan-cctv-2mp-dan-5mp/, watermark diganti pada salinan) | - |
 | 77 | `jasa pasang cctv tebet.webp` | Kamera bullet di dinding putih | 1200x675, 11 KB, kompresi berat, cek ketajaman | terpakai (/kontak/, 2026-12-21) | - |
 | 78 | `jasa service cctv terdekat.webp` | Monitor parkir motor dan mobil | 1200x675, 108 KB | ragu (watermark diganti, lalu cek pelat | - |
@@ -122,7 +122,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 
 | No | File | Isi | Kualitas | Status | Cocok untuk |
 |---|---|---|---|---|---|
-| 105 | `01-hasil-pasang-cctv-dapur-restoran.webp` | Sudut dapur dengan troli dan perlengkapan | 1200x675, 109 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
+| 105 | `01-hasil-pasang-cctv-dapur-restoran.webp` | Sudut dapur dengan troli dan perlengkapan | 1200x675, 109 KB | terpakai (blog, 2026-12-30) | Contoh area pantauan atau pemasangan jika lolos |
 | 106 | `02-jasa-pasang-cctv-gudang-peralatan.webp` | Ruang penyimpanan peralatan | 1200x675, 166 KB | terpakai (/pasang-cctv-gudang/, 2026-12-30) | Contoh area pantauan atau pemasangan jika lolos |
 | 107 | `03-pemasangan-cctv-16-kamera-hikvision.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 202 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 108 | `04-pasang-cctv-dapur-komersial-stainless.webp` | Dapur dengan deretan meja dan alat masak | 1200x675, 159 KB | terpakai (/, galeri beranda, 2026-12-30) | Contoh area pantauan atau pemasangan jika lolos |
@@ -141,11 +141,11 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 121 | `17-instalasi-cctv-ip-camera-ruang-makan.webp` | Meja dan kursi di ruang makan | 1200x675, 162 KB | terpakai (/, galeri beranda, 2026-12-30) | Contoh area pantauan atau pemasangan jika lolos |
 | 122 | `18-pasang-cctv-cafe-bar-ip-camera-nvr.webp` | Rak dan meja bar | 1200x675, 90 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
 | 123 | `19-pemasangan-cctv-koridor-dining-restoran.webp` | Lorong ruang makan | 1200x675, 147 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
-| 124 | `20-pasang-cctv-outdoor-area-depan-malam.webp` | Area depan dengan pantulan cahaya malam | 1200x675, 54 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 124 | `20-pasang-cctv-outdoor-area-depan-malam.webp` | Area depan dengan pantulan cahaya malam | 1200x675, 54 KB | terpakai (blog, 2026-12-30) | - |
 | 125 | `21-jasa-pasang-cctv-lobi-pintu-masuk-gedung.webp` | Orang dalam foto atau rekaman | 1200x675, 183 KB | tidak cocok (orang terlihat) | - |
 | 126 | `22-pasang-cctv-outdoor-taman-samping-malam-hari.webp` | Taman samping pada malam hari | 1200x675, 247 KB | terpakai (/blog/cctv-malam-hari/, 2026-12-30) | Contoh area pantauan atau pemasangan jika lolos |
 | 127 | `23-pasang-cctv-area-bakery-dapur-nvr-32-channel.webp` | Area persiapan dengan meja dan rak | 1200x675, 93 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
-| 128 | `24-pemasangan-cctv-area-kolam-renang-taman.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 100 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 128 | `24-pemasangan-cctv-area-kolam-renang-taman.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 100 KB | terpakai (blog, 2026-12-30) | - |
 | 129 | `25-paket-pasang-cctv-hikvision-nvr-20-channel.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 142 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 130 | `26-pasang-cctv-30-channel-area-produksi-dan-taman.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 170 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 131 | `27-instalasi-cctv-24-channel-nvr-ip-camera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 145 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
@@ -153,7 +153,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 133 | `29-jasa-pasang-cctv-32-channel-area-produksi-gudang.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 177 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 134 | `30-pemasangan-cctv-kantor-gedung-25-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 211 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 135 | `31-pasang-cctv-indoor-ruangan-hasil-jernih.webp` | Orang dalam foto atau rekaman | 1200x675, 175 KB | tidak cocok (orang terlihat) | - |
-| 136 | `32-paket-cctv-hikvision-2mp-dvr-32-channel-siap-pasang.webp` | Tumpukan kotak perangkat CCTV | 1200x675, 167 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 136 | `32-paket-cctv-hikvision-2mp-dvr-32-channel-siap-pasang.webp` | Tumpukan kotak perangkat CCTV | 1200x675, 167 KB | terpakai (blog, 2026-12-30) | - |
 | 137 | `33-pemasangan-cctv-rumah-besar-24-kamera-indoor.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 175 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 138 | `34-pasang-cctv-ruang-makan-restoran-pintu-dining.webp` | Sudut ruang makan dan pintu kaca | 1200x675, 169 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
 | 139 | `35-jasa-pasang-cctv-vip-room-restoran.webp` | Meja panjang di ruang makan | 1200x675, 173 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
@@ -255,7 +255,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 235 | `hikvision 1.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x700, 74 KB | terpakai (/, galeri beranda, 2026-12-30) | - |
 | 236 | `Hikvision Warehouse CCTV Monitor Wall.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 108 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 237 | `hikvision5mp.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 78 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
-| 238 | `hilook 1.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x900, 54 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 238 | `hilook 1.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x900, 54 KB | terpakai (blog, 2026-12-30) | - |
 | 239 | `hilook 5mp.webp` | Orang dalam foto atau rekaman | 1200x675, 48 KB | tidak cocok (orang terlihat) | - |
 | 240 | `hiview (1).webp` | Perangkat atau rekaman bermerek | 1200x675, 48 KB | tidak cocok (merek di luar daftar terlihat) | - |
 | 241 | `hiview (2).webp` | Perangkat atau rekaman bermerek | 1200x675, 20 KB | tidak cocok (merek di luar daftar terlihat) | - |
@@ -275,14 +275,14 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 255 | `Teknisi_CCTVGO_Pemasangan_CCTV_Jabodetabek_8f5a5136.webp` | Orang dalam foto atau rekaman | 1200x670, 120 KB | tidak cocok (nama file CCTVGO sesuai aturan katalog) | - |
 | 256 | `Teknisi_CCTVGO_Survei_Lokasi_Jabodetabek_983da8f0.webp` | Orang dalam foto atau rekaman | 1200x670, 96 KB | tidak cocok (nama file CCTVGO sesuai aturan katalog) | - |
 | 257 | `Telecom Technician Servicing Utility Box.webp` | Orang dalam foto atau rekaman | 1200x675, 140 KB | tidak cocok (orang terlihat) | - |
-| 258 | `WhatsApp Image 2018-10-12 at 03.42.39.webp` | Teras dan halaman rumah | 1200x675, 144 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
+| 258 | `WhatsApp Image 2018-10-12 at 03.42.39.webp` | Teras dan halaman rumah | 1200x675, 144 KB | terpakai (blog, 2026-12-30) | Contoh area pantauan atau pemasangan jika lolos |
 | 259 | `WhatsApp Image 2026-09-26 at 00.22.20.webp` | Kamera di tiang dengan latar langit | 1200x675, 13 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
 | 260 | `WhatsApp Image 2026-09-26 at 00.22.22.jpeg` | Perangkat atau rekaman bermerek | 720x405, 56 KB | tidak cocok (merek di luar daftar terlihat) | - |
 | 261 | `WhatsApp Image 2026-10-15 at 13.12.15.webp` | Perangkat atau rekaman bermerek | 1200x675, 86 KB | tidak cocok (merek di luar daftar terlihat) | - |
 | 262 | `WhatsApp Image 2026-10-15 at 13.37.37.webp` | Perangkat atau rekaman bermerek | 1200x675, 164 KB | tidak cocok (merek di luar daftar terlihat) | - |
 
 ## Ringkasan
-- Cocok: 18
-- Ragu: 84
+- Cocok: 16
+- Ragu: 76
 - Tidak cocok: 123
-- Terpakai: 37
+- Terpakai: 47

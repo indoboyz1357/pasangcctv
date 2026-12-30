@@ -232,3 +232,19 @@ Enam foto pekerjaan, 800x450. Keterangan hanya menyebut yang terlihat di foto. W
 | `galeri-cctv-ruang-makan-restoran.webp` | `17-instalasi-cctv-ip-camera-ruang-makan.webp` |
 | `galeri-cctv-jalan-lingkungan-perumahan.webp` | `07-pemasangan-cctv-outdoor-rumah-jalan-lingkungan.webp` |
 | `galeri-cctv-monitor-dinding-13-kamera.webp` | `hikvision 1.webp` |
+
+
+## Lima artikel (2026-12-30, gelombang kedua)
+
+| File lokal | Asal |
+|---|---|
+| `rekaman-cctv-buram-karena-pantulan-cahaya.webp` | `20-pasang-cctv-outdoor-area-depan-malam.webp` |
+| `monitor-cctv-dengan-dua-kanal-tanpa-gambar.webp` | `jasa pasang cctv kuningan.webp` |
+| `monitor-cctv-di-dudukan-dalam-ruangan.webp` | `hilook 1.webp` |
+| `ilustrasi-pantau-cctv-lewat-aplikasi-hp.webp` | `Tampilan aplikasi Hik-Connect untuk monitoring CCTV dari HP.webp` |
+| `ilustrasi-kamera-wifi-di-meja-ruang-tamu.webp` | `Whisk_9307773427568b4b2384bd3fe419f320dr.webp` |
+| `kamera-wifi-di-sudut-plafon.webp` | `foto jasa pasang cctv kemang.webp` |
+| `kotak-kamera-dan-dvr-hikvision-sebelum-dipasang.webp` | `32-paket-cctv-hikvision-2mp-dvr-32-channel-siap-pasang.webp` |
+| `monitor-cctv-taman-dan-kolam-saat-dicek.webp` | `24-pemasangan-cctv-area-kolam-renang-taman.webp` |
+| `sudut-kamera-teras-dan-pagar-rumah.webp` | `WhatsApp Image 2018-10-12 at 03.42.39.webp` |
+| `sudut-kamera-dapur-terhalang-barang-tinggi.webp` | `01-hasil-pasang-cctv-dapur-restoran.webp` |

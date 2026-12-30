@@ -219,6 +219,16 @@ Tautan keluar dari artikel tercatat di `content/blog.ts` (kolom `links` dan `rel
 
 Beranda menautkan semua halaman harga, paket, jenis tempat, survei, area, dan tiga artikel terbaru (otomatis dari `content/blog.ts`). Artikel DVR dan NVR ditautkan dari bagian pengantar dengan anchor "bedanya dengan NVR".
 
+## Lima artikel gelombang kedua (2026-12-30)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| / | beda CCTV WiFi dan kabel | /blog/cctv-wifi-vs-kabel/ |
+| /survei-lokasi-gratis/ | persiapan sebelum pasang CCTV | /blog/persiapan-sebelum-pasang-cctv/ |
+| /pasang-cctv-gudang/ | DVR tetap merekam | /blog/cctv-tanpa-internet/ |
+
+Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan bagian artikel terbaru di beranda.
+
 Catatan 2026-12-30: tautan dari /area/ ke pratinjau Kota Bekasi dilepas sampai halaman itu siap diindeks.
 
 ## Aturan

@@ -126,7 +126,7 @@ export default function SurveiLokasiGratis() {
                 <li>Letak router internet dan stopkontak yang bisa dipakai.</li>
                 <li>Kisaran anggaran, supaya saran jumlah kameranya masuk akal.</li>
               </ul>
-              <p>Kalau bangunannya sewa, tanyakan dulu ke pemilik apakah dinding boleh dibor. Kalau sudah ada CCTV lama, foto label perekam dan kameranya.</p>
+              <p>Kalau bangunannya sewa, tanyakan dulu ke pemilik apakah dinding boleh dibor. Kalau sudah ada CCTV lama, foto label perekam dan kameranya. Daftar lengkapnya ada di <Link href="/blog/persiapan-sebelum-pasang-cctv/" className={linkStyle}>persiapan sebelum pasang CCTV</Link>.</p>
             </div>
           </section>
 
