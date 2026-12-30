@@ -77,7 +77,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 64 | `harga-paket-cctv-4-kamera.webp` | Isi paket: kamera, DVR Hikvision, kotak power supply, kabel, render | 1200x655, 53 KB | terpakai (/harga-pasang-cctv/, ilustrasi AI) | - |
 | 65 | `harga-paket-cctv-8-kamera.webp` | Isi paket: kamera, DVR, hard disk, kabel, render | 1200x655, 47 KB | tidak cocok (tulisan menyerupai merek di luar daftar pada DVR; dicek ukuran penuh) | - |
 | 66 | `hasil gambar cctv bergelombang.webp` | Monitor rekaman tangga dan orang, LG | 1200x675, 68 KB | ragu (watermark diganti, lalu ada orang di rekaman | - |
-| 67 | `hasil jasa pasang cctv cikupa.webp` | Monitor menggantung di toko kelontong | 1200x675, 60 KB | cocok setelah watermark diganti (foto asli) | Halaman ruko |
+| 67 | `hasil jasa pasang cctv cikupa.webp` | Monitor menggantung di toko kelontong | 1200x675, 60 KB | terpakai (/pasang-cctv-ruko/, 2026-12-30) | Halaman ruko |
 | 68 | `hasil jasa pasang cctv karawaci.webp` | Monitor rekaman halaman taman luas (216 KB) | 1200x675, 216 KB, di atas 200 KB, wajib kompres | cocok setelah watermark diganti (foto asli) | Halaman gudang atau area luas |
 | 69 | `hasil jasa pasang cctv minimarket.webp` | Monitor 16 kanal minimarket, NO VIDEO | 1200x675, 128 KB | ragu (watermark diganti, lalu NO VIDEO | - |
 | 70 | `hasil jasa pasang cctv perumahan.webp` | Monitor 16 kanal salon atau toko, banyak orang | 1200x675, 139 KB | tidak cocok (banyak orang dengan wajah terlihat di rekaman; dicek ukuran penuh 2026-12-20) | - |
@@ -99,9 +99,9 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 86 | `lokasi fisik toko cctv jakarta.webp` | Pria mengambil kotak kamera di rak gudang | 1200x675, 47 KB | tidak cocok: wajah terlihat | - |
 | 87 | `monitor hasil jasa pasang cctv cibitung.webp` | Monitor 4 kanal toko dengan papan nama usaha lain | 1200x675, 81 KB | tidak cocok: nama usaha terlihat | - |
 | 88 | `monitor hasil jasa pasang cctv harapan indah.webp` | Monitor 4 kanal ruangan penuh orang | 1200x675, 145 KB | ragu (watermark diganti, lalu banyak orang | - |
-| 89 | `monitor hasil jasa pasang cctv pulo gadung.webp` | Monitor 4 kanal toko HP | 1200x675, 76 KB | cocok setelah watermark diganti (foto asli) | Halaman ruko |
+| 89 | `monitor hasil jasa pasang cctv pulo gadung.webp` | Monitor 4 kanal toko HP | 1200x675, 76 KB | terpakai (/pasang-cctv-ruko/, 2026-12-30) | Halaman ruko |
 | 90 | `monitoring jasa pasang cctv cakung.webp` | Monitor miring di plafon dengan kabel | 1200x675, 41 KB | cocok setelah watermark diganti (foto asli) | Halaman ruko |
-| 91 | `monitoring jasa pasang cctv cibubur.webp` | Monitor 4 kanal toko dan motor, tanggal 2020 | 1200x675, 135 KB | ragu (watermark diganti, lalu cek pelat dan papan nama | - |
+| 91 | `monitoring jasa pasang cctv cibubur.webp` | Monitor 4 kanal toko dan motor, tanggal 2020 | 1200x675, 135 KB | terpakai (/pasang-cctv-ruko/, 2026-12-30) | - |
 | 92 | `monitoring jasa pasang cctv restoran.webp` | Monitor 4 kanal gudang atau dapur restoran | 1200x675, 67 KB | cocok setelah watermark diganti (foto asli) | Halaman gudang |
 | 93 | `monitoring ups untuk cctv.webp` | Monitor 16 kanal area luar dan parkir, logo Hikvision | 1200x675, 175 KB | ragu (watermark diganti, lalu cek pelat | - |
 | 94 | `nama_restonya_cafe_202604150548.jpeg` | Perempuan dan kurir di depan "Ceria Cafe" (683 KB) | 1376x768, 683 KB, di atas 200 KB, wajib kompres | tidak cocok: wajah terlihat dan nama usaha | - |
@@ -180,7 +180,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 160 | `57-pasang-cctv-restoran-area-bar-kasir-nvr.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 241 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 161 | `58-teknisi-pasang-cctv-outdoor-pagar-rumah.webp` | Orang dalam foto atau rekaman | 1200x675, 177 KB | tidak cocok (orang terlihat) | - |
 | 162 | `59-jasa-pasang-cctv-outdoor-tiang-pagar-bullet-camera.webp` | Orang dalam foto atau rekaman | 1200x675, 79 KB | tidak cocok (orang terlihat) | - |
-| 163 | `60-pemasangan-cctv-toko-material-bangunan-4-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 166 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 163 | `60-pemasangan-cctv-toko-material-bangunan-4-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 166 KB | terpakai (/pasang-cctv-ruko/, 2026-12-30) | - |
 | 164 | `61-pemasangan-cctv-rumah-tinggal-4-kamera-indoor-taman.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 176 KB | terpakai (/pasang-cctv-rumah/, 2026-12-30) | - |
 | 165 | `62-pasang-cctv-rumah-12-kamera-live-view.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 167 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 166 | `63-kamera-cctv-wifi-ezviz-c8w-4mp-outdoor.webp` | Perangkat atau rekaman bermerek | 1200x675, 51 KB | tidak cocok (merek di luar daftar terlihat) | - |

@@ -479,3 +479,26 @@ export const HOUSE_FAQ: FaqItem[] = [
     answer: "Paket 2 sampai 8 kamera dibayar setelah pemasangan. Paket di atas itu memakai uang muka 50 persen.",
   },
 ];
+
+export const SHOPHOUSE_FAQ: FaqItem[] = [
+  {
+    question: "Berapa kamera yang dibutuhkan untuk ruko dua lantai?",
+    answer: "Umumnya 4 kamera: satu di depan, satu di kasir, satu di tangga atau lorong, dan satu di gudang.",
+  },
+  {
+    question: "Berapa harga pasang CCTV untuk ruko?",
+    answer: `Paket 4 kamera Loewix 2MP ${loewix4Pkg.priceFormatted}, sudah termasuk perangkat dan pemasangan. Harga merek lain ada di tabel halaman ini.`,
+  },
+  {
+    question: "Apakah kabel di paket cukup untuk ruko?",
+    answer: `Untuk ruko dua lantai biasanya cukup, tergantung letak DVR. Kelebihannya dihitung ${coaxial.priceFormatted} per meter.`,
+  },
+  {
+    question: "Apakah CCTV ruko bisa dipantau dari rumah?",
+    answer: "Bisa. Setting ke HP sudah termasuk di semua paket. DVR di ruko perlu tersambung ke internet.",
+  },
+  {
+    question: "Kapan pembayaran dilakukan?",
+    answer: "Paket 2 sampai 8 kamera dibayar setelah pemasangan. Paket di atas itu memakai uang muka 50 persen.",
+  },
+];

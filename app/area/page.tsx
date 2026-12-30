@@ -322,7 +322,8 @@ export default function AreaLayanan() {
                 <p>
                   Konfigurasi standar mencakup satu kamera outdoor mengarah ke tempat parkir,
                   satu kamera menghadap meja kasir untuk mengawasi transaksi uang, satu di
-                  koridor display produk, dan satu di area gudang stok barang.
+                  koridor display produk, dan satu di area gudang stok barang. Penjelasannya ada di{" "}
+                  <Link href="/pasang-cctv-ruko/" className="text-accent hover:underline">panduan pasang CCTV ruko</Link>.
                 </p>
               </div>
 

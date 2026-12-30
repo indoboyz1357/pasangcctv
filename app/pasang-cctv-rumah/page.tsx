@@ -76,7 +76,7 @@ export default function PasangCCTVRumah() {
           <h1 className="section-title">Pasang CCTV Rumah: <span className="text-accent">Titik Kamera dan Harga</span></h1>
           <div className={`mt-5 ${copyStyle}`}>
             <p>
-              Pasang CCTV rumah mulai <strong className="text-white">{loewix2.priceFormatted}</strong> untuk 2 kamera, atau {loewix4.priceFormatted} untuk 4 kamera Loewix 2MP. Harga itu sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP. Paket untuk rumah dibayar setelah pemasangan.
+              Pasang CCTV rumah mulai <strong className="text-white">{loewix2.priceFormatted}</strong> untuk 2 kamera, atau {loewix4.priceFormatted} untuk 4 kamera Loewix 2MP. Harga itu sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP. Paket untuk rumah dibayar setelah pemasangan. Kalau rumah Anda merangkap toko, baca juga <Link href={PAGES.pasangRuko.path} className={linkStyle}>pasang CCTV untuk ruko</Link>.
             </p>
             <p>
               Rumah satu lantai biasanya butuh 2 sampai 4 kamera, dan rumah dua lantai 4 sampai 8. Yang menentukan adalah jumlah pintu masuk dan area yang ingin Anda lihat, bukan luas tanahnya saja.
