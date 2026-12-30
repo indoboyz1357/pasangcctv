@@ -336,7 +336,12 @@ export default function HargaPasangCCTV2Kamera() {
                   DVR di paket 2 kamera dan 4 kamera sama, yaitu{" "}
                   {getPackage("loewix-2mp", 4).dvr}. Jadi selisih harga di tabel
                   atas datang dari 2 kamera tambahan beserta bahan dan
-                  pemasangannya. Untuk Loewix 2MP, selisihnya {ROWS[0].difference}.
+                  pemasangannya. Untuk Loewix 2MP, selisihnya {ROWS[0].difference}.{" "}
+                  Isi paket dan pembagian titiknya ada di{" "}
+                  <Link href="/harga-pasang-cctv-4-kamera/" className="text-accent hover:underline">
+                    rincian paket 4 kamera
+                  </Link>
+                  .
                 </p>
               </div>
             </ScrollReveal>

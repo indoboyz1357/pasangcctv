@@ -131,7 +131,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 111 | `07-pemasangan-cctv-outdoor-rumah-jalan-lingkungan.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 219 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 112 | `08-pasang-cctv-restoran-30-channel-hikvision.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 214 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 113 | `09-jasa-pemasangan-cctv-restoran-multi-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 235 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
-| 114 | `10-pasang-cctv-rumah-4-kamera-1080p.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 193 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 114 | `10-pasang-cctv-rumah-4-kamera-1080p.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 193 KB | terpakai (/harga-pasang-cctv-4-kamera/, 2026-12-30) | - |
 | 115 | `11-cctv-malam-hari-jernih-jasa-pasang-cctv.webp` | Orang dalam foto atau rekaman | 1200x675, 194 KB | tidak cocok (orang terlihat) | - |
 | 116 | `12-instalasi-cctv-venue-multi-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 226 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 117 | `13-pasang-cctv-outdoor-area-drop-off-malam.webp` | Teras dan area turun penumpang pada malam hari | 1200x675, 188 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |

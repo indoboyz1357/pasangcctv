@@ -7,6 +7,7 @@ import { MIN_PRICE_FORMATTED, seriesMinPriceFormatted, getPackage } from "@/cont
 
 // Paket 2 kamera termurah, dipakai di meta description /harga-pasang-cctv-2-kamera/.
 const LOEWIX_2 = getPackage("loewix-2mp", 2);
+const LOEWIX_4 = getPackage("loewix-2mp", 4);
 const LOEWIX_8 = getPackage("loewix-2mp", 8);
 const LOEWIX_16 = getPackage("loewix-2mp", 16);
 
@@ -129,7 +130,15 @@ export const PAGES = {
     description: `Harga pasang CCTV 2 kamera mulai ${LOEWIX_2.priceFormatted}, sudah termasuk DVR ${LOEWIX_2.dvr}, hard disk ${LOEWIX_2.hdd}, kabel ${LOEWIX_2.cable}, dan pemasangan. Survei gratis Jabodetabek.`,
     ogImage: "/og/paket.png",
     ogAlt: "PasangCCTV, harga pasang CCTV 2 kamera terpasang",
-    lastModified: "2026-12-20",
+    lastModified: "2026-12-30",
+  },
+  hargaPasang4Kamera: {
+    path: "/harga-pasang-cctv-4-kamera/",
+    title: `Harga Pasang CCTV 4 Kamera, Termasuk Alat | ${SITE.name}`,
+    description: `Harga pasang CCTV 4 kamera mulai ${LOEWIX_4.priceFormatted}, sudah termasuk alat, kabel, dan pemasangan. Bayar setelah pemasangan. Survei gratis Jabodetabek via WhatsApp.`,
+    ogImage: "/og/paket.png",
+    ogAlt: "PasangCCTV, harga pasang CCTV 4 kamera terpasang",
+    lastModified: "2026-12-30",
   },
   hargaPasang8Kamera: {
     path: "/harga-pasang-cctv-8-kamera/",

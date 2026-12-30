@@ -114,6 +114,21 @@ Bagian ini baru memuat anchor yang ditambahkan pada 2026-12-20. Anchor lama di h
 | Harga 2 kamera (/harga-pasang-cctv-2-kamera/) | area survei pasang CCTV | /area/ | Bagian survei, bayar, garansi |
 | Harga 2 kamera (/harga-pasang-cctv-2-kamera/) | hubungi tim kami | /kontak/ | Bagian survei, bayar, garansi |
 
+## Harga pasang CCTV 4 kamera (/harga-pasang-cctv-4-kamera/)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /harga-pasang-cctv/ | rincian paket CCTV 4 kamera | /harga-pasang-cctv-4-kamera/ |
+| /paket-cctv/ | harga pasang CCTV 4 kamera | /harga-pasang-cctv-4-kamera/ |
+| /harga-pasang-cctv-2-kamera/ | rincian paket 4 kamera | /harga-pasang-cctv-4-kamera/ |
+| / | paket CCTV 4 kamera | /harga-pasang-cctv-4-kamera/ |
+| /harga-pasang-cctv-4-kamera/ | tabel harga per jumlah kamera | /harga-pasang-cctv/ |
+| /harga-pasang-cctv-4-kamera/ | paket CCTV Loewix 2MP ColorVu | /paket-cctv/loewix-2mp/ |
+| /harga-pasang-cctv-4-kamera/ | harga pasang CCTV 2 kamera | /harga-pasang-cctv-2-kamera/ |
+| /harga-pasang-cctv-4-kamera/ | paket CCTV 8 kamera untuk kantor | /harga-pasang-cctv-8-kamera/ |
+| /harga-pasang-cctv-4-kamera/ | area survei pasang CCTV | /area/ |
+| /harga-pasang-cctv-4-kamera/ | hubungi tim kami | /kontak/ |
+
 ## Harga pasang CCTV 8 kamera (/harga-pasang-cctv-8-kamera/)
 
 | Halaman asal | Anchor | Tujuan |

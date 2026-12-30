@@ -446,6 +446,10 @@ export default function Home() {
             <Link href="/harga-pasang-cctv/" className="text-accent hover:underline">
               harga pasang CCTV per jumlah kamera
             </Link>
+            . Untuk rumah dan ruko dua lantai, mulai dari{" "}
+            <Link href="/harga-pasang-cctv-4-kamera/" className="text-accent hover:underline">
+              paket CCTV 4 kamera
+            </Link>
             .
           </ScrollReveal>
 

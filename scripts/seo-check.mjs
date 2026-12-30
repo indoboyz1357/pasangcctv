@@ -29,6 +29,7 @@ const pages = [
   { file: "paket-cctv/hikvision-5mp/index.html", url: "https://pasangcctv.my.id/paket-cctv/hikvision-5mp/", keyword: "paket cctv hikvision 5mp" },
   { file: "harga-pasang-cctv/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv/", keyword: "harga pasang cctv" },
   { file: "harga-pasang-cctv-2-kamera/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv-2-kamera/", keyword: "harga pasang cctv 2 kamera" },
+  { file: "harga-pasang-cctv-4-kamera/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv-4-kamera/", keyword: "harga pasang cctv 4 kamera" },
   { file: "harga-pasang-cctv-8-kamera/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv-8-kamera/", keyword: "harga pasang cctv 8 kamera" },
   { file: "harga-pasang-cctv-16-kamera/index.html", url: "https://pasangcctv.my.id/harga-pasang-cctv-16-kamera/", keyword: "harga pasang cctv 16 kamera" },
 ];

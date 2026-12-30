@@ -1,6 +1,6 @@
 # Brief halaman 12: Harga pasang CCTV 4 kamera
 
-Status: menunggu persetujuan pemilik. Disusun 2026-12-30.
+Status: disetujui pemilik 2026-12-30. Disusun 2026-12-30.
 
 ## 1. Dasar halaman
 - URL: `/harga-pasang-cctv-4-kamera/`.
