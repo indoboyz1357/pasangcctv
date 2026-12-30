@@ -245,7 +245,7 @@ export default function Hilook5mpPage() {
                 </div>
 
                 <div className="bg-bg/70 p-5 rounded-lg border border-border space-y-2">
-                  <h3 className="font-bold text-white text-base">Ketahanan Fisik Standar Industri</h3>
+                  <h3 className="font-bold text-white text-base">Tahan Air dan Debu</h3>
                   <p className="text-sm">
                     Kamera outdoor HiLook 5MP memiliki rating proteksi tahan air dan debu,
                     dirancang untuk operasional tanpa henti 24 jam di kondisi cuaca tropis

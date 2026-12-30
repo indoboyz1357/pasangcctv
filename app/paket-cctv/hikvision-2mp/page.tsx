@@ -104,7 +104,7 @@ export default function Hikvision2mpPage() {
       {/* ── Header ── */}
       <section className="section-padding pt-8">
         <div className="container-max max-w-3xl">
-          <div className="label-tag">Standar Industri Global</div>
+          <div className="label-tag">Paket Hikvision</div>
           <h1 className="section-title text-4xl sm:text-5xl">
             Paket CCTV Hikvision 2MP Full HD:
             <br className="hidden sm:block" />

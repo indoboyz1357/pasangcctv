@@ -49,7 +49,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 36 | `Whisk_d737f0f5da4ecca8ebf487f9d0457239dr.webp` | Kamera dan DVR Hikvision dengan kotaknya di meja | 1200x655, 56 KB | terpakai (/paket-cctv/hikvision-2mp/, 2026-12-21) | - |
 | 37 | `Whisk_dd7975134541cc89dca43ebe4ddd7870dr.webp` | Teknisi di bangku memasang kabel di plafon lorong, dari belakang | 1200x655, 51 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Halaman ruko atau kantor |
 | 38 | `apa bedanya DVR dan NVR CCTV.webp` | Pria merapikan kabel di meja penuh kabel | 1200x614, 71 KB | tidak cocok: wajah terlihat | - |
-| 39 | `bedakan hardisk cctv wd purple vs skyhawk.webp` | Monitor 16 kanal ruangan dalam | 1200x675, 134 KB | cocok setelah watermark diganti (foto asli) | Halaman kantor atau rumah |
+| 39 | `bedakan hardisk cctv wd purple vs skyhawk.webp` | Monitor 16 kanal ruangan dalam | 1200x675, 134 KB | terpakai (/, galeri beranda, 2026-12-30) | Halaman kantor atau rumah |
 | 40 | `berbagai jenis kabel cctv.webp` | Monitor jalan gang dan motor, beberapa kanal | 1200x675, 132 KB | ragu (watermark diganti, lalu cek pelat motor | - |
 | 41 | `cctv colorvu vs ir (1).webp` | Infografis ColorVu vs IR bertulisan CCTVGO | 1200x675, 135 KB | tidak cocok: teks dan merek CCTVGO | - |
 | 42 | `cctv-ip-vs-analog-perbandingan.webp` | Tangan menunjuk kamera dan DVR (mirip nomor 33) | 1200x655, 44 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Ilustrasi umum |
@@ -125,10 +125,10 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 105 | `01-hasil-pasang-cctv-dapur-restoran.webp` | Sudut dapur dengan troli dan perlengkapan | 1200x675, 109 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
 | 106 | `02-jasa-pasang-cctv-gudang-peralatan.webp` | Ruang penyimpanan peralatan | 1200x675, 166 KB | terpakai (/pasang-cctv-gudang/, 2026-12-30) | Contoh area pantauan atau pemasangan jika lolos |
 | 107 | `03-pemasangan-cctv-16-kamera-hikvision.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 202 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
-| 108 | `04-pasang-cctv-dapur-komersial-stainless.webp` | Dapur dengan deretan meja dan alat masak | 1200x675, 159 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
+| 108 | `04-pasang-cctv-dapur-komersial-stainless.webp` | Dapur dengan deretan meja dan alat masak | 1200x675, 159 KB | terpakai (/, galeri beranda, 2026-12-30) | Contoh area pantauan atau pemasangan jika lolos |
 | 109 | `05-instalasi-cctv-12-kamera-hikvision-nvr.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 139 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 110 | `06-paket-pasang-cctv-restoran-area-dapur.webp` | Orang dalam foto atau rekaman | 1200x675, 174 KB | tidak cocok (orang terlihat) | - |
-| 111 | `07-pemasangan-cctv-outdoor-rumah-jalan-lingkungan.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 219 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 111 | `07-pemasangan-cctv-outdoor-rumah-jalan-lingkungan.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 219 KB | terpakai (/, galeri beranda, 2026-12-30) | - |
 | 112 | `08-pasang-cctv-restoran-30-channel-hikvision.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 214 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 113 | `09-jasa-pemasangan-cctv-restoran-multi-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 235 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 114 | `10-pasang-cctv-rumah-4-kamera-1080p.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 193 KB | terpakai (/harga-pasang-cctv-4-kamera/, 2026-12-30) | - |
@@ -138,7 +138,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 118 | `14-pasang-cctv-rumah-tinggal-8-kamera.webp` | Orang dalam foto atau rekaman | 1200x675, 272 KB | tidak cocok (orang terlihat) | - |
 | 119 | `15-pemasangan-cctv-nvr-ip-camera-area-dapur.webp` | Orang dalam foto atau rekaman | 1200x675, 139 KB | tidak cocok (orang terlihat) | - |
 | 120 | `16-pasang-cctv-ip-camera-ruang-server.webp` | Orang dalam foto atau rekaman | 1200x675, 116 KB | tidak cocok (orang terlihat) | - |
-| 121 | `17-instalasi-cctv-ip-camera-ruang-makan.webp` | Meja dan kursi di ruang makan | 1200x675, 162 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
+| 121 | `17-instalasi-cctv-ip-camera-ruang-makan.webp` | Meja dan kursi di ruang makan | 1200x675, 162 KB | terpakai (/, galeri beranda, 2026-12-30) | Contoh area pantauan atau pemasangan jika lolos |
 | 122 | `18-pasang-cctv-cafe-bar-ip-camera-nvr.webp` | Rak dan meja bar | 1200x675, 90 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
 | 123 | `19-pemasangan-cctv-koridor-dining-restoran.webp` | Lorong ruang makan | 1200x675, 147 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
 | 124 | `20-pasang-cctv-outdoor-area-depan-malam.webp` | Area depan dengan pantulan cahaya malam | 1200x675, 54 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
@@ -162,7 +162,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 142 | `38-pasang-cctv-resto-bar-malam-nvr-ip-camera.webp` | Ruang makan dan bar pada malam hari | 1200x675, 170 KB | ragu (kandidat; cek ukuran penuh, identitas lokasi, dan watermark) | Contoh area pantauan atau pemasangan jika lolos |
 | 143 | `39-pasang-cctv-ruko-gudang-4-kamera-jalan.webp` | Orang dalam foto atau rekaman | 1200x675, 206 KB | tidak cocok (orang terlihat) | - |
 | 144 | `40-jasa-pasang-cctv-proyek-renovasi-dapur-ip-camera.webp` | Orang dalam foto atau rekaman | 1200x675, 182 KB | tidak cocok (orang terlihat) | - |
-| 145 | `41-pemasangan-cctv-sekolah-12-kamera-halaman-koridor.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 172 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 145 | `41-pemasangan-cctv-sekolah-12-kamera-halaman-koridor.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 172 KB | terpakai (/, galeri beranda, 2026-12-30) | - |
 | 146 | `42-jasa-ganti-cctv-lama-bongkar-pasang-kamera.webp` | Kumpulan kamera bekas dan kabel | 1200x675, 119 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 147 | `43-pasang-cctv-ip-camera-dinding-gudang-kabel-rapi.webp` | Kamera di dinding gudang dengan jalur kabel | 1200x675, 29 KB | terpakai (/harga-pasang-cctv-8-kamera/, watermark diganti) | - |
 | 148 | `44-pasang-cctv-gudang-logistik-16-kamera-monitor.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 116 KB | terpakai (/harga-pasang-cctv-16-kamera/, 2026-12-30) | - |
@@ -252,7 +252,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 232 | `Hasil Jasa Pasang CCTV (8).webp` | Rekaman area lingkungan dengan bingkai promosi lama | 1200x675, 109 KB | ragu (bingkai promosi memuat nama dan kontak lama; jangan dipakai) | - |
 | 233 | `Hasil Jasa Pasang CCTV (9).webp` | Rekaman area lingkungan dengan bingkai promosi lama | 1200x675, 114 KB | ragu (bingkai promosi memuat nama dan kontak lama; jangan dipakai) | - |
 | 234 | `High-Tech CCTV Monitoring Room.webp` | Orang dalam foto atau rekaman | 1200x675, 130 KB | tidak cocok (orang terlihat) | - |
-| 235 | `hikvision 1.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x700, 74 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 235 | `hikvision 1.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x700, 74 KB | terpakai (/, galeri beranda, 2026-12-30) | - |
 | 236 | `Hikvision Warehouse CCTV Monitor Wall.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 108 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 237 | `hikvision5mp.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 78 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 238 | `hilook 1.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x900, 54 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
@@ -282,7 +282,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 262 | `WhatsApp Image 2026-10-15 at 13.37.37.webp` | Perangkat atau rekaman bermerek | 1200x675, 164 KB | tidak cocok (merek di luar daftar terlihat) | - |
 
 ## Ringkasan
-- Cocok: 19
-- Ragu: 89
+- Cocok: 18
+- Ragu: 84
 - Tidak cocok: 123
-- Terpakai: 31
+- Terpakai: 37

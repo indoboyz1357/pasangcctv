@@ -28,7 +28,7 @@ const PACKAGE_LINKS = [
   {
     href: "/paket-cctv/hikvision-2mp/",
     title: "Hikvision 2MP Full HD",
-    desc: "2–16 kamera komplit, standar industri global",
+    desc: "2–16 kamera komplit, garansi 2 tahun",
     highlight: false,
   },
   {

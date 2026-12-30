@@ -215,6 +215,10 @@ Bagian ini baru memuat anchor yang ditambahkan pada 2026-12-20. Anchor lama di h
 
 Tautan keluar dari artikel tercatat di `content/blog.ts` (kolom `links` dan `relatedSlugs`).
 
+## Beranda (diperluas 2026-12-30)
+
+Beranda menautkan semua halaman harga, paket, jenis tempat, survei, area, dan tiga artikel terbaru (otomatis dari `content/blog.ts`). Artikel DVR dan NVR ditautkan dari bagian pengantar dengan anchor "bedanya dengan NVR".
+
 Catatan 2026-12-30: tautan dari /area/ ke pratinjau Kota Bekasi dilepas sampai halaman itu siap diindeks.
 
 ## Aturan

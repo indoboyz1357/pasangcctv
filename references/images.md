@@ -218,3 +218,17 @@ Watermark lama diganti atau terpotong. Orang dan pelat diburamkan atau dipotong 
 | `rekaman-inframerah-hitam-putih-gang-malam.webp` | `65-pasang-cctv-gang-perumahan-night-vision-malam.webp` | /blog/cctv-malam-hari/ |
 | `ilustrasi-kamera-bullet-outdoor-di-dinding.webp` | `cctv-outdoor-tahan-hujan-terbaik.webp` | /blog/cctv-indoor-dan-outdoor/ |
 | `kamera-dome-di-plafon-dalam-ruangan.webp` | `foto jasa tarik kabel cctv.webp` | /blog/cctv-indoor-dan-outdoor/ |
+
+
+## Galeri beranda (2026-12-30)
+
+Enam foto pekerjaan, 800x450. Keterangan hanya menyebut yang terlihat di foto. Watermark lama diganti atau dipotong, pelat dan orang diburamkan.
+
+| File lokal | Asal |
+|---|---|
+| `galeri-cctv-rumah-16-kamera.webp` | `bedakan hardisk cctv wd purple vs skyhawk.webp` |
+| `galeri-cctv-sekolah-halaman-dan-koridor.webp` | `41-pemasangan-cctv-sekolah-12-kamera-halaman-koridor.webp` |
+| `galeri-cctv-dapur-usaha-kuliner.webp` | `04-pasang-cctv-dapur-komersial-stainless.webp` |
+| `galeri-cctv-ruang-makan-restoran.webp` | `17-instalasi-cctv-ip-camera-ruang-makan.webp` |
+| `galeri-cctv-jalan-lingkungan-perumahan.webp` | `07-pemasangan-cctv-outdoor-rumah-jalan-lingkungan.webp` |
+| `galeri-cctv-monitor-dinding-13-kamera.webp` | `hikvision 1.webp` |

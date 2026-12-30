@@ -151,7 +151,7 @@ const HIKVISION_2MP: Series = {
   title: "Hikvision 2MP Full HD",
   warranty: WARRANTY.hikvision,
   description:
-    "Kamera Hikvision 2MP standar industri global teruji. Sudah termasuk DVR, hard disk, kabel, pemasangan, dan setting ke HP.",
+    "Kamera Hikvision 2MP untuk 2 sampai 16 titik. Sudah termasuk DVR, hard disk, kabel, pemasangan, dan setting ke HP.",
   hasSpecs: true,
   packages: HIKVISION_2MP_ITEMIZED.map((item) =>
     pkg(item.cameras, item.price, {

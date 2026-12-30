@@ -120,8 +120,8 @@ export default function Hilook2mpPage() {
           </p>
           <p className="mt-3 text-text-secondary leading-relaxed">
             HiLook adalah lini produk resmi di bawah naungan pabrikan Hikvision. Seri ini sangat
-            populer bagi pemilik properti yang menginginkan ketahanan komponen standar industri global,
-            kejernihan sensor 1080p, serta perlindungan garansi unit selama {WARRANTY.hilook} dengan
+            populer bagi pemilik properti yang menginginkan
+            kejernihan sensor 1080p serta perlindungan garansi unit selama {WARRANTY.hilook} dengan
             anggaran investasi yang tetap ramah di kantong.
           </p>
           <p className="mt-3 text-sm text-text-secondary">
