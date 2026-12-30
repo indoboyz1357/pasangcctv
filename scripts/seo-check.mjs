@@ -46,6 +46,11 @@ const pages = [
   { file: "blog/penyebab-gambar-cctv-buram/index.html", url: "https://pasangcctv.my.id/blog/penyebab-gambar-cctv-buram/", keyword: "gambar cctv buram", minImages: 2 },
   { file: "blog/cctv-wifi-vs-kabel/index.html", url: "https://pasangcctv.my.id/blog/cctv-wifi-vs-kabel/", keyword: "cctv wifi vs kabel", minImages: 2 },
   { file: "jasa-pasang-cctv-ciledug/index.html", url: "https://pasangcctv.my.id/jasa-pasang-cctv-ciledug/", keyword: "jasa pasang cctv ciledug", minImages: 4 },
+  { file: "jasa-pasang-cctv-jakarta-utara/index.html", url: "https://pasangcctv.my.id/jasa-pasang-cctv-jakarta-utara/", keyword: "jasa pasang cctv jakarta utara", minImages: 4 },
+  { file: "jasa-pasang-cctv-jakarta-selatan/index.html", url: "https://pasangcctv.my.id/jasa-pasang-cctv-jakarta-selatan/", keyword: "jasa pasang cctv jakarta selatan", minImages: 4 },
+  { file: "jasa-pasang-cctv-jakarta-timur/index.html", url: "https://pasangcctv.my.id/jasa-pasang-cctv-jakarta-timur/", keyword: "jasa pasang cctv jakarta timur", minImages: 4 },
+  { file: "jasa-pasang-cctv-jakarta-barat/index.html", url: "https://pasangcctv.my.id/jasa-pasang-cctv-jakarta-barat/", keyword: "jasa pasang cctv jakarta barat", minImages: 4 },
+  { file: "jasa-pasang-cctv-jakarta-pusat/index.html", url: "https://pasangcctv.my.id/jasa-pasang-cctv-jakarta-pusat/", keyword: "jasa pasang cctv jakarta pusat", minImages: 4 },
   { file: "jasa-service-cctv/index.html", url: "https://pasangcctv.my.id/jasa-service-cctv/", keyword: "jasa service cctv", minImages: 2 },
   { file: "tambah-kamera-cctv/index.html", url: "https://pasangcctv.my.id/tambah-kamera-cctv/", keyword: "tambah kamera cctv", minImages: 2 },
   { file: "pindah-lokasi-cctv/index.html", url: "https://pasangcctv.my.id/pindah-lokasi-cctv/", keyword: "jasa pindah kamera cctv", minImages: 2 },
@@ -216,6 +221,34 @@ for (const page of pages) {
     `minimal ${MIN_CONTEXTUAL_IN} halaman lain menautkan dari isi halamannya`,
     `${selfPath} <- ${from.join(", ") || "-"}`
   );
+}
+
+// ── Halaman orphan: diperiksa dari sitemap, jadi halaman yang lupa didaftarkan tetap ketahuan ──
+console.log("\n== halaman orphan (semua URL di sitemap)");
+{
+  const site = "https://pasangcctv.my.id";
+  const file = (path) => join(outDir, path.slice(1), "index.html");
+  const locs = [...readFileSync(join(outDir, "sitemap.xml"), "utf8").matchAll(/<loc>([^<]*)<\/loc>/g)]
+    .map((m) => m[1].replace(site, "") || "/");
+  const registered = new Set(pages.map((page) => new URL(page.url).pathname));
+  const links = new Map(locs.filter((path) => existsSync(file(path)))
+    .map((path) => [path, contextualLinks(readFileSync(file(path), "utf8"), path)]));
+
+  // Daftar artikel bisa terbagi ke /blog/halaman/N/.
+  const blogHub = new Set(links.get("/blog/") ?? []);
+  for (let n = 2; existsSync(file(`/blog/halaman/${n}/`)); n++) {
+    for (const href of contextualLinks(readFileSync(file(`/blog/halaman/${n}/`), "utf8"), "")) blogHub.add(href);
+  }
+  const areaHub = links.get("/area/") ?? new Set();
+
+  for (const path of locs) {
+    check(links.has(path), "URL sitemap punya file hasil build", path);
+    check(registered.has(path), "URL sitemap terdaftar di pemeriksa ini", path);
+    const from = [...links].filter(([src, hrefs]) => src !== path && hrefs.has(path)).length;
+    check(from >= MIN_CONTEXTUAL_IN, "bukan halaman orphan", `${path} <- ${from} halaman`);
+    if (/^\/blog\/.+/.test(path)) check(blogHub.has(path), "artikel ada di hub /blog/", path);
+    if (/^\/jasa-pasang-cctv-/.test(path)) check(areaHub.has(path), "halaman lokal ada di hub /area/", path);
+  }
 }
 
 console.log("\n== title dan meta description unik");

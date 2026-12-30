@@ -229,6 +229,20 @@ Beranda menautkan semua halaman harga, paket, jenis tempat, survei, area, dan ti
 
 Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan bagian artikel terbaru di beranda.
 
+## Hub otomatis (2026-12-30)
+
+- Artikel: masuk `/blog/` dan beranda otomatis dari `content/blog.ts`.
+- Halaman lokal: isi `localArea` di `content/seo.ts`, lalu tautannya muncul otomatis di kartu wilayah `/area/` dengan anchor "Pasang CCTV di [lokasi]".
+- `scripts/seo-check.mjs` membaca semua URL di sitemap dan gagal kalau ada halaman orphan, belum terdaftar, atau tidak ada di hub-nya.
+
+## Lima halaman Jakarta (2026-12-31)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| / (otomatis), /kontak/ | Jakarta Utara, Selatan, Timur, Barat, Pusat | /jasa-pasang-cctv-jakarta-[wilayah]/ |
+| /area/ (otomatis) | Pasang CCTV di Jakarta [wilayah] | /jasa-pasang-cctv-jakarta-[wilayah]/ |
+| antarhalaman Jakarta | pasang CCTV di Jakarta [wilayah] | wilayah yang berbatasan |
+
 ## Ciledug dan layanan (2026-12-30)
 
 | Halaman asal | Anchor | Tujuan |

@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ScrollReveal } from "@/components/ScrollReveal";
@@ -17,7 +18,7 @@ import {
   getPackage,
 } from "@/content/packages";
 import { HOME_FAQ } from "@/content/faq";
-import { PAGES, buildMetadata } from "@/content/seo";
+import { PAGES, buildMetadata, localPages } from "@/content/seo";
 import { articlePath, publishedArticles } from "@/content/blog";
 
 export const metadata = buildMetadata(PAGES.home);
@@ -626,6 +627,16 @@ export default function Home() {
                 {CITIES.map((city) => <li key={city} className="rounded-full border border-border bg-bg px-4 py-2 text-sm font-semibold text-white">{city}</li>)}
               </ul>
               <p className="mt-6 text-text-secondary leading-relaxed">
+                Penjelasan per wilayah Jakarta:{" "}
+                {localPages("jakarta").map((page, index, list) => (
+                  <Fragment key={page.path}>
+                    {index > 0 && (index === list.length - 1 ? ", dan " : ", ")}
+                    <Link href={page.path} className="text-accent hover:underline">{page.name}</Link>
+                  </Fragment>
+                ))}
+                .
+              </p>
+              <p className="mt-4 text-text-secondary leading-relaxed">
                 Kantor kami di <Link href="/jasa-pasang-cctv-ciledug/" className="text-accent hover:underline">Ciledug</Link>, Kota Tangerang. Survei gratis dan tanpa biaya transport
                 di lima wilayah itu. Anda juga tidak wajib memesan setelahnya. Lihat{" "}
                 <Link href="/area/" className="text-accent hover:underline">daftar area layanan</Link> atau baca{" "}

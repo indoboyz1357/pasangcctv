@@ -36,7 +36,12 @@ Pemilik 2026-12-30: halaman boleh dikerjakan beberapa sekaligus, tanpa brief. Pa
 | 93 | /blog/cctv-tanpa-internet/ | cctv tanpa internet | selesai, di-push 2026-12-30 (commit 29bf5c2) |
 | 92 | /blog/penyebab-gambar-cctv-buram/ | gambar cctv buram | selesai, di-push 2026-12-30 (commit 29bf5c2) |
 | 98 | /blog/cctv-wifi-vs-kabel/ | cctv wifi vs kabel | selesai, di-push 2026-12-30 (commit 29bf5c2) |
-| 34 | /jasa-pasang-cctv-ciledug/ | jasa pasang cctv ciledug | selesai (belum commit) 2026-12-30. Pemilik minta memakai foto yang ada |
-| 49 | /jasa-service-cctv/ | jasa service cctv | selesai (belum commit) 2026-12-30 |
-| 50 | /tambah-kamera-cctv/ | tambah kamera cctv | selesai (belum commit) 2026-12-30 |
-| 51 | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | selesai (belum commit) 2026-12-30 |
+| 34 | /jasa-pasang-cctv-ciledug/ | jasa pasang cctv ciledug | selesai, di-push 2026-12-30 (commit 8b1df55). Pemilik minta memakai foto yang ada |
+| 36 | /jasa-pasang-cctv-jakarta-selatan/ | jasa pasang cctv jakarta selatan | selesai, di-push 2026-12-31 |
+| 37 | /jasa-pasang-cctv-jakarta-barat/ | jasa pasang cctv jakarta barat | selesai, di-push 2026-12-31 |
+| 39 | /jasa-pasang-cctv-jakarta-pusat/ | jasa pasang cctv jakarta pusat | selesai, di-push 2026-12-31 |
+| 40 | /jasa-pasang-cctv-jakarta-timur/ | jasa pasang cctv jakarta timur | selesai, di-push 2026-12-31 |
+| 41 | /jasa-pasang-cctv-jakarta-utara/ | jasa pasang cctv jakarta utara | selesai, di-push 2026-12-31 |
+| 49 | /jasa-service-cctv/ | jasa service cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
+| 50 | /tambah-kamera-cctv/ | tambah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
+| 51 | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |

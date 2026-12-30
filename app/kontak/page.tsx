@@ -253,8 +253,10 @@ export default function Kontak() {
               </div>
             </address>
             <p className="mt-6 text-text-secondary leading-relaxed text-sm">
-              Wilayah jangkauan survei dan pemasangan teknisi kami mencakup Jakarta Barat,
-              Jakarta Selatan, Jakarta Pusat, Jakarta Timur, Jakarta Utara, Kota dan Kabupaten
+              Wilayah jangkauan survei dan pemasangan teknisi kami mencakup{" "}
+              <Link href={PAGES.areaJakartaBarat.path} className="text-accent hover:underline">Jakarta Barat</Link>, <Link href={PAGES.areaJakartaSelatan.path} className="text-accent hover:underline">Jakarta Selatan</Link>,{" "}
+              <Link href={PAGES.areaJakartaPusat.path} className="text-accent hover:underline">Jakarta Pusat</Link>, <Link href={PAGES.areaJakartaTimur.path} className="text-accent hover:underline">Jakarta Timur</Link>,{" "}
+              <Link href={PAGES.areaJakartaUtara.path} className="text-accent hover:underline">Jakarta Utara</Link>, Kota dan Kabupaten
               Tangerang, Tangerang Selatan, Depok, Kota dan Kabupaten Bogor, serta Kota dan
               Kabupaten Bekasi.
             </p>

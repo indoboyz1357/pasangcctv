@@ -1,7 +1,8 @@
 type District = { name: string; slug: string };
+export type AreaSlug = "jakarta" | "bogor" | "depok" | "tangerang" | "bekasi";
 type Area = {
   name: string;
-  slug: string;
+  slug: AreaSlug;
   description: string;
   preview?: { name: string; districts: readonly District[]; guideSlugs: readonly string[] };
 };

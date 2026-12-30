@@ -6,7 +6,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SITE } from "@/content/site";
 import { AREA_FAQ } from "@/content/faq";
 import { AREAS } from "@/content/areas";
-import { PAGES, buildMetadata } from "@/content/seo";
+import { PAGES, buildMetadata, localPages } from "@/content/seo";
 import { ContentFigure } from "@/components/ContentFigure";
 
 export const metadata = buildMetadata(PAGES.area);
@@ -148,6 +148,13 @@ export default function AreaLayanan() {
               <li key={slug} className="card">
                 <h3 className="text-lg font-bold text-white">{name}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-text-secondary">{description}</p>
+                {localPages(slug).length > 0 && (
+                  <ul className="mt-3 space-y-1 text-sm">
+                    {localPages(slug).map((page) => (
+                      <li key={page.path}><Link href={page.path} className="text-accent hover:underline">Pasang CCTV di {page.name}</Link></li>
+                    ))}
+                  </ul>
+                )}
               </li>
             ))}
           </ul>

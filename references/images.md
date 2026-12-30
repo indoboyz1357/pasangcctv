@@ -266,3 +266,31 @@ Foto Ciledug dipotong supaya dua orang di foto tidak tampil. Foto lain di halama
 | `monitor-cctv-12-kamera-4-kanal-kosong.webp` | `05-instalasi-cctv-12-kamera-hikvision-nvr.webp` | /tambah-kamera-cctv/ |
 | `memasang-ulang-kamera-di-balok-kayu.webp` | `proses jasa pasang cctv kuningan.webp` | /pindah-lokasi-cctv/ |
 | `ilustrasi-perangkat-cctv-yang-ikut-dipindah.webp` | `Security_camera_system_installat…_2b47add1.webp` | /pindah-lokasi-cctv/ |
+
+
+## Lima halaman Jakarta (2026-12-31)
+
+Foto dipotong atau diburamkan supaya orang, pelat, merek lain, dan nama tempat tidak tampil. Foto Kebayoran Baru, Kalideres, dan Menteng memakai lokasi dari nama file pemilik. Foto lain diberi keterangan bukan foto khusus kota itu.
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `teknisi-memasang-kamera-di-rangka-baja-gudang.webp` | `50-teknisi-pemasangan-cctv-area-inspeksi-gudang.webp` | /jasa-pasang-cctv-jakarta-utara/ |
+| `rekaman-cctv-halaman-kerja-dan-pagar-seng.webp` | `CCTVGO-Foto-01.webp` | /jasa-pasang-cctv-jakarta-utara/ |
+| `monitor-cctv-halaman-truk-dan-parkir-motor.webp` | `monitoring jasa pasang cctv restoran.webp` | /jasa-pasang-cctv-jakarta-utara/ |
+| `rekaman-cctv-pos-jaga-dan-palang-parkir.webp` | `CCTV View of Guardhouse Driveway.webp` | /jasa-pasang-cctv-jakarta-utara/ |
+| `monitor-cctv-4-kamera-pekerjaan-kebayoran-baru.webp` | `foto jasa pasang cctv kebayoran baru.webp` | /jasa-pasang-cctv-jakarta-selatan/ |
+| `rekaman-cctv-lorong-ruang-makan-restoran.webp` | `19-pemasangan-cctv-koridor-dining-restoran.webp` | /jasa-pasang-cctv-jakarta-selatan/ |
+| `monitor-cctv-halaman-rumah-dengan-pohon-rindang.webp` | `CCTVGO-Foto-24.webp` | /jasa-pasang-cctv-jakarta-selatan/ |
+| `rekaman-cctv-teras-kayu-di-samping-taman.webp` | `Clear CCTV Balcony View.webp` | /jasa-pasang-cctv-jakarta-selatan/ |
+| `rekaman-cctv-jalan-depan-pertokoan.webp` | `68-pemasangan-cctv-pertokoan-jalan-raya-2-kamera.webp` | /jasa-pasang-cctv-jakarta-timur/ |
+| `rekaman-cctv-parkir-motor-tempat-usaha.webp` | `jasa service cctv terdekat.webp` | /jasa-pasang-cctv-jakarta-timur/ |
+| `rekaman-cctv-ruang-stok-dan-tangga-ruko.webp` | `39-pasang-cctv-ruko-gudang-4-kamera-jalan.webp` | /jasa-pasang-cctv-jakarta-timur/ |
+| `monitor-cctv-gudang-dan-jalan-truk.webp` | `45-instalasi-cctv-gudang-dahua-16-channel.webp` | /jasa-pasang-cctv-jakarta-timur/ |
+| `monitor-cctv-banyak-ruangan-pekerjaan-kalideres.webp` | `foto jasa pasang cctv kalideres.webp` | /jasa-pasang-cctv-jakarta-barat/ |
+| `rekaman-cctv-meja-kasir-toko-grosir.webp` | `tampilan-kamera-cctv-toko-grosir.webp` | /jasa-pasang-cctv-jakarta-barat/ |
+| `rekaman-cctv-teras-dan-motor-di-depan-rumah.webp` | `47-pasang-cctv-rumah-perumahan-carport-motor.webp` | /jasa-pasang-cctv-jakarta-barat/ |
+| `monitor-cctv-di-atas-rak-dinding.webp` | `CCTVGO-Foto-28.webp` | /jasa-pasang-cctv-jakarta-barat/ |
+| `monitor-cctv-rumah-dan-taman-pekerjaan-menteng.webp` | `foto jasa pasang cctv menteng.webp` | /jasa-pasang-cctv-jakarta-pusat/ |
+| `rak-dinding-berisi-kabel-jaringan-kamera.webp` | `CCTVGO-Foto-16.webp` | /jasa-pasang-cctv-jakarta-pusat/ |
+| `rekaman-cctv-meja-panjang-ruang-makan-privat.webp` | `35-jasa-pasang-cctv-vip-room-restoran.webp` | /jasa-pasang-cctv-jakarta-pusat/ |
+| `rekaman-cctv-ruang-kerja-kantor-kecil.webp` | `69-pasang-cctv-ruang-finance-kantor-jernih.webp` | /jasa-pasang-cctv-jakarta-pusat/ |

@@ -12,7 +12,7 @@ Halaman saat ini:
 - Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`, `/pasang-cctv-kantor/`, `/pasang-cctv-gudang/`
 - Survei lokasi gratis (`/survei-lokasi-gratis/`)
 - Layanan: `/jasa-service-cctv/`, `/tambah-kamera-cctv/`, `/pindah-lokasi-cctv/`
-- Area per lokasi: `/jasa-pasang-cctv-ciledug/`
+- Area per lokasi: `/jasa-pasang-cctv-ciledug/`, `/jasa-pasang-cctv-jakarta-utara/`, `-selatan/`, `-timur/`, `-barat/`, `-pusat/`
 - Blog (`/blog/`): artikel dari `content/blog.ts`
 
 Bahasa: semua teks yang dibaca pengunjung dan semua dokumen di `references/` ditulis dalam Bahasa Indonesia. Nama variabel dan kode memakai bahasa Inggris. Komentar kode memakai Bahasa Indonesia.
@@ -65,6 +65,7 @@ Wajib untuk setiap halaman:
 - Keyword density antara **0,5% sampai 1,5%** (maksimal 2,0%), wajib ada di 100 kata pertama dan penutup
 - Schema JSON-LD lewat komponen `JsonLd`, isinya sama dengan teks yang tampil
 - Link internal valid (tanpa broken link / 404) dengan anchor yang dicatat di `references/internal-links.md`
+- Halaman lokal baru (`/jasa-pasang-cctv-[lokasi]/`): isi `localArea` di `content/seo.ts` supaya otomatis tampil di hub `/area/`. Halaman orphan ditolak oleh `seo-check.mjs`
 - Gambar hanya dari `references/images.md` yang berstatus "boleh", dengan `alt`, `width`, dan `height`, ukuran file di bawah 200 KB. Nama file berbahasa Indonesia yang menjelaskan isi, disimpan di `public/images/`, tidak memuat "cctvgo"
 - **Tanpa author box personal**: byline dan entitas hanya atas nama "Tim PasangCCTV" (schema Organization)
 
@@ -169,6 +170,7 @@ Semua seri kamera (Loewix, HiLook, Hikvision) memakai komponen `PackageSeriesCar
 | `content/packages.ts` | Semua paket dan harga (turunan dari `stats.md`). Harga diformat otomatis |
 | `content/seo.ts` | Title, description, canonical, Open Graph, dan tanggal ubah per halaman |
 | `content/faq.ts` | FAQ beranda dan halaman paket (turunan dari `faq-bank.md`) |
+| `content/area-cities.ts` | Isi halaman kota, ditampilkan oleh `components/AreaCityPage.tsx`. Tiap kota wajib punya bahasan sendiri |
 
 Urutan saat harga atau fakta berubah: ubah `references/stats.md`, lalu `content/*.ts`, lalu build ulang dan jalankan pemeriksa SEO. Jangan menulis harga langsung di `page.tsx` atau `layout.tsx`.
 

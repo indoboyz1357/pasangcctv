@@ -3,6 +3,7 @@
 
 import type { Metadata } from "next";
 import { SITE } from "@/content/site";
+import type { AreaSlug } from "@/content/areas";
 import { MIN_PRICE_FORMATTED, seriesMinPriceFormatted, getPackage } from "@/content/packages";
 
 // Paket 2 kamera termurah, dipakai di meta description /harga-pasang-cctv-2-kamera/.
@@ -20,6 +21,9 @@ export interface PageSeo {
   ogAlt: string;
   // Tanggal ubah terakhir (YYYY-MM-DD). Perbarui hanya saat isi halaman berubah.
   lastModified: string;
+  // Isi hanya untuk halaman lokal (/jasa-pasang-cctv-[lokasi]/). Halaman otomatis tampil
+  // di kartu wilayah yang sesuai di /area/.
+  localArea?: { name: string; region: AreaSlug };
 }
 
 export const PAGES = {
@@ -29,7 +33,7 @@ export const PAGES = {
     description: `Jasa pasang CCTV Jabodetabek untuk rumah, ruko, kantor, dan gudang. Paket 2 sampai 16 kamera mulai ${MIN_PRICE_FORMATTED}, sudah termasuk pasang. Tanya via WhatsApp.`,
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
-    lastModified: "2026-12-30",
+    lastModified: "2026-12-31",
   },
   paket: {
     path: "/paket-cctv/",
@@ -56,7 +60,7 @@ export const PAGES = {
       "Cakupan area pasang CCTV dan survei gratis di Jakarta, Bogor, Depok, Tangerang, dan Bekasi. Teknisi datang cek denah dan jalur kabel. Hubungi kami.",
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, cakupan area pasang CCTV dan survei gratis Jabodetabek",
-    lastModified: "2026-12-30",
+    lastModified: "2026-12-31",
   },
   blog: {
     path: "/blog/",
@@ -73,7 +77,7 @@ export const PAGES = {
       "Hubungi kontak pasang CCTV untuk konsultasi denah dan survei lokasi gratis se-Jabodetabek. Kantor buka 24 jam di Ciledug, Tangerang. Tanya via WhatsApp.",
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, kontak dan layanan survei pasang CCTV Jabodetabek",
-    lastModified: "2026-12-21",
+    lastModified: "2026-12-31",
   },
   loewix2mp: {
     path: "/paket-cctv/loewix-2mp/",
@@ -205,6 +209,52 @@ export const PAGES = {
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV di Ciledug",
     lastModified: "2026-12-30",
+    localArea: { name: "Ciledug", region: "tangerang" },
+  },
+  areaJakartaUtara: {
+    path: "/jasa-pasang-cctv-jakarta-utara/",
+    title: `Jasa Pasang CCTV Jakarta Utara, Survei Gratis | ${SITE.name}`,
+    description: `Jasa pasang CCTV Jakarta Utara untuk rumah, ruko, dan gudang di enam kecamatan. Paket mulai ${MIN_PRICE_FORMATTED} terpasang, survei gratis. Tanya via WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV di Jakarta Utara",
+    lastModified: "2026-12-31",
+    localArea: { name: "Jakarta Utara", region: "jakarta" },
+  },
+  areaJakartaSelatan: {
+    path: "/jasa-pasang-cctv-jakarta-selatan/",
+    title: `Jasa Pasang CCTV Jakarta Selatan, Survei Gratis | ${SITE.name}`,
+    description: `Jasa pasang CCTV Jakarta Selatan untuk rumah, kafe, dan restoran. Paket mulai ${MIN_PRICE_FORMATTED} terpasang, survei gratis tanpa wajib pesan. Tanya via WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV di Jakarta Selatan",
+    lastModified: "2026-12-31",
+    localArea: { name: "Jakarta Selatan", region: "jakarta" },
+  },
+  areaJakartaTimur: {
+    path: "/jasa-pasang-cctv-jakarta-timur/",
+    title: `Jasa Pasang CCTV Jakarta Timur, Survei Gratis | ${SITE.name}`,
+    description: `Jasa pasang CCTV Jakarta Timur untuk rumah, toko, bengkel, dan gudang. Paket mulai ${MIN_PRICE_FORMATTED} terpasang, survei gratis. Tanya via WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV di Jakarta Timur",
+    lastModified: "2026-12-31",
+    localArea: { name: "Jakarta Timur", region: "jakarta" },
+  },
+  areaJakartaBarat: {
+    path: "/jasa-pasang-cctv-jakarta-barat/",
+    title: `Jasa Pasang CCTV Jakarta Barat, Survei Gratis | ${SITE.name}`,
+    description: `Jasa pasang CCTV Jakarta Barat untuk rumah, toko, dan kos. Paket mulai ${MIN_PRICE_FORMATTED} terpasang, survei gratis tanpa wajib pesan. Tanya via WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV di Jakarta Barat",
+    lastModified: "2026-12-31",
+    localArea: { name: "Jakarta Barat", region: "jakarta" },
+  },
+  areaJakartaPusat: {
+    path: "/jasa-pasang-cctv-jakarta-pusat/",
+    title: `Jasa Pasang CCTV Jakarta Pusat, Survei Gratis | ${SITE.name}`,
+    description: `Jasa pasang CCTV Jakarta Pusat untuk kantor, kios, restoran, dan rumah. Paket mulai ${MIN_PRICE_FORMATTED} terpasang, survei gratis. Tanya via WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV di Jakarta Pusat",
+    lastModified: "2026-12-31",
+    localArea: { name: "Jakarta Pusat", region: "jakarta" },
   },
   service: {
     path: "/jasa-service-cctv/",
@@ -231,6 +281,13 @@ export const PAGES = {
     lastModified: "2026-12-30",
   },
 } as const satisfies Record<string, PageSeo>;
+
+// Halaman lokal untuk satu wilayah, urut nama. Dipakai hub /area/.
+export function localPages(region: AreaSlug) {
+  return (Object.values(PAGES) as PageSeo[])
+    .flatMap(({ path, localArea }) => localArea?.region === region ? [{ path, name: localArea.name }] : [])
+    .sort((a, b) => a.name.localeCompare(b.name, "id"));
+}
 
 export function buildMetadata(page: PageSeo): Metadata {
   const url = `${SITE.url}${page.path}`;

@@ -54,3 +54,8 @@ FAQ di `content/faq.ts` hanya boleh berisi pertanyaan dari file ini yang statusn
 | Wilayah mana yang dilayani? | Tentang | stats.md (Jabodetabek) |
 | Jenis tempat apa saja yang pernah dipasang? | Tentang | stats.md (jenis proyek) |
 | Apakah teknisi mengajarkan cara melihat rekaman? | Tentang | Pemilik 2026-10-31 (setting ke HP dan cara lihat playback) |
+
+
+## FAQ halaman Jakarta (2026-12-31)
+
+Empat pertanyaan per wilayah ada di `content/area-cities.ts`. Sumber: `stats.md` (jumlah kamera, garansi, pembayaran, survei, kabel, jasa pasang saja, jenis proyek) dan pengetahuan umum CCTV.
