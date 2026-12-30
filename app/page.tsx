@@ -309,8 +309,9 @@ export default function Home() {
                 Jasa pemasangan CCTV dari survei sampai serah terima
               </h2>
               <p className="mt-4 text-text-secondary leading-relaxed">
-                Kami mengerjakan pemasangan CCTV di Jabodetabek untuk rumah
-                tinggal, ruko, kantor, dan gudang. Teknisi datang ke lokasi Anda,
+                Kami mengerjakan pemasangan CCTV di Jabodetabek untuk{" "}
+                <Link href="/pasang-cctv-rumah/" className="text-accent hover:underline">rumah tinggal</Link>,
+                ruko, kantor, dan gudang. Teknisi datang ke lokasi Anda,
                 memasang kamera di titik yang disepakati, menarik kabel, dan
                 mengonfigurasi DVR (alat perekam CCTV) hingga pemantauan dari HP aktif.
               </p>

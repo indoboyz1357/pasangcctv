@@ -298,7 +298,9 @@ export default function AreaLayanan() {
                 <p>
                   Titik utama difokuskan pada pintu pagar depan, carport mobil, dan pintu
                   akses belakang. Kami menyarankan kamera ColorVu di area depan agar rekaman
-                  malam hari tetap berwarna saat ada kendaraan atau orang mendekat.
+                  malam hari tetap berwarna saat ada kendaraan atau orang mendekat.{" "}
+                  Urutan titiknya dibahas di{" "}
+                  <Link href="/pasang-cctv-rumah/" className="text-accent hover:underline">panduan pasang CCTV rumah</Link>.
                 </p>
               </div>
 

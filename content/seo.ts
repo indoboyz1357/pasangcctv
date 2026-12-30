@@ -156,6 +156,14 @@ export const PAGES = {
     ogAlt: "PasangCCTV, harga pasang CCTV 16 kamera terpasang",
     lastModified: "2026-12-30",
   },
+  pasangRumah: {
+    path: "/pasang-cctv-rumah/",
+    title: `Pasang CCTV Rumah: Titik Kamera dan Harga | ${SITE.name}`,
+    description: `Pasang CCTV rumah di Jabodetabek mulai ${LOEWIX_2.priceFormatted} untuk 2 kamera, sudah termasuk alat dan pemasangan. Lihat titik kamera dan minta survei gratis via WA.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV rumah di Jabodetabek",
+    lastModified: "2026-12-30",
+  },
 } as const satisfies Record<string, PageSeo>;
 
 export function buildMetadata(page: PageSeo): Metadata {

@@ -153,6 +153,20 @@ Bagian ini baru memuat anchor yang ditambahkan pada 2026-12-20. Anchor lama di h
 | /harga-pasang-cctv-16-kamera/ | area survei pasang CCTV | /area/ |
 | /harga-pasang-cctv-16-kamera/ | Jadwalkan survei | /kontak/ |
 
+## Pasang CCTV rumah (/pasang-cctv-rumah/)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| / | rumah tinggal | /pasang-cctv-rumah/ |
+| /area/ | panduan pasang CCTV rumah | /pasang-cctv-rumah/ |
+| /harga-pasang-cctv-4-kamera/ | titik kamera untuk rumah | /pasang-cctv-rumah/ |
+| /pasang-cctv-rumah/ | harga pasang CCTV 2 kamera | /harga-pasang-cctv-2-kamera/ |
+| /pasang-cctv-rumah/ | rincian paket CCTV 4 kamera | /harga-pasang-cctv-4-kamera/ |
+| /pasang-cctv-rumah/ | paket CCTV 8 kamera | /harga-pasang-cctv-8-kamera/ |
+| /pasang-cctv-rumah/ | daftar lengkap paket CCTV | /paket-cctv/ |
+| /pasang-cctv-rumah/ | area survei pasang CCTV | /area/ |
+| /pasang-cctv-rumah/ | hubungi tim kami | /kontak/ |
+
 Catatan 2026-12-30: tautan dari /area/ ke pratinjau Kota Bekasi dilepas sampai halaman itu siap diindeks.
 
 ## Aturan

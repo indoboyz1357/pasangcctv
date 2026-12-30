@@ -63,7 +63,7 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 50 | `foto jasa pasang cctv kebayoran baru.webp` | Monitor 4 kanal toko, orang kecil di rekaman | 1200x675, 53 KB | tidak cocok (orang di rekaman, merek monitor SPC; dicek 2026-12-21) | - |
 | 51 | `foto jasa pasang cctv kemang.webp` | Kamera dome di bawah atap | 1200x675, 17 KB, kompresi berat, cek ketajaman | ragu (kamera WiFi pan-tilt, bukan kamera paket analog; watermark sudah bisa diganti; dicek 2026-12-21) | - |
 | 52 | `foto jasa pasang cctv kemayoran.webp` | Kamera box di dinding atas | 1200x675, 19 KB, kompresi berat, cek ketajaman | terpakai (/area/, 2026-12-21) | - |
-| 53 | `foto jasa pasang cctv kembangan.webp` | Kamera dome kecil di dinding dekat AC | 1200x675, 10 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman kantor |
+| 53 | `foto jasa pasang cctv kembangan.webp` | Kamera dome kecil di dinding dekat AC | 1200x675, 10 KB, kompresi berat, cek ketajaman | terpakai (/pasang-cctv-rumah/, 2026-12-30) | Halaman kantor |
 | 54 | `foto jasa pasang cctv menteng.webp` | Monitor 16 kanal rumah dan taman | 1200x675, 163 KB | tidak cocok (logo EZVIZ di layar dan merek SHARP di bingkai TV, di luar daftar merek; dicek ukuran penuh 2026-12-20) | - |
 | 55 | `foto jasa pasang cctv summarecon bekasi.webp` | Monitor 16 kanal rumah besar dan kolam | 1200x675, 96 KB | terpakai (/harga-pasang-cctv/, dipotong tanpa watermark dan tanpa kanal berisi orang) | - |
 | 56 | `foto jasa tarik kabel cctv.webp` | Kamera dome di plafon dekat speaker | 1200x675, 14 KB, kompresi berat, cek ketajaman | cocok setelah watermark diganti (foto asli) | Halaman kantor |
@@ -174,14 +174,14 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 154 | `51-pemasangan-cctv-pabrik-workshop-outdoor-malam.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 100 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 155 | `52-pasang-cctv-dahua-8-channel-lorong-tangga-gedung.webp` | Perangkat atau rekaman bermerek | 1200x675, 205 KB | tidak cocok (merek di luar daftar terlihat) | - |
 | 156 | `53-pasang-cctv-kantor-instansi-lobi-4-kamera.webp` | Orang dalam foto atau rekaman | 1200x675, 192 KB | tidak cocok (orang terlihat) | - |
-| 157 | `54-pemasangan-cctv-rumah-tinggal-ruang-tamu-taman.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 218 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 157 | `54-pemasangan-cctv-rumah-tinggal-ruang-tamu-taman.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 218 KB | terpakai (/pasang-cctv-rumah/, 2026-12-30) | - |
 | 158 | `55-pasang-cctv-toko-bangunan-hasil-jernih-siang.webp` | Orang dalam foto atau rekaman | 1200x675, 179 KB | tidak cocok (orang terlihat) | - |
 | 159 | `56-pasang-cctv-rumah-garasi-ruang-tamu-4-kamera.webp` | Orang dalam foto atau rekaman | 1200x675, 178 KB | tidak cocok (orang terlihat) | - |
 | 160 | `57-pasang-cctv-restoran-area-bar-kasir-nvr.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 241 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 161 | `58-teknisi-pasang-cctv-outdoor-pagar-rumah.webp` | Orang dalam foto atau rekaman | 1200x675, 177 KB | tidak cocok (orang terlihat) | - |
 | 162 | `59-jasa-pasang-cctv-outdoor-tiang-pagar-bullet-camera.webp` | Orang dalam foto atau rekaman | 1200x675, 79 KB | tidak cocok (orang terlihat) | - |
 | 163 | `60-pemasangan-cctv-toko-material-bangunan-4-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 166 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
-| 164 | `61-pemasangan-cctv-rumah-tinggal-4-kamera-indoor-taman.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 176 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 164 | `61-pemasangan-cctv-rumah-tinggal-4-kamera-indoor-taman.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 176 KB | terpakai (/pasang-cctv-rumah/, 2026-12-30) | - |
 | 165 | `62-pasang-cctv-rumah-12-kamera-live-view.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 167 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 166 | `63-kamera-cctv-wifi-ezviz-c8w-4mp-outdoor.webp` | Perangkat atau rekaman bermerek | 1200x675, 51 KB | tidak cocok (merek di luar daftar terlihat) | - |
 | 167 | `64-kamera-cctv-wifi-ezviz-c6n-2mp-indoor.webp` | Perangkat atau rekaman bermerek | 1200x675, 66 KB | tidak cocok (merek di luar daftar terlihat) | - |
@@ -190,7 +190,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 170 | `67-paket-nvr-hikvision-monitor-set-pasang-cctv.webp` | Perekam di bawah monitor | 1200x675, 40 KB | terpakai (/blog/perbedaan-dvr-dan-nvr/, potongan bebas merek monitor dan watermark) | - |
 | 171 | `68-pemasangan-cctv-pertokoan-jalan-raya-2-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 76 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 172 | `69-pasang-cctv-ruang-finance-kantor-jernih.webp` | Orang dalam foto atau rekaman | 1200x675, 91 KB | tidak cocok (orang terlihat) | - |
-| 173 | `70-pasang-cctv-bisa-dipantau-lewat-hp-proyek-rumah-16-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 80 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
+| 173 | `70-pasang-cctv-bisa-dipantau-lewat-hp-proyek-rumah-16-kamera.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 80 KB | terpakai (/pasang-cctv-rumah/, 2026-12-30) | - |
 | 174 | `71-pemasangan-cctv-kantor-12-kamera-hikvision.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 115 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 175 | `CCTV Control Room Technician Monitoring Feeds.webp` | Orang dalam foto atau rekaman | 1200x675, 123 KB | tidak cocok (orang terlihat) | - |
 | 176 | `CCTV Coverage Home Infographic.webp` | Infografik cakupan kamera dalam rumah | 1200x675, 85 KB | ragu (tampak seperti ilustrasi; cek asal dan teks sebelum dipakai) | Ilustrasi umum jika disetujui |

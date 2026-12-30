@@ -35,7 +35,7 @@ Status: menunggu jawaban pemilik (bagian 11), lalu persetujuan. Disusun 2026-12-
 
 ## 7. Gambar (4 wajib)
 1. `foto jasa pasang cctv ciledug.webp` (katalog #46). Dipotong hanya bagian monitor, tanpa dua orang di foto dan tanpa merek TV. Satu-satunya foto yang tercatat dari Ciledug.
-2. `foto jasa pasang cctv kembangan.webp`: kamera dome dan jalur kabel di dinding.
+2. `foto jasa tarik kabel cctv.webp` (katalog #56): kamera dome di plafon. Foto Kembangan sudah dipakai di /pasang-cctv-rumah/.
 3. `foto jasa pasang cctv kemang.webp`: kamera dome dari dekat.
 4. `foto teknisi cctv panggilan.webp` (katalog #59): kamera di sudut plafon.
 - Foto 2 sampai 4 diberi keterangan "Contoh pemasangan tim kami di Jabodetabek", supaya tidak dikira diambil di Ciledug.

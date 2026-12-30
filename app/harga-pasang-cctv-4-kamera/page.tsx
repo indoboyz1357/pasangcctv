@@ -135,7 +135,7 @@ export default function HargaPasangCCTV4Kamera() {
           <section id="titik-kamera">
             <h2 className={headingStyle}>Di mana 4 kamera dipasang</h2>
             <div className={copyStyle}>
-              <p>Dahulukan tempat orang bisa masuk. Untuk rumah, itu biasanya pintu depan, carport, dan pintu belakang. Titik keempat dipakai untuk area yang masih belum terlihat, misalnya samping rumah atau ruang keluarga.</p>
+              <p>Dahulukan tempat orang bisa masuk. Untuk rumah, itu biasanya pintu depan, carport, dan pintu belakang. Titik keempat dipakai untuk area yang masih belum terlihat, misalnya samping rumah atau ruang keluarga. Pertimbangan tiap titik dibahas di <Link href={PAGES.pasangRumah.path} className={linkStyle}>titik kamera untuk rumah</Link>.</p>
               <p>Untuk ruko dua lantai, pembagian yang umum adalah satu di depan, satu di kasir, satu di tangga atau lorong, dan satu di gudang belakang. Kamera kasir diarahkan ke meja transaksi.</p>
               <p>Pernah ada pelanggan yang meminta 2 kamera. Setelah survei, jumlahnya naik menjadi 4 supaya tidak ada blind spot, yaitu area yang tidak terjangkau kamera. Karena itu, daftar titik dari Anda kami cek lagi di lokasi.</p>
             </div>

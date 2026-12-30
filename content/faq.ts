@@ -456,3 +456,26 @@ export const SIXTEEN_CAMERA_FAQ: FaqItem[] = [
     answer: "Garansi unit Loewix 1 tahun, sedangkan HiLook dan Hikvision 2 tahun. Pemasangan oleh tim kami bergaransi 3 bulan.",
   },
 ];
+
+export const HOUSE_FAQ: FaqItem[] = [
+  {
+    question: "Berapa harga pasang CCTV untuk rumah?",
+    answer: `Paket 2 kamera Loewix 2MP ${loewix2Pkg.priceFormatted} dan paket 4 kamera ${loewix4Pkg.priceFormatted}. Harga itu sudah termasuk perangkat dan pemasangan. Merek lain ada di tabel halaman ini.`,
+  },
+  {
+    question: "Berapa kamera yang dibutuhkan untuk rumah dua lantai?",
+    answer: "Biasanya 4 sampai 8 kamera. Mulai dari pintu depan, carport, dan pintu belakang, lalu tambah area lantai dua yang memang perlu dipantau.",
+  },
+  {
+    question: "Apakah CCTV 2MP cukup untuk rumah?",
+    answer: "Cukup untuk kebanyakan rumah. Jarak pandang jernihnya sekitar 10 meter ke depan. Untuk halaman yang lebih panjang, pertimbangkan 5MP.",
+  },
+  {
+    question: "Apakah bisa memilih kamera indoor atau outdoor?",
+    answer: "Bisa untuk paket Loewix. Kombinasi kamera indoor dan outdoor bebas ditentukan sesuai titik di rumah Anda.",
+  },
+  {
+    question: "Kapan pembayaran dilakukan?",
+    answer: "Paket 2 sampai 8 kamera dibayar setelah pemasangan. Paket di atas itu memakai uang muka 50 persen.",
+  },
+];
