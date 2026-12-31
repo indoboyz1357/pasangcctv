@@ -364,3 +364,23 @@ Rekaman lingkungan RW berasal dari foto berbingkai lama: bingkainya dipotong, pa
 | `rekaman-cctv-ranting-bunga-mulai-menutupi-gambar.webp` | `Hasil Jasa Pasang CCTV (5).webp` | /blog/cara-merawat-cctv/ |
 | `ilustrasi-memasang-kamera-wifi-sendiri.webp` | `jasa-pasang-cctv-apartemen.webp` | /blog/pasang-cctv-sendiri/ |
 | `teknisi-menarik-kabel-kamera-di-plafon.webp` | `teknisi-pasang-cctv-dome-plafon-rumah.webp` | /blog/pasang-cctv-sendiri/ |
+
+
+## Pabrik, hotel, dan tiga artikel (2026-12-31)
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `monitor-cctv-gudang-barang-dan-palet.webp` | `Hikvision Warehouse CCTV Monitor Wall.webp` | /pasang-cctv-pabrik/ |
+| `dua-monitor-cctv-di-meja-pengawas.webp` | `CCTVGO-Foto-29.webp` | /pasang-cctv-pabrik/ |
+| `switch-jaringan-untuk-kamera-di-atas-lemari.webp` | `CCTVGO-Foto-09.webp` | /pasang-cctv-pabrik/ |
+| `rekaman-cctv-area-pembangunan-malam-hari.webp` | `Nighttime Construction Site Surveillance.webp` | /pasang-cctv-pabrik/ |
+| `rekaman-cctv-jalur-kedatangan-tamu-malam-hari.webp` | `13-pasang-cctv-outdoor-area-drop-off-malam.webp` | /pasang-cctv-hotel/ |
+| `rekaman-cctv-meja-panjang-di-teras.webp` | `09-jasa-pemasangan-cctv-restoran-multi-kamera.webp` | /pasang-cctv-hotel/ |
+| `teknisi-menarik-kabel-kamera-pada-malam-hari.webp` | `CCTVGO-Foto-14.webp` | /pasang-cctv-hotel/ |
+| `monitor-cctv-gedung-dengan-parkir-tangga-dan-lobi.webp` | `30-pemasangan-cctv-kantor-gedung-25-kamera.webp` | /pasang-cctv-hotel/ |
+| `kamera-cctv-luar-di-ujung-tiang.webp` | `WhatsApp Image 2026-09-26 at 00.22.20.webp` | /blog/tinggi-pemasangan-cctv/ |
+| `rekaman-cctv-terlalu-tinggi-terlihat-atap-rumah.webp` | `Hasil Jasa Pasang CCTV (9).webp` | /blog/tinggi-pemasangan-cctv/ |
+| `teknisi-membuka-menu-perekam-di-layar.webp` | `CCTVGO-Foto-02.webp` | /blog/cara-menyalin-rekaman-cctv/ |
+| `rekaman-cctv-meja-kerja-untuk-disalin.webp` | `harga jasa pasang cctv 2 jutaan.webp` | /blog/cara-menyalin-rekaman-cctv/ |
+| `rekaman-cctv-jalan-dengan-teras-rumah-warga.webp` | `Hasil Jasa Pasang CCTV (8).webp` | /blog/aturan-pasang-cctv/ |
+| `rekaman-cctv-jalan-umum-di-depan-rumah.webp` | `Hasil Jasa Pasang CCTV (3).webp` | /blog/aturan-pasang-cctv/ |

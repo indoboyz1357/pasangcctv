@@ -220,7 +220,7 @@ export const PERUMAHAN: AreaCity = {
           "Larangan menyebarkan potongan rekaman di grup WhatsApp.",
           "Siapa yang mengurus kamera kalau ada yang mati, dan dari mana biayanya.",
         ] },
-        "Kamera di jalan sebaiknya tidak menghadap langsung ke teras atau jendela warga. Kalau ada rumah yang ikut terekam, bicarakan dengan pemiliknya dan geser sudutnya.",
+        "Dasar hukumnya kami rangkum di [[/blog/aturan-pasang-cctv/|aturan pasang CCTV]]. Kamera di jalan sebaiknya tidak menghadap langsung ke teras atau jendela warga. Kalau ada rumah yang ikut terekam, bicarakan dengan pemiliknya dan geser sudutnya.",
       ],
     },
     {
@@ -488,5 +488,245 @@ export const SEKOLAH: AreaCity = {
   closing: {
     title: "Minta survei untuk sekolah Anda",
     text: "Untuk pasang CCTV sekolah, kirim alamat, jumlah gedung dan lantai, serta hari yang memungkinkan untuk survei.",
+  },
+};
+
+export const PABRIK: AreaCity = {
+  id: "pabrik",
+  pageKey: "pasangPabrik",
+  name: "Pabrik",
+  areaServed: JABODETABEK,
+  headingAccent: "Produksi, Gerbang, dan Area Panas",
+  place: {
+    heading: "Pasang CCTV Pabrik",
+    service: "Pasang CCTV Pabrik",
+    whatsapp: "Halo, saya ingin minta survei pasang CCTV untuk pabrik.",
+  },
+  intro: [
+    "CCTV pabrik tidak bisa dihitung dari luas bangunannya. Yang menentukan adalah jumlah pintu, lini produksi, dan area berisiko, jadi penawaran kami selalu dimulai dari survei gratis.",
+    `Kami pernah mengerjakan sistem di pabrik minyak goreng di Bekasi, dengan kamera untuk area minim cahaya, pendeteksi panas, dan alarm. Untuk pabrik kecil, paket 16 kamera Loewix 2MP ${loewix(16)} bisa menjadi titik awal.`,
+  ],
+  sections: [
+    {
+      id: "tiga-tujuan",
+      title: "Pisahkan tiga tujuan sebelum menghitung kamera",
+      blocks: [
+        "Satu pabrik biasanya punya tiga kebutuhan yang berbeda, dan setiap kebutuhan memakai kamera dengan cara yang berbeda pula.",
+        { type: "list", items: [
+          "Keamanan: gerbang, pagar, gudang jadi, dan ruang yang berisi uang atau dokumen.",
+          "Keselamatan: jalur forklift, panel listrik, area panas, dan pintu darurat.",
+          "Produksi: titik tempat barang sering tersendat, tertukar, atau rusak.",
+        ] },
+        "Tulis ketiganya di denah dengan warna berbeda. Kalau satu titik menjawab dua kebutuhan, dahulukan titik itu. Cara ini juga memudahkan Anda menjelaskan anggarannya ke manajemen.",
+      ],
+    },
+    {
+      id: "area-berisiko",
+      title: "Area panas, gelap, dan berdebu",
+      blocks: [
+        "Kamera biasa punya batas. Ruang boiler terlalu panas, ruang penggilingan terlalu berdebu, dan gudang malam hari terlalu gelap. Di area seperti ini jenis kameranya dipilih khusus, dan harganya tidak mengikuti tabel paket.",
+        "Selain pabrik di Bekasi tadi, kami pernah memasang kamera thermal yang membaca perbedaan suhu. Kamera seperti ini membantu menemukan titik yang memanas sebelum terlihat asap. Ia melengkapi alat pemadam dan pemeriksaan rutin, dan tidak menggantikannya.",
+        "Sampaikan juga area yang disemprot air setiap selesai kerja. Kamera dan sambungannya harus dijauhkan dari semprotan, atau dipasang di sisi yang tidak terkena.",
+      ],
+    },
+    {
+      id: "gudang-jadi",
+      title: "Bahan baku, barang jadi, dan pintu muat",
+      blocks: [
+        "Barang bisa keluar lewat jalur yang sama dengan pengiriman yang sah, yaitu pintu muat. Kamera di sini harus melihat isi bak truk, jumlah palet, dan orang yang menandatangani surat jalan.",
+        {
+          type: "figure", file: "monitor-cctv-gudang-barang-dan-palet.webp", width: 960, height: 388,
+          alt: "Monitor CCTV menampilkan gudang luas berisi tumpukan barang dan palet kardus",
+          caption: "Tiga sudut gudang dalam satu layar. Dua kanal lain belum menampilkan gambar yang jelas, jadi arahnya masih perlu diperiksa. Contoh tampilan gudang.",
+        },
+        "Di antara rak yang tinggi, kamera dari ujung lorong lebih berguna daripada kamera di tengah atap. Susunan lengkapnya ada di [[/pasang-cctv-gudang/|pasang CCTV gudang]].",
+        "Kalau ada bangunan tambahan yang masih dikerjakan, pasang kamera sementara di sana. Material dan alat kerja mudah berpindah sebelum pintunya terpasang.",
+        {
+          type: "figure", file: "rekaman-cctv-area-pembangunan-malam-hari.webp", width: 960, height: 449,
+          alt: "Rekaman CCTV malam hari di area pembangunan dengan dinding bata ringan dan tumpukan material",
+          caption: "Area pembangunan yang dipantau pada malam hari. Contoh rekaman, lokasinya tidak kami sebutkan.",
+        },
+      ],
+    },
+    {
+      id: "jaringan",
+      title: "Jarak antargedung dan jaringan kamera",
+      blocks: [
+        "Di pabrik, kabel sering lebih menentukan biaya daripada kamera. Jarak antargedung yang jauh bisa membutuhkan serat optik, dan kami pernah mengerjakan sambungan seperti itu. Ukur dulu jarak dari ruang kontrol ke bangunan yang paling jauh.",
+        {
+          type: "figure", file: "switch-jaringan-untuk-kamera-di-atas-lemari.webp", width: 960, height: 591,
+          alt: "Dua switch jaringan dengan banyak kabel putih terpasang di atas lemari besi",
+          caption: "Titik pembagi jaringan kamera. Di pabrik, alat seperti ini sebaiknya berada di panel tertutup. Contoh dari pekerjaan kami.",
+        },
+        "Pisahkan jaringan CCTV dari jaringan mesin dan kantor. Gangguan di satu sisi tidak ikut menjalar, dan bagian TI Anda lebih mudah mengatur siapa yang boleh masuk. Beda perekam untuk kamera kabel dan kamera jaringan dijelaskan di [[/blog/perbedaan-dvr-dan-nvr/|DVR dan NVR]].",
+      ],
+    },
+    {
+      id: "ruang-kontrol",
+      title: "Siapa yang menonton layarnya",
+      blocks: [
+        "Kamera yang tidak pernah dilihat hanya berguna setelah kejadian. Tentukan satu tempat pantau, misalnya pos satpam atau ruang supervisor, dan bagi layarnya menurut tanggung jawab.",
+        {
+          type: "figure", file: "dua-monitor-cctv-di-meja-pengawas.webp", width: 960, height: 534,
+          alt: "Dua monitor CCTV di meja pengawas, masing-masing menampilkan enam belas kamera",
+          caption: "Dua layar membagi 32 kamera supaya tiap gambar tidak terlalu kecil. Contoh dari pekerjaan kami di Jabodetabek.",
+        },
+        "Satu orang sulit memperhatikan lebih dari satu layar penuh. Untuk area yang jarang dilewati, peringatan gerak lebih masuk akal daripada meminta orang menatapnya sepanjang malam.",
+      ],
+    },
+    {
+      id: "harga",
+      title: "Harga: paket untuk yang kecil, penawaran untuk yang besar",
+      blocks: [
+        { type: "prices", counts: [8, 12, 16] },
+        `Tabel ini cocok untuk pabrik satu bangunan. Kelebihan kabel ${coaxial.priceFormatted} per meter. Lebih dari 16 kamera, kamera khusus, dan sambungan antargedung dihitung setelah survei. Bandingkan juga dengan [[/harga-pasang-cctv-16-kamera/|paket CCTV 16 kamera]].`,
+        "Paket mulai 9 kamera memakai uang muka 50 persen, dan sisanya dibayar setelah terpasang. Pemasangan bergaransi 3 bulan.",
+      ],
+    },
+    {
+      id: "persiapan-survei",
+      title: "Yang disiapkan sebelum survei",
+      blocks: [
+        { type: "steps", items: [
+          "Denah bangunan dengan letak mesin, panel listrik, dan pintu darurat.",
+          "Aturan masuk: identitas, alat pelindung diri, dan area yang dilarang difoto.",
+          "Jam pergantian sif dan jadwal mesin berhenti.",
+          "Satu pendamping dari bagian teknik atau K3.",
+        ] },
+        "Pemasangan di atas lini produksi dikerjakan saat mesin berhenti. Sampaikan jadwal itu dari awal supaya pekerjaannya bisa dibagi per area.",
+      ],
+    },
+    {
+      id: "tidak-perlu-jasa",
+      title: "Kapan Anda tidak perlu jasa kami",
+      blocks: [
+        "Kalau hanya ingin melihat satu mesin dari meja kerja, satu kamera WiFi di dalam ruangan sudah cukup, selama sinyalnya stabil dan rekaman di DVR tidak dibutuhkan.",
+      ],
+    },
+  ],
+  faqTitle: "Pertanyaan soal CCTV pabrik",
+  faq: [
+    { question: "Berapa kamera untuk pabrik?", answer: "Tergantung survei. Jumlah pintu, lini produksi, dan area berisiko lebih menentukan daripada luas bangunan." },
+    { question: "Apakah CCTV bisa mendeteksi panas berlebih?", answer: "Kamera thermal bisa membaca perbedaan suhu. Jenis ini ditawarkan khusus setelah survei dan tetap perlu didampingi sistem keselamatan yang ada." },
+    { question: "Bisakah menghubungkan CCTV di beberapa gedung?", answer: "Bisa. Untuk jarak yang jauh biasanya memakai serat optik, dan biayanya dihitung setelah jaraknya diukur." },
+    { question: "Apakah produksi harus berhenti saat pemasangan?", answer: "Tidak seluruhnya. Hanya area yang sedang dikerjakan, dan jadwalnya bisa mengikuti waktu mesin berhenti." },
+  ],
+  closing: {
+    title: "Minta survei pabrik",
+    text: "Untuk pasang CCTV pabrik, kirim lokasi, jenis produksi, jumlah gedung, dan aturan masuk bagi teknisi lewat WhatsApp.",
+  },
+};
+
+export const HOTEL: AreaCity = {
+  id: "hotel",
+  pageKey: "pasangHotel",
+  name: "Hotel dan penginapan",
+  areaServed: JABODETABEK,
+  headingAccent: "Aman tanpa Mengganggu Tamu",
+  place: {
+    heading: "Pasang CCTV Hotel",
+    service: "Pasang CCTV Hotel dan Penginapan",
+    whatsapp: "Halo, saya ingin minta survei pasang CCTV untuk hotel atau penginapan.",
+  },
+  intro: [
+    "CCTV hotel menjaga tamu, karyawan, dan nama baik penginapan sekaligus. Titik utamanya adalah meja depan, pintu masuk, lift atau tangga, koridor, dan jalur barang.",
+    `Kami pernah mengerjakan proyek hotel. Untuk penginapan kecil atau guest house, paket 8 kamera Loewix 2MP ${loewix(8)} bisa menjadi awal, dan jumlah pastinya ditentukan lewat survei gratis.`,
+  ],
+  sections: [
+    {
+      id: "kedatangan",
+      title: "Jalur kedatangan tamu",
+      blocks: [
+        "Area turun penumpang perlu dipantau karena banyak hal bisa terjadi di sana: koper tertinggal, kendaraan tergores, atau orang yang mengaku tamu. Kamera di sini sebaiknya melihat kendaraan dari samping dan pintu lobi dari depan.",
+        {
+          type: "figure", file: "rekaman-cctv-jalur-kedatangan-tamu-malam-hari.webp", width: 960, height: 394,
+          alt: "Rekaman CCTV jalur kedatangan berlantai batu pada malam hari dengan lampu taman",
+          caption: "Lantai batu dan lampu taman membuat jalur ini tetap terlihat pada malam hari. Contoh dari pekerjaan kami, lokasinya tidak kami sebutkan. Orang diburamkan.",
+        },
+        "Lampu dekoratif sering lebih redup daripada yang dibutuhkan kamera. Uji gambarnya setelah pukul sembilan malam, ketika sebagian lampu biasanya sudah dikurangi.",
+      ],
+    },
+    {
+      id: "meja-depan",
+      title: "Meja depan dan ruang penyimpanan",
+      blocks: [
+        "Di meja depan ada uang, kunci, dan data tamu. Arahkan kamera ke tangan petugas dan tamu, lalu pastikan layar komputer serta kartu identitas tidak terbaca di rekaman.",
+        "Ruang titip koper perlu kamera sendiri yang menghadap pintu. Kalau ada koper yang tertukar, Anda bisa melihat siapa yang mengambil dan jam berapa. Samakan jam DVR dengan jam di sistem hotel supaya pencariannya cepat.",
+      ],
+    },
+    {
+      id: "koridor",
+      title: "Koridor, tangga, dan lift",
+      blocks: [
+        "Pasang kamera di ujung koridor, bukan di depan pintu kamar. Dari ujung, orang yang lewat tetap terlihat, tetapi isi kamar tidak ikut terekam ketika pintunya dibuka.",
+        {
+          type: "figure", file: "monitor-cctv-gedung-dengan-parkir-tangga-dan-lobi.webp", width: 960, height: 432,
+          alt: "Monitor CCTV dengan dua puluh gambar: parkir, tangga, koridor, lobi, dan ruang kerja",
+          caption: "Parkir, tangga, koridor, dan ruang kerja dibagi ke kanal terpisah. Contoh dari pekerjaan kami di Jabodetabek, bukan hotel.",
+        },
+        "Tangga darurat perlu dipantau di setiap pintunya. Kamar tamu, toilet, spa, ruang ganti, dan ruang istirahat karyawan tidak boleh dipasangi kamera.",
+      ],
+    },
+    {
+      id: "acara",
+      title: "Restoran, teras, dan ruang acara",
+      blocks: [
+        "Ruang acara berubah bentuk setiap minggu. Pilih titik di sudut yang tidak tertutup panggung, layar, atau dekorasi. Tanyakan ke tim acara di mana mereka biasanya memasang latar.",
+        {
+          type: "figure", file: "rekaman-cctv-meja-panjang-di-teras.webp", width: 800, height: 384,
+          alt: "Rekaman CCTV meja panjang dengan deretan kursi di teras berdinding kaca pada malam hari",
+          caption: "Kamera dari sudut atas melihat seluruh meja dan pintu kaca. Contoh dari pekerjaan kami.",
+        },
+        "Dapur dan kasir restoran punya aturan sendiri soal uap dan sudut kamera. Pembahasannya ada di [[/pasang-cctv-restoran-cafe/|pasang CCTV restoran dan kafe]].",
+      ],
+    },
+    {
+      id: "belakang",
+      title: "Pintu belakang dan jalur karyawan",
+      blocks: [
+        "Barang masuk, sampah keluar, dan karyawan berganti sif lewat pintu yang sama. Satu kamera di sana lebih berguna daripada kamera tambahan di lobi. Tambahkan satu lagi di gudang linen dan minuman kalau selisih stok sering terjadi.",
+        "Jelaskan ke karyawan apa yang direkam dan siapa yang melihatnya. Aturan yang terbuka lebih mudah diterima daripada kamera yang tiba-tiba muncul.",
+      ],
+    },
+    {
+      id: "waktu-pasang",
+      title: "Memasang saat hotel tetap buka",
+      blocks: [
+        "Pekerjaan bisa dibagi per lantai atau per sayap. Pengeboran dilakukan pada jam tamu sedang keluar, sedangkan penarikan kabel di area umum bisa dikerjakan malam hari.",
+        {
+          type: "figure", file: "teknisi-menarik-kabel-kamera-pada-malam-hari.webp", width: 960, height: 527,
+          alt: "Dua teknisi menarik kabel kamera di bawah plafon kayu pada malam hari",
+          caption: "Penarikan kabel pada malam hari ketika area sudah sepi. Dokumentasi pekerjaan tim kami, wajah diburamkan.",
+        },
+        "Beri tahu meja depan soal lantai yang sedang dikerjakan, supaya tamu tidak ditempatkan di sebelahnya. Persiapan lain ada di [[/survei-lokasi-gratis/|survei lokasi gratis]].",
+      ],
+    },
+    {
+      id: "harga",
+      title: "Harga untuk penginapan kecil sampai menengah",
+      blocks: [
+        { type: "prices", counts: [8, 12, 16] },
+        `Untuk hotel dengan lebih dari 16 titik, penawarannya dibuat setelah survei. Kabel di luar jatah ${coaxial.priceFormatted} per meter, dan koridor yang panjang perlu dihitung sejak awal. Isi paketnya ada di [[/paket-cctv/|daftar paket CCTV]].`,
+        "Paket 8 kamera dibayar setelah pemasangan. Paket 12 dan 16 kamera memakai uang muka 50 persen. Garansi pemasangan 3 bulan.",
+      ],
+    },
+    {
+      id: "tidak-perlu-jasa",
+      title: "Kapan Anda tidak perlu jasa kami",
+      blocks: [
+        "Kalau Anda menyewakan satu kamar di rumah sendiri, satu kamera WiFi yang menghadap pintu depan sudah cukup. Beri tahu tamu soal kamera itu, dan jangan pernah memasangnya di dalam kamar yang disewakan.",
+      ],
+    },
+  ],
+  faqTitle: "Pertanyaan pengelola hotel dan penginapan",
+  faq: [
+    { question: "Bolehkah CCTV dipasang di koridor kamar hotel?", answer: "Boleh untuk keamanan, dengan pemberitahuan kepada tamu. Pasang di ujung koridor supaya isi kamar tidak terekam saat pintu terbuka." },
+    { question: "Berapa kamera untuk guest house?", answer: "Paket 8 kamera bisa menjadi awal: pintu masuk, meja depan, parkir, koridor, tangga, dan pintu belakang. Survei memastikan jumlahnya." },
+    { question: "Bisakah dipasang tanpa menutup hotel?", answer: "Bisa. Pekerjaan dibagi per lantai, dan pengeboran dijadwalkan saat tamu sedang keluar." },
+    { question: "Apakah tamu boleh meminta rekaman?", answer: "Terima permintaannya secara tertulis, lalu manajemen yang memeriksa. Jangan menyerahkan rekaman yang memuat tamu lain tanpa dasar yang jelas." },
+  ],
+  closing: {
+    title: "Survei untuk hotel Anda",
+    text: "Untuk pasang CCTV hotel, kirim jumlah lantai dan kamar, letak meja depan, serta jam yang tenang untuk kunjungan survei.",
   },
 };

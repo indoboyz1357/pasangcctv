@@ -345,7 +345,7 @@ export default function AreaLayanan() {
                   meter. Untuk kantor, baca{" "}
                   <Link href="/pasang-cctv-kantor/" className="text-accent hover:underline">panduan pasang CCTV kantor</Link>. Untuk gudang, baca{" "}
                   <Link href="/pasang-cctv-gudang/" className="text-accent hover:underline">panduan pasang CCTV gudang</Link>.
-                  Ada juga pembahasan untuk <Link href="/pasang-cctv-restoran-cafe/" className="text-accent hover:underline">restoran dan kafe</Link>, <Link href="/pasang-cctv-kos-kosan/" className="text-accent hover:underline">rumah kos</Link>, <Link href="/pasang-cctv-sekolah/" className="text-accent hover:underline">sekolah</Link>, serta <Link href="/pasang-cctv-perumahan/" className="text-accent hover:underline">perumahan dan RW</Link>.
+                  Ada juga pembahasan untuk <Link href="/pasang-cctv-pabrik/" className="text-accent hover:underline">pabrik</Link>, <Link href="/pasang-cctv-hotel/" className="text-accent hover:underline">hotel</Link>, <Link href="/pasang-cctv-restoran-cafe/" className="text-accent hover:underline">restoran dan kafe</Link>, <Link href="/pasang-cctv-kos-kosan/" className="text-accent hover:underline">rumah kos</Link>, <Link href="/pasang-cctv-sekolah/" className="text-accent hover:underline">sekolah</Link>, serta <Link href="/pasang-cctv-perumahan/" className="text-accent hover:underline">perumahan dan RW</Link>.
                 </p>
               </div>
             </div>

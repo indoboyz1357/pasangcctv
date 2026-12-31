@@ -55,6 +55,11 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Artikel tidak merekam | /blog/cctv-tidak-merekam/ | cctv tidak merekam | dvr tidak merekam | Informasional | belum dicek |
 | Artikel perawatan | /blog/cara-merawat-cctv/ | cara merawat cctv | perawatan cctv | Informasional | belum dicek |
 | Artikel pasang sendiri | /blog/pasang-cctv-sendiri/ | pasang cctv sendiri | cara pasang cctv sendiri | Informasional | belum dicek |
+| Pabrik | /pasang-cctv-pabrik/ | pasang cctv pabrik | cctv pabrik | Jasa | belum dicek |
+| Hotel | /pasang-cctv-hotel/ | pasang cctv hotel | cctv hotel, cctv guest house | Jasa | belum dicek |
+| Artikel tinggi kamera | /blog/tinggi-pemasangan-cctv/ | tinggi pemasangan cctv | tinggi cctv ideal | Informasional | belum dicek |
+| Artikel menyalin rekaman | /blog/cara-menyalin-rekaman-cctv/ | cara menyalin rekaman cctv | copy rekaman cctv ke flashdisk | Informasional | belum dicek |
+| Artikel aturan | /blog/aturan-pasang-cctv/ | aturan pasang cctv | privasi cctv, uu pdp cctv | Informasional | belum dicek |
 | Servis CCTV | /jasa-service-cctv/ | jasa service cctv | servis cctv, perbaikan cctv, service dvr | Mencari jasa | belum dicek |
 | Tambah kamera | /tambah-kamera-cctv/ | tambah kamera cctv | ongkos pasang kamera cctv, dvr penuh | Mencari jasa | belum dicek |
 | Pindah kamera | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | bongkar pasang cctv, pindah cctv rumah | Mencari jasa | belum dicek |

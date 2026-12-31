@@ -16,7 +16,8 @@ export interface AreaCity {
   id: string;
   pageKey: "areaJakartaUtara" | "areaJakartaSelatan" | "areaJakartaTimur" | "areaJakartaBarat" | "areaJakartaPusat"
     | "areaBogor" | "areaDepok" | "areaBekasi" | "areaTangerang" | "areaTangerangSelatan"
-    | "pasangRestoran" | "pasangPerumahan" | "pasangKos" | "pasangSekolah";
+    | "pasangRestoran" | "pasangPerumahan" | "pasangKos" | "pasangSekolah"
+    | "pasangPabrik" | "pasangHotel";
   // Hanya untuk halaman jenis tempat (content/place-pages.ts).
   place?: { heading: string; service: string; whatsapp: string };
   name: string;
@@ -580,7 +581,7 @@ export const JAKARTA_PUSAT: AreaCity = {
           alt: "Rekaman CCTV ruang makan dengan meja panjang dan kursi berjajar",
           caption: "Kamera di ruang makan dengan meja panjang. Contoh pekerjaan kami, lokasinya tidak kami sebutkan.",
         },
-        "Ruang makan privat perlu dibahas dengan pemilik lebih dulu. Salah satu pilihannya adalah hanya merekam pintu supaya tamu tetap nyaman, sementara kasir dan dapur dipantau penuh.",
+        "Ruang makan privat perlu dibahas dengan pemilik lebih dulu. Salah satu pilihannya adalah hanya merekam pintu supaya tamu tetap nyaman, sementara kasir dan dapur dipantau penuh. Untuk penginapan, baca [[/pasang-cctv-hotel/|pasang CCTV hotel]].",
       ],
     },
     {

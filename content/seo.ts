@@ -209,6 +209,22 @@ export const PAGES = {
     ogAlt: "PasangCCTV, jasa pasang CCTV sekolah",
     lastModified: "2026-12-31",
   },
+  pasangPabrik: {
+    path: "/pasang-cctv-pabrik/",
+    title: `Pasang CCTV Pabrik: Titik, Risiko, dan Harga | ${SITE.name}`,
+    description: "Pasang CCTV pabrik di Jabodetabek: area produksi, pintu muat, ruang panas, dan sambungan antargedung. Survei gratis dulu, penawaran menyusul. Tanya kami.",
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV pabrik",
+    lastModified: "2026-12-31",
+  },
+  pasangHotel: {
+    path: "/pasang-cctv-hotel/",
+    title: `Pasang CCTV Hotel: Titik Kamera dan Harga | ${SITE.name}`,
+    description: "Pasang CCTV hotel dan penginapan di Jabodetabek. Titik lobi, koridor, dan pintu belakang tanpa mengganggu privasi tamu. Minta survei lokasi gratis.",
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV hotel dan penginapan",
+    lastModified: "2026-12-31",
+  },
   pasangKantor: {
     path: "/pasang-cctv-kantor/",
     title: `Pasang CCTV Kantor: Titik Kamera dan Harga | ${SITE.name}`,

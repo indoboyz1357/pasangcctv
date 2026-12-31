@@ -35,6 +35,420 @@ export type BlogArticle = DraftArticle | PublishedArticle;
 // Materi yang belum siap dibaca publik tidak disimpan di rute draf ini.
 export const ARTICLES: readonly BlogArticle[] = [
   {
+    slug: "tinggi-pemasangan-cctv",
+    title: "Tinggi Pemasangan CCTV dan Sudut yang Tepat",
+    summary: "Tinggi pemasangan CCTV di rumah umumnya sekitar 2,4 sampai 3 meter. Terlalu tinggi, wajah tidak terlihat. Simak cara menentukan tinggi dan sudutnya.",
+    category: "Persiapan pasang",
+    status: "published",
+    keyword: "tinggi pemasangan cctv",
+    breadcrumbLabel: "Tinggi kamera",
+    date: "2026-12-31",
+    image: {
+      src: "/images/kamera-cctv-luar-di-ujung-tiang.webp",
+      alt: "Kamera CCTV luar ruangan terpasang di ujung tiang dengan latar langit biru",
+      width: 960,
+      height: 544,
+      caption: "Kamera di ujung tiang sulit dijangkau, tetapi sudutnya harus dimiringkan ke bawah supaya wajah tetap terlihat.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "angka",
+        title: "Patokan untuk rumah",
+        paragraphs: [
+          "Tinggi pemasangan CCTV untuk rumah umumnya sekitar 2,4 sampai 3 meter. Angka ini dipakai dalam panduan beberapa produsen kamera, dan kira-kira setara dengan tepi atap carport. Kamera cukup sulit diraih tangan, tetapi masih melihat wajah dari depan.",
+          "Anggap angka itu sebagai awal. Yang menentukan adalah apa yang ingin Anda lihat. Mengenali wajah, menghitung kendaraan, dan melihat gerakan di halaman membutuhkan tinggi yang berbeda.",
+        ],
+      },
+      {
+        id: "terlalu-tinggi",
+        title: "Yang terjadi kalau terlalu tinggi",
+        paragraphs: [
+          "Semakin tinggi kamera, semakin luas area yang terlihat, dan semakin sedikit wajah yang bisa dikenali. Dari atas, topi dan rambut menutupi semuanya. Rekamannya membuktikan bahwa ada orang lewat, tetapi tidak menunjukkan siapa.",
+          "Kamera di ujung atap lantai dua juga lebih banyak merekam genting dan langit. Langit yang terang membuat bagian bawah gambar menjadi gelap. Membersihkannya pun memerlukan tangga panjang, sehingga akhirnya jarang dilakukan.",
+        ],
+        image: {
+          src: "/images/rekaman-cctv-terlalu-tinggi-terlihat-atap-rumah.webp",
+          alt: "Rekaman CCTV dari tempat tinggi yang menampilkan atap rumah, kabel, dan sebagian kecil jalan",
+          width: 960,
+          height: 405,
+          caption: "Dari titik setinggi ini, atap dan kabel memenuhi gambar, sedangkan jalannya hanya sebagian kecil. Contoh dari pekerjaan kami di Depok.",
+        },
+      },
+      {
+        id: "terlalu-rendah",
+        title: "Yang terjadi kalau terlalu rendah",
+        paragraphs: [
+          "Kamera setinggi kepala menangkap wajah dengan baik, tetapi mudah ditutup, diputar, atau dipukul. Kamera juga gampang terhalang mobil, payung, atau tanaman pot.",
+          "Tinggi seperti ini masih masuk akal di tempat yang terlindung, misalnya di dalam teralis atau di ruang yang dijaga. Untuk pintu yang benar-benar penting, padukan dua kamera: satu rendah untuk wajah, satu tinggi untuk mengawasi area dan kamera pertama.",
+        ],
+      },
+      {
+        id: "sudut",
+        title: "Mengatur kemiringan",
+        paragraphs: [
+          "Setelah tingginya ditentukan, miringkan kamera sampai langit hanya mengisi sedikit bagian atas gambar. Letakkan titik terpenting, misalnya daun pintu, di tengah gambar dan bukan di tepinya. Gambar di tepi biasanya melengkung.",
+          "Hindari kemiringan yang terlalu curam. Kalau kamera hampir menghadap lurus ke bawah, Anda hanya melihat ubun-ubun. Lebih baik kamera digeser menjauh dari pintu, lalu diarahkan ke pintu itu dari seberang.",
+          "Periksa juga cahaya dari belakang. Orang yang berdiri di depan pintu kaca akan tampak sebagai bayangan. Memindahkan kamera ke dinding samping sering sudah cukup.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-malam-hari/",
+            label: "Mengatur kamera untuk malam hari",
+          },
+        ],
+      },
+      {
+        id: "per-lokasi",
+        title: "Menyesuaikan dengan lokasinya",
+        paragraphs: [
+          "Di pintu depan, dahulukan wajah. Pilih bagian bawah rentang tadi dan jarak beberapa langkah dari pintu. Di carport, kamera boleh sedikit lebih tinggi supaya mobil tidak menutupi motor di belakangnya.",
+          "Di dalam ruangan, sudut plafon biasanya pilihan yang aman karena satu kamera bisa melihat hampir seluruh ruangan. Di gudang, kamera dipasang lebih tinggi untuk melihat lorong rak, dan wajah dicatat oleh kamera lain di pintunya.",
+          "Untuk halaman yang panjang, menaikkan kamera tidak membuat orang di ujung lebih jelas. Yang dibutuhkan adalah kamera kedua atau resolusi yang lebih tinggi.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-rumah/",
+            label: "Titik kamera di rumah",
+          },
+          {
+            href: "/pasang-cctv-gudang/",
+            label: "Titik kamera di gudang",
+          },
+        ],
+      },
+      {
+        id: "uji",
+        title: "Uji sebelum mengebor",
+        paragraphs: [
+          "Minta satu orang memegang kamera di titik yang direncanakan, lalu lihat gambarnya di HP atau monitor. Berjalanlah dari pagar ke pintu seperti tamu. Hentikan rekamannya dan lihat apakah wajah Anda bisa dikenali.",
+          "Ulangi dengan memakai topi atau helm. Kalau wajah langsung hilang, turunkan kamera atau mundurkan posisinya. Uji ini hanya butuh beberapa menit, dan jauh lebih murah daripada menambal lubang bor.",
+          "Lakukan sekali lagi pada malam hari. Tinggi pemasangan CCTV yang tepat di siang hari bisa bermasalah kalau ada lampu teras tepat di depan lensanya.",
+        ],
+      },
+      {
+        id: "bantuan",
+        title: "Kalau titiknya sulit",
+        paragraphs: [
+          "Memasang kamera setinggi tiga meter berarti bekerja di atas tangga sambil memegang bor. Jangan mengerjakannya sendirian, dan jangan menyandarkan tangga ke talang.",
+          "Kalau rumah Anda tidak punya dinding di posisi yang pas, ada pilihan lain seperti tiang atau braket panjang. Teknisi kami menilai hal ini saat survei, sebelum ada lubang yang dibuat.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Berapa tinggi CCTV yang ideal untuk rumah?",
+        answer: "Sekitar 2,4 sampai 3 meter untuk sebagian besar titik. Turunkan sedikit di pintu kalau tujuannya mengenali wajah.",
+      },
+      {
+        question: "Bolehkah CCTV dipasang di lantai dua?",
+        answer: "Boleh untuk melihat area yang luas. Tambahkan kamera lain yang lebih rendah di pintu, karena wajah sulit dikenali dari lantai dua.",
+      },
+      {
+        question: "Kenapa wajah di CCTV selalu gelap?",
+        answer: "Biasanya karena ada cahaya kuat di belakang orangnya. Geser kamera ke samping atau hindari menghadap langsung ke pintu kaca.",
+      },
+    ],
+    sources: [
+      {
+        label: "Reolink: tinggi pemasangan kamera keamanan",
+        href: "https://reolink.com/blog/how-high-should-you-mount-a-security-camera/",
+      },
+      {
+        label: "eufy: tinggi kamera keamanan di rumah",
+        href: "https://www.eufy.com/au/story/security-camera/security-camera-mounting-height",
+      },
+    ],
+    relatedSlugs: [
+      "berapa-kamera-cctv-untuk-rumah",
+      "cctv-indoor-dan-outdoor",
+    ],
+  },
+  {
+    slug: "cara-menyalin-rekaman-cctv",
+    title: "Cara Menyalin Rekaman CCTV ke Flashdisk",
+    summary: "Cara menyalin rekaman CCTV ke flashdisk: siapkan format yang benar, cari jamnya di menu putar ulang, lalu ekspor. Simak juga cara menjaga buktinya.",
+    category: "Pemakaian",
+    status: "published",
+    keyword: "cara menyalin rekaman cctv",
+    breadcrumbLabel: "Menyalin rekaman",
+    date: "2026-12-31",
+    image: {
+      src: "/images/teknisi-membuka-menu-perekam-di-layar.webp",
+      alt: "Teknisi membelakangi kamera sambil membuka menu perekam CCTV di layar besar",
+      width: 960,
+      height: 534,
+      caption: "Menyalin rekaman paling mudah dikerjakan dari layar yang tersambung ke perekam. Wajah diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "segera",
+        title: "Kerjakan pada hari yang sama",
+        paragraphs: [
+          "Rekaman CCTV tidak disimpan selamanya. Kalau hard disk penuh, rekaman paling lama ditimpa oleh yang baru. Jadi begitu ada kejadian, salin rekamannya hari itu juga, walaupun Anda belum tahu apakah akan dipakai.",
+          "Kalau kejadiannya serius dan Anda tidak sempat menyalin, jangan memformat apa pun dan jangan mengubah jam DVR. Hubungi pemasang CCTV Anda dan sampaikan tanggalnya.",
+        ],
+      },
+      {
+        id: "siapkan",
+        title: "Yang perlu disiapkan",
+        paragraphs: [
+          "Siapkan flashdisk kosong dengan format FAT32. Beberapa perekam juga menerima NTFS, tetapi FAT32 lebih umum dikenali. Pindahkan dulu isi flashdisk yang penting, karena memformat menghapus semuanya.",
+          "Catat tanggal, perkiraan jam mulai dan selesai, serta nomor kameranya. Lebihkan beberapa menit di depan dan belakang. Kejadian sebelum dan sesudahnya sering lebih menjelaskan daripada momen utamanya.",
+          "Cocokkan jam DVR dengan jam di HP Anda. Kalau berbeda, tulis selisihnya. Jangan membetulkan jam sebelum rekaman disalin.",
+        ],
+      },
+      {
+        id: "langkah",
+        title: "Langkah di DVR",
+        paragraphs: [
+          "Colokkan flashdisk ke lubang USB di DVR. Kalau hanya ada dua lubang dan salah satunya dipakai tetikus, pakai lubang yang lain, biasanya di bagian belakang.",
+          "Buka menu putar ulang, pilih kamera dan tanggalnya, lalu geser ke jam yang dicatat. Di banyak perekam ada tombol potong atau klip: tekan di awal kejadian, tekan lagi di akhir, lalu simpan. Setelah itu pilih ekspor atau backup, dan tunjuk flashdisk sebagai tujuannya.",
+          "Nama menunya berbeda per merek. Kata yang perlu dicari adalah Playback, Clip, Export, atau Backup. Tunggu sampai proses selesai sepenuhnya sebelum mencabut flashdisk.",
+        ],
+        image: {
+          src: "/images/rekaman-cctv-meja-kerja-untuk-disalin.webp",
+          alt: "Rekaman CCTV meja kerja dengan printer, laptop, dan tanaman, tanggal dan jam tampil di pojok kiri atas",
+          width: 960,
+          height: 533,
+          caption: "Tanggal dan jam di pojok gambar ikut tersalin. Itu yang membuat rekaman bisa dicocokkan. Orang diburamkan.",
+        },
+      },
+      {
+        id: "dari-hp",
+        title: "Menyalin lewat HP",
+        paragraphs: [
+          "Kalau DVR sudah tersambung ke aplikasi, buka putar ulang di HP dan pilih jamnya. Cari tombol unduh atau gunting, lalu simpan ke galeri. Cara ini praktis untuk klip pendek.",
+          "Untuk rekaman panjang, flashdisk tetap lebih baik. Unduhan lewat internet bisa terputus, dan kualitasnya kadang lebih rendah. Merekam layar HP sebaiknya menjadi pilihan terakhir, karena tanggal aslinya mudah dipertanyakan.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-melihat-cctv-dari-hp/",
+            label: "Menyambungkan CCTV ke HP",
+          },
+        ],
+      },
+      {
+        id: "periksa",
+        title: "Periksa hasilnya sebelum DVR ditinggal",
+        paragraphs: [
+          "Buka file di komputer dan putar sampai habis. Kalau tidak bisa dibuka, cari program pemutar yang kadang ikut tersimpan di flashdisk, atau ekspor ulang dan pilih format MP4 kalau tersedia.",
+          "Pastikan jam terlihat di gambar, kameranya benar, dan tidak ada bagian yang hilang. Setelah itu buat salinan kedua di komputer atau penyimpanan lain. Flashdisk mudah hilang.",
+        ],
+      },
+      {
+        id: "bukti",
+        title: "Kalau rekaman akan dipakai sebagai bukti",
+        paragraphs: [
+          "Simpan file aslinya tanpa diedit. Jangan memotong, mempercepat, atau menambah tulisan di file itu. Kalau perlu versi pendek untuk ditunjukkan, buat dari salinannya.",
+          "Tulis di kertas: tanggal penyalinan, nama yang menyalin, nomor kamera, dan selisih jam DVR. Serahkan salinan ke petugas yang menangani, dan simpan satu untuk Anda. Tanyakan langsung ke petugas kalau mereka membutuhkan DVR atau hard disknya.",
+          "Jangan mengunggah rekaman ke media sosial sebelum ditangani. Wajah orang yang tidak terlibat ikut tersebar, dan Anda bisa menuduh orang yang salah.",
+        ],
+        links: [
+          {
+            href: "/blog/aturan-pasang-cctv/",
+            label: "Aturan pasang CCTV dan privasi",
+          },
+        ],
+      },
+      {
+        id: "gagal",
+        title: "Kalau tidak berhasil",
+        paragraphs: [
+          "Flashdisk tidak terbaca biasanya karena format atau ukurannya. Coba flashdisk lain yang lebih kecil dan format ulang ke FAT32. Kalau rekamannya sendiri tidak ditemukan, masalahnya ada di perekaman, dan itu perlu diperiksa terpisah.",
+          "Setelah satu kali mencoba cara menyalin rekaman CCTV ini di hari biasa, Anda tidak akan panik saat benar-benar membutuhkannya. Latihlah dengan klip satu menit.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-tidak-merekam/",
+            label: "Rekaman tidak ditemukan",
+          },
+          {
+            href: "/jasa-service-cctv/",
+            label: "Bantuan servis CCTV",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Format flashdisk apa untuk rekaman CCTV?",
+        answer: "FAT32 paling umum dikenali perekam. Sebagian perekam juga menerima NTFS, jadi lihat buku panduannya.",
+      },
+      {
+        question: "Kenapa rekaman CCTV tidak bisa dibuka di komputer?",
+        answer: "Formatnya mungkin khusus milik perekam. Pakai pemutar yang ikut diekspor, atau ekspor ulang dalam format MP4.",
+      },
+      {
+        question: "Berapa lama rekaman CCTV tersimpan?",
+        answer: "Tergantung ukuran hard disk, jumlah kamera, dan kualitas rekamannya. Karena itu, salin rekaman penting pada hari yang sama.",
+      },
+    ],
+    sources: [
+      {
+        label: "Uniview: menyalin rekaman ke flashdisk",
+        href: "https://global.uniview.com/res/202310/27/20231027_1890341_How%20to%20Back%20Up%20a%20Uniview%20NVR's%20Recordings%20to%20a%20USB%20Flash%20Drive%20from%20the%20Monitor_974442_168459_0.pdf",
+      },
+      {
+        label: "Swann: mengekspor rekaman ke USB",
+        href: "https://support.swann.com/hc/en-us/articles/4712018883097",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-tidak-merekam",
+      "cara-melihat-cctv-dari-hp",
+    ],
+  },
+  {
+    slug: "aturan-pasang-cctv",
+    title: "Aturan Pasang CCTV: Privasi dan UU PDP",
+    summary: "Aturan pasang CCTV menurut UU PDP: tujuan keamanan, ada pemberitahuan, dan sudut yang tidak berlebihan. Simak bedanya untuk rumah dan tempat umum.",
+    category: "Pemakaian",
+    status: "published",
+    keyword: "aturan pasang cctv",
+    breadcrumbLabel: "Aturan CCTV",
+    date: "2026-12-31",
+    image: {
+      src: "/images/rekaman-cctv-jalan-dengan-teras-rumah-warga.webp",
+      alt: "Rekaman CCTV jalan lingkungan dengan teras rumah berwarna biru di sisi kiri",
+      width: 960,
+      height: 405,
+      caption: "Teras warga ikut masuk ke gambar kamera jalan. Sudut seperti ini perlu dibicarakan dengan pemilik rumahnya. Contoh dari pekerjaan kami di Depok.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "ringkas",
+        title: "Intinya",
+        paragraphs: [
+          "Memasang CCTV diperbolehkan. Aturan pasang CCTV mulai ketat ketika kameranya merekam tempat umum: tujuannya harus jelas, orang harus diberi tahu, dan sudutnya tidak boleh melebar ke area yang tidak perlu.",
+          "Tulisan ini merangkum aturan yang berlaku per Desember 2026 dengan bahasa sederhana. Kami pemasang CCTV, bukan penasihat hukum. Untuk kasus yang sedang berjalan, tanyakan ke ahli hukum.",
+        ],
+      },
+      {
+        id: "uu-pdp",
+        title: "Yang diatur di UU Pelindungan Data Pribadi",
+        paragraphs: [
+          "UU Nomor 27 Tahun 2022 memakai istilah alat pemroses atau pengolah data visual, dan CCTV termasuk di dalamnya. Pasal 17 mengatur pemasangannya di tempat umum dan fasilitas pelayanan publik dengan tiga syarat.",
+          "Pertama, tujuannya untuk keamanan, pencegahan bencana, atau pengaturan lalu lintas. Kedua, ada informasi di area yang dipasangi kamera. Ketiga, kamera tidak dipakai untuk mengidentifikasi seseorang. Syarat kedua dan ketiga dikecualikan untuk pencegahan tindak pidana dan penegakan hukum sesuai peraturan.",
+          "Aturan pelaksananya, PP Nomor 33 Tahun 2026, menambahkan rincian. Pihak yang memasang bertanggung jawab atas pemasangannya dan harus mempertimbangkan privasi, termasuk lokasi dan sudut kamera.",
+        ],
+      },
+      {
+        id: "rumah",
+        title: "Bagaimana dengan rumah pribadi?",
+        paragraphs: [
+          "UU PDP tidak berlaku untuk pemrosesan data oleh perorangan dalam kegiatan pribadi atau rumah tangga. Kamera di ruang tamu atau garasi Anda umumnya masuk kelompok ini.",
+          "Batasnya menjadi kabur ketika kamera rumah merekam jalan umum atau rumah tetangga. Sikap yang aman: arahkan ke pagar dan halaman sendiri, dan sisakan jalan hanya secukupnya. Mengarahkan kamera ke jendela tetangga tetap bisa menjadi masalah walaupun Anda berdiri di tanah sendiri.",
+        ],
+        image: {
+          src: "/images/rekaman-cctv-jalan-umum-di-depan-rumah.webp",
+          alt: "Rekaman CCTV jalan umum dengan deretan pagar rumah warga di sisi kiri",
+          width: 960,
+          height: 405,
+          caption: "Jalan umum terekam bersama pagar warga. Untuk kamera lingkungan, sudut dan aksesnya perlu disepakati bersama. Contoh dari pekerjaan kami di Depok.",
+        },
+      },
+      {
+        id: "pemberitahuan",
+        title: "Tulisan pemberitahuan yang benar",
+        paragraphs: [
+          "Untuk tempat umum yang direkam, PP 33 Tahun 2026 meminta pemberitahuan yang memuat paling sedikit dua hal: keterangan bahwa kamera sedang beroperasi, dan narahubung yang bisa dihubungi.",
+          "Letaknya di pintu masuk untuk area tertutup. Untuk area terbuka, tempatkan di lokasi yang mudah dibaca sebelum orang masuk ke area yang terpantau. Tulisan di belakang pintu atau di sudut gelap tidak memenuhi maksudnya.",
+          "Contoh yang bisa Anda pakai: Area ini dipantau CCTV untuk keamanan. Pertanyaan: pengelola gedung, disertai nomor telepon. Singkat, dan menjawab semuanya.",
+        ],
+      },
+      {
+        id: "terlarang",
+        title: "Tempat yang jangan dipasangi kamera",
+        paragraphs: [
+          "Toilet, kamar mandi, ruang ganti, ruang menyusui, dan ruang periksa pasien tidak boleh dipasangi kamera. Merekam orang yang sedang berganti pakaian atau mandi bisa berujung pidana.",
+          "Di kos dan hotel, kamera berhenti di lorong. Atur sudutnya supaya isi kamar tidak terlihat ketika pintu terbuka. Di kantor, hindari ruang ibadah dan ruang istirahat.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-kos-kosan/",
+            label: "Titik kamera di rumah kos",
+          },
+          {
+            href: "/pasang-cctv-hotel/",
+            label: "Titik kamera di hotel",
+          },
+        ],
+      },
+      {
+        id: "rekaman",
+        title: "Menyimpan dan membagikan rekaman",
+        paragraphs: [
+          "Tunjuk satu atau dua orang yang memegang akses. Beri kata sandi yang tidak dipakai bersama, dan catat setiap permintaan rekaman. Kalau ada yang meminta, tanyakan tanggal, jam, dan alasannya.",
+          "Jangan mengirim rekaman ke grup WhatsApp atau media sosial. Orang yang tidak bersalah ikut terlihat, dan pengirimnya bisa dimintai pertanggungjawaban. Serahkan rekaman kejadian kepada petugas yang menanganinya.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-menyalin-rekaman-cctv/",
+            label: "Menyalin rekaman untuk bukti",
+          },
+        ],
+      },
+      {
+        id: "tetangga",
+        title: "Kalau tetangga keberatan",
+        paragraphs: [
+          "Undang ia melihat layarnya. Banyak keberatan selesai setelah orangnya tahu apa yang benar-benar terlihat. Kalau jendelanya memang masuk gambar, geser kamera atau tutup bagian itu dengan fitur masking di perekam.",
+          "Untuk kamera milik RT atau RW, bawa aturan pasang CCTV ini ke rapat warga dan tulis kesepakatannya. Lebih mudah menyepakati sudut kamera sebelum terpasang daripada membongkarnya kemudian.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-perumahan/",
+            label: "CCTV untuk perumahan dan RW",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah pasang CCTV di rumah perlu izin?",
+        answer: "Untuk kegiatan rumah tangga, UU PDP tidak berlaku. Tetap cek aturan cluster atau pengelola gedung, dan hindari merekam rumah tetangga.",
+      },
+      {
+        question: "Apakah wajib memasang tulisan ada CCTV?",
+        answer: "Untuk tempat umum, ya. Pemberitahuan memuat keterangan bahwa kamera beroperasi dan narahubung, dengan pengecualian tertentu untuk penegakan hukum.",
+      },
+      {
+        question: "Bolehkah menyebarkan rekaman CCTV pencuri?",
+        answer: "Sebaiknya serahkan ke polisi dulu. Penyebaran bisa merugikan orang yang ternyata tidak bersalah dan menimbulkan masalah hukum bagi Anda.",
+      },
+    ],
+    sources: [
+      {
+        label: "JDIH Komdigi: UU Nomor 27 Tahun 2022",
+        href: "https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undang-undang-nomor-27-tahun-2022",
+      },
+      {
+        label: "Hukumonline: aturan pemrosesan data visual menurut UU PDP dan PP 33/2026",
+        href: "https://www.hukumonline.com/klinik/a/aturan-pemrosesan-data-visual-menurut-uu-pdp-lt63368386819ef",
+      },
+      {
+        label: "Hukumonline: syarat pemasangan CCTV dan larangan di toilet",
+        href: "https://www.hukumonline.com/klinik/a/jerat-pidana-pemasang-cctv-di-toilet-umum-lt648069bf3f737/",
+      },
+    ],
+    relatedSlugs: [
+      "cara-menyalin-rekaman-cctv",
+      "tinggi-pemasangan-cctv",
+    ],
+  },
+  {
     slug: "cctv-tidak-merekam",
     title: "CCTV Tidak Merekam: Penyebab dan Solusinya",
     summary: "CCTV tidak merekam walaupun gambarnya tampil? Periksa hard disk, jadwal rekam, dan pilihan timpa otomatis. Ikuti urutan ini sebelum memanggil teknisi.",
@@ -162,10 +576,7 @@ export const ARTICLES: readonly BlogArticle[] = [
         href: "https://support.reolink.com/hc/en-us/articles/900002122343-Reolink-NVR-Not-Recording",
       },
     ],
-    relatedSlugs: [
-      "dvr-cctv-bunyi-terus",
-      "cara-merawat-cctv",
-    ],
+    relatedSlugs: ["dvr-cctv-bunyi-terus", "cara-merawat-cctv", "cara-menyalin-rekaman-cctv"],
   },
   {
     slug: "cara-merawat-cctv",
@@ -603,10 +1014,7 @@ export const ARTICLES: readonly BlogArticle[] = [
         href: "https://bobvila.com/articles/how-to-install-security-cameras",
       },
     ],
-    relatedSlugs: [
-      "persiapan-sebelum-pasang-cctv",
-      "cctv-indoor-dan-outdoor",
-    ],
+    relatedSlugs: ["persiapan-sebelum-pasang-cctv", "cctv-indoor-dan-outdoor", "tinggi-pemasangan-cctv"],
   },
   {
     slug: "dvr-cctv-bunyi-terus",
@@ -872,10 +1280,7 @@ export const ARTICLES: readonly BlogArticle[] = [
         href: "https://www.hikvision.com/id/support/download/software/hilook-app/",
       },
     ],
-    relatedSlugs: [
-      "cctv-tanpa-internet",
-      "perbedaan-dvr-dan-nvr",
-    ],
+    relatedSlugs: ["cctv-tanpa-internet", "cara-menyalin-rekaman-cctv", "aturan-pasang-cctv"],
   },
   {
     slug: "cara-memilih-jasa-pasang-cctv",

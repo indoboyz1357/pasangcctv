@@ -264,6 +264,15 @@ Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan ba
 | /jasa-service-cctv/, /blog/cara-merawat-cctv/ | CCTV tidak merekam | /blog/cctv-tidak-merekam/ |
 | artikel terkait | (judul artikel) | /blog/cara-merawat-cctv/, /blog/pasang-cctv-sendiri/ |
 
+## Pabrik, hotel, dan tiga artikel (2026-12-31)
+
+| Halaman asal | Anchor | Tujuan |
+|---|---|---|
+| /, /area/, Bekasi | pabrik | /pasang-cctv-pabrik/ |
+| /, /area/, Jakarta Pusat, artikel aturan | hotel | /pasang-cctv-hotel/ |
+| /pasang-cctv-perumahan/, artikel terkait | aturan pasang CCTV | /blog/aturan-pasang-cctv/ |
+| artikel terkait | (judul artikel) | /blog/tinggi-pemasangan-cctv/, /blog/cara-menyalin-rekaman-cctv/ |
+
 ## Ciledug dan layanan (2026-12-30)
 
 | Halaman asal | Anchor | Tujuan |

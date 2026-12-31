@@ -352,7 +352,7 @@ export default function Home() {
                 Kami mengerjakan pemasangan CCTV di Jabodetabek untuk{" "}
                 <Link href="/pasang-cctv-rumah/" className="text-accent hover:underline">rumah tinggal</Link>,{" "}
                 <Link href="/pasang-cctv-ruko/" className="text-accent hover:underline">ruko</Link>,{" "}
-                <Link href="/pasang-cctv-kantor/" className="text-accent hover:underline">kantor</Link>, <Link href="/pasang-cctv-gudang/" className="text-accent hover:underline">gudang</Link>,{" "}
+                <Link href="/pasang-cctv-kantor/" className="text-accent hover:underline">kantor</Link>, <Link href="/pasang-cctv-gudang/" className="text-accent hover:underline">gudang</Link>, <Link href="/pasang-cctv-pabrik/" className="text-accent hover:underline">pabrik</Link>, <Link href="/pasang-cctv-hotel/" className="text-accent hover:underline">hotel</Link>,{" "}
                 <Link href="/pasang-cctv-restoran-cafe/" className="text-accent hover:underline">restoran dan kafe</Link>,{" "}
                 <Link href="/pasang-cctv-kos-kosan/" className="text-accent hover:underline">rumah kos</Link>, <Link href="/pasang-cctv-sekolah/" className="text-accent hover:underline">sekolah</Link>, serta <Link href="/pasang-cctv-perumahan/" className="text-accent hover:underline">lingkungan perumahan</Link>. Teknisi datang ke lokasi Anda,
                 memasang kamera di titik yang disepakati, menarik kabel, dan

@@ -273,7 +273,7 @@ export const BEKASI: AreaCity = {
       id: "pabrik",
       title: "Pabrik dan kawasan industri",
       blocks: [
-        "Kami pernah mengerjakan sistem di pabrik minyak goreng di Bekasi, dengan kamera DarkFighter untuk area minim cahaya, pendeteksi panas, dan alarm. Pekerjaan seperti itu dirancang khusus dan tidak memakai harga paket di halaman ini.",
+        "Kami pernah mengerjakan sistem di pabrik minyak goreng di Bekasi, dengan kamera DarkFighter untuk area minim cahaya, pendeteksi panas, dan alarm. Pekerjaan seperti itu dirancang khusus dan tidak memakai harga paket di halaman ini. Cara menyusunnya ada di [[/pasang-cctv-pabrik/|pasang CCTV pabrik]].",
         "Siapkan hal berikut sebelum meminta survei ke pabrik di Cikarang, Cibitung, atau Tambun.",
         { type: "list", items: [
           "Denah bangunan dan letak panel listrik.",
