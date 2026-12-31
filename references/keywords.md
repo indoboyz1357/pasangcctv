@@ -65,6 +65,11 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Artikel No video | /blog/cctv-no-video/ | cctv no video | video loss dvr, kamera cctv mati satu | Informasional | belum dicek |
 | Artikel Tempat DVR | /blog/tempat-dvr-cctv/ | tempat dvr cctv | menyimpan dvr, letak dvr | Informasional | belum dicek |
 | Artikel UPS untuk CCTV | /blog/ups-untuk-cctv/ | ups untuk cctv | cctv saat listrik padam | Informasional | belum dicek |
+| Artikel Analog dan IP | /blog/cctv-analog-dan-ip/ | cctv analog | cctv analog vs ip camera, ip camera vs analog | Informasional | belum dicek |
+| Artikel CCTV diretas | /blog/cctv-diretas/ | cctv diretas | cctv di hack, keamanan cctv | Informasional | belum dicek |
+| Artikel Deteksi gerak | /blog/deteksi-gerak-cctv/ | deteksi gerak cctv | motion detection cctv, notifikasi cctv | Informasional | belum dicek |
+| Artikel CCTV dan suara | /blog/cctv-merekam-suara/ | cctv merekam suara | cctv audio, cctv ada suaranya | Informasional | belum dicek |
+| Artikel Kabel rapi | /blog/kabel-cctv-rapi/ | kabel cctv rapi | cara merapikan kabel cctv, jalur kabel cctv | Informasional | belum dicek |
 | Servis CCTV | /jasa-service-cctv/ | jasa service cctv | servis cctv, perbaikan cctv, service dvr | Mencari jasa | belum dicek |
 | Tambah kamera | /tambah-kamera-cctv/ | tambah kamera cctv | ongkos pasang kamera cctv, dvr penuh | Mencari jasa | belum dicek |
 | Pindah kamera | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | bongkar pasang cctv, pindah cctv rumah | Mencari jasa | belum dicek |

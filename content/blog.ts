@@ -35,6 +35,751 @@ export type BlogArticle = DraftArticle | PublishedArticle;
 // Materi yang belum siap dibaca publik tidak disimpan di rute draf ini.
 export const ARTICLES: readonly BlogArticle[] = [
   {
+    slug: "cctv-analog-dan-ip",
+    title: "CCTV Analog dan IP Camera: Bedanya Apa?",
+    summary: "CCTV analog dan IP dibedakan oleh cara mengirim gambar: coaxial ke DVR atau kabel jaringan ke NVR. Simak beda daya, jarak, biaya, dan mana yang cocok.",
+    category: "Memilih kamera",
+    status: "published",
+    keyword: "cctv analog",
+    breadcrumbLabel: "Analog dan IP",
+    date: "2026-12-31",
+    image: {
+      src: "/images/monitor-cctv-empat-kamera-sinyal-analog-hd.webp",
+      alt: "Monitor CCTV dengan empat gambar rumah: jalan, taman, carport, dan garasi",
+      width: 960,
+      height: 524,
+      caption: "Tulisan 1080P-TVI di pojok gambar menandakan kamera analog HD. Contoh dari pekerjaan kami, orang dan kendaraan di jalan diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Jawaban singkat",
+        paragraphs: [
+          "CCTV analog dan IP sama-sama bisa menghasilkan gambar HD. Bedanya ada di jalurnya. Kamera analog mengirim sinyal lewat kabel coaxial ke DVR. Kamera IP mengirim data lewat kabel jaringan ke NVR.",
+          "Untuk rumah dan toko dengan 2 sampai 16 kamera, analog biasanya sudah cukup dan lebih sederhana. IP lebih masuk akal untuk gedung yang sudah punya jaringan, resolusi yang sangat tinggi, atau sistem yang akan terus bertambah.",
+        ],
+      },
+      {
+        id: "gambar",
+        title: "Analog sekarang bukan analog dulu",
+        paragraphs: [
+          "Banyak orang mengira analog berarti gambar kabur seperti televisi lama. Itu berlaku untuk kamera generasi lama. Kamera analog HD sekarang tersedia dalam 2MP dan 5MP, dan hasilnya jauh lebih jelas.",
+          "IP tetap unggul di resolusi tertinggi dan fitur analisis gambar. Kalau Anda tidak membutuhkan keduanya, selisih kualitasnya sulit dirasakan pada layar HP.",
+        ],
+        links: [
+          {
+            href: "/blog/perbedaan-cctv-2mp-dan-5mp/",
+            label: "Memilih 2MP atau 5MP",
+          },
+        ],
+      },
+      {
+        id: "kabel",
+        title: "Kabel dan listriknya",
+        paragraphs: [
+          "Kamera analog memakai coaxial. Pada kabel yang sudah digabung dengan jalur daya, gambar dan listrik ditarik bersamaan, lalu dipisah di ujungnya. Listriknya datang dari power supply di dekat DVR.",
+          "Kamera IP bisa mendapat listrik dan data dari satu kabel jaringan kalau memakai PoE. Pemasangannya rapi, tetapi butuh switch atau NVR yang mendukung PoE. Satu tarikan kabel jaringan umumnya dibatasi sekitar 100 meter sebelum perlu alat tambahan.",
+        ],
+        image: {
+          src: "/images/ilustrasi-kabel-jaringan-biru-di-perekam-nvr.webp",
+          alt: "Ilustrasi kabel jaringan biru tertancap di perekam dengan catatan bertuliskan IP",
+          width: 800,
+          height: 560,
+          caption: "Ilustrasi: kamera IP masuk ke perekam lewat kabel jaringan, bukan coaxial.",
+        },
+        links: [
+          {
+            href: "/blog/kabel-cctv-coaxial-vs-utp/",
+            label: "Kabel coaxial dan UTP",
+          },
+        ],
+      },
+      {
+        id: "jaringan",
+        title: "Pengaruhnya ke jaringan di rumah",
+        paragraphs: [
+          "Kamera analog tidak punya alamat di jaringan. Hanya DVR yang tersambung ke router, jadi kamera tidak membebani WiFi rumah.",
+          "Kamera IP ikut berada di jaringan. Kalau semuanya dicampur dengan komputer kantor tanpa pengaturan, lalu lintasnya bertambah dan ada lebih banyak perangkat yang harus diamankan. Teknisi jaringan biasanya memisahkannya.",
+          "Keduanya tetap merekam tanpa internet. Internet hanya dibutuhkan untuk melihat dari luar.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-diretas/",
+            label: "Mengamankan CCTV dari peretas",
+          },
+        ],
+      },
+      {
+        id: "biaya",
+        title: "Biaya awal dan biaya pindah",
+        paragraphs: [
+          "Selisih harga tidak hanya datang dari kameranya. Pada IP, hitung juga switch, NVR, dan pengaturan jaringannya. Pada analog, hitung kabel dan power supply.",
+          "Yang sering terlewat adalah biaya pindah. Mengganti sistem analog ke IP umumnya berarti mengganti kamera, perekam, dan kabelnya. Karena itu, kalau coaxial di rumah masih bagus, mengganti kamera dan DVR saja jauh lebih ringan.",
+        ],
+        links: [
+          {
+            href: "/harga-pasang-cctv/",
+            label: "Harga paket kamera analog",
+          },
+        ],
+      },
+      {
+        id: "kenali",
+        title: "Cara mengenali sistem yang sudah ada",
+        paragraphs: [
+          "Lihat bagian belakang perekam. Deretan konektor bulat yang diputar berarti analog. Deretan lubang seperti kabel internet berarti IP. Kalau hanya ada satu lubang jaringan di antara banyak konektor bulat, lubang itu untuk router.",
+          "Cek juga tulisan di sudut layar. TVI, AHD, atau CVI adalah nama format analog HD. Foto bagian belakang dan label tipenya sebelum bertanya ke teknisi, karena jawabannya hampir selalu ada di sana.",
+        ],
+      },
+      {
+        id: "campur",
+        title: "Bolehkah dicampur?",
+        paragraphs: [
+          "Sebagian perekam menerima kamera analog sekaligus beberapa kamera IP. Jumlah kanal IP dan resolusi maksimalnya berbeda di setiap model, jadi baca spesifikasinya sebelum membeli kamera tambahan.",
+          "Kalau perekam Anda tidak mendukung, kamera IP tetap bisa berdiri sendiri dengan kartu memori. Kekurangannya, Anda harus membuka dua tempat saat mencari rekaman.",
+        ],
+        links: [
+          {
+            href: "/tambah-kamera-cctv/",
+            label: "Menambah kamera ke DVR lama",
+          },
+        ],
+      },
+      {
+        id: "pilih",
+        title: "Mana yang cocok untuk Anda",
+        paragraphs: [
+          "Pilih analog kalau kameranya untuk rumah, ruko, atau toko, kalau coaxial sudah tertanam, atau kalau Anda ingin sistem yang mudah diperbaiki. Semua paket di situs ini memakai kamera analog dan DVR.",
+          "Pertimbangkan IP kalau bangunannya besar, jaraknya jauh antargedung, atau Anda punya petugas jaringan sendiri. Untuk kebutuhan seperti itu, bicarakan dulu saat survei, karena penawarannya tidak bisa disamakan dengan paket.",
+          "Kalau yang dibutuhkan hanya satu kamera di dalam ruangan, Anda tidak perlu memilih CCTV analog dan IP dengan perekam. Satu kamera WiFi sudah cukup, dan Anda tidak perlu jasa kami.",
+        ],
+        links: [
+          {
+            href: "/paket-cctv/",
+            label: "Paket CCTV analog",
+          },
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah CCTV analog masih layak dibeli?",
+        answer: "Masih, terutama untuk rumah dan toko. Kamera analog HD tersedia dalam 2MP dan 5MP, dan perawatannya sederhana.",
+      },
+      {
+        question: "Apakah kamera IP harus memakai internet?",
+        answer: "Tidak. Kamera IP butuh jaringan lokal ke NVR. Internet hanya diperlukan untuk memantau dari luar.",
+      },
+      {
+        question: "Bisakah kamera IP disambungkan ke DVR?",
+        answer: "Hanya kalau DVR-nya mendukung kanal IP. Periksa spesifikasi model Anda, termasuk batas jumlah dan resolusinya.",
+      },
+    ],
+    sources: [
+      {
+        label: "TP-Link: memilih NVR atau DVR (bahasa Inggris)",
+        href: "https://www.tp-link.com/ph/blog/2662/",
+      },
+      {
+        label: "CCTV Camera World: kamera IP dan analog (bahasa Inggris)",
+        href: "https://www.cctvcameraworld.com/guides/ip-vs-analog-cameras/",
+      },
+    ],
+    relatedSlugs: [
+      "perbedaan-dvr-dan-nvr",
+      "kabel-cctv-coaxial-vs-utp",
+      "jenis-kamera-cctv",
+    ],
+  },
+  {
+    slug: "cctv-diretas",
+    title: "CCTV Diretas: Tanda dan Cara Mencegahnya",
+    summary: "CCTV diretas umumnya karena kata sandi bawaan tidak pernah diganti. Kenali tandanya, amankan DVR dan aplikasinya, lalu simak langkah saat sudah terjadi.",
+    category: "Pemakaian",
+    status: "published",
+    keyword: "cctv diretas",
+    breadcrumbLabel: "CCTV diretas",
+    date: "2026-12-31",
+    image: {
+      src: "/images/ilustrasi-menyiapkan-kamera-wifi-baru.webp",
+      alt: "Ilustrasi dua tangan menyiapkan kamera WiFi baru di atas meja",
+      width: 800,
+      height: 508,
+      caption: "Ilustrasi penyiapan kamera WiFi. Mengganti kata sandi sebaiknya dilakukan pada saat ini juga.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Pintu masuk yang paling umum",
+        paragraphs: [
+          "CCTV diretas paling sering bukan karena serangan yang rumit. Orang asing masuk memakai kata sandi bawaan pabrik, yang mudah ditebak atau bisa dicari di internet. Kata sandi yang sama dengan akun lain juga berisiko, karena kebocoran di satu tempat membuka tempat lainnya. Badan keamanan siber Inggris, NCSC, menempatkan penggantian kata sandi bawaan di urutan pertama.",
+          "Artinya, sebagian besar risikonya bisa Anda tutup sendiri. Tidak perlu alat tambahan, dan tidak perlu mengganti kamera.",
+        ],
+      },
+      {
+        id: "tanda",
+        title: "Tanda yang perlu dicurigai",
+        paragraphs: [
+          "Kamera yang bisa berputar bergerak sendiri, padahal tidak ada yang mengendalikannya. Kata sandi lama tiba-tiba ditolak. Ada nama pengguna yang tidak Anda kenal di daftar akun, atau ada suara dari pengeras suara kamera.",
+          "Satu tanda saja belum membuktikan apa pun. Kamera bisa berputar karena fitur pelacakan, dan kata sandi bisa diganti anggota keluarga. Tanyakan dulu ke orang rumah sebelum menyimpulkan.",
+        ],
+      },
+      {
+        id: "cegah",
+        title: "Mencegahnya dalam beberapa langkah",
+        paragraphs: [
+          "Ganti kata sandi DVR, kamera, dan akun aplikasi. Pakai yang panjang dan berbeda satu sama lain. Tiga kata acak yang mudah Anda ingat lebih baik daripada satu nama dengan tanggal lahir.",
+          "Pasang pembaruan resmi dari menu perangkat atau aplikasinya. Kalau ada pilihan pembaruan otomatis, nyalakan. Aktifkan juga verifikasi dua langkah kalau aplikasinya menyediakan.",
+          "Kalau Anda tidak pernah memantau dari luar rumah, matikan akses jarak jauhnya. Rekaman tetap berjalan, dan satu pintu masuk langsung tertutup.",
+        ],
+      },
+      {
+        id: "router",
+        title: "Periksa juga routernya",
+        paragraphs: [
+          "Router adalah gerbang untuk semua perangkat di rumah. Ganti kata sandi halaman pengaturannya, bukan hanya kata sandi WiFi. Keduanya berbeda.",
+          "Dulu DVR sering dibuka ke internet dengan port forwarding. Cara itu membuat DVR terlihat dari luar. Kalau pemantauan Anda sudah lewat aplikasi, tanyakan ke teknisi apakah port itu masih perlu dibuka. NCSC juga menyarankan mempertimbangkan untuk mematikan UPnP.",
+          "Mematikan UPnP bisa mengganggu permainan daring atau perangkat lain di rumah. Catat pengaturan lamanya sebelum mengubah.",
+        ],
+      },
+      {
+        id: "akses",
+        title: "Atur siapa yang memegang akses",
+        paragraphs: [
+          "Kebocoran tidak selalu datang dari peretas. Mantan karyawan, penghuni kos lama, atau HP yang dijual tanpa keluar dari akun bisa tetap melihat kamera Anda.",
+          "Buat akun pemilik atas nama Anda sendiri, lalu bagikan akses terbatas ke orang lain. Buka daftar itu setiap beberapa bulan dan hapus yang sudah tidak perlu. Setelah pemasangan selesai, ganti kata sandi yang sempat diketahui teknisi, termasuk teknisi kami.",
+        ],
+        image: {
+          src: "/images/ilustrasi-memeriksa-kamera-pagar-dari-hp.webp",
+          alt: "Ilustrasi pria bertopi biru melihat gambar kamera di HP dekat pagar rumah",
+          width: 800,
+          height: 548,
+          caption: "Ilustrasi pemantauan dari HP. Setiap HP yang pernah masuk ke akun perlu dicatat.",
+        },
+        links: [
+          {
+            href: "/blog/cara-melihat-cctv-dari-hp/",
+            label: "Membagikan akses di aplikasi",
+          },
+        ],
+      },
+      {
+        id: "terjadi",
+        title: "Kalau sudah terjadi",
+        paragraphs: [
+          "Cabut kabel internet dari DVR. Perekaman tetap jalan di hard disk, tetapi orang luar tidak bisa masuk lagi. Untuk kamera WiFi, cabut listriknya.",
+          "Foto layar yang menunjukkan akun asing atau riwayat masuk. Setelah itu ganti semua kata sandi dari HP yang Anda percaya, hapus akun yang tidak dikenal, dan pasang pembaruan.",
+          "Kalau tidak bisa masuk sama sekali, perangkat perlu dikembalikan ke pengaturan awal. Salin dulu rekaman penting sebelum melakukannya. Kalau ada ancaman atau gambar pribadi yang tersebar, simpan buktinya dan lapor ke polisi.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-menyalin-rekaman-cctv/",
+            label: "Menyalin rekaman ke flashdisk",
+          },
+          {
+            href: "/jasa-service-cctv/",
+            label: "Jasa service CCTV",
+          },
+        ],
+      },
+      {
+        id: "letak",
+        title: "Letak kamera juga pengaman",
+        paragraphs: [
+          "Jangan memasang kamera di kamar tidur, kamar mandi, atau ruang ganti. Kalau suatu hari CCTV diretas, yang terlihat hanyalah carport dan ruang tamu.",
+          "Anda tidak perlu jasa kami untuk mengganti kata sandi atau menghapus akun. Kerjakan malam ini, karena waktunya hanya beberapa menit.",
+        ],
+        links: [
+          {
+            href: "/blog/aturan-pasang-cctv/",
+            label: "Aturan dan privasi CCTV",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah CCTV rumah bisa diretas?",
+        answer: "Bisa, terutama kalau memakai kata sandi bawaan dan tersambung ke internet. Risikonya turun banyak setelah kata sandi diganti dan perangkat diperbarui.",
+      },
+      {
+        question: "Apakah CCTV tanpa internet aman dari peretas?",
+        answer: "Tidak bisa dimasuki dari internet, tetapi orang yang memegang DVR tetap bisa membukanya. Simpan DVR di tempat terkunci.",
+      },
+      {
+        question: "Seberapa sering kata sandi CCTV diganti?",
+        answer: "Ganti saat pertama dipasang, setelah ada orang yang tidak lagi berhak, dan setiap kali Anda curiga kata sandinya diketahui orang lain.",
+      },
+    ],
+    sources: [
+      {
+        label: "NCSC: memakai kamera pintar dengan aman (bahasa Inggris)",
+        href: "https://www.ncsc.gov.uk/pdfs/guidance/smart-security-cameras-using-them-safely-in-your-home.pdf",
+      },
+      {
+        label: "CISA: mengamankan kamera yang tersambung ke internet (bahasa Inggris)",
+        href: "https://www.cisa.gov/news-events/alerts/2020/03/05/ncsc-releases-advisory-securing-internet-connected-cameras",
+      },
+    ],
+    relatedSlugs: [
+      "cara-melihat-cctv-dari-hp",
+      "aturan-pasang-cctv",
+      "cctv-tanpa-internet",
+    ],
+  },
+  {
+    slug: "deteksi-gerak-cctv",
+    title: "Deteksi Gerak CCTV tanpa Alarm Palsu",
+    summary: "Deteksi gerak CCTV sering berbunyi karena daun, lampu, dan serangga. Atur area dulu, baru sensitivitas dan jadwal, supaya notifikasi di HP berguna lagi.",
+    category: "Pemakaian",
+    status: "published",
+    keyword: "deteksi gerak cctv",
+    breadcrumbLabel: "Deteksi gerak",
+    date: "2026-12-31",
+    image: {
+      src: "/images/rekaman-cctv-gerbang-parkir-siang-hari.webp",
+      alt: "Rekaman CCTV gerbang parkir berlantai paving dengan pos dan kerucut lalu lintas oranye",
+      width: 960,
+      height: 514,
+      caption: "Area yang sepi seperti ini mudah diatur: hampir setiap gerakan memang perlu diketahui. Contoh dari pekerjaan kami.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "cara-kerja",
+        title: "Cara kerjanya",
+        paragraphs: [
+          "Deteksi gerak CCTV membandingkan gambar sekarang dengan gambar sesaat sebelumnya. Kalau cukup banyak titik berubah, sistem menganggap ada gerakan. Cara ini tidak tahu apakah yang bergerak itu orang, ranting, atau bayangan awan.",
+          "Kamera dan perekam yang lebih baru bisa mengenali manusia atau kendaraan. Kalau perangkat Anda memilikinya, pakai pilihan itu untuk pintu dan carport. Hasilnya jauh lebih tenang.",
+        ],
+      },
+      {
+        id: "area",
+        title: "Langkah 1: batasi areanya",
+        paragraphs: [
+          "Buka menu deteksi gerak, pilih satu kamera, lalu tandai hanya bagian yang penting. Untuk pagar, tandai jalur dari pagar ke pintu. Jangan ikutkan jalan umum, pohon, dan langit.",
+          "Kerjakan ini sebelum menyentuh angka sensitivitas. Banyak orang langsung menurunkan sensitivitas, lalu kehilangan kejadian yang sebenarnya penting.",
+          "Setelah areanya jadi, berjalanlah dari pagar ke pintu. Notifikasi harus muncul sebelum Anda sampai di pintu.",
+        ],
+      },
+      {
+        id: "sensitivitas",
+        title: "Langkah 2: turunkan sensitivitas sedikit demi sedikit",
+        paragraphs: [
+          "Kalau alarm palsu masih sering, turunkan satu tingkat, lalu tunggu dua atau tiga hari. Ubah satu pengaturan setiap kali. Kalau dua hal diubah bersamaan, Anda tidak tahu mana yang berhasil.",
+          "Uji lagi dengan berjalan kaki, naik motor, dan pada malam hari. Kalau salah satunya tidak terdeteksi, naikkan kembali.",
+        ],
+      },
+      {
+        id: "malam",
+        title: "Kenapa malam lebih ramai",
+        paragraphs: [
+          "Pada malam hari, serangga mendekati lampu kamera dan terlihat besar di depan lensa. Sorot lampu mobil yang lewat juga mengubah seluruh gambar dalam sekejap. Sarang laba-laba yang bergoyang bisa memicu alarm semalaman.",
+          "Bersihkan sekitar kamera, dan geser sudutnya kalau lampu jalan masuk langsung ke lensa. Hujan deras tetap akan memicu alarm, dan itu wajar.",
+        ],
+        image: {
+          src: "/images/rekaman-cctv-tembok-bata-yang-dibangun-malam-hari.webp",
+          alt: "Rekaman CCTV lokasi pembangunan dengan tembok bata ringan dan tumpukan material pada malam hari",
+          width: 960,
+          height: 513,
+          caption: "Lokasi pembangunan yang sepi pada malam hari cocok memakai notifikasi gerakan. Contoh dari pekerjaan kami.",
+        },
+        links: [
+          {
+            href: "/blog/cctv-malam-hari/",
+            label: "Kamera untuk malam hari",
+          },
+        ],
+      },
+      {
+        id: "contoh",
+        title: "Contoh pengaturan untuk tiga lokasi",
+        paragraphs: [
+          "Pagar rumah: tandai bagian dalam pagar saja, sehingga orang yang lewat di jalan tidak memicu apa pun. Pilih deteksi manusia kalau tersedia.",
+          "Carport: tandai lantai di sekitar mobil dan motor, bukan jalan di depannya. Kucing yang lewat kadang tetap terdeteksi, dan itu tidak perlu dikejar sampai hilang sama sekali.",
+          "Toko setelah tutup: tandai seluruh ruangan, karena seharusnya tidak ada gerakan. Matikan kipas dan singkirkan spanduk yang bisa bergoyang di depan kamera.",
+        ],
+      },
+      {
+        id: "jadwal",
+        title: "Langkah 3: atur jadwalnya",
+        paragraphs: [
+          "Notifikasi tidak perlu aktif sepanjang hari. Untuk toko, nyalakan setelah tutup. Untuk rumah, nyalakan saat semua orang pergi atau tidur.",
+          "Pilih juga kameranya. Kamera dapur atau ruang keluarga akan berbunyi setiap ada orang lewat. Cukup aktifkan pagar, carport, dan pintu belakang.",
+        ],
+      },
+      {
+        id: "rekam",
+        title: "Merekam terus atau saat bergerak saja?",
+        paragraphs: [
+          "Perekaman saat bergerak menghemat hard disk, tetapi ada risikonya. Kalau gerakan tidak terdeteksi, tidak ada rekamannya sama sekali.",
+          "Untuk pintu, kasir, dan carport, kami menyarankan perekaman terus-menerus. Deteksi gerak dipakai untuk memberi tanda, sehingga Anda bisa melompat ke bagian yang ada gerakannya saat mencari.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-tidak-merekam/",
+            label: "Kalau CCTV tidak merekam",
+          },
+        ],
+      },
+      {
+        id: "batas",
+        title: "Batasnya, dan kapan tidak perlu",
+        paragraphs: [
+          "Notifikasi hanya berguna kalau ada yang menanggapi. Tentukan siapa yang melihatnya, dan siapa yang bisa datang ke lokasi. Kamera tidak menggantikan kunci, pagar, atau tetangga yang peduli.",
+          "Kalau rumah hampir selalu ada orang, Anda boleh mematikan notifikasinya. Rekaman tetap berjalan dan HP lebih tenang.",
+          "Anda juga tidak perlu memanggil teknisi untuk mengatur ini. Menu deteksi gerak CCTV bisa dibuka sendiri dari DVR atau aplikasi. Hubungi kami kalau menunya terkunci atau kamera perlu digeser.",
+        ],
+        links: [
+          {
+            href: "/jasa-service-cctv/",
+            label: "Jasa service CCTV",
+          },
+          {
+            href: "/blog/tinggi-pemasangan-cctv/",
+            label: "Mengatur tinggi dan sudut kamera",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Kenapa CCTV sering mengirim notifikasi padahal tidak ada orang?",
+        answer: "Biasanya karena daun, serangga, hujan, atau sorot lampu. Batasi areanya dulu, lalu turunkan sensitivitasnya sedikit demi sedikit.",
+      },
+      {
+        question: "Berapa sensitivitas yang tepat?",
+        answer: "Tidak ada satu angka untuk semua lokasi. Mulai dari nilai bawaan, uji dengan berjalan di depan kamera, lalu ubah satu tingkat setiap kali.",
+      },
+      {
+        question: "Apakah notifikasi tetap masuk tanpa internet?",
+        answer: "Tidak. DVR tetap merekam, tetapi pemberitahuan ke HP membutuhkan internet di lokasi kamera.",
+      },
+    ],
+    sources: [
+      {
+        label: "eufy: mengurangi notifikasi palsu pada kamera (bahasa Inggris)",
+        href: "https://www.eufy.com/au/blogs/security-camera/reduce-motion-camera-false-alerts",
+      },
+      {
+        label: "Swann: memperbaiki deteksi gerak yang keliru (bahasa Inggris)",
+        href: "https://support.swann.com/hc/en-us/articles/42582100749337",
+      },
+    ],
+    relatedSlugs: [
+      "cara-melihat-cctv-dari-hp",
+      "cctv-tidak-merekam",
+      "cctv-malam-hari",
+    ],
+  },
+  {
+    slug: "cctv-merekam-suara",
+    title: "CCTV Merekam Suara: Cara Kerja dan Batasnya",
+    summary: "CCTV merekam suara kalau kameranya punya mikrofon dan audio di perekam dinyalakan. Simak cara mengeceknya, beda audio 1 arah dan 2 arah, serta batasnya.",
+    category: "Pemakaian",
+    status: "published",
+    keyword: "cctv merekam suara",
+    breadcrumbLabel: "CCTV dan suara",
+    date: "2026-12-31",
+    image: {
+      src: "/images/rekaman-cctv-meja-penerima-tamu-malam-hari.webp",
+      alt: "Rekaman CCTV meja penerima tamu di teras terbuka pada malam hari",
+      width: 960,
+      height: 559,
+      caption: "Di meja penerima tamu, suara membantu memahami percakapan, tetapi tamu perlu diberi tahu. Contoh dari pekerjaan kami, orang diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Tidak semua kamera bisa",
+        paragraphs: [
+          "CCTV merekam suara hanya kalau ada mikrofon, baik di dalam kamera maupun dipasang terpisah, dan perekamnya menyimpan audio. Banyak kamera hanya mengirim gambar, jadi rekamannya bisu.",
+          "Dari paket di situs ini, Loewix 2MP sudah dilengkapi rekam suara 1 arah. Untuk seri lain, tanyakan tipe kameranya sebelum memesan kalau suara penting bagi Anda.",
+        ],
+        links: [
+          {
+            href: "/paket-cctv/loewix-2mp/",
+            label: "Isi paket Loewix 2MP",
+          },
+        ],
+      },
+      {
+        id: "arah",
+        title: "Audio 1 arah dan 2 arah",
+        paragraphs: [
+          "Audio 1 arah berarti Anda bisa mendengar keadaan di sekitar kamera, tetapi tidak bisa menjawab. Ini yang umum pada kamera dengan DVR.",
+          "Audio 2 arah menambahkan pengeras suara, sehingga Anda bisa berbicara lewat HP. Fitur ini lebih sering ditemui pada kamera WiFi. Kalau tujuan Anda berbicara dengan kurir di depan pagar, kamera seperti itu atau bel pintu berkamera lebih cocok.",
+        ],
+      },
+      {
+        id: "cek",
+        title: "Cara mengecek kamera yang sudah ada",
+        paragraphs: [
+          "Putar rekaman terbaru di aplikasi, lalu nyalakan ikon pengeras suara. Banyak aplikasi mematikannya secara bawaan, jadi rekaman bisa terlihat bisu padahal suaranya ada.",
+          "Kalau tetap sunyi, buka pengaturan kanal di DVR dan cari pilihan audio. Nyalakan, tunggu beberapa menit, lalu putar rekaman yang baru. Rekaman lama tidak akan berubah.",
+          "Kalau pilihan audionya tidak ada, kamera atau DVR itu memang tidak mendukung. Mencocokkan tipe keduanya lebih dulu akan menghemat uang sebelum Anda membeli kamera baru.",
+        ],
+        links: [
+          {
+            href: "/tambah-kamera-cctv/",
+            label: "Menambah kamera ke DVR lama",
+          },
+        ],
+      },
+      {
+        id: "jelas",
+        title: "Kenapa suaranya sering tidak jelas",
+        paragraphs: [
+          "Mikrofon kamera kecil dan menangkap semuanya sekaligus: kipas, kendaraan, hujan, dan televisi. Percakapan di dekat kamera bisa terdengar, sedangkan orang di seberang ruangan sering hanya berupa gumaman.",
+          "Ruangan dengan kaca, keramik, dan sedikit perabot juga memantulkan suara. Jangan mengandalkan audio untuk menangkap setiap kata. Anggap suara sebagai pelengkap gambar.",
+        ],
+        image: {
+          src: "/images/rekaman-cctv-ruangan-dengan-dinding-kaca.webp",
+          alt: "Rekaman CCTV ruangan dengan meja kayu, dinding kaca, dan dinding batu berlubang",
+          width: 960,
+          height: 448,
+          caption: "Permukaan kaca dan batu memantulkan suara, sehingga percakapan lebih sulit didengar. Contoh dari pekerjaan kami, orang diburamkan.",
+        },
+      },
+      {
+        id: "hukum",
+        title: "Suara lebih peka daripada gambar",
+        paragraphs: [
+          "Percakapan berisi hal pribadi yang tidak terlihat di gambar. UU ITE melarang penyadapan, yaitu menangkap komunikasi elektronik yang tidak bersifat publik. Menurut ulasan Hukumonline, merekam kejadian langsung berbeda dengan menyadap, tetapi aturan soal persetujuan dalam perekaman suara belum tegas.",
+          "Ulasan itu ditulis beberapa tahun lalu, dan peraturan sudah bertambah sejak itu. Kami pemasang CCTV, bukan penasihat hukum. Untuk kantor atau tempat umum, tanyakan ke ahli hukum sebelum menyalakan audio.",
+          "Langkah amannya sederhana: beri tahu orang bahwa suara ikut direkam, jangan menaruh mikrofon di ruang istirahat atau kamar, dan matikan audio di titik yang tidak membutuhkannya.",
+        ],
+        links: [
+          {
+            href: "/blog/aturan-pasang-cctv/",
+            label: "Aturan dan privasi CCTV",
+          },
+        ],
+      },
+      {
+        id: "jarak",
+        title: "Supaya suaranya lebih berguna",
+        paragraphs: [
+          "Pilih titik yang dekat dengan orang yang berbicara, dan jauhkan dari kipas, AC, atau mesin kasir yang berbunyi. Jarak satu atau dua langkah lebih dekat sering lebih berpengaruh daripada mengganti kamera.",
+          "Setelah terpasang, minta satu orang berbicara biasa di titik itu, lalu putar rekamannya. Kalau tidak terdengar jelas, lebih baik tahu sekarang daripada saat rekamannya dibutuhkan.",
+        ],
+      },
+      {
+        id: "berguna",
+        title: "Di mana suara benar-benar membantu",
+        paragraphs: [
+          "Kasir adalah contoh yang baik. Saat ada perselisihan soal uang kembalian, gambar menunjukkan uangnya dan suara menunjukkan apa yang disepakati. Meja penerima tamu dan pintu pengiriman barang juga begitu.",
+          "Di carport atau jalan depan rumah, suara jarang menambah informasi. Yang terdengar kebanyakan hanya motor lewat.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-toko/",
+            label: "Pasang CCTV toko",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan Anda tidak perlu suara",
+        paragraphs: [
+          "Kalau tujuan Anda hanya melihat siapa yang datang dan jam berapa, gambar sudah cukup. Jangan mengganti kamera yang masih sehat hanya karena tidak bersuara.",
+          "Kalau Anda hanya ingin berbicara dengan orang rumah dari kantor, satu kamera WiFi dengan audio 2 arah lebih tepat daripada CCTV merekam suara dengan DVR, dan Anda tidak perlu jasa kami.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah semua CCTV bisa merekam suara?",
+        answer: "Tidak. Kameranya harus punya mikrofon, dan DVR atau aplikasinya harus menyimpan audio.",
+      },
+      {
+        question: "Apakah CCTV Loewix di paket ini ada suaranya?",
+        answer: "Ada, dengan rekam suara 1 arah. Anda bisa mendengar, tetapi tidak bisa berbicara lewat kamera.",
+      },
+      {
+        question: "Bisakah suara di CCTV dimatikan?",
+        answer: "Bisa. Matikan audio per kanal di pengaturan DVR kalau titik itu tidak membutuhkannya.",
+      },
+    ],
+    sources: [
+      {
+        label: "Hukumonline: perbedaan menyadap dan merekam (2017)",
+        href: "https://www.hukumonline.com/klinik/a/perbedaan-menyadap-dan-merekam-lt566f607210efa",
+      },
+      {
+        label: "Hukumonline: merekam peristiwa secara sembunyi-sembunyi (2018)",
+        href: "https://www.hukumonline.com/klinik/a/bolehkah-merekam-suatu-peristiwa-secara-sembunyi-sembunyi-lt5496be4d1947b/",
+      },
+    ],
+    relatedSlugs: [
+      "aturan-pasang-cctv",
+      "cara-melihat-cctv-dari-hp",
+      "cctv-wifi-vs-kabel",
+    ],
+  },
+  {
+    slug: "kabel-cctv-rapi",
+    title: "Kabel CCTV Rapi: Jalur, Pelindung, dan Label",
+    summary: "Kabel CCTV rapi dimulai dari jalur yang direncanakan, bukan dari lakban. Simak pilihan jalur di plafon dan dinding, pelindung kabel, dan cara melabelinya.",
+    category: "Persiapan pasang",
+    status: "published",
+    keyword: "kabel cctv rapi",
+    breadcrumbLabel: "Kabel rapi",
+    date: "2026-12-31",
+    image: {
+      src: "/images/ilustrasi-menarik-kabel-lewat-lubang-plafon.webp",
+      alt: "Ilustrasi tangan menarik kabel hitam lewat lubang akses di plafon",
+      width: 800,
+      height: 568,
+      caption: "Ilustrasi penarikan kabel lewat plafon, jalur yang paling tidak terlihat.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Rapi itu soal jalur",
+        paragraphs: [
+          "Kabel CCTV rapi kalau jalurnya lurus, terlindung, dan masih bisa dibuka saat ada kerusakan. Ketiganya diputuskan sebelum kabel ditarik. Setelah terpasang, yang bisa dilakukan hanya menutupinya.",
+          "Kerapian juga memengaruhi umur. Kabel yang menggantung akan tertarik, terinjak, atau digigit tikus lebih dulu daripada kabel di dalam pelindung.",
+        ],
+      },
+      {
+        id: "jalur",
+        title: "Pilih jalurnya dulu",
+        paragraphs: [
+          "Plafon adalah pilihan pertama kalau bisa dimasuki. Kabel tidak terlihat dari bawah, dan jaraknya ke setiap ruangan pendek. Buat satu jalur utama ke arah DVR, lalu cabangkan ke setiap kamera.",
+          "Kalau plafonnya cor atau tidak bisa dibuka, ikuti garis yang sudah ada: sudut dinding, tepi kusen, atau bagian atas lis. Mata jarang memperhatikan garis yang sejajar dengan bangunan.",
+          "Hindari memotong dinding secara diagonal. Jalurnya memang lebih pendek, tetapi terlihat jelas dan berbahaya saat orang lain mengebor di kemudian hari.",
+        ],
+      },
+      {
+        id: "pelindung",
+        title: "Pelindung untuk dalam dan luar rumah",
+        paragraphs: [
+          "Di dalam rumah, pakai kanal kabel plastik yang bisa dicat sewarna dinding. Tutupnya mudah dilepas kalau kabel perlu diganti.",
+          "Di luar rumah, masukkan kabel ke pipa. Sinar matahari membuat kulit kabel getas, dan air masuk lewat retakannya. Beri lengkungan ke bawah sebelum kabel masuk ke dinding, supaya air menetes di situ dan tidak mengalir ke dalam.",
+          "Sambungan konektor di luar perlu kotak kedap air. Membalutnya dengan isolasi saja jarang bertahan melewati satu musim hujan.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-indoor-dan-outdoor/",
+            label: "Kamera dan perlindungan di luar ruangan",
+          },
+        ],
+      },
+      {
+        id: "listrik",
+        title: "Jaga jarak dari kabel listrik",
+        paragraphs: [
+          "Jangan memasukkan kabel kamera ke pipa yang sama dengan kabel listrik rumah. Selain berisiko, gangguannya bisa muncul sebagai garis di gambar. Kalau harus bersilangan, buat persilangan tegak lurus.",
+          "Sebelum mengebor, cari tahu jalur listrik dan pipa air di dinding itu. Biasanya jalurnya naik atau turun lurus dari sakelar dan stopkontak.",
+        ],
+      },
+      {
+        id: "dvr",
+        title: "Titik yang paling cepat berantakan",
+        paragraphs: [
+          "Semua kabel berakhir di DVR, jadi bagian ini yang paling cepat kusut. Sisakan sedikit kelebihan panjang, gulung longgar, lalu ikat dengan perekat kain yang bisa dibuka lagi. Ikatan plastik yang terlalu kencang bisa menekan kabel.",
+          "Pisahkan adaptor dari tumpukan kabel supaya panasnya keluar. Jangan menumpuk kabel di atas DVR, karena lubang anginnya tertutup.",
+        ],
+        image: {
+          src: "/images/ilustrasi-kabel-berantakan-di-atas-meja.webp",
+          alt: "Ilustrasi kabel putih, biru, dan hitam yang kusut di atas meja kerja",
+          width: 800,
+          height: 635,
+          caption: "Ilustrasi: tanpa label dan ikatan, mencari satu kabel yang bermasalah bisa memakan waktu lama.",
+        },
+        links: [
+          {
+            href: "/blog/tempat-dvr-cctv/",
+            label: "Memilih tempat DVR",
+          },
+        ],
+      },
+      {
+        id: "label",
+        title: "Beri label sebelum lupa",
+        paragraphs: [
+          "Tempel label di kedua ujung setiap kabel: pagar, carport, dapur, tangga. Tulis nama tempat, bukan nomor. Nomor kanal bisa berubah, sedangkan letak kameranya jarang pindah.",
+          "Foto jalur kabel sebelum plafon atau kanalnya ditutup. Simpan fotonya bersama nota pemasangan. Foto itu akan berguna saat Anda merenovasi rumah atau meminta orang lain memperbaiki satu kamera.",
+        ],
+      },
+      {
+        id: "biaya",
+        title: "Pengaruhnya ke panjang kabel",
+        paragraphs: [
+          "Jalur yang rapi hampir selalu lebih panjang daripada garis lurus. Hitung mengikuti sudut ruangan, lalu tambahkan sedikit untuk naik ke plafon dan turun ke DVR.",
+          "Bandingkan hasilnya dengan jatah kabel di paket. Kalau lebih, Anda bisa memindahkan DVR ke tempat yang lebih tengah sebelum memutuskan menambah kabel.",
+        ],
+        links: [
+          {
+            href: "/harga-pasang-cctv/",
+            label: "Harga dan jatah kabel",
+          },
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei jalur kabel",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan cukup dikerjakan sendiri",
+        paragraphs: [
+          "Merapikan kabel di sekitar DVR, memasang kanal plastik, dan memberi label bisa Anda kerjakan sendiri. Cabut adaptornya dulu, dan foto susunan awalnya supaya mudah dikembalikan.",
+          "Kalau kabel harus ditarik ulang di plafon atau kamera ikut bergeser, serahkan ke teknisi. Rumah yang hanya memakai satu kamera WiFi tidak membutuhkan semua ini. Sembunyikan satu kabel dayanya di belakang perabot, dan selesai.",
+        ],
+        links: [
+          {
+            href: "/pindah-lokasi-cctv/",
+            label: "Memindahkan kamera dan kabelnya",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Bagaimana supaya kabel CCTV tidak terlihat?",
+        answer: "Lewatkan di atas plafon, atau pakai kanal plastik yang dicat sewarna dinding dan dipasang mengikuti sudut ruangan.",
+      },
+      {
+        question: "Bolehkah kabel CCTV ditanam di dinding?",
+        answer: "Boleh kalau memakai pipa, supaya kabel bisa ditarik keluar saat rusak. Kabel yang ditanam langsung sulit diganti.",
+      },
+      {
+        question: "Apakah kabel CCTV perlu pipa di luar rumah?",
+        answer: "Sebaiknya ya. Pipa melindungi kabel dari matahari, air, dan tikus.",
+      },
+    ],
+    sources: [
+      {
+        label: "eufy: panduan kabel kamera keamanan (bahasa Inggris)",
+        href: "https://eufy.com/blogs/security-camera/security-camera-wiring",
+      },
+      {
+        label: "Reolink: menarik kabel kamera di dalam dan luar rumah (bahasa Inggris)",
+        href: "https://reolink.com/blog/how-to-run-security-camera-wires/",
+      },
+    ],
+    relatedSlugs: [
+      "kabel-cctv-coaxial-vs-utp",
+      "persiapan-sebelum-pasang-cctv",
+      "tempat-dvr-cctv",
+    ],
+  },
+  {
     slug: "jenis-kamera-cctv",
     title: "Jenis Kamera CCTV dan Kegunaannya",
     summary: "Jenis kamera CCTV yang umum: dome, bullet, turret, dan PTZ. Bedanya ada di bentuk, arah pandang, dan perawatan. Simak mana yang cocok untuk tiap titik.",
@@ -114,6 +859,10 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Paket di situs ini memakai kamera analog dengan kabel coaxial dan DVR. Kamera untuk dalam atau luar ruangan ditentukan bersama Anda, mengikuti titik pemasangannya.",
         ],
         links: [
+          {
+            href: "/blog/cctv-analog-dan-ip/",
+            label: "Beda CCTV analog dan IP",
+          },
           {
             href: "/blog/cctv-wifi-vs-kabel/",
             label: "Beda CCTV WiFi dan kabel",
@@ -980,6 +1729,10 @@ export const ARTICLES: readonly BlogArticle[] = [
         ],
         links: [
           {
+            href: "/blog/cctv-merekam-suara/",
+            label: "Kalau CCTV merekam suara",
+          },
+          {
             href: "/blog/cara-menyalin-rekaman-cctv/",
             label: "Menyalin rekaman untuk bukti",
           },
@@ -1259,6 +2012,10 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Ganti kata sandi kalau pernah dibagikan. Kalau aplikasi atau DVR menawarkan pembaruan resmi, lakukan saat Anda punya waktu untuk mengecek hasilnya, jangan menjelang bepergian.",
         ],
         links: [
+          {
+            href: "/blog/cctv-diretas/",
+            label: "Tanda CCTV diretas",
+          },
           {
             href: "/blog/cara-melihat-cctv-dari-hp/",
             label: "Mengatur akses di HP",
@@ -1804,6 +2561,12 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Pilih kamera, lalu cari menu putar ulang atau playback. Pilih tanggalnya dan geser garis waktu ke jam yang dicari. Rekaman ini diambil dari hard disk DVR, jadi DVR harus menyala dan tersambung.",
           "Untuk menyimpan bukti, jangan hanya merekam layar HP. Unduh potongannya dari aplikasi, atau salin langsung dari DVR ke flashdisk supaya kualitasnya tidak turun. Lakukan secepatnya, sebab rekaman lama akan tertimpa ketika hard disk penuh.",
         ],
+        links: [
+          {
+            href: "/blog/deteksi-gerak-cctv/",
+            label: "Mengatur deteksi gerak CCTV",
+          },
+        ],
       },
       {
         id: "keluarga",
@@ -1840,6 +2603,10 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Di paket kami, setting ke HP sudah termasuk dan teknisi mengajarkan cara membuka rekaman. Jadi langkah di halaman ini berguna terutama kalau Anda mengganti HP, mengganti router, atau memasang CCTV sendiri.",
         ],
         links: [
+          {
+            href: "/blog/cctv-diretas/",
+            label: "Mencegah CCTV diretas",
+          },
           {
             href: "/paket-cctv/",
             label: "Isi paket CCTV kami",
@@ -2071,6 +2838,10 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Cek juga apakah stopkontaknya ikut mati saat sakelar tertentu dimatikan. Hal ini sering terjadi di toko yang mematikan semua listrik ketika tutup.",
         ],
         links: [
+          {
+            href: "/blog/kabel-cctv-rapi/",
+            label: "Merencanakan jalur kabel",
+          },
           {
             href: "/blog/tempat-dvr-cctv/",
             label: "Tempat menyimpan DVR",
@@ -2620,6 +3391,12 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Gambar bergaris atau berbayang sering berasal dari sambungan, bukan dari kamera. Konektor yang longgar, sambungan di tengah jalur, dan kabel yang menempel ke kabel listrik rumah adalah tiga hal yang mudah diperiksa lebih dulu.",
           "Di luar ruangan, bagian yang paling rawan adalah sambungannya. Konektor kamera sebaiknya masuk ke dalam kotak tertutup, tidak dibiarkan menggantung. Kabel yang terpapar matahari terus-menerus juga lebih cepat getas.",
         ],
+        links: [
+          {
+            href: "/blog/kabel-cctv-rapi/",
+            label: "Membuat kabel CCTV rapi",
+          },
+        ],
         image: {
           src: "/images/kamera-outdoor-dan-kabel-di-dinding-luar.webp",
           alt: "Kamera CCTV outdoor di dinding luar bangunan dengan kabel menggantung ke arah atap",
@@ -3027,6 +3804,12 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Mulailah dengan mencatat nomor model perekam dan kamera yang ingin dipertahankan. Nomor model bisa terlihat di label perangkat, kotak, atau nota lama. Nama merek saja tidak cukup karena dua perekam dari merek yang sama belum tentu menerima jenis kamera yang sama. Bila label kamera sulit dijangkau, jangan melepas kamera hanya untuk melihatnya. Gunakan catatan pembelian atau minta bantuan untuk memeriksa saat survei.",
           "Lihat sambungan video di bagian belakang perekam tanpa mencabut kabel yang sedang dipakai. Deretan soket bulat untuk konektor BNC adalah petunjuk adanya masukan video analog. Kabel Ethernet dengan konektor jaringan adalah petunjuk adanya sambungan jaringan, tetapi bukan bukti bahwa setiap port bisa dipakai langsung oleh kamera. Foto panel belakang dan label model akan lebih berguna saat bertanya daripada sekadar foto tampilan monitor.",
           "Buat catatan per titik: kamera mana yang masih berfungsi, jalurnya menuju mana, dan titik mana yang ingin ditambah. Pisahkan kamera yang ingin tetap dipakai dari kamera yang memang akan diganti. Dengan begitu, Anda bisa menanyakan kecocokan perangkat untuk kebutuhan yang jelas, bukan membeli perekam berdasarkan jumlah lubang di bagian belakangnya.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-analog-dan-ip/",
+            label: "Beda CCTV analog dan IP camera",
+          },
         ],
         image: {
           src: "/images/kamera-dome-di-bawah-balok.webp",

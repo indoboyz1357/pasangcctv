@@ -276,6 +276,14 @@ Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan ba
 | /jasa-service-cctv/, artikel gambar buram | langkah memeriksa CCTV no video | /blog/cctv-no-video/ |
 | artikel persiapan, artikel UPS | Tempat menyimpan DVR | /blog/tempat-dvr-cctv/ |
 | artikel cara merawat | Menghitung UPS untuk CCTV | /blog/ups-untuk-cctv/ |
+| artikel perbedaan-dvr-dan-nvr | Beda CCTV analog dan IP camera | /blog/cctv-analog-dan-ip/ |
+| artikel jenis-kamera-cctv | Beda CCTV analog dan IP | /blog/cctv-analog-dan-ip/ |
+| artikel cara-melihat-cctv-dari-hp | Mencegah CCTV diretas | /blog/cctv-diretas/ |
+| artikel cara-merawat-cctv | Tanda CCTV diretas | /blog/cctv-diretas/ |
+| artikel cara-melihat-cctv-dari-hp | Mengatur deteksi gerak CCTV | /blog/deteksi-gerak-cctv/ |
+| artikel aturan-pasang-cctv | Kalau CCTV merekam suara | /blog/cctv-merekam-suara/ |
+| artikel kabel-cctv-coaxial-vs-utp | Membuat kabel CCTV rapi | /blog/kabel-cctv-rapi/ |
+| artikel persiapan-sebelum-pasang-cctv | Merencanakan jalur kabel | /blog/kabel-cctv-rapi/ |
 | artikel terkait | (judul artikel) | /blog/tinggi-pemasangan-cctv/, /blog/cara-menyalin-rekaman-cctv/ |
 
 ## Ciledug dan layanan (2026-12-30)

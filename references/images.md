@@ -401,3 +401,18 @@ Rekaman lingkungan RW berasal dari foto berbingkai lama: bingkainya dipotong, pa
 | `kamera-bullet-dengan-braket-dinding.webp` | `hiview (1).webp` | /blog/jenis-kamera-cctv/ |
 | `switch-jaringan-kamera-dengan-lampu-menyala.webp` | `CCTVGO-Foto-15.webp` | /blog/ups-untuk-cctv/ |
 | `rekaman-cctv-ruangan-dengan-lemari-tv.webp` | `31-pasang-cctv-indoor-ruangan-hasil-jernih.webp` | /blog/tempat-dvr-cctv/ |
+
+## Lima artikel: analog dan IP, diretas, deteksi gerak, suara, kabel rapi (2026-12-31)
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `monitor-cctv-empat-kamera-sinyal-analog-hd.webp` | `CCTVGO-Foto-23.webp` | /blog/cctv-analog-dan-ip/ |
+| `ilustrasi-kabel-jaringan-biru-di-perekam-nvr.webp` | `Whisk_9592fce422452c3b7c749e4f7961e8cadr.webp` | /blog/cctv-analog-dan-ip/ |
+| `ilustrasi-menyiapkan-kamera-wifi-baru.webp` | `Whisk_3cf970cf278f9d09c4f403aa817f615adr.webp` | /blog/cctv-diretas/ |
+| `ilustrasi-memeriksa-kamera-pagar-dari-hp.webp` | `Whisk_55fa3d1e9479e2d9c7947399f628d962dr.webp` | /blog/cctv-diretas/ |
+| `rekaman-cctv-gerbang-parkir-siang-hari.webp` | `WhatsApp Image 2026-10-15 at 13.37.37.webp` | /blog/deteksi-gerak-cctv/ |
+| `rekaman-cctv-tembok-bata-yang-dibangun-malam-hari.webp` | `WhatsApp Image 2026-10-15 at 13.12.15.webp` | /blog/deteksi-gerak-cctv/ |
+| `rekaman-cctv-meja-penerima-tamu-malam-hari.webp` | `11-cctv-malam-hari-jernih-jasa-pasang-cctv.webp` | /blog/cctv-merekam-suara/ |
+| `rekaman-cctv-ruangan-dengan-dinding-kaca.webp` | `37-pasang-cctv-area-samping-reception-malam.webp` | /blog/cctv-merekam-suara/ |
+| `ilustrasi-kabel-berantakan-di-atas-meja.webp` | `apa bedanya DVR dan NVR CCTV.webp` | /blog/kabel-cctv-rapi/ |
+| `ilustrasi-menarik-kabel-lewat-lubang-plafon.webp` | `Whisk_19473af7a900e72a3664e927f9573184dr.webp` | /blog/kabel-cctv-rapi/ |
