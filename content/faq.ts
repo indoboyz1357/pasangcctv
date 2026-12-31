@@ -23,7 +23,7 @@ export const HOME_FAQ: FaqItem[] = [
   {
     question: "Apakah harga sudah termasuk pemasangan?",
     answer:
-      "Ya. Paket kabel sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP. Kamera WiFi dan 4G dijual per kamera, sudah termasuk kartu memori 64 GB dan pemasangan.",
+      "Ya. Paket kabel sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP. Kamera WiFi dan 4G dijual per kamera, sudah termasuk kartu memori 64 GB, pemasangan, dan setting ke HP.",
   },
   {
     question: "Apakah survei lokasi gratis?",
@@ -79,7 +79,7 @@ export const PACKAGE_FAQ: FaqItem[] = [
   {
     question: "Bagaimana cara pembayaran?",
     answer:
-      "Untuk paket 2 sampai 8 kamera, pembayaran dilakukan setelah pemasangan selesai. Untuk paket 9 sampai 16 kamera, uang muka 50 persen, sisanya dibayar setelah pemasangan. Berlaku untuk semua paket.",
+      "Untuk paket 2 sampai 8 kamera, pembayaran dilakukan setelah pemasangan selesai. Untuk paket 9 sampai 16 kamera, uang muka 50 persen, sisanya dibayar setelah pemasangan. Aturan yang sama berlaku untuk kamera WiFi dan 4G: sampai 8 kamera dibayar setelah terpasang, di atas itu uang muka 50 persen.",
   },
   {
     question: "Berapa jumlah kamera yang tepat untuk ruko atau kantor?",

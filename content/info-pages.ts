@@ -922,7 +922,7 @@ export const CARA_PESAN: AreaCity = {
   faq: [
     {
       question: "Apakah harus membayar uang muka?",
-      answer: "Tidak untuk paket 2 sampai 8 kamera. Paket 9 sampai 16 kamera memakai uang muka 50 persen.",
+      answer: "Tidak untuk pemesanan sampai 8 kamera, termasuk kamera WiFi dan 4G. Paket 9 sampai 16 kamera memakai uang muka 50 persen.",
     },
     {
       question: "Apakah wajib memesan setelah survei?",
@@ -978,7 +978,7 @@ export const FAQ: AreaCity = {
           type: "h3",
           text: "Kapan membayarnya?",
         },
-        "Paket 2 sampai 8 kamera dibayar setelah terpasang. Paket 9 sampai 16 kamera memakai uang muka 50 persen.",
+        "Sampai 8 kamera dibayar setelah terpasang, baik paket kabel maupun kamera WiFi dan 4G. Di atas 8 kamera, ada uang muka 50 persen.",
         {
           type: "h3",
           text: "Adakah biaya kabel tambahan?",

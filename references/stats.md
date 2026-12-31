@@ -60,7 +60,8 @@ Harga per kamera, sudah termasuk pemasangan, kartu memori 64 GB, kabel listrik 5
 - Harga EZVIZ di atas untuk 2MP. Resolusi lain menyusul, jangan ditulis.
 - Kabel LAN Rp9.000 per meter, sudah termasuk ongkos tarik. Hanya untuk EZVIZ kalau sinyal WiFi tidak sampai. Tidak berlaku untuk Jaify.
 - Satu kamera tidak perlu survei. Garansi unit 1 tahun, garansi pemasangan 3 bulan.
-- Cara bayar untuk kamera satuan belum diberikan pemilik: jangan ditulis.
+- Satu kamera dibayar setelah terpasang, dan harga sudah termasuk setting ke HP (pemilik 2026-12-31). Sampai 8 kamera dibayar setelah terpasang, di atas 8 kamera uang muka 50 persen di awal, termasuk kamera WiFi dan 4G.
+- Beberapa kamera Jaify bisa dilihat dari satu akun (pemilik 2026-12-31).
 - Kuota internet Jaify ditanggung oleh Jaify. Tulis sebagai pernyataan Jaify, bukan janji PasangCCTV. SIM bawaan harus tetap terpasang agar garansi tidak terpengaruh.
 - Spesifikasi dari pabrik: M3-3G 3MP, baterai 1800 mAh sekitar 2 jam, malam 10 m (jaify.co.id/product_info/id-24.html). S2-3G 3MP, IP66, malam 30 m (id-10). S2-4GS 4MP, baterai 10.400 mAh, panel 7 W, IP66, malam 30 m (id-12). C6N 1080p, WiFi 2,4 GHz, malam 10 m, bicara dua arah (ezviz.com/product/c6n/9046). H8C: berputar, sirene dan lampu, WiFi 2,4 GHz.
 

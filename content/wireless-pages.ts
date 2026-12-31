@@ -65,6 +65,7 @@ export const PAKET_WIFI: AreaCity = {
             "Kartu memori 64 GB.",
             "Kabel listrik 5 meter, steker, dan terminal.",
             "Jasa pemasangan.",
+            "Setting ke HP, sampai gambarnya bisa Anda buka sendiri.",
           ],
         },
         "Garansi unitnya 1 tahun, dan garansi pemasangan dari kami 3 bulan. Resolusi selain 2MP belum kami masukkan ke daftar harga.",
@@ -117,7 +118,7 @@ export const PAKET_WIFI: AreaCity = {
       title: "Cara memesan satu kamera",
       blocks: [
         "Pemasangan satu kamera tidak memerlukan survei. Kirim foto titik kamera, foto stopkontak terdekat, dan alamat Anda lewat WhatsApp. Dari sana kami bisa melihat apakah kabel 5 meter cukup.",
-        "Sebutkan juga letak router dan hasil tes video tadi. Kalau perlu kabel LAN, perkirakan panjang jalurnya, bukan jarak garis lurusnya.",
+        "Sebutkan juga letak router dan hasil tes video tadi. Kalau perlu kabel LAN, perkirakan panjang jalurnya, bukan jarak garis lurusnya. Pembayaran dilakukan setelah kamera terpasang.",
       ],
     },
     {
@@ -273,7 +274,7 @@ export const CCTV_4G: AreaCity = {
             "Kartu Telkomsel bawaan.",
             "Kartu memori 64 GB.",
             "Kabel listrik 5 meter, steker, dan terminal untuk tipe yang memakai listrik.",
-            "Jasa instalasi.",
+            "Jasa instalasi dan setting ke HP.",
           ],
         },
         "Tidak ada tarikan kabel LAN, karena gambarnya dikirim lewat jaringan seluler. Garansi unitnya 1 tahun dan garansi pemasangan 3 bulan.",
@@ -293,7 +294,7 @@ export const CCTV_4G: AreaCity = {
       title: "Memesan satu kamera",
       blocks: [
         "Satu kamera tidak perlu survei. Kirim foto titiknya, jarak ke stopkontak, dan tangkapan layar sinyal Telkomsel di lokasi. Kami akan bilang kalau titiknya berisiko.",
-        "Setelah terpasang, buka kamera dari HP yang memakai jaringan berbeda. Putar juga rekaman beberapa menit sebelumnya untuk memastikan kartu memorinya bekerja.",
+        "Setelah terpasang, buka kamera dari HP yang memakai jaringan berbeda. Putar juga rekaman beberapa menit sebelumnya untuk memastikan kartu memorinya bekerja. Pembayaran dilakukan setelah itu.",
       ],
     },
     {
@@ -460,7 +461,7 @@ export const BANYAK_OUTLET: AreaCity = {
       id: "garansi",
       title: "Garansi dan pemasangan",
       blocks: [
-        "Garansi unit Jaify dan EZVIZ 1 tahun, dan garansi pemasangan 3 bulan. Harga sudah termasuk kartu memori 64 GB dan jasa pasang.",
+        "Garansi unit Jaify dan EZVIZ 1 tahun, dan garansi pemasangan 3 bulan. Harga sudah termasuk kartu memori 64 GB, jasa pasang, dan setting ke HP. Pemesanan sampai 8 kamera dibayar setelah terpasang. Di atas 8 kamera, ada uang muka 50 persen di awal dan sisanya setelah pemasangan.",
         "Kirim daftar alamat outlet beserta foto titiknya. Untuk satu kamera per outlet, survei tidak diperlukan. Wilayah pemasangannya Jabodetabek, dan daftarnya ada di [[/area/|area layanan]].",
       ],
     },
@@ -621,7 +622,7 @@ export const TENAGA_SURYA: AreaCity = {
       id: "pesan",
       title: "Memesan dan garansi",
       blocks: [
-        "Satu kamera tidak memerlukan survei. Kirim titik peta, foto sekeliling pada siang hari, dan tangkapan layar sinyal Telkomsel. Sebutkan juga apakah sudah ada tiang atau dinding untuk memasangnya.",
+        "Satu kamera tidak memerlukan survei. Kirim titik peta, foto sekeliling pada siang hari, dan tangkapan layar sinyal Telkomsel. Sebutkan juga apakah sudah ada tiang atau dinding untuk memasangnya. Pembayaran dilakukan setelah kamera terpasang dan bisa dibuka dari HP Anda.",
         "Garansi unit 1 tahun dan garansi pemasangan 3 bulan. Kalau lokasi Anda sebenarnya punya listrik, [[/cctv-4g-tanpa-wifi/|Jaify S2-3G]] lebih murah dan tidak bergantung pada cuaca.",
       ],
     },

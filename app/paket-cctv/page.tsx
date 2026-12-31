@@ -299,8 +299,8 @@ export default function PaketCCTV() {
           <h2 className="text-2xl font-extrabold text-white mb-4">Kamera satuan tanpa DVR</h2>
           <p className="mb-6 text-text-secondary leading-relaxed">
             Untuk satu atau dua titik, Anda tidak harus membeli paket dengan DVR.
-            Harga di bawah berlaku per kamera, sudah termasuk pemasangan dan kartu
-            memori 64 GB.
+            Harga di bawah berlaku per kamera, sudah termasuk pemasangan, setting
+            ke HP, dan kartu memori 64 GB. Sampai 8 kamera dibayar setelah terpasang, di atas itu ada uang muka 50 persen.
           </p>
           <WirelessTable caption="Harga kamera WiFi dan 4G terpasang per kamera" />
           <p className="mt-6 text-text-secondary leading-relaxed">
