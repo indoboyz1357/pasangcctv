@@ -35,6 +35,190 @@ export type BlogArticle = DraftArticle | PublishedArticle;
 // Materi yang belum siap dibaca publik tidak disimpan di rute draf ini.
 export const ARTICLES: readonly BlogArticle[] = [
   {
+    slug: "posisi-pemasangan-cctv-rumah",
+    title: "Posisi Pemasangan CCTV Rumah yang Didahulukan",
+    summary: "Posisi pemasangan CCTV rumah yang didahulukan: pagar, carport, pintu depan, dan pintu belakang. Simak arah tiap kamera dan urutan jika dana terbatas.",
+    category: "Persiapan pasang",
+    status: "published",
+    keyword: "posisi pemasangan cctv rumah",
+    breadcrumbLabel: "Posisi CCTV rumah",
+    date: "2026-12-31",
+    image: {
+      src: "/images/monitor-cctv-tangga-lorong-dan-ruang-kosong-rumah.webp",
+      alt: "Monitor CCTV dua belas gambar berisi tangga, lorong, dan ruangan kosong sebuah bangunan",
+      width: 960,
+      height: 401,
+      caption: "Bangunan kosong memudahkan Anda menilai sudut setiap kamera sebelum perabot masuk. Contoh dari pekerjaan kami.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Jawaban singkat",
+        paragraphs: [
+          "Posisi pemasangan CCTV rumah dimulai dari jalur masuk: pagar atau carport, pintu depan, lalu pintu belakang. Setelah itu baru tangga dan ruang keluarga.",
+          "Pasang kamera di tempat yang pasti dilewati orang, bukan di tempat yang pemandangannya paling luas. Orang yang masuk lewat jendela kamar pun akhirnya melewati lorong atau tangga.",
+        ],
+      },
+      {
+        id: "pagar",
+        title: "Pagar dan carport",
+        paragraphs: [
+          "Letakkan kamera di sudut teras atau kanopi, menghadap ke pagar secara menyerong. Dari samping, Anda melihat orang yang berdiri di pagar sekaligus kendaraan di carport. Dari arah lurus, mobil yang parkir sering menutupi orang di belakangnya.",
+          "Coba dengan mobil dan motor terparkir seperti malam hari. Pastikan pintu mobil yang terbuka tidak menutupi seluruh gambar.",
+        ],
+        image: {
+          src: "/images/sudut-kamera-teras-dan-pagar-rumah.webp",
+          alt: "Sudut pandang kamera ke arah teras dan pagar rumah",
+          width: 960,
+          height: 540,
+          caption: "Teras dan pagar masuk dalam satu gambar kalau kameranya dipasang menyerong. Contoh dari pekerjaan kami.",
+        },
+        links: [
+          {
+            href: "/pasang-cctv-rumah/",
+            label: "Pasang CCTV rumah",
+          },
+        ],
+      },
+      {
+        id: "pintu-depan",
+        title: "Pintu depan",
+        paragraphs: [
+          "Tugas kamera ini adalah mengenali wajah. Jaraknya beberapa meter saja dari pintu, dengan arah sedikit menunduk. Kalau terlalu tinggi dan tegak, yang terekam hanya rambut dan topi.",
+          "Hindari menghadap langsung ke jalan yang terang pada siang hari, karena orang di depan pintu akan tampak gelap. Geser ke samping pintu supaya cahaya datang dari sisi.",
+        ],
+        links: [
+          {
+            href: "/blog/tinggi-pemasangan-cctv/",
+            label: "Tinggi pemasangan CCTV",
+          },
+        ],
+      },
+      {
+        id: "belakang",
+        title: "Pintu belakang, dapur, dan sisi rumah",
+        paragraphs: [
+          "Bagian ini paling sering dilupakan karena tidak terlihat dari depan. Kalau rumah Anda punya pintu dapur, tempat jemuran, atau lorong samping, satu kamera di sana lebih berguna daripada kamera kedua di teras.",
+          "Hindari titik tepat di atas kompor. Uap dan minyak membuat lensa cepat kotor. Pilih sudut yang melihat pintunya dari jarak beberapa langkah.",
+        ],
+        image: {
+          src: "/images/sudut-kamera-teras-dan-halaman-belakang-rumah.webp",
+          alt: "Sudut pandang kamera ke arah teras dan halaman belakang rumah",
+          width: 1160,
+          height: 304,
+          caption: "Halaman belakang adalah jalur masuk yang jarang diperhatikan. Contoh dari pekerjaan kami.",
+        },
+      },
+      {
+        id: "dalam",
+        title: "Tangga, lorong, dan ruang keluarga",
+        paragraphs: [
+          "Satu kamera di kaki tangga merekam semua orang yang naik. Itu lebih hemat daripada satu kamera di setiap kamar. Untuk rumah satu lantai, gantinya adalah lorong menuju kamar.",
+          "Kalau ruang keluarga direkam, beri tahu semua penghuni dan pekerja rumah tangga. Arahkan ke pintu dan jalan lewat, bukan ke sofa tempat orang beristirahat.",
+        ],
+      },
+      {
+        id: "jangan",
+        title: "Tempat yang sebaiknya dihindari",
+        paragraphs: [
+          "Kamar mandi dan kamar tidur tidak boleh direkam. Begitu juga kamar pekerja rumah tangga. Kamera di luar jangan diarahkan ke jendela tetangga.",
+          "Hindari juga memasang kamera di balik kaca. Pada malam hari, cahaya lampunya memantul dan gambar menjadi putih. Titik di bawah talang bocor atau di dekat daun yang bergerak juga menyusahkan.",
+        ],
+        links: [
+          {
+            href: "/blog/aturan-pasang-cctv/",
+            label: "Aturan pasang CCTV",
+          },
+        ],
+      },
+      {
+        id: "urutan",
+        title: "Urutan kalau anggarannya terbatas",
+        paragraphs: [
+          "Dua kamera: pagar beserta carport, dan pintu belakang. Empat kamera: tambahkan pintu depan serta tangga atau lorong. Kamera berikutnya mengikuti bentuk rumah, misalnya sisi samping dan balkon.",
+          "Pilih DVR dengan sisa kanal kalau Anda berencana menambah kamera. Kabelnya bisa ditarik bertahap, tetapi letak DVR sebaiknya sudah tetap sejak awal.",
+        ],
+        links: [
+          {
+            href: "/blog/berapa-kamera-cctv-untuk-rumah/",
+            label: "Berapa kamera CCTV untuk rumah",
+          },
+          {
+            href: "/harga-pasang-cctv/",
+            label: "Harga per jumlah kamera",
+          },
+        ],
+      },
+      {
+        id: "sudut",
+        title: "Rumah di sudut dan rumah yang menempel",
+        paragraphs: [
+          "Rumah sudut punya dua sisi yang menghadap jalan. Satu kamera di sudut bangunan jarang cukup untuk keduanya, jadi periksa sisi yang lebih gelap lebih dulu.",
+          "Rumah deret yang menempel di kiri dan kanan justru lebih sederhana. Perhatian utamanya ada di depan, belakang, dan jalur dari atap tetangga ke balkon.",
+        ],
+      },
+      {
+        id: "uji",
+        title: "Uji sebelum dibor",
+        paragraphs: [
+          "Minta seseorang berdiri di titik kamera sambil memegang HP dengan kamera menyala. Anda berjalan dari pagar ke pintu, lalu lihat di bagian mana Anda hilang dari gambar.",
+          "Ulangi setelah gelap dengan lampu rumah seperti biasa. Kalau ada bagian yang gelap, menambah lampu sering lebih murah daripada memindahkan kamera.",
+        ],
+        image: {
+          src: "/images/rekaman-cctv-teras-dan-motor-di-depan-rumah.webp",
+          alt: "Rekaman CCTV teras dengan motor terparkir di depan rumah",
+          width: 800,
+          height: 580,
+          caption: "Periksa apakah motor dan orang di sampingnya sama-sama terlihat. Contoh dari pekerjaan kami.",
+        },
+        links: [
+          {
+            href: "/checklist-survei-cctv/",
+            label: "Checklist survei CCTV",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan Anda tidak perlu jasa pasang",
+        paragraphs: [
+          "Kalau yang ingin dilihat hanya ruang tamu atau anak yang sedang bermain, satu kamera WiFi di rak sudah cukup. Titik kamera baru perlu dihitung ketika ada beberapa jalur masuk dan kabel yang harus ditarik ke satu DVR.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Di mana posisi terbaik kamera pertama?",
+        answer: "Di jalur yang paling sering dipakai untuk masuk. Di kebanyakan rumah, itu pagar atau carport.",
+      },
+      {
+        question: "Apakah CCTV boleh menghadap jalan?",
+        answer: "Usahakan bagian depan rumah Anda yang mengisi sebagian besar gambar. Hindari jendela dan halaman tetangga.",
+      },
+      {
+        question: "Apakah kamera perlu terlihat orang?",
+        answer: "Kamera yang terlihat memberi tahu bahwa area itu direkam. Yang perlu disembunyikan adalah DVR dan kabelnya.",
+      },
+    ],
+    sources: [
+      {
+        label: "SafeWise: tempat memasang kamera rumah (bahasa Inggris)",
+        href: "https://www.safewise.com/home-security-systems/learn/where-install-cameras/",
+      },
+      {
+        label: "Reolink: posisi kamera keamanan rumah (bahasa Inggris)",
+        href: "https://reolink.com/blog/where-to-place-home-security-cameras/",
+      },
+    ],
+    relatedSlugs: [
+      "tinggi-pemasangan-cctv",
+      "berapa-kamera-cctv-untuk-rumah",
+      "tempat-dvr-cctv",
+    ],
+  },
+  {
     slug: "hilook-vs-hikvision",
     title: "HiLook vs Hikvision: Pilih yang Mana?",
     summary: "HiLook vs Hikvision untuk rumah dan usaha: HiLook adalah merek di bawah Hikvision dengan harga lebih rendah. Simak beda sasaran, garansi, dan pilihannya.",
@@ -2585,6 +2769,10 @@ export const ARTICLES: readonly BlogArticle[] = [
         ],
         links: [
           {
+            href: "/blog/posisi-pemasangan-cctv-rumah/",
+            label: "Posisi pemasangan CCTV rumah",
+          },
+          {
             href: "/blog/jarak-pandang-cctv/",
             label: "Jarak pandang CCTV",
           },
@@ -3430,6 +3618,10 @@ export const ARTICLES: readonly BlogArticle[] = [
           caption: "Tiga kamera di garasi, ruang tamu, dan teras. Kanal keempat masih kosong untuk ditambah nanti. Pelat dan orang diburamkan.",
         },
         links: [
+          {
+            href: "/blog/posisi-pemasangan-cctv-rumah/",
+            label: "Letak setiap kamera di rumah",
+          },
           {
             href: "/harga-pasang-cctv-4-kamera/",
             label: "Harga pasang CCTV 4 kamera",
@@ -4659,6 +4851,12 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Kamera inframerah menyalakan lampu yang hampir tidak terlihat mata, lalu merekam hitam putih. Kamera ColorVu merekam berwarna dengan lensa yang menangkap lebih banyak cahaya, dibantu lampu berwarna hangat saat sekitarnya gelap.",
           "Akibatnya terasa saat Anda mencari sesuatu di rekaman. Dari gambar hitam putih, Anda tahu ada orang memakai jaket. Dari gambar berwarna, Anda tahu jaketnya merah. Untuk menjelaskan kejadian ke tetangga atau petugas, warna sering lebih mudah dipakai.",
           "Ada juga kamera dengan lampu gabungan. Kamera jenis ini memakai inframerah dalam keadaan biasa, lalu menyalakan lampu putih dan merekam berwarna ketika ada kejadian. Tidak semua model punya fitur itu, jadi periksa lembar spesifikasinya.",
+        ],
+        links: [
+          {
+            href: "/cctv-colorvu/",
+            label: "CCTV ColorVu",
+          },
         ],
       },
       {

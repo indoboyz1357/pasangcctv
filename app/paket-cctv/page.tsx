@@ -273,6 +273,12 @@ export default function PaketCCTV() {
                 .
               </p>
               <p>
+                Lebih mudah mulai dari merek? Baca kelebihan dan batasnya di
+                halaman <Link href="/cctv-loewix/" className="text-accent hover:underline">CCTV Loewix</Link>, <Link href="/cctv-hilook/" className="text-accent hover:underline">CCTV HiLook</Link>, dan{" "}
+                <Link href="/cctv-hikvision/" className="text-accent hover:underline">CCTV Hikvision</Link>. Masa tanggungannya dijelaskan
+                di <Link href="/garansi-cctv/" className="text-accent hover:underline">garansi CCTV</Link>.
+              </p>
+              <p>
                 Kalau Anda belum yakin, ceritakan denah dan area yang ingin
                 dipantau kepada teknisi saat survei gratis dari{" "}
                 <Link href="/tentang/" className="text-accent hover:underline">

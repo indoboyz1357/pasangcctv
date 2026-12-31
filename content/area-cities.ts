@@ -18,9 +18,10 @@ export interface AreaCity {
     | "areaBogor" | "areaDepok" | "areaBekasi" | "areaTangerang" | "areaTangerangSelatan"
     | "pasangRestoran" | "pasangPerumahan" | "pasangKos" | "pasangSekolah"
     | "pasangPabrik" | "pasangHotel" | "pasangToko" | "pasangProyek" | "pasangParkiran" | "pasangSalon"
-    | "areaKabupatenTangerang" | "areaBsdSerpong" | "areaBintaro" | "areaPamulang" | "areaCiputat" | "pasangApartemen" | "pasangMasjid" | "upgradeCctv" | "settingHp" | "gantiHardDisk";
+    | "areaKabupatenTangerang" | "areaBsdSerpong" | "areaBintaro" | "areaPamulang" | "areaCiputat" | "pasangApartemen" | "pasangMasjid" | "upgradeCctv" | "settingHp" | "gantiHardDisk"
+    | "merekHikvision" | "merekHilook" | "merekLoewix" | "cctvColorvu" | "garansiCctv" | "caraPemesanan" | "faq" | "checklistSurvei" | "kebijakanPrivasi";
   // Hanya untuk halaman jenis tempat (content/place-pages.ts).
-  place?: { heading: string; service: string; whatsapp: string };
+  place?: { heading: string; service: string; whatsapp: string; info?: boolean };
   name: string;
   // Nama wilayah administratif untuk schema.
   areaServed: readonly string[];

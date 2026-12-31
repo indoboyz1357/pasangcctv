@@ -126,7 +126,7 @@ export default function SurveiLokasiGratis() {
                 <li>Letak router internet dan stopkontak yang bisa dipakai.</li>
                 <li>Kisaran anggaran, supaya saran jumlah kameranya masuk akal.</li>
               </ul>
-              <p>Kalau bangunannya sewa, tanyakan dulu ke pemilik apakah dinding boleh dibor. Kalau sudah ada CCTV lama, foto label perekam dan kameranya. Daftar lengkapnya ada di <Link href="/blog/persiapan-sebelum-pasang-cctv/" className={linkStyle}>persiapan sebelum pasang CCTV</Link>.</p>
+              <p>Kalau bangunannya sewa, tanyakan dulu ke pemilik apakah dinding boleh dibor. Kalau sudah ada CCTV lama, foto label perekam dan kameranya. Daftar lengkapnya ada di <Link href="/blog/persiapan-sebelum-pasang-cctv/" className={linkStyle}>persiapan sebelum pasang CCTV</Link>. Saat teknisi datang, buka <Link href={PAGES.checklistSurvei.path} className={linkStyle}>checklist survei CCTV</Link>.</p>
             </div>
           </section>
 
@@ -139,7 +139,7 @@ export default function SurveiLokasiGratis() {
                 <li>Anda menerima saran jumlah kamera, letaknya, dan perkiraan kabel.</li>
                 <li>Anda memilih paket, meminta perubahan, atau menundanya.</li>
               </ol>
-              <p>Sebelum survei, Anda bisa melihat <Link href={PAGES.hargaPasang.path} className={linkStyle}>harga pasang CCTV per jumlah kamera</Link> supaya punya gambaran anggaran. Paket 2 sampai 8 kamera dibayar setelah pemasangan. Mulai 9 kamera, ada uang muka 50 persen.</p>
+              <p>Sebelum survei, Anda bisa melihat <Link href={PAGES.hargaPasang.path} className={linkStyle}>harga pasang CCTV per jumlah kamera</Link> supaya punya gambaran anggaran. Paket 2 sampai 8 kamera dibayar setelah pemasangan. Mulai 9 kamera, ada uang muka 50 persen. Langkah setelah survei ada di <Link href={PAGES.caraPemesanan.path} className={linkStyle}>cara pesan CCTV</Link>.</p>
             </div>
           </section>
 

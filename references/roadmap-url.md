@@ -92,6 +92,16 @@ Pemilik 2026-12-30: halaman boleh dikerjakan beberapa sekaligus, tanpa brief. Pa
 | - | /upgrade-cctv-lama/ | upgrade cctv lama | selesai, di-push 2026-12-31 |
 | - | /jasa-setting-cctv-ke-hp/ | jasa setting cctv ke hp | selesai, di-push 2026-12-31 |
 | - | /ganti-hard-disk-cctv/ | ganti hard disk cctv | selesai, di-push 2026-12-31 |
+| - | /cctv-hikvision/ | cctv hikvision | selesai, di-push 2026-12-31 |
+| - | /cctv-hilook/ | cctv hilook | selesai, di-push 2026-12-31 |
+| - | /cctv-loewix/ | cctv loewix | selesai, di-push 2026-12-31 |
+| - | /cctv-colorvu/ | cctv colorvu | selesai, di-push 2026-12-31 |
+| - | /garansi-cctv/ | garansi cctv | selesai, di-push 2026-12-31 |
+| - | /cara-pemesanan/ | cara pesan cctv | selesai, di-push 2026-12-31 |
+| - | /faq/ | faq cctv | selesai, di-push 2026-12-31 |
+| - | /checklist-survei-cctv/ | checklist survei cctv | selesai, di-push 2026-12-31 |
+| - | /kebijakan-privasi/ | kebijakan privasi | selesai, di-push 2026-12-31 |
+| - | /blog/posisi-pemasangan-cctv-rumah/ | posisi pemasangan cctv rumah | selesai, di-push 2026-12-31 |
 | 49 | /jasa-service-cctv/ | jasa service cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 50 | /tambah-kamera-cctv/ | tambah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 51 | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |

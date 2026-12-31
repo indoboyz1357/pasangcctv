@@ -9,7 +9,11 @@ const primaryLinks = [
   { href: PAGES.hargaPasang.path, label: "Biaya pemasangan" },
   { href: PAGES.area.path, label: "Area Layanan" },
   { href: PAGES.blog.path, label: "Blog" },
+  { href: PAGES.caraPemesanan.path, label: "Cara pemesanan" },
+  { href: PAGES.garansiCctv.path, label: "Garansi" },
+  { href: PAGES.faq.path, label: "FAQ" },
   { href: PAGES.kontak.path, label: "Kontak" },
+  { href: PAGES.kebijakanPrivasi.path, label: "Kebijakan privasi" },
 ];
 
 // Pilihan editorial, bukan klaim popularitas atau daftar semua artikel.

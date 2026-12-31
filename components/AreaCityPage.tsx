@@ -79,16 +79,26 @@ export function AreaCityPage({ city }: { city: AreaCity }) {
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Service",
-        "@id": `${pageUrl}#layanan`,
-        name: city.place?.service ?? `Jasa Pasang CCTV ${city.name}`,
-        serviceType: "Pemasangan CCTV",
-        description: page.description,
-        url: pageUrl,
-        areaServed: city.areaServed.map((name) => ({ "@type": "AdministrativeArea", name })),
-        provider: { "@id": `${SITE.url}/#localbusiness` },
-      },
+      city.place?.info
+        ? {
+          "@type": "WebPage",
+          "@id": `${pageUrl}#halaman`,
+          name: page.title,
+          description: page.description,
+          url: pageUrl,
+          inLanguage: "id-ID",
+          publisher: { "@id": `${SITE.url}/#localbusiness` },
+        }
+        : {
+          "@type": "Service",
+          "@id": `${pageUrl}#layanan`,
+          name: city.place?.service ?? `Jasa Pasang CCTV ${city.name}`,
+          serviceType: "Pemasangan CCTV",
+          description: page.description,
+          url: pageUrl,
+          areaServed: city.areaServed.map((name) => ({ "@type": "AdministrativeArea", name })),
+          provider: { "@id": `${SITE.url}/#localbusiness` },
+        },
       {
         "@type": "BreadcrumbList",
         itemListElement: breadcrumbs.map(({ name, path }, index) => ({

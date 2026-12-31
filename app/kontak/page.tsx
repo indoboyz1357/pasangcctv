@@ -262,6 +262,10 @@ export default function Kontak() {
               <Link href={PAGES.areaBogor.path} className="text-accent hover:underline">Kota dan Kabupaten Bogor</Link>, serta{" "}
               <Link href={PAGES.areaBekasi.path} className="text-accent hover:underline">Kota dan Kabupaten Bekasi</Link>.
             </p>
+            <p className="mt-4 text-text-secondary leading-relaxed text-sm">
+              Sebelum mengirim pesan, jawaban Anda mungkin sudah ada di <Link href="/faq/" className="text-accent hover:underline">FAQ CCTV</Link>.
+              Data yang Anda kirim dijelaskan di <Link href="/kebijakan-privasi/" className="text-accent hover:underline">kebijakan privasi</Link>.
+            </p>
           </ScrollReveal>
         </div>
       </section>

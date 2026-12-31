@@ -464,3 +464,20 @@ Hanya gambar utama yang baru. Gambar lain di halaman ini memakai ulang gambar ya
 | `ilustrasi-mengganti-kamera-di-teras-rumah.webp` | `Whisk_4709d519474f35795384615b138dd63fdr.webp` | /upgrade-cctv-lama/ |
 | `ilustrasi-gambar-cctv-toko-di-layar-hp.webp` | `rekomendasi-cctv-night-vision.webp` | /jasa-setting-cctv-ke-hp/ |
 | `ilustrasi-rak-dvr-dengan-kabel-dan-lampu-hijau.webp` | `rekomendasi-cctv-murah.webp` | /ganti-hard-disk-cctv/ |
+
+## Merek, informasi, dan artikel posisi kamera (2026-12-31)
+
+Hanya gambar utama yang baru.
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `ilustrasi-ragam-bentuk-kamera-hikvision.webp` | `hiview (5).webp` | /cctv-hikvision/ |
+| `ilustrasi-kamera-dan-dvr-hilook.webp` | `CCTV Depok_ Trusted Security Solutions.webp` | /cctv-hilook/ |
+| `ilustrasi-empat-kamera-dan-dvr-loewix.webp` | `Premium Loewix CCTV Security Package.webp` | /cctv-loewix/ |
+| `ilustrasi-gambar-malam-berwarna-dan-hitam-putih.webp` | `cctv colorvu vs ir (1).webp` | /cctv-colorvu/ |
+| `rak-berisi-kotak-kamera-dan-dvr-hikvision.webp` | `lokasi fisik toko cctv jakarta.webp` | /garansi-cctv/ |
+| `ilustrasi-petugas-survei-membawa-papan-catatan.webp` | `Teknisi_CCTVGO_Survei_Lokasi_Jabodetabek_983da8f0.webp` | /cara-pemesanan/ |
+| `ilustrasi-deretan-kamera-cctv-di-meja-pamer.webp` | `Whisk_7db216a3f22786e9ab04f310c87006b3dr.webp` | /faq/ |
+| `ilustrasi-papan-checklist-di-samping-kamera.webp` | `CCTV Installation Checklist Guide.webp` | /checklist-survei-cctv/ |
+| `ilustrasi-meja-kerja-dengan-komputer-dan-monitor.webp` | `CCTV Control Room Technician Monitoring Feeds.webp` | /kebijakan-privasi/ |
+| `monitor-cctv-tangga-lorong-dan-ruang-kosong-rumah.webp` | `CCTVGO-Foto-04.webp` | /blog/posisi-pemasangan-cctv-rumah/ |
