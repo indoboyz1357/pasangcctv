@@ -36,7 +36,7 @@ export const PAGES = {
     description: `Jasa pasang CCTV Jabodetabek untuk rumah, ruko, kantor, dan gudang. Paket 2 sampai 16 kamera mulai ${MIN_PRICE_FORMATTED}, sudah termasuk pasang. Tanya via WhatsApp.`,
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
-    lastModified: "2026-12-31",
+    lastModified: "2027-01-01",
   },
   paket: {
     path: "/paket-cctv/",

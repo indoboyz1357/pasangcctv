@@ -502,3 +502,14 @@ Gambar garis buatan sendiri tentang letak pemasangan. Tidak meniru bentuk produk
 | `skema-kamera-jaify-m3-di-atas-kasir.webp` | /cctv-4g-tanpa-wifi/jaify-m3/ |
 | `skema-kamera-jaify-s2-3g-dengan-stopkontak.webp` | /cctv-4g-tanpa-wifi/jaify-s2-3g/ |
 | `skema-letak-panel-surya-jaify-s2-4gs.webp` | /cctv-4g-tanpa-wifi/jaify-s2-4gs/ |
+
+## Ilustrasi 3D untuk kartu beranda (2027-01-01)
+
+Dirender sendiri dengan Blender. Kameranya berdesain umum, bukan bentuk EZVIZ atau Jaify, dan diberi tanda "Ilustrasi" di gambar. Ganti dengan foto asli kalau pemilik sudah punya.
+
+| File lokal | Kartu |
+|---|---|
+| `ilustrasi-kamera-wifi-luar-ruangan-berlampu.webp` | EZVIZ H8C |
+| `ilustrasi-kamera-4g-di-meja-kasir-toko.webp` | Jaify M3 |
+| `ilustrasi-kamera-4g-luar-dengan-stopkontak.webp` | Jaify S2-3G |
+| `ilustrasi-kamera-4g-dengan-panel-surya-di-kebun.webp` | Jaify S2-4GS |

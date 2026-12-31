@@ -129,7 +129,7 @@ Detail lengkap ada di `references/images.md` bagian "Alur gambar dari stok-gamba
 
 Premium, modern, elegan. Animasi halus, jarak yang rapi, hierarki visual yang jelas. Tanpa ikon emoji. Tanpa gradasi generik. Satu warna aksen (kuning `#F5C518`), jangan ditambah.
 
-Semua seri kamera (Loewix, HiLook, Hikvision) memakai komponen `PackageSeriesCard` agar tampilannya sama. Jangan membuat tampilan khusus untuk satu seri.
+Di halaman paket, semua seri kamera (Loewix, HiLook, Hikvision) memakai komponen `PackageSeriesCard` agar tampilannya sama. Di beranda, semua produk memakai `ProductCard`, dibagi dua bagian: kabel (`WiredShowcase`) dan WiFi/4G (`WirelessShowcase`), sesuai contoh pemilik 2027-01-01. Teks dan gambarnya di `content/product-cards.ts`. Jangan membuat tampilan khusus untuk satu seri.
 
 ---
 

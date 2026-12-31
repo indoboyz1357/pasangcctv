@@ -284,9 +284,9 @@ export const SERIES: Series[] = [
 export const LOEWIX_PACKAGES = LOEWIX.packages;
 export const OTHER_SERIES: Series[] = SERIES.filter((s) => s.id !== LOEWIX.id);
 
-// Seri yang tampil di beranda (cuplikan). Paket 2, 4, 8, 16 kamera.
-export const PREVIEW_CAMERAS = [2, 4, 8, 16];
-export const PREVIEW_SERIES: Series[] = [LOEWIX, HILOOK_2MP, HIKVISION_2MP].map(
+// Kartu di beranda: semua seri, dengan jumlah kamera berikut.
+export const PREVIEW_CAMERAS = [2, 4, 6, 8, 16];
+export const PREVIEW_SERIES: Series[] = SERIES.map(
   (s) => ({
     ...s,
     packages: s.packages.filter((p) => PREVIEW_CAMERAS.includes(p.cameras)),

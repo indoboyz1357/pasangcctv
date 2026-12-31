@@ -1,4 +1,6 @@
 import { WirelessNote } from "@/components/WirelessNote";
+import { WiredShowcase } from "@/components/WiredShowcase";
+import { WirelessShowcase } from "@/components/WirelessShowcase";
 import { Fragment } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -7,16 +9,15 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 import { QuoteForm } from "@/components/QuoteForm";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { PackageSeriesCard } from "@/components/PackageSeriesCard";
 import { ContentFigure } from "@/components/ContentFigure";
 import { SITE, CONTACT, LOCATION } from "@/content/site";
 import {
-  PREVIEW_SERIES,
   MIN_PRICE_FORMATTED,
   MAX_PRICE_FORMATTED,
   EXTRA_CABLE,
   LABOR_ONLY_PER_CAMERA_FORMATTED,
   getPackage,
+  wirelessMinPrice,
 } from "@/content/packages";
 import { AREAS } from "@/content/areas";
 import { HOME_FAQ } from "@/content/faq";
@@ -25,23 +26,8 @@ import { articlePath, publishedArticles } from "@/content/blog";
 
 export const metadata = buildMetadata(PAGES.home);
 
-// Cuplikan beranda memakai tabel dua kolom (kamera dan harga).
-// Spesifikasi Loewix lengkap ada di halaman paket.
-const previewSeries = PREVIEW_SERIES.map((s) => ({ ...s, hasSpecs: false }));
-
 const [coaxial] = EXTRA_CABLE;
 const latestArticles = publishedArticles().slice(0, 3);
-
-// Perbandingan merek. Garansi dan harga diambil dari content/packages.ts.
-const BRAND_NOTES: Record<string, string> = {
-  "loewix-2mp": "Harga paling rendah di antara ketiganya. Gambar tetap berwarna di malam hari dan merekam suara 1 arah.",
-  "hilook-2mp": "Merek di bawah Hikvision. Harganya di tengah, garansinya sama dengan Hikvision.",
-  "hikvision-2mp": "Harga paling tinggi di antara ketiganya. Pilih ini kalau Anda memang menginginkan merek Hikvision.",
-};
-const brandRows = PREVIEW_SERIES.map((s) => ({
-  id: s.id, name: `${s.brand} ${s.resolution}`, note: BRAND_NOTES[s.id], warranty: s.warranty,
-  price: getPackage(s.id, 4).priceFormatted,
-}));
 
 // Jatah kabel hanya diketahui untuk paket Loewix (stats.md).
 const cableRows = [2, 4, 8, 16].map((count) => getPackage("loewix-2mp", count));
@@ -289,7 +275,8 @@ export default function Home() {
               </h1>
               <p className="mt-6 text-text-secondary text-lg sm:text-xl max-w-xl leading-relaxed">
                 Pasang CCTV di Jabodetabek mulai {MIN_PRICE_FORMATTED} untuk 2
-                kamera, sudah termasuk pemasangan dan setting ke HP.
+                kamera, sudah termasuk pemasangan dan setting ke HP. Butuh satu
+                kamera saja? Ada <a href="#kamera-satuan" className="text-accent hover:underline">kamera WiFi mulai {wirelessMinPrice("wifi")}</a>.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3 mt-8">
@@ -340,6 +327,43 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── Paket kabel ── */}
+      <section id="paket" className="section-padding bg-surface/40 border-y border-border scroll-mt-16">
+        <div className="container-max">
+          <ScrollReveal>
+            <div className="label-tag">CCTV kabel</div>
+            <h2 className="section-title">Paket CCTV kabel dengan DVR</h2>
+            <p className="section-subtitle">
+              Untuk beberapa titik yang terekam di satu tempat. Harga sudah termasuk kamera,
+              DVR, hard disk, kabel, pemasangan, dan setting ke HP.
+            </p>
+          </ScrollReveal>
+          <WiredShowcase />
+          <p className="mt-8 text-center">
+            <Link href="/paket-cctv/" id="packages-cta-link" className="btn-outline">Harga 2 sampai 16 kamera</Link>
+          </p>
+        </div>
+      </section>
+
+      {/* ── Kamera satuan WiFi dan 4G ── */}
+      <section id="kamera-satuan" className="section-padding scroll-mt-16">
+        <div className="container-max">
+          <ScrollReveal>
+            <div className="label-tag">CCTV WiFi dan 4G</div>
+            <h2 className="section-title">Kamera satuan EZVIZ dan Jaify</h2>
+            <p className="section-subtitle">
+              Tanpa DVR, bisa mulai dari satu kamera. EZVIZ untuk tempat yang ada internet,
+              Jaify untuk yang tidak ada. Harga sudah termasuk pemasangan, setting ke HP,
+              dan kartu memori 64 GB.
+            </p>
+          </ScrollReveal>
+          <WirelessShowcase />
+          <p className="mt-8 text-center text-sm text-text-secondary leading-relaxed">
+            Bandingkan <Link href="/paket-cctv-wifi/" className="text-accent hover:underline">paket CCTV WiFi</Link> dan <Link href="/cctv-4g-tanpa-wifi/" className="text-accent hover:underline">CCTV 4G</Link>, atau lihat biaya <Link href="/cctv-untuk-banyak-outlet/" className="text-accent hover:underline">CCTV untuk banyak outlet</Link> dan <Link href="/cctv-tenaga-surya/" className="text-accent hover:underline">CCTV tenaga surya</Link>.
+          </p>
+        </div>
+      </section>
+
       {/* ── Pengantar ── */}
       <section id="pengantar" className="section-padding bg-surface border-y border-border">
         <div className="container-max">
@@ -360,14 +384,7 @@ export default function Home() {
                 mengonfigurasi DVR (alat perekam CCTV, <Link href="/blog/perbedaan-dvr-dan-nvr/" className="text-accent hover:underline">bedanya dengan NVR</Link>) hingga pemantauan dari HP aktif.
               </p>
               <p className="mt-3 text-text-secondary leading-relaxed">
-                Harga <Link href="/paket-cctv/" className="text-accent hover:underline">paket CCTV 4 kamera</Link> dan paket lain sudah termasuk biaya jasa pasang CCTV.
-                Kamera yang tersedia: Loewix 2MP ColorVu (gambar tetap berwarna di malam hari), HiLook, dan Hikvision.
-              </p>
-              <p className="mt-3 text-text-secondary leading-relaxed">
-                Hanya butuh satu atau dua kamera? Kami juga memasang <Link href="/paket-cctv-wifi/" className="text-accent hover:underline">paket CCTV WiFi</Link> untuk rumah yang sudah ada internet, <Link href="/cctv-4g-tanpa-wifi/" className="text-accent hover:underline">CCTV 4G</Link> untuk tempat tanpa internet, dan <Link href="/cctv-tenaga-surya/" className="text-accent hover:underline">CCTV tenaga surya</Link> untuk lokasi tanpa listrik. Pemilik beberapa cabang bisa membaca <Link href="/cctv-untuk-banyak-outlet/" className="text-accent hover:underline">CCTV untuk banyak outlet</Link>.
-              </p>
-              <p className="mt-3 text-text-secondary leading-relaxed">
-                Kami memasang CCTV sejak 2020, dari rumah dan ruko sampai hotel, instansi pemerintah, dan pabrik. Anda bisa membaca <Link href="/tentang/" className="text-accent hover:underline">tentang tim PasangCCTV</Link> di halaman tersendiri. Kalau masih menentukan titik pantau, baca <Link href="/blog/" className="text-accent hover:underline">panduan memilih CCTV</Link> sebelum membandingkan paket.
+                Kami memasang CCTV sejak 2020, dari rumah dan ruko sampai hotel, instansi pemerintah, dan pabrik. Anda bisa membaca <Link href="/tentang/" className="text-accent hover:underline">tentang tim PasangCCTV</Link> di halaman tersendiri.
               </p>
             </div>
           </ScrollReveal>
@@ -452,9 +469,6 @@ export default function Home() {
           <ScrollReveal>
             <div className="label-tag">Cara kerja</div>
             <h2 className="section-title">Dari hubungi hingga kamera aktif</h2>
-            <p className="section-subtitle">
-              Empat langkah yang kami kerjakan untuk setiap pemasangan CCTV.
-            </p>
           </ScrollReveal>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
             {HOW_IT_WORKS.map((step, i) => (
@@ -479,104 +493,6 @@ export default function Home() {
               dari kamera. Karena itu jumlah kamera kami tentukan setelah{" "}
               <Link href="/survei-lokasi-gratis/" className="text-accent hover:underline">survei lokasi gratis</Link>, dan disesuaikan dengan budget Anda.
             </p>
-          </ScrollReveal>
-        </div>
-      </section>
-
-      {/* ── Perbandingan merek ── */}
-      <section id="pilih-merek" className="section-padding">
-        <div className="container-max">
-          <ScrollReveal>
-            <div className="label-tag">Pilih merek</div>
-            <h2 className="section-title">Loewix, HiLook, atau Hikvision?</h2>
-            <p className="section-subtitle">
-              Mulai dari dua pertanyaan: apakah Anda perlu gambar berwarna di malam hari, dan
-              berapa lama garansi yang Anda inginkan. Untuk pintu depan dan carport, kami
-              menyarankan kamera yang merekam warna di malam hari.
-            </p>
-          </ScrollReveal>
-          <div className="mt-8 overflow-x-auto rounded-lg border border-border">
-            <table className="w-full text-left text-sm">
-              <caption className="sr-only">Perbandingan paket CCTV 4 kamera Loewix, HiLook, dan Hikvision 2MP</caption>
-              <thead className="bg-surface text-white">
-                <tr>
-                  <th scope="col" className="px-3 py-3 sm:px-4">Seri</th>
-                  <th scope="col" className="px-3 py-3 sm:px-4">Garansi unit</th>
-                  <th scope="col" className="px-3 py-3 sm:px-4">4 kamera terpasang</th>
-                </tr>
-              </thead>
-              <tbody className="text-text-secondary">
-                {brandRows.map((row) => (
-                  <tr key={row.id} className="border-t border-border">
-                    <th scope="row" className="px-3 py-3 sm:px-4 align-top font-normal">
-                      <Link href={`/paket-cctv/${row.id}/`} className="font-semibold text-accent hover:underline">{row.name}</Link>
-                      <span className="mt-1 block text-text-secondary leading-relaxed">{row.note}</span>
-                    </th>
-                    <td className="px-3 py-3 sm:px-4 align-top whitespace-nowrap">{row.warranty}</td>
-                    <td className="px-3 py-3 sm:px-4 align-top whitespace-nowrap font-bold text-white">{row.price}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="mt-4 max-w-3xl text-sm text-text-secondary leading-relaxed">
-            Butuh melihat lebih jauh dari 10 meter? Bandingkan seri 5MP:{" "}
-            <Link href="/paket-cctv/hilook-5mp/" className="text-accent hover:underline">HiLook 5MP</Link> dan{" "}
-            <Link href="/paket-cctv/hikvision-5mp/" className="text-accent hover:underline">Hikvision 5MP</Link>. Penjelasannya ada di{" "}
-            <Link href="/blog/perbedaan-cctv-2mp-dan-5mp/" className="text-accent hover:underline">beda CCTV 2MP dan 5MP</Link>.
-          </p>
-        </div>
-      </section>
-
-      {/* ── Cuplikan paket ── */}
-      <section id="paket" className="section-padding bg-surface border-y border-border">
-        <div className="container-max">
-          <ScrollReveal>
-            <div className="label-tag">Paket tersedia</div>
-            <h2 className="section-title">Cuplikan paket CCTV</h2>
-            <p className="section-subtitle">
-              Paket 2, 4, 8, dan 16 kamera dari Loewix, HiLook, dan Hikvision.
-              Semua harga sudah termasuk kamera, DVR, hard disk, kabel,
-              pemasangan, dan setting ke HP.
-            </p>
-          </ScrollReveal>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
-            {previewSeries.map((series, i) => (
-              <ScrollReveal key={series.id} delay={i * 80}>
-                <PackageSeriesCard
-                  series={series}
-                  detailHref={`/paket-cctv/${series.id}/`}
-                  description={
-                    series.id === "loewix-2mp"
-                      ? "Gambar tetap berwarna di malam hari, dengan rekam suara satu arah. Sudah termasuk power supply, konektor, dan setting ke HP."
-                      : undefined
-                  }
-                />
-              </ScrollReveal>
-            ))}
-          </div>
-
-          <ScrollReveal className="mt-6 text-sm text-text-secondary text-center max-w-2xl mx-auto">
-            Lihat isi paket menurut jumlah kamera:{" "}
-            <Link href="/harga-pasang-cctv-2-kamera/" className="text-accent hover:underline">2 kamera</Link>,{" "}
-            <Link href="/harga-pasang-cctv-4-kamera/" className="text-accent hover:underline">4 kamera</Link>,{" "}
-            <Link href="/harga-pasang-cctv-8-kamera/" className="text-accent hover:underline">8 kamera</Link>, dan{" "}
-            <Link href="/harga-pasang-cctv-16-kamera/" className="text-accent hover:underline">16 kamera</Link>. Perbandingan
-            semua seri ada di halaman{" "}
-            <Link href="/harga-pasang-cctv/" className="text-accent hover:underline">
-              harga pasang CCTV per jumlah kamera
-            </Link>
-            .
-          </ScrollReveal>
-
-          <ScrollReveal className="mt-8 text-center">
-            <Link href="/paket-cctv/" id="packages-cta-link" className="btn-outline">
-              Lihat tabel harga semua paket CCTV
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
-              </svg>
-            </Link>
           </ScrollReveal>
         </div>
       </section>
