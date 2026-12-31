@@ -62,6 +62,11 @@ Pemilik 2026-12-30: halaman boleh dikerjakan beberapa sekaligus, tanpa brief. Pa
 | 97 | /blog/tinggi-pemasangan-cctv/ | tinggi pemasangan cctv | selesai, di-push 2026-12-31 |
 | - | /blog/cara-menyalin-rekaman-cctv/ | cara menyalin rekaman cctv | selesai, di-push 2026-12-31 |
 | 96 | /blog/aturan-pasang-cctv/ | aturan pasang cctv | selesai, di-push 2026-12-31 |
+| - | /pasang-cctv-toko/ | pasang cctv toko | selesai, di-push 2026-12-31 |
+| - | /blog/jenis-kamera-cctv/ | jenis kamera cctv | selesai, di-push 2026-12-31 |
+| - | /blog/cctv-no-video/ | cctv no video | selesai, di-push 2026-12-31 |
+| - | /blog/tempat-dvr-cctv/ | tempat dvr cctv | selesai, di-push 2026-12-31 |
+| - | /blog/ups-untuk-cctv/ | ups untuk cctv | selesai, di-push 2026-12-31 |
 | 49 | /jasa-service-cctv/ | jasa service cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 50 | /tambah-kamera-cctv/ | tambah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 51 | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |

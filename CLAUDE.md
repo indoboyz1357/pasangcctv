@@ -9,7 +9,7 @@ Halaman saat ini:
 - Kontak (`/kontak/`)
 - Tentang (`/tentang/`)
 - Harga pasang CCTV (`/harga-pasang-cctv/`) dan per jumlah kamera: `/harga-pasang-cctv-2-kamera/`, `/harga-pasang-cctv-4-kamera/`, `/harga-pasang-cctv-8-kamera/`, `/harga-pasang-cctv-16-kamera/`
-- Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`, `/pasang-cctv-kantor/`, `/pasang-cctv-gudang/`, `/pasang-cctv-restoran-cafe/`, `/pasang-cctv-perumahan/`, `/pasang-cctv-kos-kosan/`, `/pasang-cctv-sekolah/`, `/pasang-cctv-pabrik/`, `/pasang-cctv-hotel/`
+- Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`, `/pasang-cctv-kantor/`, `/pasang-cctv-gudang/`, `/pasang-cctv-restoran-cafe/`, `/pasang-cctv-perumahan/`, `/pasang-cctv-kos-kosan/`, `/pasang-cctv-sekolah/`, `/pasang-cctv-pabrik/`, `/pasang-cctv-hotel/`, `/pasang-cctv-toko/`
 - Survei lokasi gratis (`/survei-lokasi-gratis/`)
 - Layanan: `/jasa-service-cctv/`, `/tambah-kamera-cctv/`, `/pindah-lokasi-cctv/`
 - Area per lokasi: `/jasa-pasang-cctv-ciledug/`, `/jasa-pasang-cctv-jakarta-utara/`, `-selatan/`, `-timur/`, `-barat/`, `-pusat/`, `/jasa-pasang-cctv-bogor/`, `-depok/`, `-bekasi/`, `-tangerang/`, `-tangerang-selatan/`

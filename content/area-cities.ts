@@ -17,7 +17,7 @@ export interface AreaCity {
   pageKey: "areaJakartaUtara" | "areaJakartaSelatan" | "areaJakartaTimur" | "areaJakartaBarat" | "areaJakartaPusat"
     | "areaBogor" | "areaDepok" | "areaBekasi" | "areaTangerang" | "areaTangerangSelatan"
     | "pasangRestoran" | "pasangPerumahan" | "pasangKos" | "pasangSekolah"
-    | "pasangPabrik" | "pasangHotel";
+    | "pasangPabrik" | "pasangHotel" | "pasangToko";
   // Hanya untuk halaman jenis tempat (content/place-pages.ts).
   place?: { heading: string; service: string; whatsapp: string };
   name: string;
@@ -417,7 +417,7 @@ export const JAKARTA_BARAT: AreaCity = {
       id: "toko",
       title: "Toko grosir dan toko elektronik",
       blocks: [
-        "Toko di sekitar Glodok dan Taman Sari banyak yang sempit dan penuh barang sampai ke plafon. Rak yang tinggi mudah menutupi pandangan kamera. Pasang kamera di sudut yang melihat meja kasir dari atas, lalu cek lagi setelah barang disusun.",
+        "Toko di sekitar Glodok dan Taman Sari banyak yang sempit dan penuh barang sampai ke plafon. Rak yang tinggi mudah menutupi pandangan kamera. Pasang kamera di sudut yang melihat meja kasir dari atas, lalu cek lagi setelah barang disusun. Titik lainnya ada di [[/pasang-cctv-toko/|pasang CCTV toko]].",
         {
           type: "figure", file: "rekaman-cctv-meja-kasir-toko-grosir.webp", width: 960, height: 597,
           alt: "Rekaman CCTV meja kasir toko grosir yang penuh barang dagangan",

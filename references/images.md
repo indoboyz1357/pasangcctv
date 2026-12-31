@@ -384,3 +384,20 @@ Rekaman lingkungan RW berasal dari foto berbingkai lama: bingkainya dipotong, pa
 | `rekaman-cctv-meja-kerja-untuk-disalin.webp` | `harga jasa pasang cctv 2 jutaan.webp` | /blog/cara-menyalin-rekaman-cctv/ |
 | `rekaman-cctv-jalan-dengan-teras-rumah-warga.webp` | `Hasil Jasa Pasang CCTV (8).webp` | /blog/aturan-pasang-cctv/ |
 | `rekaman-cctv-jalan-umum-di-depan-rumah.webp` | `Hasil Jasa Pasang CCTV (3).webp` | /blog/aturan-pasang-cctv/ |
+
+## Toko dan empat artikel (2026-12-31)
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `rekaman-cctv-halaman-toko-bahan-bangunan.webp` | `55-pasang-cctv-toko-bangunan-hasil-jernih-siang.webp` | /pasang-cctv-toko/ |
+| `rekaman-cctv-rak-pajangan-di-dinding.webp` | `18-pasang-cctv-cafe-bar-ip-camera-nvr.webp` | /pasang-cctv-toko/ |
+| `ilustrasi-memantau-toko-dari-hp.webp` | `Whisk_2c11236f8ca1e118b2a4ad1e297297dedr.webp` | /pasang-cctv-toko/ |
+| `monitor-cctv-ruang-usaha-sebelum-dibuka.webp` | `CCTVGO-Foto-10.webp` | /pasang-cctv-toko/ |
+| `ilustrasi-dvr-di-rak-dengan-lampu-menyala.webp` | `Whisk_088b5785edd98ac85f5460989878fe55dr.webp` | /blog/tempat-dvr-cctv/ |
+| `layar-cctv-dengan-puluhan-kanal.webp` | `CCTVGO-Foto-22.webp` | /blog/ups-untuk-cctv/ |
+| `monitor-cctv-dua-kanal-bertuliskan-no-video.webp` | `48-pasang-cctv-toko-kantor-kecil-4-channel.webp` | /blog/cctv-no-video/ |
+| `ilustrasi-memeriksa-sambungan-belakang-kamera.webp` | `Whisk_6e513ff38006950a991490bfdc11c2fddr.webp` | /blog/cctv-no-video/ |
+| `monitor-cctv-sudut-carport-dan-jalan-malam.webp` | `hasil kamera cctv ptz.webp` | /blog/jenis-kamera-cctv/ |
+| `kamera-bullet-dengan-braket-dinding.webp` | `hiview (1).webp` | /blog/jenis-kamera-cctv/ |
+| `switch-jaringan-kamera-dengan-lampu-menyala.webp` | `CCTVGO-Foto-15.webp` | /blog/ups-untuk-cctv/ |
+| `rekaman-cctv-ruangan-dengan-lemari-tv.webp` | `31-pasang-cctv-indoor-ruangan-hasil-jernih.webp` | /blog/tempat-dvr-cctv/ |

@@ -60,6 +60,11 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Artikel tinggi kamera | /blog/tinggi-pemasangan-cctv/ | tinggi pemasangan cctv | tinggi cctv ideal | Informasional | belum dicek |
 | Artikel menyalin rekaman | /blog/cara-menyalin-rekaman-cctv/ | cara menyalin rekaman cctv | copy rekaman cctv ke flashdisk | Informasional | belum dicek |
 | Artikel aturan | /blog/aturan-pasang-cctv/ | aturan pasang cctv | privasi cctv, uu pdp cctv | Informasional | belum dicek |
+| Toko | /pasang-cctv-toko/ | pasang cctv toko | cctv minimarket, cctv kasir | Jasa | belum dicek |
+| Artikel Jenis kamera | /blog/jenis-kamera-cctv/ | jenis kamera cctv | dome vs bullet, kamera ptz | Informasional | belum dicek |
+| Artikel No video | /blog/cctv-no-video/ | cctv no video | video loss dvr, kamera cctv mati satu | Informasional | belum dicek |
+| Artikel Tempat DVR | /blog/tempat-dvr-cctv/ | tempat dvr cctv | menyimpan dvr, letak dvr | Informasional | belum dicek |
+| Artikel UPS untuk CCTV | /blog/ups-untuk-cctv/ | ups untuk cctv | cctv saat listrik padam | Informasional | belum dicek |
 | Servis CCTV | /jasa-service-cctv/ | jasa service cctv | servis cctv, perbaikan cctv, service dvr | Mencari jasa | belum dicek |
 | Tambah kamera | /tambah-kamera-cctv/ | tambah kamera cctv | ongkos pasang kamera cctv, dvr penuh | Mencari jasa | belum dicek |
 | Pindah kamera | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | bongkar pasang cctv, pindah cctv rumah | Mencari jasa | belum dicek |

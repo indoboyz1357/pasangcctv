@@ -195,7 +195,7 @@ export default function PasangCCTVRuko() {
           <section id="survei-dan-garansi">
             <h2 className={headingStyle}>Survei gratis dan garansi</h2>
             <div className={copyStyle}>
-              <p><Link href={PAGES.surveiLokasi.path} className={linkStyle}>Survei lokasi gratis</Link> untuk wilayah Jabodetabek. Cek <Link href={PAGES.area.path} className={linkStyle}>area survei pasang CCTV</Link> atau <Link href={PAGES.kontak.path} className={linkStyle}>hubungi tim kami</Link>. Kalau toko ramai di jam tertentu, sebutkan juga supaya kunjungan bisa diatur di luar jam itu.</p>
+              <p><Link href={PAGES.surveiLokasi.path} className={linkStyle}>Survei lokasi gratis</Link> untuk wilayah Jabodetabek. Cek <Link href={PAGES.area.path} className={linkStyle}>area survei pasang CCTV</Link> atau <Link href={PAGES.kontak.path} className={linkStyle}>hubungi tim kami</Link>. Kalau toko ramai di jam tertentu, sebutkan juga supaya kunjungan bisa diatur di luar jam itu. Untuk toko satu lantai dan minimarket, baca <Link href="/pasang-cctv-toko/" className={linkStyle}>pasang CCTV toko</Link>.</p>
               <p>Loewix bergaransi unit 1 tahun, HiLook dan Hikvision 2 tahun. Pemasangan oleh tim kami bergaransi 3 bulan.</p>
             </div>
           </section>

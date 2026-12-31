@@ -271,6 +271,11 @@ Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan ba
 | /, /area/, Bekasi | pabrik | /pasang-cctv-pabrik/ |
 | /, /area/, Jakarta Pusat, artikel aturan | hotel | /pasang-cctv-hotel/ |
 | /pasang-cctv-perumahan/, artikel terkait | aturan pasang CCTV | /blog/aturan-pasang-cctv/ |
+| /, /area/, ruko, Jakarta Barat, artikel tempat DVR | toko | /pasang-cctv-toko/ |
+| artikel indoor dan outdoor | Jenis kamera CCTV lainnya | /blog/jenis-kamera-cctv/ |
+| /jasa-service-cctv/, artikel gambar buram | langkah memeriksa CCTV no video | /blog/cctv-no-video/ |
+| artikel persiapan, artikel UPS | Tempat menyimpan DVR | /blog/tempat-dvr-cctv/ |
+| artikel cara merawat | Menghitung UPS untuk CCTV | /blog/ups-untuk-cctv/ |
 | artikel terkait | (judul artikel) | /blog/tinggi-pemasangan-cctv/, /blog/cara-menyalin-rekaman-cctv/ |
 
 ## Ciledug dan layanan (2026-12-30)

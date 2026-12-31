@@ -730,3 +730,135 @@ export const HOTEL: AreaCity = {
     text: "Untuk pasang CCTV hotel, kirim jumlah lantai dan kamar, letak meja depan, serta jam yang tenang untuk kunjungan survei.",
   },
 };
+
+export const TOKO: AreaCity = {
+  id: "toko",
+  pageKey: "pasangToko",
+  name: "Toko dan minimarket",
+  areaServed: JABODETABEK,
+  headingAccent: "Kasir, Rak, dan Stok",
+  place: {
+    heading: "Pasang CCTV Toko",
+    service: "Pasang CCTV Toko dan Minimarket",
+    whatsapp: "Halo, saya ingin minta survei pasang CCTV untuk toko.",
+  },
+  intro: [
+    "CCTV toko sebaiknya dimulai dari tiga titik: laci kasir, pintu masuk, dan pintu ruang stok. Rak pajangan menyusul setelah tiga titik itu terlihat jelas.",
+    `Untuk toko satu ruangan, paket 4 kamera Loewix 2MP ${loewix(4)} bisa menjadi awal. Harganya sudah termasuk pemasangan, dan jumlah pastinya ditentukan lewat survei gratis.`,
+  ],
+  sections: [
+    {
+      id: "kasir",
+      title: "Kasir: lihat tangan, uang, dan barang",
+      blocks: [
+        "Kamera kasir harus melihat permukaan meja. Pasang di atas dan sedikit ke samping kasir, sehingga tangan, uang, dan barang masuk dalam satu gambar. Kamera yang dipasang jauh di belakang pembeli hanya merekam punggung.",
+        "Selisih uang biasanya baru ketahuan saat tutup buku. Samakan jam di DVR dengan jam di mesin kasir, supaya struk yang dipertanyakan bisa langsung dicari rekamannya.",
+        "Jangan arahkan kamera ke tombol PIN mesin EDC. Rekam transaksinya, bukan rahasia pembelinya.",
+      ],
+    },
+    {
+      id: "rak",
+      title: "Rak pajangan dan lorong",
+      blocks: [
+        "Rak yang tinggi membagi toko menjadi lorong. Satu kamera di tengah plafon tidak bisa melihat semuanya, karena rak menutupi pandangan ke lorong sebelah. Pasang kamera di ujung lorong dan arahkan memanjang.",
+        {
+          type: "figure", file: "rekaman-cctv-rak-pajangan-di-dinding.webp", width: 960, height: 407,
+          alt: "Rekaman CCTV rak pajangan kayu berlampu yang masih kosong di sepanjang dinding",
+          caption: "Dari sudut atas, seluruh kotak rak di dinding ini terlihat dalam satu gambar. Contoh dari pekerjaan kami, raknya belum diisi.",
+        },
+        "Dahulukan rak yang berisi barang kecil dan mahal, misalnya rokok, susu formula, kosmetik, atau aksesori HP. Rak barang besar dan murah boleh menunggu.",
+        "Kalau susunan rak sering berubah, pilih titik di sudut ruangan. Sudut jarang tertutup, walaupun raknya digeser.",
+      ],
+    },
+    {
+      id: "pintu-stok",
+      title: "Pintu masuk dan ruang stok",
+      blocks: [
+        "Kamera pintu mencatat siapa yang datang dan jam berapa. Karena pintu toko sering terbuka lebar ke jalan yang terang, orang yang masuk mudah tampak gelap. Geser kamera ke samping supaya tidak menghadap cahaya dari depan.",
+        "Ruang stok cukup satu kamera yang menghadap pintunya. Dari situ terlihat barang yang keluar dan siapa yang membawanya. Kalau toko punya pintu belakang, beri kamera juga.",
+      ],
+    },
+    {
+      id: "halaman",
+      title: "Halaman, parkir, dan barang di luar",
+      blocks: [
+        "Toko bahan bangunan, toko gas, dan toko tanaman menyimpan banyak barang di luar. Kamera dalam tidak menolong untuk barang seperti ini.",
+        {
+          type: "figure", file: "rekaman-cctv-halaman-toko-bahan-bangunan.webp", width: 960, height: 561,
+          alt: "Rekaman CCTV halaman toko bahan bangunan dengan bata ringan, semen, bak kendaraan, dan motor parkir",
+          caption: "Bata, semen, besi, dan motor yang parkir terlihat dari satu kamera. Contoh dari pekerjaan kami, pelat nomor diburamkan.",
+        },
+        "Pilih kamera untuk luar ruangan dan pasang di bawah atap. Kamera 2MP melihat jelas sampai sekitar 10 meter, sedangkan 5MP sekitar 15 sampai 20 meter. Untuk halaman yang dalam, bandingkan dulu di [[/blog/perbedaan-cctv-2mp-dan-5mp/|CCTV 2MP atau 5MP]].",
+      ],
+    },
+    {
+      id: "jumlah",
+      title: "Berapa kamera untuk toko Anda",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "Kios satu ruangan: 2 kamera, satu di pintu dan satu di kasir.",
+            "Toko dengan ruang stok: 4 kamera untuk kasir, pintu, rak, dan pintu stok.",
+            "Minimarket atau toko berlorong: mulai dari 8 kamera, lalu disesuaikan dengan jumlah lorong.",
+          ],
+        },
+        "Daftar ini adalah titik awal. Teknisi memeriksa tinggi rak, arah cahaya, dan jalur kabel sebelum Anda memutuskan. Kalau toko Anda berada di ruko bertingkat, titik tangga dan lantai atas dibahas di [[/pasang-cctv-ruko/|pasang CCTV ruko]].",
+      ],
+    },
+    {
+      id: "sebelum-buka",
+      title: "Waktu yang baik untuk memasang",
+      blocks: [
+        "Waktu termudah adalah sebelum toko buka untuk pertama kali. Plafon masih bisa dibuka, kabel mudah disembunyikan, dan tidak ada barang yang perlu dipindahkan.",
+        {
+          type: "figure", file: "monitor-cctv-ruang-usaha-sebelum-dibuka.webp", width: 960, height: 406,
+          alt: "Monitor CCTV dengan dua belas gambar ruang usaha yang masih dalam tahap penataan",
+          caption: "Kamera sudah menyala ketika ruang usaha masih ditata, jadi pekerjaan akhir ikut terekam. Contoh dari pekerjaan kami, orang diburamkan.",
+        },
+        "Toko yang sudah berjalan tetap bisa dipasangi. Pilih jam sepi atau hari libur, lalu tutup barang di bawah titik bor dengan plastik supaya tidak terkena debu.",
+      ],
+    },
+    {
+      id: "pantau",
+      title: "Memantau toko dari HP",
+      blocks: [
+        "Setting ke HP sudah termasuk di semua paket. Selama DVR tersambung ke internet, Anda bisa melihat toko dari rumah dan mencari rekaman hari sebelumnya.",
+        {
+          type: "figure", file: "ilustrasi-memantau-toko-dari-hp.webp", width: 800, height: 437,
+          alt: "Ilustrasi tangan memegang HP yang menampilkan lorong toko dari kamera CCTV",
+          caption: "Ilustrasi pemantauan toko dari HP.",
+        },
+        "Sebelum membagikan akses ke karyawan, putuskan siapa yang boleh memutar ulang dan siapa yang hanya boleh melihat langsung. Caranya ada di [[/blog/cara-melihat-cctv-dari-hp/|cara melihat CCTV dari HP]].",
+        "Banyak toko mematikan semua listrik saat tutup, dan DVR ikut mati justru pada jam yang paling perlu direkam. Pisahkan jalur listrik DVR dan kamera dari sakelar utama toko.",
+      ],
+    },
+    {
+      id: "harga",
+      title: "Harga paket untuk toko",
+      blocks: [
+        { type: "prices", counts: [2, 4, 8] },
+        `Kabel yang melebihi jatah paket dihitung ${coaxial.priceFormatted} per meter. Seri lain dan isi lengkapnya ada di [[/paket-cctv/|daftar paket CCTV]].`,
+        "Paket sampai 8 kamera dibayar setelah pemasangan. Garansi pemasangannya 3 bulan, sedangkan garansi unit mengikuti merek: Loewix 1 tahun, HiLook dan Hikvision 2 tahun.",
+      ],
+    },
+    {
+      id: "tidak-perlu-jasa",
+      title: "Kapan Anda tidak perlu jasa kami",
+      blocks: [
+        "Kalau Anda menjaga sendiri kios satu ruangan dan hanya ingin mengecek keadaan setelah tutup, satu kamera WiFi di dalam sudah cukup. Beli kameranya, sambungkan ke WiFi, dan simpan uang untuk paketnya.",
+      ],
+    },
+  ],
+  faqTitle: "Pertanyaan pemilik toko",
+  faq: [
+    { question: "Berapa CCTV untuk toko kecil?", answer: "Kios satu ruangan cukup 2 kamera, di pintu dan kasir. Kalau ada ruang stok, kami biasanya menyarankan 4 kamera." },
+    { question: "Di mana posisi CCTV kasir yang benar?", answer: "Di atas dan sedikit ke samping meja kasir, supaya tangan, uang, dan barang terlihat. Hindari sudut yang merekam tombol PIN." },
+    { question: "Apakah CCTV tetap merekam saat toko tutup?", answer: "Ya, selama DVR dan kamera tetap mendapat listrik. Jangan sambungkan keduanya ke sakelar yang dimatikan setiap malam." },
+    { question: "Bisakah pasang CCTV toko tanpa tutup?", answer: "Bisa. Pengerjaan diatur pada jam sepi, dan barang di bawah titik bor ditutup lebih dulu." },
+  ],
+  closing: {
+    title: "Survei untuk toko Anda",
+    text: "Untuk pasang CCTV toko, kirim foto ruangan dari pintu, letak kasir, dan jumlah lorong raknya. Kami bantu menentukan titik awal sebelum jadwal survei.",
+  },
+};

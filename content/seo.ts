@@ -225,6 +225,14 @@ export const PAGES = {
     ogAlt: "PasangCCTV, jasa pasang CCTV hotel dan penginapan",
     lastModified: "2026-12-31",
   },
+  pasangToko: {
+    path: "/pasang-cctv-toko/",
+    title: `Pasang CCTV Toko: Kasir, Rak, dan Harga | ${SITE.name}`,
+    description: `Pasang CCTV toko di Jabodetabek mulai ${LOEWIX_4.priceFormatted} untuk 4 kamera terpasang. Titik kasir, rak, pintu, dan stok. Minta survei gratis via WhatsApp.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV toko dan minimarket",
+    lastModified: "2026-12-31",
+  },
   pasangKantor: {
     path: "/pasang-cctv-kantor/",
     title: `Pasang CCTV Kantor: Titik Kamera dan Harga | ${SITE.name}`,

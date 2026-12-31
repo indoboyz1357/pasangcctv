@@ -35,6 +35,591 @@ export type BlogArticle = DraftArticle | PublishedArticle;
 // Materi yang belum siap dibaca publik tidak disimpan di rute draf ini.
 export const ARTICLES: readonly BlogArticle[] = [
   {
+    slug: "jenis-kamera-cctv",
+    title: "Jenis Kamera CCTV dan Kegunaannya",
+    summary: "Jenis kamera CCTV yang umum: dome, bullet, turret, dan PTZ. Bedanya ada di bentuk, arah pandang, dan perawatan. Simak mana yang cocok untuk tiap titik.",
+    category: "Memilih kamera",
+    status: "published",
+    keyword: "jenis kamera cctv",
+    breadcrumbLabel: "Jenis kamera",
+    date: "2026-12-31",
+    image: {
+      src: "/images/kamera-bullet-dengan-braket-dinding.webp",
+      alt: "Kamera CCTV bullet putih dengan braket bulat untuk dinding",
+      width: 960,
+      height: 514,
+      caption: "Bentuk bullet: badan memanjang dengan braket yang bisa diputar. Merek diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Empat bentuk yang paling sering ditemui",
+        paragraphs: [
+          "Jenis kamera CCTV yang paling umum ada empat: dome, bullet, turret, dan PTZ. Tiga yang pertama menghadap ke satu arah tetap. PTZ bisa berputar dan memperbesar gambar.",
+          "Bentuk tidak menentukan kejernihan. Kamera dome dan bullet dengan resolusi yang sama bisa menghasilkan gambar yang setara. Yang berubah adalah cara memasangnya, apa yang mudah mengotorinya, dan seberapa mencolok kamera itu.",
+        ],
+      },
+      {
+        id: "dome",
+        title: "Dome: untuk plafon di dalam ruangan",
+        paragraphs: [
+          "Dome berbentuk kubah dan menempel di plafon. Orang sulit menebak ke mana lensanya menghadap, dan bentuknya tidak mengganggu ruangan. Karena itu dome cocok untuk ruang tamu, kantor, dan toko.",
+          "Kelemahannya ada pada penutup kubah. Debu atau titik air di permukaannya bisa memantulkan inframerah kembali ke lensa, sehingga gambar malam tampak berkabut. Lap kubahnya secara berkala, terutama kalau kamera berada di dekat dapur.",
+        ],
+      },
+      {
+        id: "bullet",
+        title: "Bullet: untuk dinding dan luar ruangan",
+        paragraphs: [
+          "Bullet berbentuk tabung dengan braket di belakangnya. Arahnya mudah diatur, dan orang langsung tahu ada kamera di situ. Bentuk ini banyak dipakai di pagar, carport, dan sisi bangunan.",
+          "Karena menonjol, bullet mudah diputar kalau dipasang terlalu rendah. Laba-laba juga suka membuat sarang di depan lensanya, sebab lampu inframerahnya hangat. Kalau gambar malam penuh garis putih yang bergerak, periksa sarangnya dulu sebelum menyalahkan kamera.",
+        ],
+        links: [
+          {
+            href: "/blog/tinggi-pemasangan-cctv/",
+            label: "Tinggi pemasangan yang tepat",
+          },
+        ],
+      },
+      {
+        id: "turret",
+        title: "Turret: di antara dome dan bullet",
+        paragraphs: [
+          "Turret mirip bola mata yang duduk di dalam cincin. Lensanya tidak berada di balik kubah, jadi masalah pantulan jarang muncul. Arahnya pun mudah diputar setelah terpasang.",
+          "Turret kalah dari dome yang memakai pelindung keras kalau kamera berisiko dipukul. Untuk teras atau lorong yang cukup tinggi, hal itu jarang menjadi masalah.",
+        ],
+      },
+      {
+        id: "ptz",
+        title: "PTZ: untuk area luas yang dijaga orang",
+        paragraphs: [
+          "PTZ adalah singkatan dari pan, tilt, dan zoom. Kamera ini bisa menoleh, menunduk, dan memperbesar gambar dari jauh. Kegunaannya terasa kalau ada petugas yang mengendalikannya, misalnya di pos keamanan atau area parkir besar.",
+          "Perhatikan satu hal: ketika PTZ menoleh ke kiri, sisi kanan tidak terekam. Karena itu PTZ sebaiknya menemani kamera tetap, bukan menggantikannya. Untuk rumah, dua kamera tetap hampir selalu lebih berguna daripada satu PTZ.",
+        ],
+        image: {
+          src: "/images/monitor-cctv-sudut-carport-dan-jalan-malam.webp",
+          alt: "Monitor CCTV menampilkan mobil di carport dan jalan di depan rumah pada malam hari",
+          width: 960,
+          height: 513,
+          caption: "Carport dan jalan diawasi dua kamera tetap, jadi keduanya terekam pada saat yang sama. Contoh dari pekerjaan kami, pelat diburamkan.",
+        },
+      },
+      {
+        id: "lain",
+        title: "WiFi, analog, dan IP bukan soal bentuk",
+        paragraphs: [
+          "Istilah WiFi, analog, dan IP menjelaskan cara gambar dikirim, bukan bentuk badannya. Kamera dome ada yang analog, ada juga yang IP. Jadi saat membaca penawaran, tanyakan dua hal terpisah: bentuknya apa dan sambungannya apa.",
+          "Paket di situs ini memakai kamera analog dengan kabel coaxial dan DVR. Kamera untuk dalam atau luar ruangan ditentukan bersama Anda, mengikuti titik pemasangannya.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-wifi-vs-kabel/",
+            label: "Beda CCTV WiFi dan kabel",
+          },
+          {
+            href: "/blog/perbedaan-dvr-dan-nvr/",
+            label: "Beda DVR dan NVR",
+          },
+        ],
+      },
+      {
+        id: "memilih",
+        title: "Memilih dari lokasinya",
+        paragraphs: [
+          "Mulai dari titiknya, bukan dari katalog. Plafon dalam ruangan: dome atau turret. Dinding luar di bawah atap: bullet atau turret. Tempat yang mudah dijangkau tangan: dome dengan pelindung keras. Lapangan luas dengan petugas jaga: kamera tetap ditambah PTZ.",
+          "Setelah itu baru cek ketahanan airnya, resolusi, dan kemampuan malamnya. Tiga hal ini lebih berpengaruh pada rekaman daripada bentuk badannya.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-indoor-dan-outdoor/",
+            label: "Kamera indoor dan outdoor",
+          },
+          {
+            href: "/paket-cctv/",
+            label: "Paket CCTV dan isinya",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan tidak perlu memikirkan jenisnya",
+        paragraphs: [
+          "Kalau Anda hanya butuh satu kamera di ruang tengah, ambil kamera WiFi biasa yang bisa diletakkan di rak. Tidak perlu memesan pemasangan, dan bentuknya tidak akan mengubah banyak.",
+          "Untuk rumah atau toko dengan beberapa titik, bentuk kamera boleh dicampur dalam satu sistem selama DVR mendukung sinyalnya. Teknisi kami biasanya memutuskan bentuknya setelah melihat plafon dan dinding saat survei.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apa beda CCTV dome dan bullet?",
+        answer: "Dome menempel di plafon dan tidak mencolok. Bullet menonjol dari dinding, mudah diarahkan, dan lebih banyak dipakai di luar ruangan.",
+      },
+      {
+        question: "Bentuk kamera apa yang cocok untuk rumah?",
+        answer: "Dome atau turret untuk dalam ruangan, bullet atau turret untuk carport dan pagar. PTZ jarang dibutuhkan di rumah.",
+      },
+      {
+        question: "Apakah kamera PTZ merekam semua arah?",
+        answer: "Tidak pada saat yang sama. PTZ hanya merekam arah yang sedang dilihatnya, jadi tetap perlu kamera tetap di titik penting.",
+      },
+    ],
+    sources: [
+      {
+        label: "Reolink: perbandingan kamera bullet, dome, turret, dan PTZ (bahasa Inggris)",
+        href: "https://reolink.com/blog/bullet-dome-ptz-security-cameras/",
+      },
+      {
+        label: "Motorola Solutions: jenis kamera CCTV menurut bentuk (bahasa Inggris)",
+        href: "https://www.motorolasolutions.com/en_us/blog/cctv-camera-types",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-indoor-dan-outdoor",
+      "tinggi-pemasangan-cctv",
+      "cctv-malam-hari",
+    ],
+  },
+  {
+    slug: "cctv-no-video",
+    title: "CCTV No Video: Cara Mencari Penyebabnya",
+    summary: "CCTV no video berarti DVR tidak menerima gambar dari kamera. Periksa listrik, konektor, kabel, lalu port DVR dengan urutan yang mudah diikuti di rumah.",
+    category: "Perawatan",
+    status: "published",
+    keyword: "cctv no video",
+    breadcrumbLabel: "No video",
+    date: "2026-12-31",
+    image: {
+      src: "/images/monitor-cctv-dua-kanal-bertuliskan-no-video.webp",
+      alt: "Monitor CCTV empat kanal, dua kanal bawah bertuliskan NO VIDEO",
+      width: 960,
+      height: 453,
+      caption: "Dua kanal atas normal, dua kanal bawah tidak menerima gambar. Kanal yang belum diisi kamera juga menampilkan tulisan ini. Orang diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "arti",
+        title: "Arti tulisan NO VIDEO",
+        paragraphs: [
+          "CCTV no video berarti DVR menyala, tetapi tidak menerima gambar di kanal itu. Penyebabnya ada di salah satu dari empat tempat: listrik kamera, konektor, kabel, atau port di belakang DVR.",
+          "Pastikan dulu kanal itu memang ada kameranya. DVR 4 channel yang hanya dipasangi 2 kamera akan menampilkan dua kotak kosong, dan itu normal. Kalau dulu ada gambarnya lalu hilang, lanjutkan ke langkah berikutnya.",
+        ],
+      },
+      {
+        id: "pola",
+        title: "Lihat polanya sebelum membongkar",
+        paragraphs: [
+          "Hitung berapa kamera yang hilang. Kalau hanya satu, masalahnya hampir pasti di jalur kamera itu sendiri. Kalau beberapa kamera hilang bersamaan, curigai adaptor atau power supply yang mereka pakai bersama.",
+          "Kalau seluruh layar hitam dan menu DVR pun tidak muncul, yang bermasalah adalah monitor, kabel HDMI, atau DVR itu sendiri. Itu kasus yang berbeda dari tulisan NO VIDEO.",
+          "Perhatikan juga waktunya. Gambar yang hilang hanya pada malam hari sering menandakan listrik yang kurang, karena lampu inframerah menambah beban saat gelap.",
+        ],
+      },
+      {
+        id: "listrik",
+        title: "Langkah 1: listrik kamera",
+        paragraphs: [
+          "Tunggu sampai gelap, lalu lihat kameranya dari dekat. Kamera inframerah yang menyala biasanya menunjukkan titik merah redup di sekitar lensa. Kalau tidak ada, periksa adaptornya lebih dulu. Cara ini tidak berlaku untuk kamera yang memakai lampu putih.",
+          "Pastikan adaptor menancap penuh dan stopkontaknya hidup. Coba stopkontak lain. Kalau Anda punya adaptor cadangan dengan tegangan dan arus yang sama, tukar sebentar untuk menguji.",
+          "Jangan membuka kotak power supply. Bagian dalamnya tersambung ke listrik rumah, dan bagian itu harus dikerjakan teknisi.",
+        ],
+      },
+      {
+        id: "konektor",
+        title: "Langkah 2: konektor di kedua ujung",
+        paragraphs: [
+          "Konektor BNC harus didorong lalu diputar sampai terkunci. Kalau bisa ditarik tanpa diputar, sambungannya belum benar. Lepaskan, periksa apakah ada karat atau kawat halus yang menyentuh bagian luarnya, lalu pasang lagi.",
+          "Periksa ujung satunya, di dekat kamera. Sambungan di luar rumah sering terkena air karena hanya dibalut isolasi. Matikan adaptor dulu sebelum menyentuh sambungan yang basah.",
+        ],
+        image: {
+          src: "/images/ilustrasi-memeriksa-sambungan-belakang-kamera.webp",
+          alt: "Ilustrasi tangan memeriksa sambungan kabel di belakang kamera dinding",
+          width: 800,
+          height: 515,
+          caption: "Ilustrasi pemeriksaan sambungan di belakang kamera.",
+        },
+      },
+      {
+        id: "tukar",
+        title: "Langkah 3: tukar port di DVR",
+        paragraphs: [
+          "Ini uji yang paling banyak memberi jawaban. Cabut kabel kamera yang bermasalah dari DVR, lalu pasang di port kamera yang normal. Pasang kabel kamera normal di port yang tadi kosong.",
+          "Kalau tulisannya pindah mengikuti kabel, masalahnya ada di kamera atau kabelnya. Kalau tulisannya tetap di kanal yang sama, port DVR itu yang bermasalah. Untuk sementara, pindahkan kamera ke port kosong yang lain.",
+          "Tandai kabel dengan selotip sebelum menukarnya, supaya urutan kamera tidak tertukar setelah selesai.",
+        ],
+      },
+      {
+        id: "kabel",
+        title: "Langkah 4: kamera atau kabel?",
+        paragraphs: [
+          "Turunkan kamera yang dicurigai, lalu sambungkan langsung ke DVR dengan kabel pendek yang masih baik. Kalau gambarnya muncul, kameranya sehat dan kabel di dinding yang putus. Kalau tetap kosong, kameranya yang rusak.",
+          "Kabel luar ruangan rusak karena digigit tikus, tertarik pohon, atau tertekan pintu. Telusuri jalurnya sebelum memutuskan menarik kabel baru.",
+          "Kalau kamera baru yang tidak muncul, cek kecocokan sinyalnya. DVR lama belum tentu mengenali kamera dengan resolusi atau format yang lebih baru.",
+        ],
+        links: [
+          {
+            href: "/blog/kabel-cctv-coaxial-vs-utp/",
+            label: "Kabel coaxial dan UTP",
+          },
+          {
+            href: "/tambah-kamera-cctv/",
+            label: "Menambah kamera ke DVR lama",
+          },
+        ],
+      },
+      {
+        id: "teknisi",
+        title: "Kapan memanggil teknisi, kapan tidak",
+        paragraphs: [
+          "Anda tidak perlu teknisi kalau masalahnya adaptor yang longgar atau konektor yang belum terkunci. Dua hal itu bisa selesai sendiri dan tidak ada biayanya.",
+          "Panggil teknisi kalau kabel putus di dalam plafon, port DVR rusak, atau kameranya berada di tempat tinggi. Sebutkan hasil uji tukar port tadi. Dengan keterangan itu, teknisi tahu alat apa yang harus dibawa untuk CCTV no video di tempat Anda.",
+          "Kalau sistemnya dipasang oleh tim kami dan masih dalam garansi, kirim foto layar dan tanggal pemasangannya lewat WhatsApp.",
+        ],
+        links: [
+          {
+            href: "/jasa-service-cctv/",
+            label: "Jasa service CCTV",
+          },
+          {
+            href: "/blog/penyebab-gambar-cctv-buram/",
+            label: "Kalau gambarnya ada tetapi buram",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Kenapa semua kamera bertuliskan NO VIDEO?",
+        answer: "Biasanya power supply yang dipakai bersama mati. Periksa lampu indikator dan stopkontaknya sebelum memeriksa kamera satu per satu.",
+      },
+      {
+        question: "Apakah NO VIDEO berarti kamera rusak?",
+        answer: "Belum tentu. Adaptor, konektor, kabel, dan port DVR menampilkan tulisan yang sama. Uji tukar port membantu mempersempitnya.",
+      },
+      {
+        question: "Kenapa gambar hilang hanya di malam hari?",
+        answer: "Kamera inframerah butuh arus lebih besar saat gelap. Adaptor yang lemah masih kuat pada siang hari, lalu menyerah ketika lampunya menyala.",
+      },
+    ],
+    sources: [
+      {
+        label: "Swann: langkah memeriksa video loss di DVR (bahasa Inggris)",
+        href: "https://support.swann.com/hc/articles/4747272083865",
+      },
+      {
+        label: "Reolink: penyebab video loss pada kamera keamanan (bahasa Inggris)",
+        href: "https://reolink.com/blog/video-loss-on-security-camera/",
+      },
+    ],
+    relatedSlugs: [
+      "penyebab-gambar-cctv-buram",
+      "cctv-tidak-merekam",
+      "dvr-cctv-bunyi-terus",
+    ],
+  },
+  {
+    slug: "tempat-dvr-cctv",
+    title: "Tempat DVR CCTV yang Aman di Rumah dan Toko",
+    summary: "Tempat DVR CCTV sebaiknya tersembunyi, sejuk, kering, dan dekat listrik serta router. Simak titik yang cocok di rumah dan toko, serta yang perlu dihindari.",
+    category: "Persiapan pasang",
+    status: "published",
+    keyword: "tempat dvr cctv",
+    breadcrumbLabel: "Tempat DVR",
+    date: "2026-12-31",
+    image: {
+      src: "/images/ilustrasi-dvr-di-rak-dengan-lampu-menyala.webp",
+      alt: "Ilustrasi DVR dan perangkat jaringan di rak dengan lampu indikator menyala",
+      width: 800,
+      height: 667,
+      caption: "Ilustrasi DVR di rak terbuka yang masih punya ruang untuk udara.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Empat syarat yang perlu dipenuhi",
+        paragraphs: [
+          "Tempat DVR CCTV yang baik memenuhi empat syarat: tidak langsung terlihat tamu, udaranya mengalir, kering, dan dekat stopkontak serta router. Kamar yang bisa dikunci biasanya memenuhi semuanya.",
+          "Syarat pertama paling sering dilupakan. Semua rekaman tersimpan di hard disk dalam DVR. Kalau pencuri membawa DVR, rekaman dirinya ikut pergi.",
+        ],
+      },
+      {
+        id: "dihindari",
+        title: "Tempat yang sebaiknya dihindari",
+        paragraphs: [
+          "Ruang tamu di samping TV adalah pilihan yang paling mudah, dan juga paling mudah ditemukan. Kalau tidak ada tempat lain, taruh DVR di bagian lemari yang tertutup, bukan di atasnya.",
+          "Hindari lemari pakaian yang penuh dan laci yang rapat. DVR menyala terus dan hard disknya menghasilkan panas. Tanpa aliran udara, umur hard disk berkurang.",
+          "Jauhkan juga dari dapur, kamar mandi, dan dinding yang rembes. Uap dan minyak merusak konektor pelan-pelan. Lantai juga berisiko kalau rumah Anda pernah kemasukan air.",
+        ],
+        image: {
+          src: "/images/rekaman-cctv-ruangan-dengan-lemari-tv.webp",
+          alt: "Rekaman CCTV ruangan dengan televisi di atas lemari kayu rendah dan meja di sampingnya",
+          width: 960,
+          height: 503,
+          caption: "Lemari TV mudah dijangkau, tetapi orang yang masuk juga melihatnya lebih dulu. Contoh ruangan dari pekerjaan kami.",
+        },
+      },
+      {
+        id: "rumah",
+        title: "Titik yang cocok di rumah",
+        paragraphs: [
+          "Kamar tidur utama atau ruang kerja yang bisa dikunci adalah pilihan pertama. Letakkan di rak terbuka setinggi dada, dengan jarak dari dinding di belakang dan sampingnya.",
+          "Di rumah dua lantai, lantai atas lebih baik karena jarang dimasuki orang luar dan aman dari genangan. Kabel dari kamera bisa naik lewat plafon atau pipa di dinding belakang.",
+          "Hard disk mengeluarkan suara halus sepanjang malam. Kalau Anda peka terhadap suara, jangan menaruhnya di samping tempat tidur.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-rumah/",
+            label: "Pasang CCTV rumah",
+          },
+        ],
+      },
+      {
+        id: "toko",
+        title: "Titik yang cocok di toko dan kantor",
+        paragraphs: [
+          "Di toko, jangan menaruh DVR di bawah meja kasir. Itu tempat pertama yang dicari orang. Pilih ruang stok yang terkunci, atau kotak besi berlubang angin yang dipasang di dinding atas.",
+          "Di kantor, satukan dengan perangkat jaringan kalau ruangannya ber-AC dan terkunci. Batasi siapa yang memegang kuncinya.",
+          "Pastikan stopkontaknya tidak ikut mati saat toko tutup. Beri tanda di stopkontak itu supaya tidak dicabut orang untuk mengisi daya HP.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-toko/",
+            label: "Pasang CCTV toko",
+          },
+        ],
+      },
+      {
+        id: "monitor",
+        title: "Monitor tidak harus di dekat DVR",
+        paragraphs: [
+          "Banyak orang menaruh DVR di ruang depan karena ingin melihat layarnya. Padahal keduanya bisa dipisah. DVR disimpan di kamar terkunci, lalu gambarnya dibuka di HP atau dikirim ke monitor dengan kabel yang lebih panjang.",
+          "Kalau Anda jarang menatap layar, monitor bahkan tidak perlu dibeli. Pemantauan lewat HP sudah termasuk dalam pengaturan yang kami kerjakan saat pemasangan.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-melihat-cctv-dari-hp/",
+            label: "Melihat CCTV dari HP",
+          },
+        ],
+      },
+      {
+        id: "kabel",
+        title: "Pengaruhnya ke kabel dan biaya",
+        paragraphs: [
+          "Semua kabel kamera berakhir di DVR. Memindahkan DVR dari ruang depan ke kamar belakang berarti setiap kabel ikut bertambah panjang, bukan hanya satu.",
+          "Setiap paket punya jatah kabel. Karena itu, putuskan letak DVR sebelum menghitung kebutuhan, dan beri tahu teknisi saat survei. Memindahkan DVR setelah semuanya terpasang jauh lebih merepotkan.",
+        ],
+        links: [
+          {
+            href: "/harga-pasang-cctv/",
+            label: "Harga dan jatah kabel",
+          },
+          {
+            href: "/pindah-lokasi-cctv/",
+            label: "Memindahkan CCTV yang sudah terpasang",
+          },
+        ],
+      },
+      {
+        id: "uji",
+        title: "Cek setelah terpasang",
+        paragraphs: [
+          "Seminggu setelah pemasangan, sentuh bagian atas DVR. Hangat itu wajar. Kalau terlalu panas untuk disentuh lama, pindahkan ke tempat yang lebih terbuka atau jauhkan dari perangkat lain.",
+          "Lalu berdirilah di pintu depan dan lihat sekeliling seperti orang asing. Kalau DVR atau lampunya terlihat dari situ, geser atau tutup sebagian tanpa menghalangi lubang anginnya.",
+          "Terakhir, ganti kata sandi bawaannya. Tempat DVR CCTV yang tersembunyi tidak banyak berarti kalau siapa pun bisa masuk lewat aplikasi.",
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan ini tidak perlu dipikirkan",
+        paragraphs: [
+          "Kamera WiFi yang menyimpan rekaman di kartu memori atau layanan daring tidak memakai DVR. Kalau kebutuhan Anda hanya satu kamera di dalam ruangan, pilihan itu lebih sederhana, dan Anda tidak perlu jasa kami.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah DVR CCTV boleh ditaruh di lemari?",
+        answer: "Boleh kalau lemarinya punya aliran udara. Lemari yang rapat dan penuh barang membuat DVR cepat panas.",
+      },
+      {
+        question: "Apakah DVR harus dekat router?",
+        answer: "Sebaiknya dekat, karena keduanya disambung dengan kabel jaringan. Kalau berjauhan, kabelnya bisa ditarik lebih panjang.",
+      },
+      {
+        question: "Apa yang terjadi kalau DVR dicuri?",
+        answer: "Rekaman di hard disknya ikut hilang. Karena itu simpan DVR di tempat terkunci, terpisah dari ruang depan.",
+      },
+    ],
+    sources: [
+      {
+        label: "AvertX: memilih letak perekam CCTV (bahasa Inggris)",
+        href: "https://www.avertx.com/where-should-i-place-my-nvr/",
+      },
+      {
+        label: "Reolink: menyimpan DVR dan NVR supaya tidak dicuri (bahasa Inggris)",
+        href: "https://reolink.com/blog/how-to-prevent-nvr-or-dvr-from-being-stolen/",
+      },
+    ],
+    relatedSlugs: [
+      "persiapan-sebelum-pasang-cctv",
+      "cara-merawat-cctv",
+      "ups-untuk-cctv",
+    ],
+  },
+  {
+    slug: "ups-untuk-cctv",
+    title: "UPS untuk CCTV: Cara Menghitung dan Memilih",
+    summary: "UPS untuk CCTV menjaga DVR, kamera, dan router tetap menyala saat listrik padam. Simak cara menjumlahkan daya, membaca watt, dan memilih kapasitasnya.",
+    category: "Memilih perekam",
+    status: "published",
+    keyword: "ups untuk cctv",
+    breadcrumbLabel: "UPS",
+    date: "2026-12-31",
+    image: {
+      src: "/images/switch-jaringan-kamera-dengan-lampu-menyala.webp",
+      alt: "Switch jaringan dengan banyak kabel dan lampu indikator hijau menyala",
+      width: 960,
+      height: 394,
+      caption: "Pada kamera IP, listrik kamera bisa datang dari switch seperti ini. Kalau switch tidak ikut masuk UPS, semua kameranya mati.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "fungsi",
+        title: "Yang dilakukan UPS",
+        paragraphs: [
+          "UPS untuk CCTV adalah baterai cadangan yang langsung mengambil alih saat listrik padam. Kamera tetap merekam, dan DVR tidak mati mendadak. Kalau padamnya lama, Anda punya waktu untuk mematikan DVR dengan benar.",
+          "Manfaat keduanya sering terlupakan: DVR yang berkali-kali kehilangan listrik saat menulis rekaman berisiko merusak data di hard disknya.",
+        ],
+      },
+      {
+        id: "perangkat",
+        title: "Perangkat yang harus ikut tersambung",
+        paragraphs: [
+          "Memasang UPS hanya di DVR adalah kesalahan yang umum. DVR tetap hidup, tetapi kameranya mati, jadi yang direkam hanya layar kosong. Power supply kamera harus masuk ke UPS yang sama.",
+          "Sambungkan juga router dan modem kalau Anda ingin tetap melihat dari HP. Tanpa router, DVR masih merekam di hard disk, hanya saja tidak bisa dibuka dari jauh. Monitor tidak perlu ikut, karena paling boros dan tidak memengaruhi rekaman.",
+        ],
+        image: {
+          src: "/images/layar-cctv-dengan-puluhan-kanal.webp",
+          alt: "Layar CCTV dengan puluhan kanal, sebagian menampilkan gambar dan sebagian kosong",
+          width: 960,
+          height: 422,
+          caption: "Perekam menyala, tetapi sebagian kanal kosong. Tampilan seperti ini juga muncul kalau kamera kehilangan listrik sementara DVR tetap hidup. Contoh dari pekerjaan kami.",
+        },
+        links: [
+          {
+            href: "/blog/cctv-tanpa-internet/",
+            label: "CCTV tanpa internet",
+          },
+        ],
+      },
+      {
+        id: "hitung",
+        title: "Menghitung daya yang dibutuhkan",
+        paragraphs: [
+          "Baca label di adaptor atau belakang setiap perangkat. Kalau tertulis volt dan ampere, kalikan keduanya untuk mendapat watt. Angka di label adalah batas atas, jadi pemakaian sebenarnya biasanya lebih kecil.",
+          "Contoh hitungan dengan angka misalan: DVR 20 watt, power supply kamera 30 watt, dan router 10 watt. Jumlahnya 60 watt. Ganti ketiga angka itu dengan yang tertulis di perangkat Anda.",
+          "Tambahkan cadangan 25 persen supaya UPS tidak bekerja di batasnya. Dari contoh tadi, 60 watt menjadi 75 watt.",
+        ],
+      },
+      {
+        id: "va-watt",
+        title: "VA dan watt itu berbeda",
+        paragraphs: [
+          "UPS dijual dengan angka VA yang besar di kotaknya, sedangkan kebutuhan Anda dihitung dalam watt. Nilai wattnya selalu lebih kecil dan biasanya tertulis di spesifikasi. Cocokkan kebutuhan Anda dengan angka watt itu.",
+          "Angka watt hanya menjawab apakah UPS kuat menyalakan perangkat. Berapa lama ia bertahan ditentukan oleh baterainya. Dua UPS dengan watt yang sama bisa punya lama nyala yang berbeda.",
+        ],
+      },
+      {
+        id: "durasi",
+        title: "Berapa lama perlu menyala",
+        paragraphs: [
+          "Catat berapa lama listrik biasanya padam di tempat Anda. Kalau hanya beberapa menit, UPS kecil sudah menolong. Kalau sering berjam-jam, minta tabel durasi dari pembuatnya dan lihat baris yang sesuai dengan beban Anda.",
+          "Untuk perkiraan kasar, kalikan watt dengan jam. Beban 60 watt selama 3 jam membutuhkan 180 watt-jam dari baterai, belum termasuk energi yang hilang saat diubah. UPS rumahan biasanya tidak dirancang untuk selama itu, jadi genset atau baterai tambahan lebih masuk akal.",
+        ],
+      },
+      {
+        id: "merawat",
+        title: "Merawat dan menguji",
+        paragraphs: [
+          "Baterai UPS menua walaupun jarang dipakai. Umurnya umumnya 3 sampai 5 tahun, dan lebih pendek di ruangan yang panas. Tulis tanggal pembeliannya di badan UPS.",
+          "Uji setahun sekali. Cabut UPS dari stopkontak selama beberapa menit, lalu lihat apakah semua kamera tetap muncul. Setelah itu buka rekaman pada menit yang sama untuk memastikan tidak ada yang terputus.",
+          "Taruh UPS di lantai yang kering atau rak yang kuat, karena baterainya berat. Beri jarak dari dinding supaya panasnya keluar.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-merawat-cctv/",
+            label: "Cara merawat CCTV",
+          },
+          {
+            href: "/blog/tempat-dvr-cctv/",
+            label: "Memilih tempat DVR",
+          },
+        ],
+      },
+      {
+        id: "perlu",
+        title: "Kapan perlu dan kapan tidak",
+        paragraphs: [
+          "UPS layak dipertimbangkan kalau listrik sering padam, toko kosong pada malam hari, atau ada barang mahal di dalamnya. Orang yang mematikan listrik dari meteran luar juga tidak langsung mematikan kamera.",
+          "Kalau listrik di tempat Anda jarang padam dan rumah selalu ada orangnya, uangnya lebih berguna untuk satu kamera tambahan di titik yang belum terlihat.",
+          "Paket di situs ini tidak termasuk UPS. Kalau Anda berencana memakainya, sampaikan saat survei supaya DVR, power supply, dan router diletakkan berdekatan.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+          {
+            href: "/paket-cctv/",
+            label: "Isi paket CCTV",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah CCTV tetap merekam saat listrik padam?",
+        answer: "Tidak, kecuali DVR dan kameranya mendapat listrik cadangan dari UPS, genset, atau baterai.",
+      },
+      {
+        question: "Berapa kapasitas UPS untuk 4 kamera?",
+        answer: "Jumlahkan watt DVR, power supply kamera, dan router, lalu tambah 25 persen. Pilih UPS dengan angka watt di atas hasil itu, bukan hanya VA yang besar.",
+      },
+      {
+        question: "Apakah monitor perlu disambungkan ke UPS?",
+        answer: "Tidak perlu. Rekaman tetap berjalan tanpa monitor, dan baterainya bertahan lebih lama.",
+      },
+    ],
+    sources: [
+      {
+        label: "TP-Link: cara menentukan UPS untuk CCTV (bahasa Inggris)",
+        href: "https://www.tp-link.com/ph/blog/3021/",
+      },
+      {
+        label: "Server Room Environments: ukuran UPS untuk sistem CCTV (bahasa Inggris)",
+        href: "https://www.serverroomenvironments.co.uk/faqs/cctv-ups-faqs/what-size-ups-do-I-need-for-a-cctv-system",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-tanpa-internet",
+      "tempat-dvr-cctv",
+      "cara-merawat-cctv",
+    ],
+  },
+  {
     slug: "tinggi-pemasangan-cctv",
     title: "Tinggi Pemasangan CCTV dan Sudut yang Tepat",
     summary: "Tinggi pemasangan CCTV di rumah umumnya sekitar 2,4 sampai 3 meter. Terlalu tinggi, wajah tidak terlihat. Simak cara menentukan tinggi dan sudutnya.",
@@ -658,6 +1243,12 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Dua kali setahun, telusuri kabel yang terlihat. Cari bagian yang terkelupas, terjepit pintu, atau digigit tikus. Lihat juga kotak sambungan di luar rumah, apakah tutupnya masih rapat.",
           "Konektor yang berkarat ditandai warna kehijauan atau putih. Gambarnya biasanya bergaris sebelum akhirnya hilang. Jangan memotong atau menyambung kabel kalau Anda tidak yakin mana yang membawa listrik.",
           "Pasang DVR dan router di stopkontak yang sama-sama tidak dimatikan pada malam hari. Kalau listrik di rumah sering padam, tanyakan soal UPS supaya DVR tidak mati mendadak.",
+        ],
+        links: [
+          {
+            href: "/blog/ups-untuk-cctv/",
+            label: "Menghitung UPS untuk CCTV",
+          },
         ],
       },
       {
@@ -1481,6 +2072,10 @@ export const ARTICLES: readonly BlogArticle[] = [
         ],
         links: [
           {
+            href: "/blog/tempat-dvr-cctv/",
+            label: "Tempat menyimpan DVR",
+          },
+          {
             href: "/blog/kabel-cctv-coaxial-vs-utp/",
             label: "Jenis kabel untuk kamera Anda",
           },
@@ -1759,6 +2354,10 @@ export const ARTICLES: readonly BlogArticle[] = [
           caption: "Dua kanal menampilkan NO VIDEO, artinya perekam tidak menerima gambar di kanal itu. Ini bukan masalah lensa. Orang di rekaman diburamkan.",
         },
         links: [
+          {
+            href: "/blog/cctv-no-video/",
+            label: "Langkah memeriksa CCTV no video",
+          },
           {
             href: "/blog/kabel-cctv-coaxial-vs-utp/",
             label: "Mengenali kabel dan konektor",
@@ -2288,6 +2887,12 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Dome berbentuk kubah dan biasanya menempel di plafon. Bentuknya tidak mencolok, dan arah lensanya tidak mudah ditebak dari jauh. Karena itu dome sering dipakai di ruang tamu, kantor, dan toko.",
           "Bullet berbentuk tabung memanjang dan mudah terlihat dari jalan. Ada pelindung di atas lensanya, dan arahnya gampang diatur ke pagar atau carport. Bentuk yang terlihat jelas juga memberi tahu orang bahwa tempat itu dipantau.",
           "Bentuk tidak menentukan tahan air atau tidak. Ada dome untuk luar ruangan, ada juga bullet untuk dalam ruangan. Tetap lihat angka IP-nya, jangan hanya bentuknya.",
+        ],
+        links: [
+          {
+            href: "/blog/jenis-kamera-cctv/",
+            label: "Jenis kamera CCTV lainnya",
+          },
         ],
         image: {
           src: "/images/kamera-dome-di-plafon-dalam-ruangan.webp",

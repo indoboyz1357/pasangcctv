@@ -94,7 +94,7 @@ export default function JasaServiceCCTV() {
             <h2 className={headingStyle}>Masalah yang kami tangani</h2>
             <div className={copyStyle}>
               <h3 className={subheadingStyle}>Satu kamera mati atau NO VIDEO</h3>
-              <p>Biasanya sumbernya ada di daya, konektor, atau kabel kamera itu. Teknisi mencoba kameranya langsung di dekat DVR. Dengan begitu ketahuan apakah yang rusak kamera atau jalurnya.</p>
+              <p>Biasanya sumbernya ada di daya, konektor, atau kabel kamera itu. Teknisi mencoba kameranya langsung di dekat DVR. Dengan begitu ketahuan apakah yang rusak kamera atau jalurnya. Sebelum memanggil, coba dulu <Link href="/blog/cctv-no-video/" className={linkStyle}>langkah memeriksa CCTV no video</Link>.</p>
               <h3 className={subheadingStyle}>Semua kamera mati bersamaan</h3>
               <p>Kalau semuanya mati sekaligus, power supply pusat dan DVR diperiksa lebih dulu. Jarang ada semua kamera rusak di hari yang sama.</p>
               <h3 className={subheadingStyle}>Gambar bergaris, berkedip, atau warnanya aneh</h3>
