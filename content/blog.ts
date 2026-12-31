@@ -35,6 +35,1126 @@ export type BlogArticle = DraftArticle | PublishedArticle;
 // Materi yang belum siap dibaca publik tidak disimpan di rute draf ini.
 export const ARTICLES: readonly BlogArticle[] = [
   {
+    slug: "hilook-vs-hikvision",
+    title: "HiLook vs Hikvision: Pilih yang Mana?",
+    summary: "HiLook vs Hikvision untuk rumah dan usaha: HiLook adalah merek di bawah Hikvision dengan harga lebih rendah. Simak beda sasaran, garansi, dan pilihannya.",
+    category: "Memilih kamera",
+    status: "published",
+    keyword: "hilook vs hikvision",
+    breadcrumbLabel: "HiLook dan Hikvision",
+    date: "2026-12-31",
+    image: {
+      src: "/images/ilustrasi-kamera-hilook-di-dinding-luar.webp",
+      alt: "Ilustrasi kamera bullet HiLook terpasang di dinding luar bangunan pada senja hari",
+      width: 800,
+      height: 471,
+      caption: "Ilustrasi kamera HiLook di dinding luar.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Jawaban singkat",
+        paragraphs: [
+          "HiLook vs Hikvision bukan persaingan dua perusahaan. HiLook adalah merek turunan Hikvision yang ditujukan untuk kebutuhan dasar di rumah serta usaha kecil dan menengah. Hikvision adalah merek utamanya, dengan pilihan tipe yang jauh lebih banyak.",
+          "Untuk rumah, toko, dan kantor kecil, HiLook biasanya sudah memadai dan harganya lebih rendah. Pilih Hikvision kalau Anda membutuhkan fitur tertentu yang hanya ada di tipenya, atau sistemnya akan berkembang.",
+        ],
+      },
+      {
+        id: "sama",
+        title: "Yang sama di paket kami",
+        paragraphs: [
+          "Di situs ini, kedua merek tersedia dalam 2MP dan 5MP. Semuanya memakai kamera analog dengan kabel coaxial dan DVR dari merek yang sama. Garansi unitnya juga sama, yaitu 2 tahun, dan garansi pemasangannya 3 bulan.",
+          "Isi paketnya pun setara untuk jumlah kamera yang sama: hard disk, power supply, konektor, dan panjang kabelnya tidak dibedakan. Jadi selisih harganya datang dari kamera dan DVR, bukan dari pemasangan yang dikurangi.",
+        ],
+        links: [
+          {
+            href: "/paket-cctv/hilook-2mp/",
+            label: "Paket HiLook 2MP",
+          },
+          {
+            href: "/paket-cctv/hikvision-2mp/",
+            label: "Paket Hikvision 2MP",
+          },
+        ],
+      },
+      {
+        id: "beda",
+        title: "Yang berbeda",
+        paragraphs: [
+          "Perbedaan pertama adalah harga. Dalam setiap jumlah kamera di daftar kami, HiLook lebih murah daripada Hikvision dengan resolusi yang sama.",
+          "Perbedaan kedua adalah luasnya pilihan. Hikvision memiliki lini untuk kebutuhan khusus, misalnya pengenalan pelat atau analisis gambar tingkat lanjut. HiLook menjaga pilihannya tetap sederhana.",
+          "Nama merek saja tidak menjamin fitur. Dua kamera Hikvision bisa sangat berbeda kemampuannya. Karena itu minta tipe lengkapnya, lalu cocokkan dengan lembar spesifikasi.",
+        ],
+        image: {
+          src: "/images/ilustrasi-perangkat-hikvision-kamera-dan-dvr.webp",
+          alt: "Ilustrasi deretan kamera, DVR, hard disk, kabel, dan adaptor Hikvision di atas meja",
+          width: 960,
+          height: 360,
+          caption: "Ilustrasi perangkat dalam satu sistem Hikvision. Jumlah dan tipe sebenarnya mengikuti paket yang dipilih.",
+        },
+      },
+      {
+        id: "hilook",
+        title: "Kapan HiLook lebih masuk akal",
+        paragraphs: [
+          "Anda ingin melihat pintu, carport, dan ruang tamu dengan jelas, menyimpan rekamannya, dan membukanya dari HP. Kebutuhan itu tidak memerlukan fitur khusus.",
+          "Selisih harganya bisa dipakai untuk satu kamera tambahan. Rumah dengan lima titik HiLook yang terpasang benar lebih terlindungi daripada empat titik yang lebih mahal dengan satu sisi tidak terlihat.",
+        ],
+      },
+      {
+        id: "hikvision",
+        title: "Kapan Hikvision layak dibayar lebih",
+        paragraphs: [
+          "Tempat kerja Anda sudah memakai Hikvision dan ingin sistemnya seragam. Atau perusahaan mensyaratkan merek dan tipe tertentu di dokumen pengadaan.",
+          "Pertimbangkan juga kalau ada satu titik yang sulit, misalnya area yang sangat luas atau gelap total. Untuk titik seperti itu, tipe kameranya dipilih satu per satu setelah survei.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+        ],
+      },
+      {
+        id: "lama",
+        title: "Kalau sudah punya salah satunya",
+        paragraphs: [
+          "Jangan mengganti semuanya hanya untuk menyamakan merek. Kamera analog HD dari dua merek sering bisa dibaca DVR yang sama, tetapi hal itu bergantung pada format sinyal dan resolusi yang didukung.",
+          "Kirim foto label DVR sebelum membeli kamera tambahan. Kecocokan dicek dari tipenya, bukan dari logonya.",
+        ],
+        links: [
+          {
+            href: "/tambah-kamera-cctv/",
+            label: "Menambah kamera ke DVR lama",
+          },
+        ],
+      },
+      {
+        id: "palsu",
+        title: "Hati-hati dengan penawaran yang kabur",
+        paragraphs: [
+          "Ada penawaran yang menulis Hikvision di judul, lalu menyebut HiLook di rinciannya. Itu dua merek yang berbeda, dan harganya juga berbeda. Minta nama merek dan tipe ditulis untuk kamera serta DVR.",
+          "Saat barang datang, cocokkan tulisan di kotak dengan nota. Simpan kotak dan nomor serinya untuk keperluan garansi.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-memilih-jasa-pasang-cctv/",
+            label: "Cara memilih jasa pasang CCTV",
+          },
+        ],
+      },
+      {
+        id: "putusan",
+        title: "Cara memutuskan, dan kapan tidak perlu keduanya",
+        paragraphs: [
+          "Tentukan jumlah titik dan resolusinya dulu. Setelah itu bandingkan harga dua merek pada jumlah yang sama. Kalau Anda tidak bisa menyebut satu fitur Hikvision yang akan dipakai, HiLook adalah pilihan yang wajar.",
+          "Kalau hanya butuh satu kamera di dalam rumah, perdebatan HiLook vs Hikvision tidak perlu. Kamera WiFi dari merek mana pun yang aplikasinya jelas sudah cukup, dan Anda tidak perlu jasa kami.",
+        ],
+        links: [
+          {
+            href: "/harga-pasang-cctv/",
+            label: "Bandingkan harga per jumlah kamera",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah HiLook sama dengan Hikvision?",
+        answer: "HiLook adalah merek turunan Hikvision, tetapi produknya dijual sebagai lini tersendiri dengan harga dan pilihan tipe yang berbeda.",
+      },
+      {
+        question: "Apakah garansi HiLook dan Hikvision berbeda?",
+        answer: "Di paket kami sama: garansi unit 2 tahun dan garansi pemasangan 3 bulan.",
+      },
+      {
+        question: "Mana yang lebih jernih?",
+        answer: "Bandingkan pada resolusi yang sama. Lensa, posisi, dan cahaya di lokasi berpengaruh lebih besar daripada nama mereknya.",
+      },
+    ],
+    sources: [
+      {
+        label: "Hikvision: halaman produk HiLook (bahasa Inggris)",
+        href: "https://www.hikvision.com/en/products/HiLook",
+      },
+      {
+        label: "SecurityWholesalers: perbandingan HiLook dan Hikvision (bahasa Inggris)",
+        href: "https://www.securitywholesalers.com.au/guides/hilook/hilook-vs-hikvision/",
+      },
+    ],
+    relatedSlugs: [
+      "perbedaan-cctv-2mp-dan-5mp",
+      "cara-memilih-jasa-pasang-cctv",
+      "jenis-kamera-cctv",
+    ],
+  },
+  {
+    slug: "jarak-pandang-cctv",
+    title: "Jarak Pandang CCTV: Berapa Meter yang Jelas?",
+    summary: "Jarak pandang CCTV yang jelas sekitar 10 meter untuk 2MP dan 15 sampai 20 meter untuk 5MP. Simak beda melihat orang dan mengenali wajah, serta ujinya.",
+    category: "Memilih kamera",
+    status: "published",
+    keyword: "jarak pandang cctv",
+    breadcrumbLabel: "Jarak pandang",
+    date: "2026-12-31",
+    image: {
+      src: "/images/rekaman-cctv-jalan-lurus-jauh-dan-dekat.webp",
+      alt: "Rekaman CCTV jalan perumahan yang lurus dengan pagar rumah dan pepohonan di kedua sisi",
+      width: 960,
+      height: 372,
+      caption: "Pagar di bagian depan terlihat rinci, sedangkan ujung jalan hanya terlihat bentuknya. Contoh dari pekerjaan kami.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Patokan yang kami pakai",
+        paragraphs: [
+          "Jarak pandang CCTV yang jelas sekitar 10 meter untuk kamera 2MP, dan sekitar 15 sampai 20 meter untuk 5MP. Angka ini adalah perkiraan dari pekerjaan kami, bukan spesifikasi pabrik.",
+          "Kamera tetap melihat lebih jauh dari itu. Hanya saja, objek di luar jarak tersebut semakin kecil di gambar sehingga rinciannya hilang.",
+        ],
+      },
+      {
+        id: "tiga",
+        title: "Melihat, mengenali, dan membaca itu berbeda",
+        paragraphs: [
+          "Melihat berarti tahu ada orang yang lewat. Mengenali berarti Anda bisa menyebut siapa dia. Membaca berarti huruf di pelat atau kartu bisa dibaca. Setiap tingkat membutuhkan jarak yang jauh lebih dekat daripada tingkat sebelumnya.",
+          "Tentukan dulu tingkat yang Anda butuhkan di setiap titik. Untuk ujung jalan, melihat sudah cukup. Untuk pintu rumah, Anda perlu mengenali wajah.",
+        ],
+      },
+      {
+        id: "lensa",
+        title: "Lensa menentukan lebar dan jauhnya",
+        paragraphs: [
+          "Lensa dengan angka kecil, misalnya 2,8 mm, melihat area yang lebar tetapi membuat objek jauh tampak kecil. Lensa dengan angka lebih besar melihat lebih sempit dan lebih dekat ke objeknya.",
+          "Jadi kamera yang melihat lebih jauh selalu mengorbankan lebar. Untuk halaman yang dalam dan lebar sekaligus, dua kamera dengan tugas berbeda lebih baik daripada satu kamera yang mencoba semuanya.",
+        ],
+      },
+      {
+        id: "malam",
+        title: "Angka di kotak dan kenyataan malam hari",
+        paragraphs: [
+          "Tulisan IR 20 m atau 30 m di kotak menunjukkan jangkauan lampu inframerahnya, bukan jarak wajah bisa dikenali. Dua angka itu sering tertukar.",
+          "Pada malam hari, jarak yang berguna biasanya lebih pendek daripada siang. Hujan, debu, dan lampu dari arah berlawanan menguranginya lagi. Kalau malam adalah alasan utama Anda memasang kamera, ujilah pada malam hari.",
+        ],
+        image: {
+          src: "/images/kamera-cctv-kecil-di-bawah-atap.webp",
+          alt: "Kamera CCTV bullet kecil terpasang di balok bawah atap pada kondisi redup",
+          width: 800,
+          height: 473,
+          caption: "Kamera di bawah atap terlindung dari hujan. Bagian bawahnya perlu bebas dari balok yang menutupi pandangan.",
+        },
+        links: [
+          {
+            href: "/blog/cctv-malam-hari/",
+            label: "CCTV malam hari",
+          },
+        ],
+      },
+      {
+        id: "ukur",
+        title: "Mengukur di rumah Anda",
+        paragraphs: [
+          "Ukur dari titik kamera ke tempat orang akan berdiri, bukan ke ujung pagar. Pakai langkah kaki kalau tidak ada meteran: satu langkah orang dewasa kira-kira 70 cm.",
+          "Lalu ujilah. Minta seseorang berdiri di jarak 5, 10, dan 15 meter sambil memegang kertas bertuliskan huruf besar. Lihat di HP pada jarak berapa wajah dan hurufnya mulai hilang. Catat hasil siang dan malam secara terpisah, lalu tandai di denah titik terjauh yang masih berguna.",
+        ],
+      },
+      {
+        id: "kurang",
+        title: "Kalau jaraknya kurang",
+        paragraphs: [
+          "Langkah pertama adalah memindahkan kamera lebih dekat ke titik yang penting. Cara ini hampir selalu lebih murah daripada mengganti seri.",
+          "Langkah kedua adalah menambah satu kamera di tengah jalur. Baru setelah itu pertimbangkan 5MP. Zoom digital di HP tidak menambah rincian, karena hanya memperbesar titik yang sudah ada.",
+        ],
+        links: [
+          {
+            href: "/blog/perbedaan-cctv-2mp-dan-5mp/",
+            label: "CCTV 2MP atau 5MP",
+          },
+          {
+            href: "/tambah-kamera-cctv/",
+            label: "Tambah kamera CCTV",
+          },
+        ],
+      },
+      {
+        id: "contoh",
+        title: "Contoh untuk beberapa tempat",
+        paragraphs: [
+          "Teras dan pintu rumah umumnya kurang dari 10 meter, jadi 2MP cukup. Halaman gudang, parkiran, dan jalan perumahan sering lebih dari itu, sehingga 5MP atau beberapa titik lebih sesuai.",
+          "Di lorong toko yang panjang, pasang kamera di kedua ujung. Satu kamera di satu ujung akan melihat ujung lainnya terlalu kecil.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-parkiran/",
+            label: "Pasang CCTV parkiran",
+          },
+          {
+            href: "/pasang-cctv-rumah/",
+            label: "Pasang CCTV rumah",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan jarak tidak perlu dipikirkan",
+        paragraphs: [
+          "Di dalam kamar atau ruang tamu, hampir semua kamera cukup. Kalau hanya itu yang ingin dipantau, satu kamera WiFi sudah memadai dan Anda tidak perlu jasa kami.",
+          "Kalau Anda ragu apakah jarak pandang CCTV yang ditawarkan sesuai dengan halaman Anda, minta contoh gambar dari jarak yang sama sebelum membayar.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Seberapa jauh CCTV 2MP melihat dengan jelas?",
+        answer: "Sekitar 10 meter untuk gambar yang jelas. Lebih jauh dari itu orang masih terlihat, tetapi wajahnya sulit dikenali.",
+      },
+      {
+        question: "Apakah IR 30 m berarti wajah terlihat sampai 30 meter?",
+        answer: "Tidak. Angka itu menunjukkan jangkauan lampu inframerah, bukan jarak untuk mengenali wajah.",
+      },
+      {
+        question: "Apakah zoom di HP membantu?",
+        answer: "Hanya memperbesar gambar yang ada. Rincian yang tidak terekam tidak akan muncul.",
+      },
+    ],
+    sources: [
+      {
+        label: "Reolink: kamera bullet, dome, dan PTZ menurut jaraknya (bahasa Inggris)",
+        href: "https://reolink.com/blog/bullet-dome-ptz-security-cameras/",
+      },
+      {
+        label: "TP-Link: memilih resolusi kamera CCTV untuk rumah",
+        href: "https://www.tp-link.com/id/blog/3018/1080p-2k-3k-hingga-4k-apa-bedanya-resolusi-kamera-cctv-dan-mana-yang-paling-pas-untuk-rumah-/",
+      },
+    ],
+    relatedSlugs: [
+      "perbedaan-cctv-2mp-dan-5mp",
+      "tinggi-pemasangan-cctv",
+      "cctv-malam-hari",
+    ],
+  },
+  {
+    slug: "cctv-kena-petir",
+    title: "CCTV Kena Petir: Cara Mengurangi Risikonya",
+    summary: "CCTV kena petir bisa merusak kamera sampai DVR lewat kabelnya. Simak cara mengurangi risiko dengan pembumian, pelindung, dan letak kamera yang tepat.",
+    category: "Perawatan",
+    status: "published",
+    keyword: "cctv kena petir",
+    breadcrumbLabel: "CCTV dan petir",
+    date: "2026-12-31",
+    image: {
+      src: "/images/ilustrasi-kotak-sambungan-di-tiang-terbuka.webp",
+      alt: "Ilustrasi teknisi memeriksa kotak sambungan kabel di tiang terbuka",
+      width: 960,
+      height: 529,
+      caption: "Ilustrasi: tiang dan kotak sambungan di tempat terbuka lebih berisiko daripada kabel di dalam bangunan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Yang perlu diketahui lebih dulu",
+        paragraphs: [
+          "CCTV kena petir jarang karena sambaran langsung. Yang lebih umum adalah lonjakan tegangan yang masuk lewat kabel listrik, kabel kamera, atau kabel internet. Satu lonjakan bisa merusak beberapa kamera dan DVR sekaligus.",
+          "Tidak ada alat yang menjamin aman sepenuhnya. Semua langkah di bawah mengurangi peluang dan besarnya kerusakan. Dahulukan yang murah: letak kamera, pembumian yang benar, lalu pelindung di stopkontak. Alat yang mahal tidak menggantikan tiga hal itu.",
+        ],
+      },
+      {
+        id: "saat-petir",
+        title: "Saat petir sedang berlangsung",
+        paragraphs: [
+          "Jangan menyentuh kabel, DVR, atau tangga di luar rumah. Jangan naik untuk mencabut kamera. Kalau petir sudah dekat, menjauh dari semua yang tersambung ke kabel lebih penting daripada menyelamatkan alat.",
+          "Mencabut steker hanya berguna kalau dilakukan sebelum badai datang, dari dalam rumah, dengan tangan kering. Risikonya, kamera tidak merekam selama dicabut.",
+        ],
+      },
+      {
+        id: "letak",
+        title: "Pilih letak yang lebih aman",
+        paragraphs: [
+          "Hindari menjadikan kamera sebagai benda tertinggi di halaman. Dinding di bawah atap lebih baik daripada ujung tiang logam.",
+          "Kalau tiang logam tidak bisa dihindari, tiang itu perlu pembumian sendiri. Pekerjaan ini harus dilakukan instalatur listrik, bukan ditebak dari video.",
+        ],
+        image: {
+          src: "/images/ilustrasi-kamera-luar-di-dinding-dekat-kabel-jalan.webp",
+          alt: "Ilustrasi teknisi memasang kamera di dinding luar rumah dekat jaringan kabel jalan",
+          width: 800,
+          height: 525,
+          caption: "Ilustrasi: dinding bangunan lebih terlindung daripada tiang di tengah halaman.",
+        },
+      },
+      {
+        id: "pembumian",
+        title: "Pembumian adalah dasarnya",
+        paragraphs: [
+          "Pelindung petir bekerja dengan membuang kelebihan tegangan ke tanah. Tanpa pembumian yang baik, pelindungnya tidak punya jalur pembuangan dan hampir tidak berguna.",
+          "Banyak stopkontak di rumah punya lubang pembumian, tetapi kabelnya tidak tersambung. Minta instalatur listrik mengukurnya sebelum Anda membeli pelindung apa pun.",
+        ],
+      },
+      {
+        id: "pelindung",
+        title: "Pelindung di jalur listrik dan kabel kamera",
+        paragraphs: [
+          "Mulai dari sisi listrik. Pasang pelindung lonjakan di stopkontak yang dipakai DVR, power supply kamera, dan router. UPS juga membantu menyaring gangguan kecil dan memberi waktu saat listrik padam.",
+          "Untuk kabel kamera yang panjang di luar rumah, ada pelindung lonjakan khusus kabel coaxial dan kabel jaringan. Pasang di dekat DVR, supaya kalau kameranya rusak, perekamnya masih punya peluang selamat.",
+        ],
+        links: [
+          {
+            href: "/blog/ups-untuk-cctv/",
+            label: "UPS untuk CCTV",
+          },
+          {
+            href: "/blog/kabel-cctv-rapi/",
+            label: "Jalur kabel yang aman",
+          },
+        ],
+      },
+      {
+        id: "sesudah",
+        title: "Memeriksa setelah badai",
+        paragraphs: [
+          "Tunggu sampai petir benar-benar berhenti. Periksa berapa kamera yang hilang. Kalau hanya satu, mungkin kameranya. Kalau semuanya, periksa power supply dan DVR lebih dulu.",
+          "Kalau ada bau hangus, plastik meleleh, atau suara berdesis, matikan listrik dari MCB dan jangan menyalakannya lagi. Panggil teknisi.",
+          "Foto layar, kamera, dan label perangkatnya. Tanyakan ke penjual apakah kerusakan karena petir ditanggung garansi, sebab ketentuannya bisa berbeda.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-no-video/",
+            label: "Memeriksa CCTV no video",
+          },
+          {
+            href: "/jasa-service-cctv/",
+            label: "Jasa service CCTV",
+          },
+        ],
+      },
+      {
+        id: "rekaman",
+        title: "Rekaman masih bisa diselamatkan?",
+        paragraphs: [
+          "DVR yang mati belum tentu membuat hard disknya ikut rusak. Jangan memformat hard disk ketika dipindahkan ke DVR lain, karena sebagian perekam menawarkannya secara otomatis.",
+          "Kalau DVR penggantinya sama persis tipenya, peluang membaca rekaman lama lebih besar. Perekam dari merek lain biasanya tidak mengenali formatnya.",
+          "Kalau rekamannya penting, minta bantuan orang yang biasa memulihkan data sebelum mencoba apa pun.",
+        ],
+      },
+      {
+        id: "perlu",
+        title: "Seberapa jauh Anda perlu melindungi",
+        paragraphs: [
+          "Rumah di tengah permukiman padat dengan kabel di dalam plafon cukup memakai pelindung lonjakan di stopkontak. Gudang di lahan terbuka, tiang, dan kabel antargedung perlu dihitung lebih serius, termasuk pilihan kabel fiber optik yang tidak menghantarkan listrik.",
+          "Satu kamera WiFi di dalam rumah tidak membutuhkan semua ini. Cabut adaptornya saat badai mendekat, dan Anda tidak perlu jasa kami. Untuk sistem yang lebih besar, ceritakan riwayat CCTV kena petir di lokasi Anda saat survei.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah CCTV harus dimatikan saat hujan petir?",
+        answer: "Tidak wajib. Mencabut steker sebelum badai mengurangi risiko, tetapi kamera berhenti merekam. Jangan mencabutnya ketika petir sudah dekat.",
+      },
+      {
+        question: "Apakah stabilizer melindungi dari petir?",
+        answer: "Stabilizer menjaga tegangan tetap stabil, bukan dirancang sebagai pelindung petir. Pakai pelindung lonjakan dengan pembumian yang baik.",
+      },
+      {
+        question: "Kenapa semua kamera mati setelah petir?",
+        answer: "Kemungkinan power supply atau DVR terkena lonjakan. Periksa keduanya sebelum mengganti kamera.",
+      },
+    ],
+    sources: [
+      {
+        label: "IPVM: perlindungan petir untuk kamera pengawas (bahasa Inggris)",
+        href: "https://ipvm.com/reports/lightning-protection",
+      },
+      {
+        label: "CCTV Camera World: melindungi kamera dari petir dan lonjakan (bahasa Inggris)",
+        href: "https://www.cctvcameraworld.com/cctv-camera-dvr-surge-lightning/",
+      },
+    ],
+    relatedSlugs: [
+      "ups-untuk-cctv",
+      "cctv-no-video",
+      "kabel-cctv-rapi",
+    ],
+  },
+  {
+    slug: "lupa-password-cctv",
+    title: "Lupa Password CCTV: Cara Resmi Memulihkannya",
+    summary: "Lupa password CCTV bisa dipulihkan lewat email cadangan, pertanyaan keamanan, atau aplikasi yang terhubung. Simak langkah resminya dan cara mencegahnya.",
+    category: "Pemakaian",
+    status: "published",
+    keyword: "lupa password cctv",
+    breadcrumbLabel: "Lupa password",
+    date: "2026-12-31",
+    image: {
+      src: "/images/dvr-cctv-dengan-mouse-dan-adaptor.webp",
+      alt: "DVR hitam dengan mouse, adaptor, dan kabel di atas kotaknya",
+      width: 960,
+      height: 494,
+      caption: "Pemulihan kata sandi biasanya dikerjakan dari layar DVR dengan mouse bawaannya. Merek diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Pastikan dulu yang mana yang lupa",
+        paragraphs: [
+          "Lupa password CCTV bisa berarti tiga hal: kata sandi DVR, kata sandi akun aplikasi di HP, atau kode verifikasi perangkat. Cara memulihkannya berbeda, jadi jangan langsung mereset DVR.",
+          "Kalau aplikasi di HP masih menampilkan gambar, Anda belum kehilangan akses. Jangan keluar dari akun itu sebelum pemulihan selesai.",
+        ],
+      },
+      {
+        id: "coba",
+        title: "Coba yang paling mudah",
+        paragraphs: [
+          "Periksa huruf besar dan kecil, lalu bahasa papan ketik di layar DVR. Cari catatan di nota pemasangan, kotak DVR, atau pesan WhatsApp dari pemasangnya.",
+          "Jangan menebak berkali-kali. Banyak perekam mengunci akun setelah beberapa kali salah, dan Anda harus menunggu sampai kuncinya terbuka.",
+        ],
+      },
+      {
+        id: "aplikasi",
+        title: "Kalau yang lupa akun aplikasinya",
+        paragraphs: [
+          "Tekan pilihan lupa kata sandi di halaman masuk. Kode akan dikirim ke nomor HP atau email yang dipakai saat mendaftar. Rekaman di DVR tidak terpengaruh.",
+          "Kalau nomor atau email itu milik teknisi atau karyawan lama, hubungi orangnya dan minta perangkat dilepas dari akunnya. Setelah itu daftarkan dengan akun Anda sendiri.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-melihat-cctv-dari-hp/",
+            label: "Menyambungkan DVR ke HP",
+          },
+        ],
+      },
+      {
+        id: "dvr",
+        title: "Kalau yang lupa kata sandi DVR",
+        paragraphs: [
+          "Pada DVR Hikvision, buka halaman masuk lalu pilih Forgot Password. Pilihan resminya antara lain verifikasi lewat akun aplikasi yang sudah terhubung, email cadangan, pertanyaan keamanan, atau file GUID yang pernah disimpan. Tidak semua tipe mendukung keempatnya, dan pilihannya harus sudah diatur sebelum kata sandinya lupa.",
+          "Merek lain punya menu yang mirip dengan nama berbeda. Lihat buku panduan sesuai tipe yang tertulis di label.",
+          "Kalau tidak ada satu pun yang tersedia, hubungi dukungan resmi merek atau penjualnya. Siapkan foto label perangkat dan bukti pembelian, karena mereka perlu memastikan Anda pemiliknya.",
+        ],
+        image: {
+          src: "/images/ilustrasi-layar-pemantauan-cctv-kantor.webp",
+          alt: "Ilustrasi layar pemantauan CCTV dengan lima gambar ruang kantor",
+          width: 960,
+          height: 561,
+          caption: "Ilustrasi: selama layar masih menampilkan gambar, sistemnya sehat dan yang perlu dipulihkan hanya aksesnya.",
+        },
+      },
+      {
+        id: "hindari",
+        title: "Yang sebaiknya dihindari",
+        paragraphs: [
+          "Jangan memakai program pembuka kata sandi dari internet. Banyak yang tidak bekerja, dan sebagian membawa program jahat ke komputer Anda.",
+          "Jangan mencabut baterai kecil di papan DVR karena mengikuti video. Pada perangkat baru cara itu umumnya tidak menghapus kata sandi, tetapi bisa mengacaukan jam dan membatalkan garansi.",
+          "Reset pabrik adalah pilihan terakhir. Pengaturan kamera, jadwal, dan jaringan akan hilang. Salin rekaman penting lebih dulu kalau masih bisa.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-menyalin-rekaman-cctv/",
+            label: "Menyalin rekaman CCTV",
+          },
+        ],
+      },
+      {
+        id: "bukan-pemilik",
+        title: "Kalau CCTV itu bukan milik Anda",
+        paragraphs: [
+          "Penyewa rumah, karyawan, atau pembeli rumah bekas perlu menghubungi pemilik sistemnya. Kami tidak membuka akses CCTV milik orang lain.",
+          "Kalau rumah berikut CCTV-nya sudah Anda beli, minta serah terima akun secara tertulis dari pemilik lama. Setelah itu ganti semua kata sandinya.",
+        ],
+      },
+      {
+        id: "cegah",
+        title: "Supaya tidak terulang",
+        paragraphs: [
+          "Setelah berhasil masuk, atur email cadangan dan pertanyaan keamanan hari itu juga. Kalau DVR menawarkan file pemulihan, simpan di flashdisk yang ditaruh terpisah.",
+          "Tulis kata sandi di pengelola kata sandi atau di buku yang disimpan bersama surat rumah. Jangan menempelkannya di badan DVR.",
+          "Buat akun kedua untuk anggota keluarga dengan akses terbatas, sehingga kata sandi utama tidak perlu dibagikan.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-diretas/",
+            label: "Mencegah CCTV diretas",
+          },
+        ],
+      },
+      {
+        id: "teknisi",
+        title: "Kapan memanggil teknisi",
+        paragraphs: [
+          "Memulihkan akun aplikasi dan menjawab pertanyaan keamanan bisa Anda kerjakan sendiri. Anda tidak perlu jasa kami untuk itu.",
+          "Panggil teknisi kalau DVR harus direset dan semua kamera perlu diatur ulang. Sebutkan merek, tipe, dan apakah Anda lupa password CCTV di DVR atau di aplikasi, supaya kunjungannya tidak sia-sia.",
+        ],
+        links: [
+          {
+            href: "/jasa-service-cctv/",
+            label: "Jasa service CCTV",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah rekaman hilang kalau password direset?",
+        answer: "Pemulihan lewat jalur resmi umumnya tidak menghapus rekaman. Reset pabrik berbeda, karena pengaturannya hilang dan hard disk bisa diminta untuk diformat.",
+      },
+      {
+        question: "Berapa password bawaan DVR?",
+        answer: "Perangkat baru umumnya meminta Anda membuat kata sandi sendiri saat pertama dinyalakan, jadi tidak ada kata sandi bawaan yang bisa dicoba.",
+      },
+      {
+        question: "Bisakah teknisi melihat password lama saya?",
+        answer: "Tidak. Kata sandi lama tidak bisa dibaca kembali. Yang bisa dilakukan adalah menggantinya setelah kepemilikan dipastikan.",
+      },
+    ],
+    sources: [
+      {
+        label: "Hikvision: cara memulihkan kata sandi perangkat (bahasa Inggris)",
+        href: "https://www.hikvision.com/au-en/support/faq/how-to-reset-password",
+      },
+      {
+        label: "Hikvision: file GUID dan pertanyaan keamanan (bahasa Inggris)",
+        href: "https://www.hikvision.com/ca-en/support/how-to/faq/how-to-reset-password-using-the-guid-file-on-local-gui-or-by-ans",
+      },
+    ],
+    relatedSlugs: [
+      "cctv-diretas",
+      "cara-melihat-cctv-dari-hp",
+      "cara-menyalin-rekaman-cctv",
+    ],
+  },
+  {
+    slug: "komponen-cctv",
+    title: "Komponen CCTV dan Fungsinya, dari Kamera ke HP",
+    summary: "Komponen CCTV terdiri dari kamera, DVR, hard disk, kabel, power supply, dan konektor. Kenali fungsi masing-masing supaya penawaran harga mudah diperiksa.",
+    category: "Persiapan pasang",
+    status: "published",
+    keyword: "komponen cctv",
+    breadcrumbLabel: "Komponen CCTV",
+    date: "2026-12-31",
+    image: {
+      src: "/images/ilustrasi-perangkat-cctv-lengkap-dengan-hard-disk.webp",
+      alt: "Ilustrasi delapan kamera, DVR, hard disk, kabel, adaptor, dan konektor CCTV",
+      width: 960,
+      height: 480,
+      caption: "Ilustrasi perangkat dalam satu sistem CCTV. Bentuk dan jumlahnya bergantung pada paket.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Enam bagian utama",
+        paragraphs: [
+          "Komponen CCTV yang harus ada dalam sistem kabel adalah kamera, DVR, hard disk, kabel, power supply, dan konektor. Kalau satu saja tidak disebut di penawaran, tanyakan. Anda mungkin harus membelinya lagi nanti.",
+          "Monitor, UPS, dan router adalah pelengkap. Sistem tetap merekam tanpa monitor dan tanpa internet.",
+        ],
+      },
+      {
+        id: "kamera",
+        title: "Kamera",
+        paragraphs: [
+          "Kamera menangkap gambar dan mengirimkannya ke perekam. Yang perlu diperiksa adalah resolusi, kemampuan malam, dan ketahanan air untuk titik di luar ruangan.",
+          "Bentuknya mengikuti tempat. Dome biasa dipakai di plafon, bullet di dinding luar. Di paket kami, pembagian kamera dalam dan luar ruangan disesuaikan dengan titik Anda.",
+        ],
+        links: [
+          {
+            href: "/blog/jenis-kamera-cctv/",
+            label: "Jenis kamera CCTV",
+          },
+        ],
+      },
+      {
+        id: "dvr",
+        title: "DVR dan hard disk",
+        paragraphs: [
+          "DVR menerima gambar dari semua kamera, menyimpannya, dan mengirimkannya ke HP. Jumlah channel menentukan batas kamera. DVR 4 channel hanya bisa menerima empat kamera, jadi hitung kemungkinan penambahan sejak awal.",
+          "Hard disk adalah tempat rekamannya. DVR dijual dengan atau tanpa hard disk, dan inilah yang paling sering terlewat saat membandingkan harga. Tanpa hard disk, Anda hanya bisa melihat gambar langsung.",
+        ],
+        image: {
+          src: "/images/ilustrasi-kamera-dan-perekam-dengan-konektor-kabel.webp",
+          alt: "Ilustrasi kamera luar ruangan di atas perekam dengan konektor bulat dan kabel kuning",
+          width: 800,
+          height: 621,
+          caption: "Ilustrasi: konektor bulat yang diputar menghubungkan kabel kamera ke perekam analog.",
+        },
+        links: [
+          {
+            href: "/ganti-hard-disk-cctv/",
+            label: "Ganti hard disk CCTV",
+          },
+          {
+            href: "/blog/perbedaan-dvr-dan-nvr/",
+            label: "Beda DVR dan NVR",
+          },
+        ],
+      },
+      {
+        id: "kabel",
+        title: "Kabel dan konektor",
+        paragraphs: [
+          "Kabel coaxial membawa gambar dari kamera ke DVR. Di paket kami, kabelnya sudah digabung dengan jalur listrik. Setiap paket punya jatah panjang, dan kelebihannya dihitung per meter.",
+          "Konektor BNC mengunci kabel gambar, sedangkan konektor DC menyambungkan listrik. Harganya kecil, tetapi konektor yang longgar adalah penyebab umum gambar hilang.",
+        ],
+        links: [
+          {
+            href: "/blog/kabel-cctv-coaxial-vs-utp/",
+            label: "Kabel coaxial dan UTP",
+          },
+        ],
+      },
+      {
+        id: "daya",
+        title: "Power supply",
+        paragraphs: [
+          "Power supply mengubah listrik rumah menjadi tegangan rendah untuk kamera. Satu unit bisa melayani beberapa kamera, sesuai jumlah port dan kekuatan arusnya.",
+          "Jangan menambah kamera ke power supply yang sudah penuh. Gejalanya sering muncul pada malam hari, ketika lampu inframerah menyala dan gambar mulai berkedip.",
+        ],
+      },
+      {
+        id: "pelengkap",
+        title: "Pelengkap yang boleh menyusul",
+        paragraphs: [
+          "Monitor berguna kalau ada orang yang menatapnya, misalnya petugas jaga. Televisi lama dengan lubang HDMI juga bisa dipakai. Router dibutuhkan untuk pemantauan dari HP.",
+          "UPS menjaga sistem saat listrik padam. Pipa dan kanal kabel melindungi jalur di luar. Pelengkap ini boleh dibeli belakangan, tetapi tempatnya sebaiknya direncanakan sekarang.",
+        ],
+        links: [
+          {
+            href: "/blog/ups-untuk-cctv/",
+            label: "UPS untuk CCTV",
+          },
+          {
+            href: "/blog/kabel-cctv-rapi/",
+            label: "Kabel CCTV rapi",
+          },
+        ],
+      },
+      {
+        id: "alur",
+        title: "Bagaimana semuanya bekerja bersama",
+        paragraphs: [
+          "Power supply memberi listrik ke kamera. Kamera mengirim gambar lewat kabel ke DVR. DVR menulisnya ke hard disk, dan ketika Anda membuka aplikasi, DVR mengirim salinannya lewat router ke HP.",
+          "Mengetahui urutan ini membantu saat ada gangguan. Gambar hilang di satu kamera berarti periksa kamera dan kabelnya. Semua kamera hilang berarti periksa power supply. Gambar normal di monitor tetapi tidak muncul di HP berarti periksa internetnya.",
+        ],
+      },
+      {
+        id: "periksa",
+        title: "Memeriksa penawaran harga",
+        paragraphs: [
+          "Tulis enam bagian utama di kertas, lalu cocokkan satu per satu dengan penawaran. Catat merek dan tipe kamera, jumlah channel DVR, kapasitas hard disk, dan panjang kabel. Pastikan pemasangan serta pengaturan HP ikut disebut.",
+          "Penawaran yang lebih murah sering berbeda di hard disk atau panjang kabelnya. Setelah isinya disamakan, barulah harganya bisa dibandingkan.",
+        ],
+        links: [
+          {
+            href: "/paket-cctv/",
+            label: "Isi paket kami",
+          },
+          {
+            href: "/harga-pasang-cctv/",
+            label: "Harga pasang CCTV",
+          },
+        ],
+      },
+      {
+        id: "tidak-perlu",
+        title: "Kapan tidak perlu semuanya",
+        paragraphs: [
+          "Kamera WiFi menggabungkan kamera, penyimpanan, dan pengirim gambar dalam satu badan. Untuk satu titik di dalam rumah, itu sudah cukup dan Anda tidak perlu jasa kami.",
+          "Kalau sebagian komponen CCTV lama Anda masih sehat, jangan membeli paket lengkap. Kabel dan hard disk yang baik sering masih bisa dipakai. Kirim foto label dan bagian belakang DVR untuk diperiksa.",
+        ],
+        links: [
+          {
+            href: "/tambah-kamera-cctv/",
+            label: "Menambah kamera ke sistem lama",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apa saja komponen CCTV yang wajib ada?",
+        answer: "Kamera, DVR, hard disk, kabel, power supply, dan konektor. Monitor dan internet hanya pelengkap.",
+      },
+      {
+        question: "Apakah CCTV bisa tanpa DVR?",
+        answer: "Bisa, kalau memakai kamera WiFi dengan kartu memori. Kamera analog membutuhkan DVR untuk merekam.",
+      },
+      {
+        question: "Apakah monitor wajib dibeli?",
+        answer: "Tidak. Gambar bisa dibuka dari HP, dan DVR bisa disambungkan ke televisi saat diperlukan.",
+      },
+    ],
+    sources: [
+      {
+        label: "TP-Link: memilih NVR atau DVR (bahasa Inggris)",
+        href: "https://www.tp-link.com/ph/blog/2662/",
+      },
+      {
+        label: "Swann: menyambungkan kamera ke DVR (bahasa Inggris)",
+        href: "https://support.swann.com/hc/en-us/articles/4747192693145",
+      },
+    ],
+    relatedSlugs: [
+      "jenis-kamera-cctv",
+      "perbedaan-dvr-dan-nvr",
+      "cara-memilih-jasa-pasang-cctv",
+    ],
+  },
+  {
+    slug: "cctv-saat-mudik",
+    title: "CCTV saat Mudik: Yang Dicek sebelum Berangkat",
+    summary: "CCTV saat mudik hanya berguna kalau DVR, internet, dan listriknya tetap menyala. Simak daftar cek sebelum berangkat dan langkah saat ada notifikasi.",
+    category: "Pemakaian",
+    status: "published",
+    keyword: "cctv saat mudik",
+    breadcrumbLabel: "Mudik",
+    date: "2026-12-31",
+    image: {
+      src: "/images/monitor-cctv-empat-sudut-jalan-depan-rumah.webp",
+      alt: "Monitor CCTV dengan empat gambar jalan dan pagar rumah pada siang hari",
+      width: 800,
+      height: 449,
+      caption: "Empat sudut di depan rumah dalam satu layar. Contoh dari pekerjaan kami.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Jangan matikan listrik dari MCB utama",
+        paragraphs: [
+          "CCTV saat mudik berhenti bekerja kalau listrik rumah dimatikan semuanya. Matikan dan cabut alat yang tidak dipakai, tetapi biarkan jalur untuk DVR, power supply kamera, dan router tetap menyala.",
+          "Kalau ketiganya satu jalur dengan alat lain, cabut stekernya satu per satu, bukan MCB-nya. Lepas regulator gas, tutup keran air, dan pastikan kompor mati.",
+        ],
+      },
+      {
+        id: "seminggu",
+        title: "Seminggu sebelum berangkat",
+        paragraphs: [
+          "Buka setiap kamera di HP dengan data seluler, bukan WiFi rumah. Cara ini membuktikan bahwa pemantauan dari jauh benar-benar berjalan.",
+          "Lalu putar ulang rekaman kemarin dan tiga hari lalu. Gambar langsung yang bagus tidak berarti rekamannya tersimpan. Periksa juga jam dan tanggalnya.",
+          "Kerjakan seminggu sebelumnya, karena teknisi dan toko biasanya sulit ditemui menjelang libur panjang.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-tidak-merekam/",
+            label: "Kalau CCTV tidak merekam",
+          },
+        ],
+      },
+      {
+        id: "kamera",
+        title: "Kamera mana yang paling penting",
+        paragraphs: [
+          "Dahulukan pagar, pintu depan, dan pintu belakang. Tambahkan satu kamera di dalam yang menghadap ruang tengah. Kalau ada yang berhasil masuk, kamera itu memberi gambar dari jarak dekat.",
+          "Bersihkan lensa dan pangkas ranting di depannya. Selama Anda pergi, tidak ada orang yang akan mengerjakannya.",
+        ],
+        image: {
+          src: "/images/monitor-cctv-carport-tangga-dan-ruang-keluarga.webp",
+          alt: "Monitor CCTV dengan gambar carport, tangga, dapur, dan ruang keluarga sebuah rumah",
+          width: 960,
+          height: 399,
+          caption: "Carport, tangga, dan ruang dalam terlihat di kanal terpisah. Contoh dari pekerjaan kami, orang diburamkan.",
+        },
+      },
+      {
+        id: "notifikasi",
+        title: "Atur notifikasi supaya tidak diabaikan",
+        paragraphs: [
+          "Nyalakan deteksi gerak hanya untuk kamera di dalam pagar. Kalau jalan umum ikut terdeteksi, HP akan berbunyi sepanjang perjalanan dan akhirnya Anda matikan.",
+          "Bagikan akses ke satu orang lagi yang dipercaya, sebab Anda mungkin sedang menyetir atau tidak mendapat sinyal.",
+        ],
+        links: [
+          {
+            href: "/blog/deteksi-gerak-cctv/",
+            label: "Mengatur deteksi gerak",
+          },
+        ],
+      },
+      {
+        id: "dvr",
+        title: "Amankan DVR dan ruang penyimpanannya",
+        paragraphs: [
+          "Pindahkan DVR dari ruang tamu ke kamar yang terkunci kalau memungkinkan. Kalau perekamnya dibawa pergi, semua rekaman selama Anda mudik ikut hilang.",
+          "Periksa rekaman paling lama yang masih tersimpan. Kalau rentangnya lebih pendek daripada lama perjalanan Anda, unduh kejadian penting pada hari yang sama, jangan menunggu sampai pulang.",
+        ],
+        links: [
+          {
+            href: "/blog/tempat-dvr-cctv/",
+            label: "Tempat DVR yang aman",
+          },
+        ],
+      },
+      {
+        id: "orang",
+        title: "Kamera butuh orang yang bisa datang",
+        paragraphs: [
+          "Simpan nomor tetangga, ketua RT, petugas keamanan, dan kantor polisi terdekat. Beri tahu mereka tanggal Anda pergi dan pulang. Titipkan satu kunci kepada orang yang benar-benar dipercaya.",
+          "Jangan mengumumkan kepergian di media sosial selama rumah kosong. Nyalakan lampu teras dengan sakelar waktu atau sensor cahaya, karena lampu yang menyala siang malam justru menunjukkan rumah sedang ditinggal.",
+        ],
+      },
+      {
+        id: "kejadian",
+        title: "Kalau ada notifikasi",
+        paragraphs: [
+          "Lihat gambarnya dulu. Kucing, hujan, atau kurir adalah penyebab yang paling umum. Kalau ada orang asing di dalam pagar, telepon petugas keamanan atau tetangga, lalu polisi.",
+          "Jangan meminta tetangga menghadapi orang itu sendirian. Unduh rekamannya sesegera mungkin dan catat jamnya. Jangan menyebarkan wajah orang di grup sebelum kejadiannya jelas.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-menyalin-rekaman-cctv/",
+            label: "Menyalin rekaman sebagai bukti",
+          },
+        ],
+      },
+      {
+        id: "offline",
+        title: "Kalau kamera offline di tengah perjalanan",
+        paragraphs: [
+          "Penyebab yang paling sering adalah listrik padam atau internet terputus. Tunggu sebentar, lalu tanyakan ke tetangga apakah listrik di sekitar rumah menyala.",
+          "Kalau hanya internetnya yang putus, DVR tetap merekam ke hard disk. Rekamannya bisa dibuka setelah Anda pulang. Minta orang yang memegang kunci menyalakan ulang router kalau perlu.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-tanpa-internet/",
+            label: "CCTV tanpa internet",
+          },
+        ],
+      },
+      {
+        id: "belum-punya",
+        title: "Kalau belum punya CCTV",
+        paragraphs: [
+          "Jangan memasang sistem lengkap sehari sebelum berangkat. Anda belum sempat mengujinya dan belum hafal aplikasinya. Untuk keadaan mendesak, satu kamera WiFi yang menghadap pintu depan sudah menolong, dan Anda tidak perlu jasa kami.",
+          "Kalau ingin sistem yang lebih lengkap untuk CCTV saat mudik berikutnya, atur survei beberapa minggu sebelumnya.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+          {
+            href: "/pasang-cctv-rumah/",
+            label: "Pasang CCTV rumah",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Apakah CCTV aman ditinggal menyala saat mudik?",
+        answer: "Perangkat yang sehat memang dirancang menyala terus. Pastikan ada aliran udara, kabelnya tidak panas, dan stopkontaknya tidak bertumpuk.",
+      },
+      {
+        question: "Apakah CCTV tetap merekam kalau WiFi mati?",
+        answer: "DVR tetap merekam ke hard disk. Yang hilang hanya pemantauan dan notifikasi di HP.",
+      },
+      {
+        question: "Perlukah lampu rumah dinyalakan terus?",
+        answer: "Lebih baik memakai sakelar waktu. Lampu yang menyala pada siang hari menunjukkan rumah sedang kosong.",
+      },
+    ],
+    sources: [
+      {
+        label: "Universitas Airlangga: meninggalkan rumah saat mudik",
+        href: "https://unair.ac.id/pakar-unair-bagikan-tips-meninggalkan-rumah-saat-mudik-dengan-tenang/",
+      },
+      {
+        label: "Medcom: mengamankan rumah saat liburan",
+        href: "https://www.medcom.id/properti/tips-properti/GNl1rWmb-liburan-berhari-hari-jangan-sampai-rumah-kemalingan-ini-10-langkah-mengamankannya",
+      },
+    ],
+    relatedSlugs: [
+      "deteksi-gerak-cctv",
+      "cctv-tidak-merekam",
+      "cara-melihat-cctv-dari-hp",
+    ],
+  },
+  {
+    slug: "cctv-banyak-cabang",
+    title: "CCTV Banyak Cabang: Pantau dari Satu HP",
+    summary: "CCTV banyak cabang bisa dipantau dari satu aplikasi tanpa menyambungkan kabel antarlokasi. Simak cara menata akun, nama kamera, akses, dan pengecekannya.",
+    category: "Pemakaian",
+    status: "published",
+    keyword: "cctv banyak cabang",
+    breadcrumbLabel: "Banyak cabang",
+    date: "2026-12-31",
+    image: {
+      src: "/images/monitor-cctv-puluhan-sudut-tempat-usaha.webp",
+      alt: "Monitor CCTV dengan belasan gambar tempat usaha: rak, meja, dan ruang kerja",
+      width: 960,
+      height: 440,
+      caption: "Satu tempat usaha saja bisa punya belasan sudut. Tanpa penamaan, beberapa cabang cepat membingungkan. Contoh dari pekerjaan kami, orang diburamkan.",
+    },
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, jasa pasang CCTV Jabodetabek",
+    sections: [
+      {
+        id: "singkat",
+        title: "Setiap cabang berdiri sendiri",
+        paragraphs: [
+          "CCTV banyak cabang tidak perlu kabel antarlokasi. Setiap cabang punya kamera, DVR, dan internetnya sendiri. Semua DVR lalu didaftarkan ke satu akun, sehingga muncul berjajar di satu aplikasi.",
+          "Keuntungannya, gangguan di satu cabang tidak memengaruhi yang lain. Rekaman juga tetap tersimpan di lokasi walaupun internetnya putus.",
+        ],
+      },
+      {
+        id: "merek",
+        title: "Samakan merek perekamnya",
+        paragraphs: [
+          "Aplikasi biasanya hanya membaca perangkat dari merek atau keluarga merek yang sama. Kalau cabang pertama memakai satu merek dan cabang kedua merek lain, Anda akan membuka dua aplikasi.",
+          "Itu bukan alasan untuk mengganti sistem yang masih sehat. Samakan mereknya saat membuka cabang baru atau ketika DVR lama memang sudah waktunya diganti.",
+        ],
+        links: [
+          {
+            href: "/blog/hilook-vs-hikvision/",
+            label: "HiLook dan Hikvision",
+          },
+        ],
+      },
+      {
+        id: "akun",
+        title: "Satu akun pemilik, akses terbatas untuk yang lain",
+        paragraphs: [
+          "Daftarkan semua DVR ke akun milik pemilik usaha, dengan nomor dan email yang tidak akan berganti. Jangan memakai akun kepala cabang, karena aksesnya ikut pergi ketika ia keluar.",
+          "Bagikan hanya cabang yang relevan ke setiap kepala cabang. Tentukan apakah mereka boleh memutar ulang rekaman atau cukup melihat gambar langsung. Periksa daftar aksesnya setiap ada pergantian karyawan.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-diretas/",
+            label: "Mengatur akses dan kata sandi",
+          },
+        ],
+      },
+      {
+        id: "nama",
+        title: "Beri nama yang bisa dibaca cepat",
+        paragraphs: [
+          "Camera 01 tidak berarti apa pun kalau ada lima cabang. Pakai pola yang sama di semua tempat, misalnya nama cabang lalu titiknya: Bekasi Kasir, Bekasi Pintu, Depok Kasir, Depok Pintu.",
+          "Susun urutannya juga. Kalau kanal pertama selalu kasir dan kanal kedua selalu pintu, Anda langsung tahu gambar mana yang harus dibuka tanpa membaca tulisannya.",
+        ],
+        image: {
+          src: "/images/layar-cctv-dua-puluh-empat-gambar-berwarna.webp",
+          alt: "Layar CCTV dengan dua puluh empat gambar ruangan berwarna dari berbagai sudut",
+          width: 960,
+          height: 380,
+          caption: "Dua puluh empat gambar dalam satu layar sulit diawasi tanpa nama dan urutan yang tetap. Contoh dari pekerjaan kami, orang diburamkan.",
+        },
+      },
+      {
+        id: "titik",
+        title: "Titik yang sama di setiap cabang",
+        paragraphs: [
+          "Tentukan tiga atau empat titik wajib: kasir, pintu masuk, ruang stok, dan pintu belakang. Sudutnya dibuat semirip mungkin, supaya cara kerja antar cabang mudah dibandingkan.",
+          "Titik tambahan boleh berbeda menurut bangunannya. Cabang di ruko dua lantai butuh tangga, sedangkan cabang di pinggir jalan butuh halaman.",
+        ],
+        links: [
+          {
+            href: "/pasang-cctv-toko/",
+            label: "Pasang CCTV toko",
+          },
+          {
+            href: "/pasang-cctv-restoran-cafe/",
+            label: "Pasang CCTV restoran dan kafe",
+          },
+        ],
+      },
+      {
+        id: "internet",
+        title: "Internet di setiap lokasi",
+        paragraphs: [
+          "Yang menentukan kelancaran adalah kecepatan unggah di cabang, bukan kecepatan internet di rumah Anda. Saat membuka banyak kamera sekaligus, pilih kualitas rendah untuk tampilan awal, lalu perbesar satu kamera yang diperlukan.",
+          "Pisahkan jaringan CCTV dari WiFi tamu kalau routernya mendukung. Pelanggan tidak perlu berada di jaringan yang sama dengan DVR.",
+        ],
+      },
+      {
+        id: "rutin",
+        title: "Pengecekan sepuluh menit setiap minggu",
+        paragraphs: [
+          "Pilih satu hari tetap. Buka setiap cabang, pastikan semua kamera muncul, lalu putar satu potongan rekaman dari hari sebelumnya. Catat kamera yang gelap, bergeser, atau kosong.",
+          "Tanpa kebiasaan ini, kerusakan baru ketahuan saat rekamannya dibutuhkan. Tunjuk satu orang yang bertanggung jawab melaporkan gangguan di setiap cabang.",
+        ],
+        links: [
+          {
+            href: "/blog/cara-merawat-cctv/",
+            label: "Cara merawat CCTV",
+          },
+        ],
+      },
+      {
+        id: "kejadian",
+        title: "Kalau ada kejadian di salah satu cabang",
+        paragraphs: [
+          "Sepakati urutannya sebelum terjadi: siapa yang menelepon cabang, siapa yang menyalin rekaman, dan siapa yang menghubungi polisi. Pemilik yang sedang di luar kota tidak bisa mengerjakan semuanya dari HP.",
+          "Catat nama cabang, nomor kanal, tanggal, dan jam. Empat keterangan itu cukup untuk menemukan rekaman yang tepat.",
+        ],
+      },
+      {
+        id: "mulai",
+        title: "Mulai dari mana, dan kapan tidak perlu",
+        paragraphs: [
+          "Rapikan satu cabang dulu sampai penamaan, akses, dan titiknya pas. Setelah itu tiru di cabang berikutnya. Kirim alamat dan jumlah titik setiap cabang di Jabodetabek kalau ingin disurvei sekaligus.",
+          "Kalau semua cabang sudah punya DVR dari merek yang sama, Anda tidak perlu jasa kami. Tambahkan saja setiap perangkat ke satu akun, dan CCTV banyak cabang sudah bisa dibuka dari satu HP.",
+        ],
+        links: [
+          {
+            href: "/survei-lokasi-gratis/",
+            label: "Survei lokasi gratis",
+          },
+          {
+            href: "/area/",
+            label: "Area layanan",
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Bisakah beberapa CCTV dilihat di satu HP?",
+        answer: "Bisa, selama setiap lokasi punya internet dan perangkatnya didaftarkan ke akun yang sama di aplikasi yang sesuai.",
+      },
+      {
+        question: "Apakah merek CCTV setiap cabang harus sama?",
+        answer: "Tidak wajib, tetapi lebih praktis. Merek yang berbeda biasanya membutuhkan aplikasi yang berbeda.",
+      },
+      {
+        question: "Apa yang terjadi kalau internet cabang mati?",
+        answer: "Cabang itu tampil offline di HP. DVR di lokasi tetap merekam selama listriknya menyala.",
+      },
+    ],
+    sources: [
+      {
+        label: "Hikvision: aplikasi Hik-Connect (bahasa Inggris)",
+        href: "https://www.hikvision.com/ca-en/products/software/hik-connect",
+      },
+      {
+        label: "NCSC: memakai kamera pintar dengan aman (bahasa Inggris)",
+        href: "https://www.ncsc.gov.uk/pdfs/guidance/smart-security-cameras-using-them-safely-in-your-home.pdf",
+      },
+    ],
+    relatedSlugs: [
+      "cara-melihat-cctv-dari-hp",
+      "cctv-diretas",
+      "hilook-vs-hikvision",
+    ],
+  },
+  {
     slug: "cctv-analog-dan-ip",
     title: "CCTV Analog dan IP Camera: Bedanya Apa?",
     summary: "CCTV analog dan IP dibedakan oleh cara mengirim gambar: coaxial ke DVR atau kabel jaringan ke NVR. Simak beda daya, jarak, biaya, dan mana yang cocok.",
@@ -119,6 +1239,10 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Yang sering terlewat adalah biaya pindah. Mengganti sistem analog ke IP umumnya berarti mengganti kamera, perekam, dan kabelnya. Karena itu, kalau coaxial di rumah masih bagus, mengganti kamera dan DVR saja jauh lebih ringan.",
         ],
         links: [
+          {
+            href: "/upgrade-cctv-lama/",
+            label: "Upgrade CCTV lama",
+          },
           {
             href: "/harga-pasang-cctv/",
             label: "Harga paket kamera analog",
@@ -265,6 +1389,10 @@ export const ARTICLES: readonly BlogArticle[] = [
           caption: "Ilustrasi pemantauan dari HP. Setiap HP yang pernah masuk ke akun perlu dicatat.",
         },
         links: [
+          {
+            href: "/blog/lupa-password-cctv/",
+            label: "Kalau lupa password CCTV",
+          },
           {
             href: "/blog/cara-melihat-cctv-dari-hp/",
             label: "Membagikan akses di aplikasi",
@@ -415,6 +1543,12 @@ export const ARTICLES: readonly BlogArticle[] = [
         paragraphs: [
           "Notifikasi tidak perlu aktif sepanjang hari. Untuk toko, nyalakan setelah tutup. Untuk rumah, nyalakan saat semua orang pergi atau tidur.",
           "Pilih juga kameranya. Kamera dapur atau ruang keluarga akan berbunyi setiap ada orang lewat. Cukup aktifkan pagar, carport, dan pintu belakang.",
+        ],
+        links: [
+          {
+            href: "/blog/cctv-saat-mudik/",
+            label: "Mengatur CCTV saat mudik",
+          },
         ],
       },
       {
@@ -882,6 +2016,10 @@ export const ARTICLES: readonly BlogArticle[] = [
         ],
         links: [
           {
+            href: "/blog/hilook-vs-hikvision/",
+            label: "HiLook vs Hikvision",
+          },
+          {
             href: "/blog/cctv-indoor-dan-outdoor/",
             label: "Kamera indoor dan outdoor",
           },
@@ -1309,6 +2447,10 @@ export const ARTICLES: readonly BlogArticle[] = [
         ],
         links: [
           {
+            href: "/blog/cctv-kena-petir/",
+            label: "Mengurangi risiko CCTV kena petir",
+          },
+          {
             href: "/blog/cara-merawat-cctv/",
             label: "Cara merawat CCTV",
           },
@@ -1442,6 +2584,10 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Untuk halaman yang panjang, menaikkan kamera tidak membuat orang di ujung lebih jelas. Yang dibutuhkan adalah kamera kedua atau resolusi yang lebih tinggi.",
         ],
         links: [
+          {
+            href: "/blog/jarak-pandang-cctv/",
+            label: "Jarak pandang CCTV",
+          },
           {
             href: "/pasang-cctv-rumah/",
             label: "Titik kamera di rumah",
@@ -2574,6 +3720,16 @@ export const ARTICLES: readonly BlogArticle[] = [
         paragraphs: [
           "Pakai fitur berbagi di aplikasi, dan minta anggota keluarga membuat akunnya sendiri. Dengan begitu Anda bisa mencabut akses satu orang tanpa mengganti semuanya.",
           "Jangan membagikan kata sandi utama DVR. Satu DVR umumnya hanya bisa terikat ke satu akun pemilik, jadi buat akun itu atas nama pemilik rumah. Akun atas nama teknisi atau karyawan akan menyulitkan Anda kalau orangnya sudah tidak bisa dihubungi.",
+        ],
+        links: [
+          {
+            href: "/jasa-setting-cctv-ke-hp/",
+            label: "Jasa setting CCTV ke HP",
+          },
+          {
+            href: "/blog/cctv-banyak-cabang/",
+            label: "Memantau CCTV banyak cabang",
+          },
         ],
       },
       {
@@ -3925,7 +5081,7 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Jika Anda sudah memiliki perekam, catat modelnya sebelum membeli kamera. Perekam perlu mendukung tipe sinyal dan resolusi kamera pada pengaturan yang Anda inginkan. Periksa spesifikasinya atau tanyakan kecocokan perangkat yang sudah ada. Jangan berasumsi kamera baru pasti bisa direkam pada resolusi penuhnya hanya karena bisa disambungkan.",
           "Jika membandingkan penawaran terpasang, tanyakan perangkat mana yang dipakai untuk merekam dan menyimpan video. Saat sistem sudah siap, coba buka rekaman yang tersimpan di HP. Yang perlu Anda ketahui bukan sekadar gambar bisa dilihat langsung, tetapi juga apakah Anda dapat menemukan dan melihat kembali bagian yang dibutuhkan.",
         ],
-        links: [{ href: "/blog/perbedaan-dvr-dan-nvr/", label: "Perbedaan DVR dan NVR dan cara cek kamera lama" }],
+        links: [{ href: "/blog/komponen-cctv/", label: "Komponen CCTV dan fungsinya" }, { href: "/blog/perbedaan-dvr-dan-nvr/", label: "Perbedaan DVR dan NVR dan cara cek kamera lama" }],
       },
       {
         id: "kapan-tidak-perlu-ganti",

@@ -384,7 +384,7 @@ export const TANGERANG: AreaCity = {
           alt: "Dua rekaman CCTV ruang ibadah yang luas dengan tiang dan selasar, pekerjaan di Karawaci",
           caption: "Dua sudut ruang ibadah dari pekerjaan kami di Karawaci. Orang diburamkan.",
         },
-        "Untuk masjid dan musala, titik yang biasanya didahulukan adalah kotak amal, rak sepatu, dan parkir. Bicarakan dengan pengurus supaya jemaah tahu ada kamera, dan jangan arahkan ke tempat wudu.",
+        "Untuk [[/pasang-cctv-masjid/|masjid dan musala]], titik yang biasanya didahulukan adalah kotak amal, rak sepatu, dan parkir. Bicarakan dengan pengurus supaya jemaah tahu ada kamera, dan jangan arahkan ke tempat wudu.",
       ],
     },
     {
@@ -447,7 +447,7 @@ export const TANGERANG: AreaCity = {
       title: "Kota dan Kabupaten Tangerang",
       blocks: [
         "Kota Tangerang: Batuceper, Benda, Cibodas, Ciledug, Cipondoh, Jatiuwung, Karang Tengah, Karawaci, Larangan, Neglasari, Periuk, Pinang, dan Tangerang.",
-        "Kabupaten Tangerang: antara lain Cikupa, Pasar Kemis, dan Gading Serpong di Kelapa Dua.",
+        "Kabupaten Tangerang: antara lain Cikupa, Pasar Kemis, dan Gading Serpong di Kelapa Dua. Daftar lengkapnya ada di [[/jasa-pasang-cctv-kabupaten-tangerang/|pasang CCTV Kabupaten Tangerang]].",
         "Tinggal dekat kantor kami? Alamat dan contoh pekerjaannya ada di [[/jasa-pasang-cctv-ciledug/|pasang CCTV di Ciledug]]. Untuk BSD, Bintaro, dan Pamulang, buka [[/jasa-pasang-cctv-tangerang-selatan/|pasang CCTV di Tangerang Selatan]].",
       ],
     },
@@ -563,6 +563,7 @@ export const TANGERANG_SELATAN: AreaCity = {
       title: "Tujuh kecamatan",
       blocks: [
         "Ciputat, Ciputat Timur, Pamulang, Pondok Aren, Serpong, Serpong Utara, dan Setu. Sebagian besar BSD berada di Serpong, sedangkan Bintaro Jaya tersebar di Pondok Aren dan Ciputat Timur.",
+        "Halaman khusus tersedia untuk [[/jasa-pasang-cctv-bsd-serpong/|BSD Serpong]], [[/jasa-pasang-cctv-bintaro/|Bintaro]], [[/jasa-pasang-cctv-pamulang/|Pamulang]], dan [[/jasa-pasang-cctv-ciputat/|Ciputat]].",
         "Bintaro sisi Jakarta dibahas di [[/jasa-pasang-cctv-jakarta-selatan/|pasang CCTV di Jakarta Selatan]]. Gading Serpong dan Karawaci ada di [[/jasa-pasang-cctv-tangerang/|pasang CCTV di Tangerang]].",
       ],
     },
@@ -570,7 +571,7 @@ export const TANGERANG_SELATAN: AreaCity = {
       id: "tidak-perlu-jasa",
       title: "Kapan Anda tidak perlu jasa kami",
       blocks: [
-        "Penghuni apartemen studio yang ingin melihat pintu masuk dari dalam cukup membeli satu kamera WiFi. Pasang di rak, tanpa kabel ke DVR dan tanpa izin pengelola gedung.",
+        "Penghuni apartemen studio yang ingin melihat pintu masuk dari dalam cukup membeli satu kamera WiFi. Pasang di rak, tanpa kabel ke DVR. Untuk koridor dan pengeboran, baca dulu [[/pasang-cctv-apartemen/|CCTV untuk apartemen]].",
       ],
     },
   ],

@@ -110,9 +110,9 @@ export default function JasaServiceCCTV() {
             />
             <div className={`mt-6 ${copyStyle}`}>
               <h3 className={subheadingStyle}>DVR berbunyi atau tidak menyimpan rekaman</h3>
-              <p>DVR sering berbunyi saat hard disk bermasalah atau tidak terbaca. Jangan memformat hard disk sebelum rekaman yang penting disalin, karena isinya akan terhapus. Langkah pengecekannya ada di <Link href="/blog/dvr-cctv-bunyi-terus/" className={linkStyle}>DVR CCTV bunyi terus</Link> dan <Link href="/blog/cctv-tidak-merekam/" className={linkStyle}>CCTV tidak merekam</Link>.</p>
+              <p>DVR sering berbunyi saat hard disk bermasalah atau tidak terbaca. Jangan memformat hard disk sebelum rekaman yang penting disalin, karena isinya akan terhapus. Langkah pengecekannya ada di <Link href="/blog/dvr-cctv-bunyi-terus/" className={linkStyle}>DVR CCTV bunyi terus</Link> dan <Link href="/blog/cctv-tidak-merekam/" className={linkStyle}>CCTV tidak merekam</Link>. Kalau hard disknya memang rusak, lihat <Link href="/ganti-hard-disk-cctv/" className={linkStyle}>ganti hard disk CCTV</Link>.</p>
               <h3 className={subheadingStyle}>Tidak bisa dibuka dari HP</h3>
-              <p>Kalau di monitor normal, masalahnya ada di internet, akun, atau pengaturan jaringan. Rekaman di DVR biasanya tetap aman. Lihat <Link href="/blog/cctv-tanpa-internet/" className={linkStyle}>yang tetap jalan tanpa internet</Link> dan <Link href="/blog/cara-melihat-cctv-dari-hp/" className={linkStyle}>cara menyambungkannya ke HP</Link>.</p>
+              <p>Kalau di monitor normal, masalahnya ada di internet, akun, atau pengaturan jaringan. Rekaman di DVR biasanya tetap aman. Lihat <Link href="/blog/cctv-tanpa-internet/" className={linkStyle}>yang tetap jalan tanpa internet</Link> dan <Link href="/blog/cara-melihat-cctv-dari-hp/" className={linkStyle}>cara menyambungkannya ke HP</Link>, atau minta <Link href="/jasa-setting-cctv-ke-hp/" className={linkStyle}>jasa setting CCTV ke HP</Link>.</p>
             </div>
           </section>
 
@@ -120,7 +120,7 @@ export default function JasaServiceCCTV() {
             <h2 className={headingStyle}>Diperbaiki atau diganti?</h2>
             <div className={copyStyle}>
               <p>Konektor, adaptor, dan kabel yang rusak lebih masuk akal diganti bagiannya saja. Kamera yang kemasukan air atau sudah buram dari dalam biasanya tidak sepadan untuk diperbaiki.</p>
-              <p>Kalau beberapa kamera tua rusak berdekatan waktunya, bandingkan ongkos perbaikannya dengan sistem baru. Kabel lama yang masih bagus kadang bisa dipakai lagi, dan itu mengurangi pekerjaan.</p>
+              <p>Kalau beberapa kamera tua rusak berdekatan waktunya, bandingkan ongkos perbaikannya dengan <Link href="/upgrade-cctv-lama/" className={linkStyle}>upgrade CCTV lama</Link>. Kabel lama yang masih bagus kadang bisa dipakai lagi, dan itu mengurangi pekerjaan.</p>
             </div>
             <ContentFigure
               src="/images/kamera-cctv-lama-hasil-bongkaran.webp"

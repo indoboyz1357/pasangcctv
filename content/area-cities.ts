@@ -17,7 +17,8 @@ export interface AreaCity {
   pageKey: "areaJakartaUtara" | "areaJakartaSelatan" | "areaJakartaTimur" | "areaJakartaBarat" | "areaJakartaPusat"
     | "areaBogor" | "areaDepok" | "areaBekasi" | "areaTangerang" | "areaTangerangSelatan"
     | "pasangRestoran" | "pasangPerumahan" | "pasangKos" | "pasangSekolah"
-    | "pasangPabrik" | "pasangHotel" | "pasangToko";
+    | "pasangPabrik" | "pasangHotel" | "pasangToko" | "pasangProyek" | "pasangParkiran" | "pasangSalon"
+    | "areaKabupatenTangerang" | "areaBsdSerpong" | "areaBintaro" | "areaPamulang" | "areaCiputat" | "pasangApartemen" | "pasangMasjid" | "upgradeCctv" | "settingHp" | "gantiHardDisk";
   // Hanya untuk halaman jenis tempat (content/place-pages.ts).
   place?: { heading: string; service: string; whatsapp: string };
   name: string;

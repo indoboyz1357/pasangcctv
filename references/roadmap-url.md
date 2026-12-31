@@ -72,6 +72,26 @@ Pemilik 2026-12-30: halaman boleh dikerjakan beberapa sekaligus, tanpa brief. Pa
 | - | /blog/deteksi-gerak-cctv/ | deteksi gerak cctv | selesai, di-push 2026-12-31 |
 | - | /blog/cctv-merekam-suara/ | cctv merekam suara | selesai, di-push 2026-12-31 |
 | - | /blog/kabel-cctv-rapi/ | kabel cctv rapi | selesai, di-push 2026-12-31 |
+| - | /pasang-cctv-proyek/ | pasang cctv proyek | selesai, di-push 2026-12-31 |
+| - | /pasang-cctv-parkiran/ | pasang cctv parkiran | selesai, di-push 2026-12-31 |
+| - | /pasang-cctv-salon/ | pasang cctv salon | selesai, di-push 2026-12-31 |
+| - | /blog/hilook-vs-hikvision/ | hilook vs hikvision | selesai, di-push 2026-12-31 |
+| - | /blog/jarak-pandang-cctv/ | jarak pandang cctv | selesai, di-push 2026-12-31 |
+| - | /blog/cctv-kena-petir/ | cctv kena petir | selesai, di-push 2026-12-31 |
+| - | /blog/lupa-password-cctv/ | lupa password cctv | selesai, di-push 2026-12-31 |
+| - | /blog/komponen-cctv/ | komponen cctv | selesai, di-push 2026-12-31 |
+| - | /blog/cctv-saat-mudik/ | cctv saat mudik | selesai, di-push 2026-12-31 |
+| - | /blog/cctv-banyak-cabang/ | cctv banyak cabang | selesai, di-push 2026-12-31 |
+| - | /jasa-pasang-cctv-kabupaten-tangerang/ | jasa pasang cctv kabupaten tangerang | selesai, di-push 2026-12-31 |
+| - | /jasa-pasang-cctv-bsd-serpong/ | jasa pasang cctv bsd serpong | selesai, di-push 2026-12-31 |
+| - | /jasa-pasang-cctv-bintaro/ | jasa pasang cctv bintaro | selesai, di-push 2026-12-31 |
+| - | /jasa-pasang-cctv-pamulang/ | jasa pasang cctv pamulang | selesai, di-push 2026-12-31 |
+| - | /jasa-pasang-cctv-ciputat/ | jasa pasang cctv ciputat | selesai, di-push 2026-12-31 |
+| - | /pasang-cctv-apartemen/ | pasang cctv apartemen | selesai, di-push 2026-12-31 |
+| - | /pasang-cctv-masjid/ | pasang cctv masjid | selesai, di-push 2026-12-31 |
+| - | /upgrade-cctv-lama/ | upgrade cctv lama | selesai, di-push 2026-12-31 |
+| - | /jasa-setting-cctv-ke-hp/ | jasa setting cctv ke hp | selesai, di-push 2026-12-31 |
+| - | /ganti-hard-disk-cctv/ | ganti hard disk cctv | selesai, di-push 2026-12-31 |
 | 49 | /jasa-service-cctv/ | jasa service cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 50 | /tambah-kamera-cctv/ | tambah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 51 | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |

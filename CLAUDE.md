@@ -9,7 +9,9 @@ Halaman saat ini:
 - Kontak (`/kontak/`)
 - Tentang (`/tentang/`)
 - Harga pasang CCTV (`/harga-pasang-cctv/`) dan per jumlah kamera: `/harga-pasang-cctv-2-kamera/`, `/harga-pasang-cctv-4-kamera/`, `/harga-pasang-cctv-8-kamera/`, `/harga-pasang-cctv-16-kamera/`
-- Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`, `/pasang-cctv-kantor/`, `/pasang-cctv-gudang/`, `/pasang-cctv-restoran-cafe/`, `/pasang-cctv-perumahan/`, `/pasang-cctv-kos-kosan/`, `/pasang-cctv-sekolah/`, `/pasang-cctv-pabrik/`, `/pasang-cctv-hotel/`, `/pasang-cctv-toko/`
+- Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`, `/pasang-cctv-kantor/`, `/pasang-cctv-gudang/`, `/pasang-cctv-restoran-cafe/`, `/pasang-cctv-perumahan/`, `/pasang-cctv-kos-kosan/`, `/pasang-cctv-sekolah/`, `/pasang-cctv-pabrik/`, `/pasang-cctv-hotel/`, `/pasang-cctv-toko/`, `/pasang-cctv-proyek/`, `/pasang-cctv-parkiran/`, `/pasang-cctv-salon/`, `/pasang-cctv-apartemen/`, `/pasang-cctv-masjid/`
+- Layanan tambahan: `/upgrade-cctv-lama/`, `/jasa-setting-cctv-ke-hp/`, `/ganti-hard-disk-cctv/`
+- Area sekitar kantor: `/jasa-pasang-cctv-kabupaten-tangerang/`, `-bsd-serpong/`, `-bintaro/`, `-pamulang/`, `-ciputat/` (isi di `content/area-cities-tangerang-raya.ts`)
 - Survei lokasi gratis (`/survei-lokasi-gratis/`)
 - Layanan: `/jasa-service-cctv/`, `/tambah-kamera-cctv/`, `/pindah-lokasi-cctv/`
 - Area per lokasi: `/jasa-pasang-cctv-ciledug/`, `/jasa-pasang-cctv-jakarta-utara/`, `-selatan/`, `-timur/`, `-barat/`, `-pusat/`, `/jasa-pasang-cctv-bogor/`, `-depok/`, `-bekasi/`, `-tangerang/`, `-tangerang-selatan/`
@@ -114,8 +116,8 @@ Detail lengkap ada di `references/images.md` bagian "Alur gambar dari stok-gamba
 - Gambar mentah ada di `stok-gambar/` dan arsipnya di `gambar-terpakai/`. Keduanya tidak masuk git
 - Katalog ada di `references/katalog-gambar.md`. Saat stok bertambah, tambahkan hanya file baru
 - Setiap halaman wajib punya gambar isi di `<main>`: minimal 1 untuk beranda, harga, paket, tentang, kontak, dan area; minimal 4 untuk halaman jenis tempat dan area per kota; minimal 2 untuk artikel. Tabel lengkap di `references/images.md` bagian "Jumlah gambar per halaman", diperiksa otomatis oleh `seo-check.mjs`
-- Gambar dipilih dari katalog. Setelah dipakai, file asli dipindahkan ke `gambar-terpakai/`, tidak dihapus. Satu gambar hanya boleh dipakai sekali
-- Kalau stok kurang atau tidak ada gambar yang cocok untuk satu slot, berhenti dan minta tambahan ke pemilik
+- Gambar dipilih dari katalog. Setelah dipakai, file asli dipindahkan ke `gambar-terpakai/`, tidak dihapus. Gambar utama halaman harus baru. Gambar kedua dan seterusnya boleh memakai ulang gambar di `public/images/`
+- Kalau tidak ada gambar baru untuk gambar utama, berhenti dan minta tambahan ke pemilik
 - Hanya gambar yang tercatat di `references/images.md` yang boleh tampil di halaman
 
 ---

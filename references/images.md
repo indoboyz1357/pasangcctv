@@ -82,9 +82,9 @@ Aturan pendukung:
 
 ### Batasan
 
-- Satu gambar hanya boleh dipakai sekali. File di `gambar-terpakai/` tidak boleh dipakai lagi.
+- Aturan pemilik 2026-12-31: gambar utama (gambar pertama di halaman) harus baru dan belum pernah dipakai. Gambar kedua dan seterusnya boleh memakai ulang gambar yang sudah ada di `public/images/`, asalkan cocok dengan teks di dekatnya. Keterangan (caption) ditulis ulang untuk halaman itu, dan status izin serta pemburamannya tetap berlaku.
 - Setelah tiap halaman selesai, laporkan sisa stok yang berstatus cocok.
-- Kalau sisa stok kurang dari kebutuhan halaman berikutnya, atau tidak ada gambar yang cocok untuk satu slot: berhenti dan minta tambahan ke pemilik. Jangan mengarang gambar dan jangan memakai ulang gambar.
+- Kalau tidak ada gambar baru untuk gambar utama: berhenti dan minta tambahan ke pemilik. Jangan mengarang gambar.
 - Hanya gambar yang tercatat di file ini yang boleh tampil di halaman.
 
 ## Sedang dipakai di halaman
@@ -416,3 +416,51 @@ Rekaman lingkungan RW berasal dari foto berbingkai lama: bingkainya dipotong, pa
 | `rekaman-cctv-ruangan-dengan-dinding-kaca.webp` | `37-pasang-cctv-area-samping-reception-malam.webp` | /blog/cctv-merekam-suara/ |
 | `ilustrasi-kabel-berantakan-di-atas-meja.webp` | `apa bedanya DVR dan NVR CCTV.webp` | /blog/kabel-cctv-rapi/ |
 | `ilustrasi-menarik-kabel-lewat-lubang-plafon.webp` | `Whisk_19473af7a900e72a3664e927f9573184dr.webp` | /blog/kabel-cctv-rapi/ |
+
+## Proyek, parkiran, salon, dan tujuh artikel (2026-12-31)
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `rekaman-cctv-proyek-lantai-kayu-dan-perancah.webp` | `CCTV Deck Renovation with Workers.webp` | /pasang-cctv-proyek/ |
+| `rekaman-cctv-jalur-pejalan-di-lokasi-proyek.webp` | `CCTV View of Modern Construction Walkway.webp` | /pasang-cctv-proyek/ |
+| `rekaman-cctv-teras-saat-pekerjaan-akhir.webp` | `Daytime CCTV Terrace Work Scene.webp` | /pasang-cctv-proyek/ |
+| `monitor-cctv-lima-kamera-di-bangunan-yang-direnovasi.webp` | `CCTVGO-Foto-05.webp` | /pasang-cctv-proyek/ |
+| `rekaman-cctv-parkir-motor-dan-mobil-malam-hari.webp` | `hikvision5mp.webp` | /pasang-cctv-parkiran/ |
+| `ilustrasi-halaman-parkir-kantor-pagi-hari.webp` | `cctv123 (1).webp` | /pasang-cctv-parkiran/ |
+| `ilustrasi-memasang-kamera-di-tiang-parkiran.webp` | `Whisk_bcd1a3ffcb4625e9994481dfc61bb786dr.webp` | /pasang-cctv-parkiran/ |
+| `monitor-cctv-halaman-dan-kendaraan-saat-hujan.webp` | `CCTVGO-Foto-25.webp` | /pasang-cctv-parkiran/ |
+| `monitor-cctv-ruang-salon-banyak-sudut.webp` | `foto kamera fisheye 360.webp` | /pasang-cctv-salon/ |
+| `monitor-cctv-kursi-dan-cermin-salon.webp` | `hasil jasa pasang cctv perumahan.webp` | /pasang-cctv-salon/ |
+| `ilustrasi-peralatan-teknisi-di-lokasi-pemasangan.webp` | `Tim teknisi profesional memasang kamera CCTV outdoor.webp` | /pasang-cctv-salon/ |
+| `ilustrasi-kamera-kecil-di-ruang-usaha.webp` | `featured-cara-memasang-cctv-sendiri-1024x538.webp` | /pasang-cctv-salon/ |
+| `ilustrasi-kamera-hilook-di-dinding-luar.webp` | `harga-cctv-hilook.webp` | /blog/hilook-vs-hikvision/ |
+| `ilustrasi-perangkat-hikvision-kamera-dan-dvr.webp` | `harga-paket-cctv-16-kamera.webp` | /blog/hilook-vs-hikvision/ |
+| `rekaman-cctv-jalan-lurus-jauh-dan-dekat.webp` | `Hasil Jasa Pasang CCTV (7).webp` | /blog/jarak-pandang-cctv/ |
+| `kamera-cctv-kecil-di-bawah-atap.webp` | `kontak cctvgo.webp` | /blog/jarak-pandang-cctv/ |
+| `ilustrasi-kotak-sambungan-di-tiang-terbuka.webp` | `Telecom Technician Servicing Utility Box.webp` | /blog/cctv-kena-petir/ |
+| `ilustrasi-kamera-luar-di-dinding-dekat-kabel-jalan.webp` | `Technician_installing_security_c…_3ba0cf61.webp` | /blog/cctv-kena-petir/ |
+| `dvr-cctv-dengan-mouse-dan-adaptor.webp` | `hiview (6).webp` | /blog/lupa-password-cctv/ |
+| `ilustrasi-layar-pemantauan-cctv-kantor.webp` | `jasa-pasang-cctv-depok.webp` | /blog/lupa-password-cctv/ |
+| `ilustrasi-perangkat-cctv-lengkap-dengan-hard-disk.webp` | `harga-paket-cctv-8-kamera.webp` | /blog/komponen-cctv/ |
+| `ilustrasi-kamera-dan-perekam-dengan-konektor-kabel.webp` | `cctv-ip-vs-analog-perbandingan.webp` | /blog/komponen-cctv/ |
+| `monitor-cctv-empat-sudut-jalan-depan-rumah.webp` | `Hasil Jasa Pasang CCTV (1).webp` | /blog/cctv-saat-mudik/ |
+| `monitor-cctv-carport-tangga-dan-ruang-keluarga.webp` | `CCTVGO-Foto-20.webp` | /blog/cctv-saat-mudik/ |
+| `monitor-cctv-puluhan-sudut-tempat-usaha.webp` | `25-paket-pasang-cctv-hikvision-nvr-20-channel.webp` | /blog/cctv-banyak-cabang/ |
+| `layar-cctv-dua-puluh-empat-gambar-berwarna.webp` | `33-pemasangan-cctv-rumah-besar-24-kamera-indoor.webp` | /blog/cctv-banyak-cabang/ |
+
+## Area Tangerang Raya, apartemen, masjid, dan tiga layanan (2026-12-31)
+
+Hanya gambar utama yang baru. Gambar lain di halaman ini memakai ulang gambar yang sudah tercatat di atas.
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `ilustrasi-bongkar-muat-barang-di-gudang.webp` | `hero-gudang.webp` | /jasa-pasang-cctv-kabupaten-tangerang/ |
+| `monitor-cctv-dua-puluh-kanal-rumah-dan-halaman.webp` | `hasil jasa pasang cctv minimarket.webp` | /jasa-pasang-cctv-bsd-serpong/ |
+| `monitor-cctv-rumah-besar-dengan-kebun-luas.webp` | `27-instalasi-cctv-24-channel-nvr-ip-camera.webp` | /jasa-pasang-cctv-bintaro/ |
+| `ilustrasi-atap-rumah-dan-kabel-di-permukiman-padat.webp` | `Teknisi_CCTVGO_Pemasangan_CCTV_Jabodetabek_8f5a5136.webp` | /jasa-pasang-cctv-pamulang/ |
+| `ilustrasi-kamera-di-rak-warung-kelontong.webp` | `Whisk_3193f5adb328c21b78d47acb4cb1ba2edr.webp` | /jasa-pasang-cctv-ciputat/ |
+| `ilustrasi-kamera-kecil-di-kusen-jendela-kamar.webp` | `rekomendasi-cctv-indoor.webp` | /pasang-cctv-apartemen/ |
+| `monitor-cctv-halaman-luas-dan-jalur-masuk.webp` | `monitoring ups untuk cctv.webp` | /pasang-cctv-masjid/ |
+| `ilustrasi-mengganti-kamera-di-teras-rumah.webp` | `Whisk_4709d519474f35795384615b138dd63fdr.webp` | /upgrade-cctv-lama/ |
+| `ilustrasi-gambar-cctv-toko-di-layar-hp.webp` | `rekomendasi-cctv-night-vision.webp` | /jasa-setting-cctv-ke-hp/ |
+| `ilustrasi-rak-dvr-dengan-kabel-dan-lampu-hijau.webp` | `rekomendasi-cctv-murah.webp` | /ganti-hard-disk-cctv/ |
