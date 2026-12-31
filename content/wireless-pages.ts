@@ -526,7 +526,7 @@ export const TENAGA_SURYA: AreaCity = {
           alt: "Skema: panel surya mengisi kamera berbaterai, lalu gambar dikirim ke HP lewat 4G",
           caption: "Skema buatan kami. Panel mengisi baterai pada siang hari, dan kamera memakai baterai itu siang dan malam.",
         },
-        "Panel surya 7 watt mengisi baterai 10.400 mAh di dalam kamera. Saat malam atau mendung, kamera memakai simpanan di baterai. Angka itu berasal dari spesifikasi Jaify.",
+        "Panel surya 7 watt mengisi baterai 10.400 mAh di dalam kamera. Rincian unitnya ada di [[/cctv-4g-tanpa-wifi/jaify-s2-4gs/|Jaify S2-4GS]]. Saat malam atau mendung, kamera memakai simpanan di baterai. Angka itu berasal dari spesifikasi Jaify.",
         "Untuk menghemat daya, kamera menurunkan jumlah gambar per detik ketika tidak ada gerakan. Rekamannya tetap berjalan, tetapi tidak sehalus kamera yang memakai listrik.",
       ],
     },
@@ -623,7 +623,7 @@ export const TENAGA_SURYA: AreaCity = {
       title: "Memesan dan garansi",
       blocks: [
         "Satu kamera tidak memerlukan survei. Kirim titik peta, foto sekeliling pada siang hari, dan tangkapan layar sinyal Telkomsel. Sebutkan juga apakah sudah ada tiang atau dinding untuk memasangnya. Pembayaran dilakukan setelah kamera terpasang dan bisa dibuka dari HP Anda.",
-        "Garansi unit 1 tahun dan garansi pemasangan 3 bulan. Kalau lokasi Anda sebenarnya punya listrik, [[/cctv-4g-tanpa-wifi/|Jaify S2-3G]] lebih murah dan tidak bergantung pada cuaca.",
+        "Garansi unit 1 tahun dan garansi pemasangan 3 bulan. Kalau lokasi Anda sebenarnya punya listrik, [[/cctv-4g-tanpa-wifi/jaify-s2-3g/|Jaify S2-3G]] lebih murah dan tidak bergantung pada cuaca.",
       ],
     },
     {

@@ -8,7 +8,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { WirelessNote } from "@/components/WirelessNote";
 import { WirelessTable } from "@/components/WirelessTable";
 import type { AreaBlock, AreaCity } from "@/content/area-cities";
-import { SERIES, getPackage } from "@/content/packages";
+import { SERIES, getPackage, getWireless } from "@/content/packages";
 import { PAGES } from "@/content/seo";
 import { SITE } from "@/content/site";
 
@@ -78,12 +78,29 @@ export function AreaCityPage({ city }: { city: AreaCity }) {
   const breadcrumbs = [
     { name: "Beranda", path: "/" },
     ...(city.place ? [] : [{ name: "Area layanan", path: PAGES.area.path }]),
+    ...(city.place?.parent ? [city.place.parent] : []),
     { name: city.name, path: page.path },
   ];
+  const product = city.place?.productId ? getWireless(city.place.productId) : undefined;
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
-      city.place?.info
+      product
+        ? {
+          "@type": "Product",
+          "@id": `${pageUrl}#produk`,
+          name: `${product.name} ${product.resolution} terpasang`,
+          description: page.description,
+          brand: { "@type": "Brand", name: product.name.split(" ")[0] },
+          offers: {
+            "@type": "Offer",
+            url: pageUrl,
+            price: product.price,
+            priceCurrency: "IDR",
+            seller: { "@id": `${SITE.url}/#localbusiness` },
+          },
+        }
+        : city.place?.info
         ? {
           "@type": "WebPage",
           "@id": `${pageUrl}#halaman`,

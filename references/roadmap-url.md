@@ -106,6 +106,11 @@ Pemilik 2026-12-30: halaman boleh dikerjakan beberapa sekaligus, tanpa brief. Pa
 | - | /cctv-4g-tanpa-wifi/ | cctv 4g | selesai, di-push 2026-12-31 |
 | - | /cctv-untuk-banyak-outlet/ | cctv untuk banyak outlet | selesai, di-push 2026-12-31 |
 | - | /cctv-tenaga-surya/ | cctv tenaga surya | selesai, di-push 2026-12-31 |
+| - | /paket-cctv-wifi/ezviz-c6n/ | ezviz c6n | selesai, di-push 2026-12-31 |
+| - | /paket-cctv-wifi/ezviz-h8c/ | ezviz h8c | selesai, di-push 2026-12-31 |
+| - | /cctv-4g-tanpa-wifi/jaify-m3/ | jaify m3 | selesai, di-push 2026-12-31 |
+| - | /cctv-4g-tanpa-wifi/jaify-s2-3g/ | jaify s2-3g | selesai, di-push 2026-12-31 |
+| - | /cctv-4g-tanpa-wifi/jaify-s2-4gs/ | jaify s2-4gs | selesai, di-push 2026-12-31 |
 | 49 | /jasa-service-cctv/ | jasa service cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 50 | /tambah-kamera-cctv/ | tambah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 51 | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |

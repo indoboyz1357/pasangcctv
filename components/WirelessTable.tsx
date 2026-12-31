@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { WIRELESS_CAMERAS, wirelessPrice } from "@/content/packages";
 
 interface WirelessTableProps {
@@ -26,7 +27,7 @@ export function WirelessTable({ group, ids, counts, caption }: WirelessTableProp
         <tbody className="text-text-secondary">
           {cameras.map((camera) => (
             <tr key={camera.id} className="border-t border-border">
-              <th scope="row" className={`${cell} font-medium`}>{camera.name} {camera.resolution}</th>
+              <th scope="row" className={`${cell} font-medium`}>{camera.path ? <Link href={camera.path} className="text-accent hover:underline">{camera.name}</Link> : camera.name} {camera.resolution}</th>
               {counts
                 ? counts.map((count) => <td key={count} className={`${cell} whitespace-nowrap text-white`}>{wirelessPrice(camera.id, count)}</td>)
                 : <><td className={`${cell} whitespace-nowrap text-white`}>{wirelessPrice(camera.id)}</td><td className={cell}>{camera.place}</td><td className={cell}>{camera.power}</td></>}

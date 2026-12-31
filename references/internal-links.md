@@ -294,6 +294,11 @@ Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan ba
 | artikel cctv-diretas | Kalau lupa password CCTV | /blog/lupa-password-cctv/ |
 | artikel deteksi-gerak-cctv | Mengatur CCTV saat mudik | /blog/cctv-saat-mudik/ |
 | artikel cara-melihat-cctv-dari-hp | Memantau CCTV banyak cabang | /blog/cctv-banyak-cabang/ |
+| tabel kamera satuan di semua halaman, halaman tipe lain | EZVIZ C6N | /paket-cctv-wifi/ezviz-c6n/ |
+| tabel kamera satuan di semua halaman, halaman tipe lain | EZVIZ H8C | /paket-cctv-wifi/ezviz-h8c/ |
+| tabel kamera satuan di semua halaman, halaman tipe lain | Jaify M3 | /cctv-4g-tanpa-wifi/jaify-m3/ |
+| tabel kamera satuan di semua halaman, halaman tipe lain | Jaify S2-3G | /cctv-4g-tanpa-wifi/jaify-s2-3g/ |
+| tabel kamera satuan di semua halaman, halaman tipe lain | Jaify S2-4GS | /cctv-4g-tanpa-wifi/jaify-s2-4gs/ |
 | /, /paket-cctv/, menu, semua bagian "tidak perlu jasa" | Paket CCTV WiFi | /paket-cctv-wifi/ |
 | /, /paket-cctv/, menu, semua bagian "tidak perlu jasa" | CCTV 4G | /cctv-4g-tanpa-wifi/ |
 | /, /paket-cctv/, artikel banyak cabang | CCTV untuk Banyak Outlet | /cctv-untuk-banyak-outlet/ |

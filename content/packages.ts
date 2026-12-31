@@ -357,14 +357,16 @@ export interface WirelessCamera {
   place: string;
   power: string;
   price: number;
+  // Halaman tipe ini, kalau sudah ada.
+  path?: string;
 }
 
 export const WIRELESS_CAMERAS: readonly WirelessCamera[] = [
-  { id: "ezviz-c6n", name: "EZVIZ C6N", group: "wifi", resolution: "2MP", place: "Dalam ruangan", power: "Listrik", price: 1300000 },
-  { id: "ezviz-h8c", name: "EZVIZ H8C", group: "wifi", resolution: "2MP", place: "Luar ruangan, ada sirene", power: "Listrik", price: 1500000 },
-  { id: "jaify-m3", name: "Jaify M3", group: "4g", resolution: "3MP", place: "Dalam ruangan", power: "Listrik, ada baterai cadangan", price: 2150000 },
-  { id: "jaify-s2-3g", name: "Jaify S2-3G", group: "4g", resolution: "3MP", place: "Luar ruangan", power: "Listrik", price: 2300000 },
-  { id: "jaify-s2-4gs", name: "Jaify S2-4GS", group: "4g", resolution: "4MP", place: "Luar ruangan", power: "Panel surya dan baterai", price: 2800000 },
+  { id: "ezviz-c6n", name: "EZVIZ C6N", group: "wifi", resolution: "2MP", place: "Dalam ruangan", power: "Listrik", price: 1300000, path: "/paket-cctv-wifi/ezviz-c6n/" },
+  { id: "ezviz-h8c", name: "EZVIZ H8C", group: "wifi", resolution: "2MP", place: "Luar ruangan, ada sirene", power: "Listrik", price: 1500000, path: "/paket-cctv-wifi/ezviz-h8c/" },
+  { id: "jaify-m3", name: "Jaify M3", group: "4g", resolution: "3MP", place: "Dalam ruangan", power: "Listrik, ada baterai cadangan", price: 2150000, path: "/cctv-4g-tanpa-wifi/jaify-m3/" },
+  { id: "jaify-s2-3g", name: "Jaify S2-3G", group: "4g", resolution: "3MP", place: "Luar ruangan", power: "Listrik", price: 2300000, path: "/cctv-4g-tanpa-wifi/jaify-s2-3g/" },
+  { id: "jaify-s2-4gs", name: "Jaify S2-4GS", group: "4g", resolution: "4MP", place: "Luar ruangan", power: "Panel surya dan baterai", price: 2800000, path: "/cctv-4g-tanpa-wifi/jaify-s2-4gs/" },
 ];
 
 export function getWireless(id: string): WirelessCamera {

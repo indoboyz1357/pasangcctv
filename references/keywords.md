@@ -80,6 +80,11 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Artikel Komponen CCTV | /blog/komponen-cctv/ | komponen cctv | perangkat cctv, alat cctv | Informasional | belum dicek |
 | Artikel CCTV saat mudik | /blog/cctv-saat-mudik/ | cctv saat mudik | cctv rumah kosong | Informasional | belum dicek |
 | Artikel CCTV banyak cabang | /blog/cctv-banyak-cabang/ | cctv banyak cabang | cctv multi cabang | Informasional | belum dicek |
+| EZVIZ C6N | /paket-cctv-wifi/ezviz-c6n/ | ezviz c6n | harga ezviz c6n, jasa pasang ezviz | Transaksional | belum dicek |
+| EZVIZ H8C | /paket-cctv-wifi/ezviz-h8c/ | ezviz h8c | harga ezviz h8c, cctv outdoor ada sirene | Transaksional | belum dicek |
+| Jaify M3 | /cctv-4g-tanpa-wifi/jaify-m3/ | jaify m3 | jaify m3-3g, harga jaify m3 | Transaksional | belum dicek |
+| Jaify S2-3G | /cctv-4g-tanpa-wifi/jaify-s2-3g/ | jaify s2-3g | harga jaify s2-3g, cctv outdoor tanpa wifi | Transaksional | belum dicek |
+| Jaify S2-4GS | /cctv-4g-tanpa-wifi/jaify-s2-4gs/ | jaify s2-4gs | harga jaify s2-4gs, jaify solar panel | Transaksional | belum dicek |
 | Paket CCTV WiFi | /paket-cctv-wifi/ | paket cctv wifi | cctv wifi terpasang, jasa pasang cctv wifi, ezviz c6n, ezviz h8c | Komersial | belum dicek |
 | CCTV 4G | /cctv-4g-tanpa-wifi/ | cctv 4g | cctv tanpa wifi, cctv kartu sim, jaify | Komersial | belum dicek |
 | CCTV untuk Banyak Outlet | /cctv-untuk-banyak-outlet/ | cctv untuk banyak outlet | cctv outlet, pantau outlet dari hp | Komersial | belum dicek |

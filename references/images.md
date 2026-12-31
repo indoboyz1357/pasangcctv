@@ -490,3 +490,15 @@ Hanya gambar utama yang baru.
 | `ilustrasi-memasang-kamera-kecil-di-ruangan-kosong.webp` | `Whisk_b81839eac94480f918546191f3558996dr.webp` | /cctv-4g-tanpa-wifi/ |
 | `ilustrasi-memasang-kamera-di-toko-kecil.webp` | `Whisk_dd7975134541cc89dca43ebe4ddd7870dr.webp` | /cctv-untuk-banyak-outlet/ |
 | `skema-cctv-tenaga-surya-4g.webp` | Skema gambar garis buatan sendiri, bukan foto | /cctv-tenaga-surya/ |
+
+## Skema per tipe kamera satuan (2026-12-31)
+
+Gambar garis buatan sendiri tentang letak pemasangan. Tidak meniru bentuk produk. Ganti dengan foto asli kalau pemilik sudah punya. Foto dari internet tidak dipakai.
+
+| File lokal | Halaman |
+|---|---|
+| `skema-letak-kamera-ezviz-c6n-di-ruang-tamu.webp` | /paket-cctv-wifi/ezviz-c6n/ |
+| `skema-kamera-ezviz-h8c-menghadap-pagar.webp` | /paket-cctv-wifi/ezviz-h8c/ |
+| `skema-kamera-jaify-m3-di-atas-kasir.webp` | /cctv-4g-tanpa-wifi/jaify-m3/ |
+| `skema-kamera-jaify-s2-3g-dengan-stopkontak.webp` | /cctv-4g-tanpa-wifi/jaify-s2-3g/ |
+| `skema-letak-panel-surya-jaify-s2-4gs.webp` | /cctv-4g-tanpa-wifi/jaify-s2-4gs/ |
