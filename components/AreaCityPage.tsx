@@ -5,6 +5,8 @@ import { ContentFigure } from "@/components/ContentFigure";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { WirelessNote } from "@/components/WirelessNote";
+import { WirelessTable } from "@/components/WirelessTable";
 import type { AreaBlock, AreaCity } from "@/content/area-cities";
 import { SERIES, getPackage } from "@/content/packages";
 import { PAGES } from "@/content/seo";
@@ -61,6 +63,8 @@ function Block({ block, city }: { block: AreaBlock; city: string }) {
       return <ol className="list-decimal space-y-2 pl-5">{block.items.map((item) => <li key={item}>{withLinks(item)}</li>)}</ol>;
     case "prices":
       return <PriceTable counts={block.counts} city={city} />;
+    case "products":
+      return <WirelessTable group={block.group} ids={block.ids} counts={block.counts} caption={`Harga kamera satuan terpasang, ${city}`} />;
     case "figure":
       return <ContentFigure src={`/images/${block.file}`} alt={block.alt} width={block.width} height={block.height} caption={block.caption} />;
   }
@@ -144,6 +148,7 @@ export function AreaCityPage({ city }: { city: AreaCity }) {
               <h2 className={headingStyle}>{title}</h2>
               <div className={copyStyle}>
                 {blocks.map((block, index) => <Block key={index} block={block} city={city.name} />)}
+                {id.startsWith("tidak-perlu") && blocks.some((block) => typeof block === "string" && /kamera wifi/i.test(block)) && <WirelessNote className="" />}
               </div>
             </section>
           ))}

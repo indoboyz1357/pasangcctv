@@ -980,7 +980,7 @@ export const PROYEK: AreaCity = {
       id: "tidak-perlu-jasa",
       title: "Kapan Anda tidak perlu jasa kami",
       blocks: [
-        "Untuk renovasi kecil yang selesai dalam beberapa minggu, satu kamera WiFi di dalam rumah sudah cukup. Kalau lokasinya belum punya listrik sama sekali, kamera bertenaga baterai atau surya lebih cocok daripada paket kami.",
+        "Untuk renovasi kecil yang selesai dalam beberapa minggu, satu kamera WiFi di dalam rumah sudah cukup. Kalau lokasinya belum punya listrik sama sekali, [[/cctv-tenaga-surya/|CCTV tenaga surya]] lebih cocok daripada paket kabel.",
       ],
     },
   ],
@@ -988,7 +988,7 @@ export const PROYEK: AreaCity = {
   faq: [
     {
       question: "Bisakah CCTV dipasang di proyek yang belum ada listrik?",
-      answer: "Paket kami membutuhkan listrik. Tunggu sampai panel sementara tersedia, atau pakai kamera bertenaga baterai atau surya.",
+      answer: "Paket kabel membutuhkan listrik. Tunggu sampai panel sementara tersedia, atau pakai kamera 4G dengan panel surya.",
     },
     {
       question: "Apakah kamera proyek bisa dipakai lagi setelah bangunan jadi?",

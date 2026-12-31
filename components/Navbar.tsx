@@ -43,6 +43,18 @@ const PACKAGE_LINKS = [
     desc: "2–16 kamera, garansi 2 tahun",
     highlight: false,
   },
+  {
+    href: "/paket-cctv-wifi/",
+    title: "CCTV WiFi EZVIZ",
+    desc: "Per kamera, untuk rumah yang ada internet",
+    highlight: false,
+  },
+  {
+    href: "/cctv-4g-tanpa-wifi/",
+    title: "CCTV 4G Jaify",
+    desc: "Per kamera, untuk tempat tanpa internet",
+    highlight: false,
+  },
 ];
 
 export function Navbar() {

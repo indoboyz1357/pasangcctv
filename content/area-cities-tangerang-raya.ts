@@ -82,7 +82,7 @@ export const KABUPATEN_TANGERANG: AreaCity = {
           alt: "Rekaman CCTV halaman kerja berlantai paving dengan pagar seng di tepinya",
           caption: "Halaman terbuka dengan satu jalan masuk cukup dimulai dari satu kamera yang menghadap gerbang. Contoh dari pekerjaan kami di Jabodetabek, bukan foto khusus Kabupaten Tangerang.",
         },
-        "Kalau listrik belum ada, paket kami belum cocok. Kamera bertenaga surya lebih masuk akal sampai listriknya masuk.",
+        "Kalau listrik belum ada, paket kabel belum cocok. Pakai [[/cctv-tenaga-surya/|CCTV tenaga surya]] sampai listriknya masuk.",
       ],
     },
     {

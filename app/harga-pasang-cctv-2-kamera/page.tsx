@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import Link from "next/link";
 import Image from "next/image";
 import { ScrollReveal } from "@/components/ScrollReveal";
@@ -430,7 +431,7 @@ export default function HargaPasangCCTV2Kamera() {
                   masuk akal jika Anda memasang beberapa titik kamera,
                   membutuhkan rekaman tersimpan di DVR, atau tidak ingin
                   berurusan dengan konfigurasi sendiri.
-                </p>
+                </p> <WirelessNote />
               </div>
             </ScrollReveal>
           </div>

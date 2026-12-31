@@ -1,3 +1,4 @@
+import { WirelessTable } from "@/components/WirelessTable";
 import Link from "next/link";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -117,7 +118,7 @@ export default function PaketCCTV() {
             alt="Ilustrasi berbagai jenis kamera CCTV, seperti dome, bullet, dan PTZ, di atas latar biru gelap"
             width={960}
             height={524}
-            caption="Ilustrasi berbagai jenis kamera CCTV. Semua paket di halaman ini memakai kamera analog Loewix, HiLook, dan Hikvision."
+            caption="Ilustrasi berbagai jenis kamera CCTV. Paket 2 sampai 16 kamera di halaman ini memakai kamera analog Loewix, HiLook, dan Hikvision."
             className="mt-8"
           />
         </div>
@@ -289,6 +290,24 @@ export default function PaketCCTV() {
               </p>
             </div>
           </ScrollReveal>
+        </div>
+      </section>
+
+      {/* ── Kamera satuan tanpa DVR ── */}
+      <section id="tanpa-dvr" className="section-padding pt-0">
+        <div className="container-max max-w-3xl">
+          <h2 className="text-2xl font-extrabold text-white mb-4">Kamera satuan tanpa DVR</h2>
+          <p className="mb-6 text-text-secondary leading-relaxed">
+            Untuk satu atau dua titik, Anda tidak harus membeli paket dengan DVR.
+            Harga di bawah berlaku per kamera, sudah termasuk pemasangan dan kartu
+            memori 64 GB.
+          </p>
+          <WirelessTable caption="Harga kamera WiFi dan 4G terpasang per kamera" />
+          <p className="mt-6 text-text-secondary leading-relaxed">
+            Sudah ada internet? Lihat <Link href="/paket-cctv-wifi/" className="text-accent hover:underline">paket CCTV WiFi</Link>. Belum ada, buka{" "}
+            <Link href="/cctv-4g-tanpa-wifi/" className="text-accent hover:underline">CCTV 4G tanpa WiFi</Link>. Untuk beberapa cabang, hitungannya ada di{" "}
+            <Link href="/cctv-untuk-banyak-outlet/" className="text-accent hover:underline">CCTV untuk banyak outlet</Link>.
+          </p>
         </div>
       </section>
 

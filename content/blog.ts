@@ -1266,6 +1266,12 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Yang menentukan kelancaran adalah kecepatan unggah di cabang, bukan kecepatan internet di rumah Anda. Saat membuka banyak kamera sekaligus, pilih kualitas rendah untuk tampilan awal, lalu perbesar satu kamera yang diperlukan.",
           "Pisahkan jaringan CCTV dari WiFi tamu kalau routernya mendukung. Pelanggan tidak perlu berada di jaringan yang sama dengan DVR.",
         ],
+        links: [
+          {
+            href: "/cctv-untuk-banyak-outlet/",
+            label: "CCTV untuk banyak outlet tanpa internet",
+          },
+        ],
       },
       {
         id: "rutin",
@@ -1459,7 +1465,7 @@ export const ARTICLES: readonly BlogArticle[] = [
         id: "pilih",
         title: "Mana yang cocok untuk Anda",
         paragraphs: [
-          "Pilih analog kalau kameranya untuk rumah, ruko, atau toko, kalau coaxial sudah tertanam, atau kalau Anda ingin sistem yang mudah diperbaiki. Semua paket di situs ini memakai kamera analog dan DVR.",
+          "Pilih analog kalau kameranya untuk rumah, ruko, atau toko, kalau coaxial sudah tertanam, atau kalau Anda ingin sistem yang mudah diperbaiki. Paket 2 sampai 16 kamera kami memakai kamera analog dan DVR.",
           "Pertimbangkan IP kalau bangunannya besar, jaraknya jauh antargedung, atau Anda punya petugas jaringan sendiri. Untuk kebutuhan seperti itu, bicarakan dulu saat survei, karena penawarannya tidak bisa disamakan dengan paket.",
           "Kalau yang dibutuhkan hanya satu kamera di dalam ruangan, Anda tidak perlu memilih CCTV analog dan IP dengan perekam. Satu kamera WiFi sudah cukup, dan Anda tidak perlu jasa kami.",
         ],
@@ -2174,7 +2180,7 @@ export const ARTICLES: readonly BlogArticle[] = [
         title: "WiFi, analog, dan IP bukan soal bentuk",
         paragraphs: [
           "Istilah WiFi, analog, dan IP menjelaskan cara gambar dikirim, bukan bentuk badannya. Kamera dome ada yang analog, ada juga yang IP. Jadi saat membaca penawaran, tanyakan dua hal terpisah: bentuknya apa dan sambungannya apa.",
-          "Paket di situs ini memakai kamera analog dengan kabel coaxial dan DVR. Kamera untuk dalam atau luar ruangan ditentukan bersama Anda, mengikuti titik pemasangannya.",
+          "Paket kabel kami memakai kamera analog dengan coaxial dan DVR. Kamera untuk dalam atau luar ruangan ditentukan bersama Anda, mengikuti titik pemasangannya.",
         ],
         links: [
           {
@@ -4361,6 +4367,10 @@ export const ARTICLES: readonly BlogArticle[] = [
         ],
         links: [
           {
+            href: "/cctv-4g-tanpa-wifi/",
+            label: "CCTV 4G tanpa WiFi",
+          },
+          {
             href: "/pasang-cctv-gudang/",
             label: "CCTV untuk gudang",
           },
@@ -4643,10 +4653,14 @@ export const ARTICLES: readonly BlogArticle[] = [
         id: "keputusan",
         title: "Kapan Anda tidak perlu jasa kami?",
         paragraphs: [
-          "Kalau kebutuhan Anda satu kamera di dalam ruangan dan rekaman di DVR tidak penting, beli kamera WiFi dan pasang sendiri. Kami tidak menjual paket kamera WiFi, jadi saran ini tidak menguntungkan kami.",
+          "Kalau kebutuhan Anda satu kamera di dalam ruangan dan rekaman di DVR tidak penting, beli kamera WiFi dan pasang sendiri. Kami juga memasang kamera WiFi, tetapi untuk kamera yang cukup diletakkan di rak, memasang sendiri lebih hemat.",
           "Kalau setelah membandingkan CCTV WiFi vs kabel ternyata Anda butuh beberapa titik dan rekaman yang terkumpul, barulah survei berguna untuk menentukan letak dan jalur kabelnya.",
         ],
         links: [
+          {
+            href: "/paket-cctv-wifi/",
+            label: "Paket CCTV WiFi terpasang",
+          },
           {
             href: "/survei-lokasi-gratis/",
             label: "Survei lokasi gratis",
@@ -4773,7 +4787,7 @@ export const ARTICLES: readonly BlogArticle[] = [
         id: "paket-kami",
         title: "Kabel yang dipakai di paket kami",
         paragraphs: [
-          "Semua paket di situs ini memakai kamera analog, jadi kabelnya coaxial RG59+P. Paket sudah memuat jatah kabel. Kelebihannya dihitung per meter, dan tarifnya ada di halaman harga. Paket kamera IP belum kami tawarkan.",
+          "Paket kami yang memakai DVR berisi kamera analog, jadi kabelnya coaxial RG59+P. Paket sudah memuat jatah kabel. Kelebihannya dihitung per meter, dan tarifnya ada di halaman harga. Kamera WiFi dan 4G kami jual per kamera, tanpa DVR.",
           "Saran kami: ukur jarak kabel dulu sebelum memilih paket. Ukur mengikuti jalurnya, dari kamera naik ke plafon, menyusuri ruangan, lalu turun ke DVR. Hasilnya hampir selalu lebih panjang daripada jarak lurus di denah.",
         ],
         links: [
@@ -5190,7 +5204,7 @@ export const ARTICLES: readonly BlogArticle[] = [
           "Kalau kamera dan koaksial lama masih layak, memeriksa DVR yang kompatibel adalah langkah awal yang masuk akal. Anda tidak perlu mengganti jalur hanya karena perekamnya bermasalah. Jika perangkat yang lama sudah menampilkan dan menyimpan rekaman seperti yang dibutuhkan, periksa gangguan yang sedang terjadi sebelum membeli kotak baru. Masalah pada satu titik belum tentu berasal dari perekam.",
           "NVR masuk pertimbangan ketika instalasi yang direncanakan memakai kamera IP. Petakan bagaimana kamera akan tersambung ke jaringan dan dari mana dayanya berasal. Perekam jaringan tidak otomatis membuat gambar lebih tajam. Kamera, sudut, pencahayaan, dan pengaturan rekaman masih berpengaruh. Tentukan dulu apa yang ingin terlihat, baru pilih perangkat yang bisa menyimpan video dengan pengaturan tersebut.",
           "Perekam hibrida layak diperiksa jika Anda ingin mempertahankan kamera analog sambil menambah titik IP secara bertahap. Jangan menganggap hibrida selalu lebih sederhana. Bandingkan daftar kamera yang harus tetap berfungsi dengan spesifikasi model, lalu catat jalur yang harus diganti dan perangkat tambahan yang memang diperlukan. Pilih berdasarkan instalasi yang akan dipakai, bukan rencana menambah titik yang belum jelas.",
-          "Paket CCTV yang ditampilkan di situs ini memakai kamera analog dan mencakup DVR. Kalau Anda sudah memiliki sebagian perangkat, jelaskan model yang ada saat membandingkan paket atau jasa pemasangan. Tanyakan yang perlu diganti dan yang bisa tetap dipakai sebelum memilih penawaran. Artikel ini menjelaskan pilihan perekam, bukan penawaran paket NVR.",
+          "Paket kabel kami memakai kamera analog dan mencakup DVR. Kalau Anda sudah memiliki sebagian perangkat, jelaskan model yang ada saat membandingkan paket atau jasa pemasangan. Tanyakan yang perlu diganti dan yang bisa tetap dipakai sebelum memilih penawaran. Artikel ini menjelaskan pilihan perekam, bukan penawaran paket NVR.",
         ],
       },
       {

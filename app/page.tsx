@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import { Fragment } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -363,6 +364,9 @@ export default function Home() {
                 Kamera yang tersedia: Loewix 2MP ColorVu (gambar tetap berwarna di malam hari), HiLook, dan Hikvision.
               </p>
               <p className="mt-3 text-text-secondary leading-relaxed">
+                Hanya butuh satu atau dua kamera? Kami juga memasang <Link href="/paket-cctv-wifi/" className="text-accent hover:underline">paket CCTV WiFi</Link> untuk rumah yang sudah ada internet, <Link href="/cctv-4g-tanpa-wifi/" className="text-accent hover:underline">CCTV 4G</Link> untuk tempat tanpa internet, dan <Link href="/cctv-tenaga-surya/" className="text-accent hover:underline">CCTV tenaga surya</Link> untuk lokasi tanpa listrik. Pemilik beberapa cabang bisa membaca <Link href="/cctv-untuk-banyak-outlet/" className="text-accent hover:underline">CCTV untuk banyak outlet</Link>.
+              </p>
+              <p className="mt-3 text-text-secondary leading-relaxed">
                 Kami memasang CCTV sejak 2020, dari rumah dan ruko sampai hotel, instansi pemerintah, dan pabrik. Anda bisa membaca <Link href="/tentang/" className="text-accent hover:underline">tentang tim PasangCCTV</Link> di halaman tersendiri. Kalau masih menentukan titik pantau, baca <Link href="/blog/" className="text-accent hover:underline">panduan memilih CCTV</Link> sebelum membandingkan paket.
               </p>
             </div>
@@ -662,10 +666,10 @@ export default function Home() {
                   Kalau Anda hanya butuh satu kamera di dalam ruangan dan tidak
                   keberatan mengatur sendiri, kamera WiFi yang dijual di
                   marketplace sudah cukup (lihat <Link href="/blog/cctv-wifi-vs-kabel/" className="text-accent hover:underline">beda CCTV WiFi dan kabel</Link>). Tidak perlu teknisi, tidak perlu
-                  kabel. Jasa kami lebih masuk akal jika Anda memasang beberapa
+                  kabel ke DVR. Jasa kami lebih masuk akal jika Anda memasang beberapa
                   titik kamera, membutuhkan rekaman tersimpan di DVR, atau tidak
                   ingin berurusan dengan konfigurasi sendiri.
-                </p>
+                </p> <WirelessNote />
               </div>
             </div>
           </ScrollReveal>

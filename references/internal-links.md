@@ -294,6 +294,10 @@ Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan ba
 | artikel cctv-diretas | Kalau lupa password CCTV | /blog/lupa-password-cctv/ |
 | artikel deteksi-gerak-cctv | Mengatur CCTV saat mudik | /blog/cctv-saat-mudik/ |
 | artikel cara-melihat-cctv-dari-hp | Memantau CCTV banyak cabang | /blog/cctv-banyak-cabang/ |
+| /, /paket-cctv/, menu, semua bagian "tidak perlu jasa" | Paket CCTV WiFi | /paket-cctv-wifi/ |
+| /, /paket-cctv/, menu, semua bagian "tidak perlu jasa" | CCTV 4G | /cctv-4g-tanpa-wifi/ |
+| /, /paket-cctv/, artikel banyak cabang | CCTV untuk Banyak Outlet | /cctv-untuk-banyak-outlet/ |
+| /, proyek, Kabupaten Tangerang | CCTV Tenaga Surya | /cctv-tenaga-surya/ |
 | /paket-cctv/ | CCTV Hikvision | /cctv-hikvision/ |
 | /paket-cctv/ | CCTV HiLook | /cctv-hilook/ |
 | /paket-cctv/ | CCTV Loewix | /cctv-loewix/ |

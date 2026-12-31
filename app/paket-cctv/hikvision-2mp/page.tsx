@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import Link from "next/link";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -430,7 +431,7 @@ export default function Hikvision2mpPage() {
                 Jika Anda hanya membutuhkan satu titik kamera pemantau sementara di ruang kerja pribadi atau
                 kamar tidur anak dengan colokan listrik tepat di sampingnya, kamera WiFi wireless lepas dari toko
                 online sudah sangat mencukupi tanpa perlu mengeluarkan biaya instalasi teknisi dan unit DVR.
-              </p>
+              </p> <WirelessNote />
               <p>
                 Namun, apabila prioritas Anda adalah sistem keamanan terpusat yang bekerja tanpa henti, tidak
                 menggantungkan rekaman pada koneksi WiFi ruangan, dan memiliki kabel terlindung rapi di dalam plafon,

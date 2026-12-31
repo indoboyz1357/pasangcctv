@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import Link from "next/link";
 import { ContentFigure } from "@/components/ContentFigure";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -178,7 +179,7 @@ export default function HargaPasangCCTV16Kamera() {
 
           <section id="tidak-perlu-jasa">
             <h2 className={headingStyle}>Kapan Anda tidak perlu jasa kami</h2>
-            <p className={copyStyle}>Kalau hanya perlu satu kamera di dalam ruangan, tidak perlu menyimpan rekaman di DVR, dan bisa mengatur perangkat sendiri, kamera WiFi sudah cukup. Paket di halaman ini terlalu besar untuk kebutuhan itu.</p>
+            <p className={copyStyle}>Kalau hanya perlu satu kamera di dalam ruangan, tidak perlu menyimpan rekaman di DVR, dan bisa mengatur perangkat sendiri, kamera WiFi sudah cukup. Paket di halaman ini terlalu besar untuk kebutuhan itu.</p> <WirelessNote />
           </section>
 
           <section aria-labelledby="faq-16-kamera">

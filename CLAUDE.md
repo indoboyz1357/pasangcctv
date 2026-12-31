@@ -11,6 +11,7 @@ Halaman saat ini:
 - Harga pasang CCTV (`/harga-pasang-cctv/`) dan per jumlah kamera: `/harga-pasang-cctv-2-kamera/`, `/harga-pasang-cctv-4-kamera/`, `/harga-pasang-cctv-8-kamera/`, `/harga-pasang-cctv-16-kamera/`
 - Jenis tempat: `/pasang-cctv-rumah/`, `/pasang-cctv-ruko/`, `/pasang-cctv-kantor/`, `/pasang-cctv-gudang/`, `/pasang-cctv-restoran-cafe/`, `/pasang-cctv-perumahan/`, `/pasang-cctv-kos-kosan/`, `/pasang-cctv-sekolah/`, `/pasang-cctv-pabrik/`, `/pasang-cctv-hotel/`, `/pasang-cctv-toko/`, `/pasang-cctv-proyek/`, `/pasang-cctv-parkiran/`, `/pasang-cctv-salon/`, `/pasang-cctv-apartemen/`, `/pasang-cctv-masjid/`
 - Layanan tambahan: `/upgrade-cctv-lama/`, `/jasa-setting-cctv-ke-hp/`, `/ganti-hard-disk-cctv/`
+- Kamera satuan tanpa DVR: `/paket-cctv-wifi/`, `/cctv-4g-tanpa-wifi/`, `/cctv-untuk-banyak-outlet/`, `/cctv-tenaga-surya/` (isi di `content/wireless-pages.ts`, harga di `WIRELESS_CAMERAS`). Merek baru ditambahkan di data, bukan dengan halaman baru
 - Merek dan fitur: `/cctv-hikvision/`, `/cctv-hilook/`, `/cctv-loewix/`, `/cctv-colorvu/`
 - Informasi: `/garansi-cctv/`, `/cara-pemesanan/`, `/faq/`, `/checklist-survei-cctv/`, `/kebijakan-privasi/` (isi halaman merek dan informasi di `content/info-pages.ts`)
 - Area sekitar kantor: `/jasa-pasang-cctv-kabupaten-tangerang/`, `-bsd-serpong/`, `-bintaro/`, `-pamulang/`, `-ciputat/` (isi di `content/area-cities-tangerang-raya.ts`)

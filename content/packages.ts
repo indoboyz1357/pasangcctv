@@ -324,8 +324,8 @@ export const PAYMENT_NOTES = [
 ] as const;
 
 // Biaya kabel di luar jatah paket (dikonfirmasi pemilik 2026-10-31).
-// Semua paket di situs ini analog, jadi hanya coaxial yang ditampilkan.
-// Kabel LAN Rp9.000 per meter (kamera IP) baru dipakai setelah paket IP camera ada.
+// Berlaku untuk paket kabel dengan DVR (kamera analog).
+// Kabel LAN untuk kamera WiFi ada di LAN_CABLE.
 export const EXTRA_CABLE = [
   { type: "Coaxial RG59+P (kamera analog)", pricePerMeter: 6000 },
 ].map((c) => ({ ...c, priceFormatted: formatRupiah(c.pricePerMeter) }));
@@ -344,3 +344,42 @@ export const LABOR_ONLY_MATERIALS = [
   { item: "Power supply 16 port", unit: "per unit", price: 400000 },
   { item: "Supporting device", unit: "per unit", price: 50000 },
 ].map((m) => ({ ...m, priceFormatted: formatRupiah(m.price) }));
+
+// Kamera satuan tanpa DVR (data pemilik 2026-12-31). Harga per kamera, sudah termasuk pemasangan,
+// kartu memori 64 GB, kabel listrik 5 meter, steker, dan terminal.
+// Menambah merek atau tipe baru: tambahkan satu baris di sini setelah stats.md diperbarui.
+// Tabel di /paket-cctv-wifi/, /cctv-4g-tanpa-wifi/, dan /paket-cctv/ mengikuti daftar ini.
+export interface WirelessCamera {
+  id: string;
+  name: string;
+  group: "wifi" | "4g";
+  resolution: string;
+  place: string;
+  power: string;
+  price: number;
+}
+
+export const WIRELESS_CAMERAS: readonly WirelessCamera[] = [
+  { id: "ezviz-c6n", name: "EZVIZ C6N", group: "wifi", resolution: "2MP", place: "Dalam ruangan", power: "Listrik", price: 1300000 },
+  { id: "ezviz-h8c", name: "EZVIZ H8C", group: "wifi", resolution: "2MP", place: "Luar ruangan, ada sirene", power: "Listrik", price: 1500000 },
+  { id: "jaify-m3", name: "Jaify M3", group: "4g", resolution: "3MP", place: "Dalam ruangan", power: "Listrik, ada baterai cadangan", price: 2150000 },
+  { id: "jaify-s2-3g", name: "Jaify S2-3G", group: "4g", resolution: "3MP", place: "Luar ruangan", power: "Listrik", price: 2300000 },
+  { id: "jaify-s2-4gs", name: "Jaify S2-4GS", group: "4g", resolution: "4MP", place: "Luar ruangan", power: "Panel surya dan baterai", price: 2800000 },
+];
+
+export function getWireless(id: string): WirelessCamera {
+  const camera = WIRELESS_CAMERAS.find((item) => item.id === id);
+  if (!camera) throw new Error(`Kamera ${id} tidak ada di content/packages.ts`);
+  return camera;
+}
+
+export function wirelessPrice(id: string, count = 1): string {
+  return formatRupiah(getWireless(id).price * count);
+}
+
+export function wirelessMinPrice(group: WirelessCamera["group"]): string {
+  return formatRupiah(Math.min(...WIRELESS_CAMERAS.filter((item) => item.group === group).map((item) => item.price)));
+}
+
+// Kabel LAN dari router ke kamera WiFi kalau sinyal tidak sampai. Sudah termasuk ongkos tarik (pemilik 2026-12-31).
+export const LAN_CABLE = { pricePerMeter: 9000, priceFormatted: formatRupiah(9000) } as const;

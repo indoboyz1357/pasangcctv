@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import Link from "next/link";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -407,7 +408,7 @@ export default function AreaLayanan() {
                 stabil, kamera WiFi mandiri dari marketplace online sudah mencukupi. Anda
                 bisa memasangnya sendiri tanpa perlu repot menarik kabel dan tanpa biaya
                 jasa pasang.
-              </p>
+              </p> <WirelessNote />
               <p>
                 Layanan tim teknisi kami menjadi penting ketika Anda membutuhkan sistem
                 pengawasan multi-kamera yang andal di banyak sudut, rekaman fisik tersimpan

@@ -4,7 +4,7 @@
 import type { Metadata } from "next";
 import { SITE } from "@/content/site";
 import type { AreaSlug } from "@/content/areas";
-import { MIN_PRICE_FORMATTED, seriesMinPriceFormatted, getPackage } from "@/content/packages";
+import { MIN_PRICE_FORMATTED, seriesMinPriceFormatted, getPackage, wirelessMinPrice, wirelessPrice } from "@/content/packages";
 
 // Paket 2 kamera termurah, dipakai di meta description /harga-pasang-cctv-2-kamera/.
 const LOEWIX_2 = getPackage("loewix-2mp", 2);
@@ -12,6 +12,9 @@ const LOEWIX_4 = getPackage("loewix-2mp", 4);
 const LOEWIX_6 = getPackage("loewix-2mp", 6);
 const LOEWIX_8 = getPackage("loewix-2mp", 8);
 const LOEWIX_16 = getPackage("loewix-2mp", 16);
+const WIFI_MIN = wirelessMinPrice("wifi");
+const G4_MIN = wirelessMinPrice("4g");
+const SOLAR_PRICE = wirelessPrice("jaify-s2-4gs");
 
 export interface PageSeo {
   path: string;
@@ -412,6 +415,38 @@ export const PAGES = {
     description: "Kebijakan privasi PasangCCTV: data yang kami terima lewat WhatsApp dan survei, pemakaian Google Analytics, foto pekerjaan, serta cara meminta penghapusan.",
     ogImage: "/og/home.png",
     ogAlt: "PasangCCTV, Kebijakan Privasi",
+    lastModified: "2026-12-31",
+  },
+  paketCctvWifi: {
+    path: "/paket-cctv-wifi/",
+    title: `Paket CCTV WiFi Mulai ${WIFI_MIN} Terpasang | ${SITE.name}`,
+    description: `Paket CCTV WiFi EZVIZ mulai ${WIFI_MIN} per kamera, sudah termasuk pasang dan memori 64 GB. Pilihan dalam dan luar ruangan untuk rumah yang ada internet.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, Paket CCTV WiFi",
+    lastModified: "2026-12-31",
+  },
+  cctv4g: {
+    path: "/cctv-4g-tanpa-wifi/",
+    title: `CCTV 4G Tanpa WiFi, Pakai Kartu Seluler | ${SITE.name}`,
+    description: `CCTV 4G tanpa WiFi mulai ${G4_MIN} terpasang di Jabodetabek. Kamera Jaify dengan kartu Telkomsel bawaan untuk kios, proyek, dan rumah kosong.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, CCTV 4G",
+    lastModified: "2026-12-31",
+  },
+  cctvBanyakOutlet: {
+    path: "/cctv-untuk-banyak-outlet/",
+    title: `CCTV untuk Banyak Outlet dari Satu HP | ${SITE.name}`,
+    description: "CCTV untuk banyak outlet tanpa pasang internet di setiap cabang. Simak pilihan kamera 4G, perkiraan biaya 2 sampai 5 outlet, dan cara menata akunnya.",
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, CCTV untuk Banyak Outlet",
+    lastModified: "2026-12-31",
+  },
+  cctvTenagaSurya: {
+    path: "/cctv-tenaga-surya/",
+    title: `CCTV Tenaga Surya Tanpa Listrik dan WiFi | ${SITE.name}`,
+    description: `CCTV tenaga surya ${SOLAR_PRICE} terpasang, lengkap dengan panel dan kartu Telkomsel. Untuk kebun, proyek, dan lahan yang belum punya sumber listrik.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, CCTV Tenaga Surya",
     lastModified: "2026-12-31",
   },
   pasangKantor: {

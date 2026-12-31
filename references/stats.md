@@ -40,10 +40,29 @@ Semua: rumah tinggal, ruko, kantor, gudang.
 - Loewix: 1 tahun.
 - HiLook: 2 tahun.
 - Hikvision: 2 tahun.
+- EZVIZ dan Jaify: 1 tahun (pemilik 2026-12-31).
 - Garansi instalasi (pemasangan): 3 bulan (pemilik 2026-12-20). Berlaku untuk pemasangan oleh tim kami, termasuk jasa pasang saja.
 
 ## Brand
-Brand yang dijual: Loewix (seri utama, tabel lengkap di bawah), HiLook, dan Hikvision. Brand lain belum dikonfirmasi, jangan ditulis (termasuk HiView dan Dahua).
+Brand yang dijual: Loewix (seri utama, tabel lengkap di bawah), HiLook, dan Hikvision untuk paket kabel. EZVIZ (WiFi) dan Jaify (4G) untuk kamera satuan (pemilik 2026-12-31). Merek kamera satuan akan ditambah bertahap oleh pemilik. Brand lain belum dikonfirmasi, jangan ditulis (termasuk HiView dan Dahua).
+
+## Kamera satuan tanpa DVR (pemilik 2026-12-31)
+Harga per kamera, sudah termasuk pemasangan, kartu memori 64 GB, kabel listrik 5 meter, steker, dan terminal. Jaify juga sudah termasuk kartu Telkomsel.
+
+| Tipe | Harga | Tempat | Syarat lokasi |
+|---|---|---|---|
+| EZVIZ C6N 2MP | Rp1.300.000 | Dalam ruangan | Ada internet dan listrik |
+| EZVIZ H8C 2MP | Rp1.500.000 | Luar ruangan, sirene bawaan | Ada internet dan listrik |
+| Jaify M3 | Rp2.150.000 | Dalam ruangan, baterai cadangan (UPS) | Tanpa internet, ada listrik |
+| Jaify S2-3G | Rp2.300.000 | Luar ruangan | Tanpa internet, ada listrik |
+| Jaify S2-4GS | Rp2.800.000 | Luar ruangan, panel surya | Tanpa internet, tanpa listrik |
+
+- Harga EZVIZ di atas untuk 2MP. Resolusi lain menyusul, jangan ditulis.
+- Kabel LAN Rp9.000 per meter, sudah termasuk ongkos tarik. Hanya untuk EZVIZ kalau sinyal WiFi tidak sampai. Tidak berlaku untuk Jaify.
+- Satu kamera tidak perlu survei. Garansi unit 1 tahun, garansi pemasangan 3 bulan.
+- Cara bayar untuk kamera satuan belum diberikan pemilik: jangan ditulis.
+- Kuota internet Jaify ditanggung oleh Jaify. Tulis sebagai pernyataan Jaify, bukan janji PasangCCTV. SIM bawaan harus tetap terpasang agar garansi tidak terpengaruh.
+- Spesifikasi dari pabrik: M3-3G 3MP, baterai 1800 mAh sekitar 2 jam, malam 10 m (jaify.co.id/product_info/id-24.html). S2-3G 3MP, IP66, malam 30 m (id-10). S2-4GS 4MP, baterai 10.400 mAh, panel 7 W, IP66, malam 30 m (id-12). C6N 1080p, WiFi 2,4 GHz, malam 10 m, bicara dua arah (ezviz.com/product/c6n/9046). H8C: berputar, sirene dan lampu, WiFi 2,4 GHz.
 
 ## Paket CCTV Loewix 2MP ColorVu + Audio
 Semua paket: kamera 2MP ColorVu (gambar berwarna siang dan malam), rekam suara 1 arah, bisa dipantau dari HP, kamera indoor atau outdoor bebas dipilih, termasuk power supply + konektor, instalasi, dan setting ke HP. Semua harga sudah termasuk pemasangan.

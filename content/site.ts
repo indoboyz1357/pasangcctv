@@ -44,7 +44,7 @@ export const LOCATION = {
 
 export const SERVICE_AREA = "Jabodetabek";
 
-export const BRANDS = ["Loewix", "HiLook", "Hikvision"] as const;
+export const BRANDS = ["Loewix", "HiLook", "Hikvision", "EZVIZ", "Jaify"] as const;
 
 export const SEGMENTS = [
   "Rumah Tinggal",

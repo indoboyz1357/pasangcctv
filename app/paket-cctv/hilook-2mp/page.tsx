@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import Link from "next/link";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -429,7 +430,7 @@ export default function Hilook2mpPage() {
                 atau meja kasir darurat) dan memiliki akses stopkontak terdekat, kamera WiFi lepas mandiri
                 sudah cukup memadai. Anda tidak perlu mengeluarkan anggaran untuk DVR, hard disk besar,
                 maupun penarikan kabel instalasi.
-              </p>
+              </p> <WirelessNote />
               <p>
                 Namun, bila tujuan Anda adalah sistem pengawasan permanen yang tahan lama, tidak membebani
                 bandwidth WiFi rumah, serta memiliki rekaman fisik terlindungi di dalam brankas DVR, paket kabel ini lebih cocok.

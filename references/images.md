@@ -13,7 +13,7 @@ sebelum statusnya "boleh" dan asal gambarnya jelas.
   "ilustrasi", atau jangan dipakai.
 - Rekaman CCTV yang memperlihatkan wajah atau pelat nomor hanya boleh dipakai dengan izin pemilik tempat
   atau setelah diburamkan.
-- Merek yang tidak ada di `stats.md` (Loewix, HiLook, Hikvision saja) tidak boleh tampil di halaman.
+- Merek yang tidak ada di `stats.md` (Loewix, HiLook, Hikvision, EZVIZ, Jaify saja) tidak boleh tampil di halaman.
 - Setiap gambar di halaman wajib punya `alt` deskriptif, `width`, `height`, dan nama file berbahasa
   Indonesia bila disimpan lokal. Gambar di atas lipatan memakai `priority`; sisanya lazy-load.
 - Format akhir WebP, lebar maksimal 1200 px untuk gambar konten.
@@ -39,7 +39,7 @@ Ditetapkan pemilik pada 2026-12-20. Berlaku untuk semua halaman baru.
 - Wajah atau pelat nomor terlihat: tandai "tidak cocok" di katalog. Jangan diburamkan, jangan dipilih. Aturan ini menggantikan opsi "diburamkan" di bagian Aturan pakai untuk gambar dari stok.
 - Gambar buatan AI hanya boleh dipakai dengan keterangan "ilustrasi", sebagai ilustrasi umum. Tidak boleh dipakai di halaman portofolio, ulasan, atau studi kasus (keputusan pemilik 2026-12-20).
 - Gambar yang memuat teks klaim atau merek pihak lain (misalnya "Bergaransi Resmi", "Tanpa DP", "Terbaik", nama usaha lain): tandai "tidak cocok" (keputusan pemilik 2026-12-20).
-- Merek di luar Loewix, HiLook, dan Hikvision tidak boleh tampil.
+- Merek di luar Loewix, HiLook, Hikvision, EZVIZ, dan Jaify tidak boleh tampil.
 - Foto bernama "foto / hasil / monitor / monitoring / proses jasa pasang cctv [lokasi]" dan foto pekerjaan lain di stok adalah hasil pekerjaan Tim PasangCCTV (dikonfirmasi pemilik 2026-12-20). File bernama "cctvgo" ditandai tidak cocok.
 - Watermark CCTVGO.ID di foto pekerjaan ditimpa badge pasangcctv.my.id dengan `python3 scripts/ganti-watermark.py <masukan> <keluaran> x,y,lebar,tinggi` (keputusan pemilik 2026-12-20). Posisi badge ditentukan dengan melihat foto dalam ukuran penuh. Deteksi otomatis (tanpa argumen posisi) tidak selalu tepat, jadi hasilnya wajib dilihat sebelum dipakai.
 - Nama lokasi di alt dan keterangan hanya level kawasan (misalnya Kemang, Tebet), tanpa nama usaha, hotel, atau gedung.
@@ -481,3 +481,12 @@ Hanya gambar utama yang baru.
 | `ilustrasi-papan-checklist-di-samping-kamera.webp` | `CCTV Installation Checklist Guide.webp` | /checklist-survei-cctv/ |
 | `ilustrasi-meja-kerja-dengan-komputer-dan-monitor.webp` | `CCTV Control Room Technician Monitoring Feeds.webp` | /kebijakan-privasi/ |
 | `monitor-cctv-tangga-lorong-dan-ruang-kosong-rumah.webp` | `CCTVGO-Foto-04.webp` | /blog/posisi-pemasangan-cctv-rumah/ |
+
+## Kamera WiFi, 4G, dan tenaga surya (2026-12-31)
+
+| File lokal | Asal | Halaman |
+|---|---|---|
+| `kotak-kamera-wifi-ezviz-c6n.webp` | `64-kamera-cctv-wifi-ezviz-c6n-2mp-indoor.webp` | /paket-cctv-wifi/ |
+| `ilustrasi-memasang-kamera-kecil-di-ruangan-kosong.webp` | `Whisk_b81839eac94480f918546191f3558996dr.webp` | /cctv-4g-tanpa-wifi/ |
+| `ilustrasi-memasang-kamera-di-toko-kecil.webp` | `Whisk_dd7975134541cc89dca43ebe4ddd7870dr.webp` | /cctv-untuk-banyak-outlet/ |
+| `skema-cctv-tenaga-surya-4g.webp` | Skema gambar garis buatan sendiri, bukan foto | /cctv-tenaga-surya/ |

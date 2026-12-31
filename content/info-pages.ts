@@ -188,7 +188,7 @@ export const HILOOK: AreaCity = {
       id: "posisi",
       title: "Di mana HiLook berada",
       blocks: [
-        "Dari tiga merek yang kami jual, harga HiLook berada di tengah. Loewix lebih murah dengan garansi unit 1 tahun. Hikvision lebih mahal dengan pilihan tipe lebih luas. HiLook mengambil masa garansi 2 tahun seperti Hikvision.",
+        "Dari tiga merek paket kabel kami, harga HiLook berada di tengah. Loewix lebih murah dengan garansi unit 1 tahun. Hikvision lebih mahal dengan pilihan tipe lebih luas. HiLook mengambil masa garansi 2 tahun seperti Hikvision.",
         {
           type: "figure",
           file: "ilustrasi-kamera-dan-dvr-hilook.webp",
@@ -327,7 +327,7 @@ export const LOEWIX: AreaCity = {
   },
   intro: [
     `CCTV Loewix adalah pilihan dengan harga paling rendah di daftar kami. Paket 2 kamera ${loewix(2)}, dan 4 kamera ${loewix(4)}, sudah termasuk pemasangan di Jabodetabek.`,
-    "Serinya satu, yaitu 2MP ColorVu dengan rekam suara 1 arah. Garansi unitnya 1 tahun, lebih pendek daripada dua merek lain yang kami jual.",
+    "Serinya satu, yaitu 2MP ColorVu dengan rekam suara 1 arah. Garansi unitnya 1 tahun, lebih pendek daripada HiLook dan Hikvision.",
   ],
   sections: [
     {
@@ -634,7 +634,7 @@ export const GARANSI: AreaCity = {
     info: true,
   },
   intro: [
-    "Garansi CCTV dari kami terdiri dari dua bagian. Garansi unit berlaku untuk perangkatnya: Loewix 1 tahun, HiLook 2 tahun, dan Hikvision 2 tahun. Garansi pemasangan berlaku untuk pekerjaan kami, selama 3 bulan.",
+    "Garansi CCTV dari kami terdiri dari dua bagian. Garansi unit berlaku untuk perangkatnya: Loewix, EZVIZ, dan Jaify 1 tahun, HiLook dan Hikvision 2 tahun. Garansi pemasangan berlaku untuk pekerjaan kami, selama 3 bulan.",
     "Dua masa itu berjalan sendiri-sendiri. Kamera yang rusak pada bulan kesepuluh masih bisa masuk garansi unit, walaupun garansi pemasangannya sudah lewat.",
   ],
   sections: [
@@ -648,6 +648,7 @@ export const GARANSI: AreaCity = {
             "Loewix: 1 tahun.",
             "HiLook: 2 tahun.",
             "Hikvision: 2 tahun.",
+            "EZVIZ dan Jaify: 1 tahun.",
           ],
         },
         {
@@ -929,7 +930,7 @@ export const CARA_PESAN: AreaCity = {
     },
     {
       question: "Bisakah memesan tanpa survei?",
-      answer: "Untuk lokasi sederhana, foto yang jelas bisa menjadi bahan awal. Survei tetap disarankan supaya jalur kabel dan titiknya tidak meleset.",
+      answer: "Untuk satu kamera WiFi atau 4G, survei tidak diperlukan. Untuk paket kabel di lokasi sederhana, foto yang jelas bisa menjadi bahan awal. Survei tetap disarankan supaya jalur kabel dan titiknya tidak meleset.",
     },
     {
       question: "Apakah bisa hanya jasa pasang?",
@@ -1012,6 +1013,11 @@ export const FAQ: AreaCity = {
           text: "Berapa kamera yang saya butuhkan?",
         },
         "Rumah satu lantai 2 sampai 4, rumah dua lantai 4 sampai 8, ruko dua lantai mulai dari 4, dan kantor 6 sampai 8. Gudang tergantung survei.",
+        {
+          type: "h3",
+          text: "Apakah tersedia CCTV WiFi atau tanpa internet?",
+        },
+        "Tersedia. [[/paket-cctv-wifi/|Paket CCTV WiFi]] untuk lokasi yang sudah ada internet, dan [[/cctv-4g-tanpa-wifi/|CCTV 4G]] untuk yang belum. Keduanya dijual per kamera.",
       ],
     },
     {

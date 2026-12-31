@@ -10,6 +10,8 @@ export type AreaBlock =
   | { type: "h3"; text: string }
   | { type: "list" | "steps"; items: readonly string[] }
   | { type: "prices"; counts: readonly number[] }
+  // Kamera satuan dari WIRELESS_CAMERAS. Isi `counts` untuk menampilkan total per jumlah kamera.
+  | { type: "products"; group?: "wifi" | "4g"; ids?: readonly string[]; counts?: readonly number[] }
   | { type: "figure"; file: string; alt: string; width: number; height: number; caption: string };
 
 export interface AreaCity {
@@ -19,7 +21,8 @@ export interface AreaCity {
     | "pasangRestoran" | "pasangPerumahan" | "pasangKos" | "pasangSekolah"
     | "pasangPabrik" | "pasangHotel" | "pasangToko" | "pasangProyek" | "pasangParkiran" | "pasangSalon"
     | "areaKabupatenTangerang" | "areaBsdSerpong" | "areaBintaro" | "areaPamulang" | "areaCiputat" | "pasangApartemen" | "pasangMasjid" | "upgradeCctv" | "settingHp" | "gantiHardDisk"
-    | "merekHikvision" | "merekHilook" | "merekLoewix" | "cctvColorvu" | "garansiCctv" | "caraPemesanan" | "faq" | "checklistSurvei" | "kebijakanPrivasi";
+    | "merekHikvision" | "merekHilook" | "merekLoewix" | "cctvColorvu" | "garansiCctv" | "caraPemesanan" | "faq" | "checklistSurvei" | "kebijakanPrivasi"
+    | "paketCctvWifi" | "cctv4g" | "cctvBanyakOutlet" | "cctvTenagaSurya";
   // Hanya untuk halaman jenis tempat (content/place-pages.ts).
   place?: { heading: string; service: string; whatsapp: string; info?: boolean };
   name: string;

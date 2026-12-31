@@ -80,6 +80,10 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Artikel Komponen CCTV | /blog/komponen-cctv/ | komponen cctv | perangkat cctv, alat cctv | Informasional | belum dicek |
 | Artikel CCTV saat mudik | /blog/cctv-saat-mudik/ | cctv saat mudik | cctv rumah kosong | Informasional | belum dicek |
 | Artikel CCTV banyak cabang | /blog/cctv-banyak-cabang/ | cctv banyak cabang | cctv multi cabang | Informasional | belum dicek |
+| Paket CCTV WiFi | /paket-cctv-wifi/ | paket cctv wifi | cctv wifi terpasang, jasa pasang cctv wifi, ezviz c6n, ezviz h8c | Komersial | belum dicek |
+| CCTV 4G | /cctv-4g-tanpa-wifi/ | cctv 4g | cctv tanpa wifi, cctv kartu sim, jaify | Komersial | belum dicek |
+| CCTV untuk Banyak Outlet | /cctv-untuk-banyak-outlet/ | cctv untuk banyak outlet | cctv outlet, pantau outlet dari hp | Komersial | belum dicek |
+| CCTV Tenaga Surya | /cctv-tenaga-surya/ | cctv tenaga surya | cctv solar panel, cctv solar cell, cctv tanpa listrik | Komersial | belum dicek |
 | CCTV Hikvision | /cctv-hikvision/ | cctv hikvision | paket cctv hikvision, harga cctv hikvision | Komersial | belum dicek |
 | CCTV HiLook | /cctv-hilook/ | cctv hilook | paket cctv hilook, harga cctv hilook | Komersial | belum dicek |
 | CCTV Loewix | /cctv-loewix/ | cctv loewix | paket cctv loewix, harga cctv loewix | Komersial | belum dicek |

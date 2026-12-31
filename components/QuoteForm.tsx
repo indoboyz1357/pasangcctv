@@ -8,6 +8,7 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 interface FormData {
   name: string;
   placeType: string;
+  cameraType: string;
   cameraCount: string;
   area: string;
 }
@@ -16,6 +17,7 @@ export function QuoteForm() {
   const [form, setForm] = useState<FormData>({
     name: "",
     placeType: "",
+    cameraType: "",
     cameraCount: "",
     area: "",
   });
@@ -31,6 +33,7 @@ export function QuoteForm() {
       "Halo, saya ingin minta penawaran pasang CCTV.",
       form.name ? `Nama: ${form.name}` : "",
       form.placeType ? `Jenis tempat: ${form.placeType}` : "",
+      form.cameraType ? `Jenis kamera: ${form.cameraType}` : "",
       form.cameraCount ? `Perkiraan jumlah kamera: ${form.cameraCount}` : "",
       form.area ? `Area: ${form.area}` : "",
     ]
@@ -97,6 +100,29 @@ export function QuoteForm() {
 
       <div>
         <label
+          htmlFor="quote-camera-type"
+          className="block text-sm font-semibold text-text-secondary mb-1.5"
+        >
+          Keadaan lokasi
+        </label>
+        <select
+          id="quote-camera-type"
+          name="cameraType"
+          value={form.cameraType}
+          onChange={handleChange}
+          className={inputClass}
+        >
+          <option value="">Pilih yang paling sesuai</option>
+          <option value="Beberapa titik dengan DVR (kabel)">Beberapa titik, pakai DVR</option>
+          <option value="WiFi, lokasi sudah ada internet">1 atau 2 titik, ada internet</option>
+          <option value="4G, lokasi tidak ada internet">Tidak ada internet</option>
+          <option value="Tenaga surya, lokasi tidak ada listrik">Tidak ada listrik</option>
+          <option value="Belum tahu">Belum tahu</option>
+        </select>
+      </div>
+
+      <div>
+        <label
           htmlFor="quote-camera-count"
           className="block text-sm font-semibold text-text-secondary mb-1.5"
         >
@@ -110,6 +136,7 @@ export function QuoteForm() {
           className={inputClass}
         >
           <option value="">Pilih jumlah kamera</option>
+          <option value="1 kamera">1 kamera</option>
           <option value="2 kamera">2 kamera</option>
           <option value="3 kamera">3 kamera</option>
           <option value="4 kamera">4 kamera</option>

@@ -44,10 +44,10 @@ Dibuat 2026-12-20 dari `stok-gambar/` (104 file). Gambar dilihat dalam ukuran ke
 | 31 | `Whisk_9ff620138cf792eb4d245ea6c80c241ddr.webp` | Teknisi di tangga di kantor terbuka, orang kecil di kejauhan | 1200x655, 53 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Halaman kantor |
 | 32 | `Whisk_a527d2fcc2c1144bd8c4f3f46f2224e8dr.webp` | Power supply, adaptor, dan kabel di latar putih | 1200x655, 61 KB | terpakai (/paket-cctv/loewix-2mp/, 2026-12-21) | - |
 | 33 | `Whisk_ac5f9b73b59f888ac054c7542c0d79b7dr.webp` | Tangan menunjuk kamera dan DVR dengan kabel kuning | 1200x655, 44 KB | terpakai 2026-12-31 (/blog/cctv-tidak-merekam/, dipotong atau diburamkan) | Ilustrasi umum |
-| 34 | `Whisk_b81839eac94480f918546191f3558996dr.webp` | Pria memasang kamera di jendela ruangan kosong | 1200x655, 25 KB | tidak cocok: wajah terlihat | - |
+| 34 | `Whisk_b81839eac94480f918546191f3558996dr.webp` | Pria memasang kamera di jendela ruangan kosong | 1200x655, 25 KB | terpakai 2026-12-31 (/cctv-4g-tanpa-wifi/, dipotong atau diburamkan) | - |
 | 35 | `Whisk_bcd1a3ffcb4625e9994481dfc61bb786dr.webp` | Pekerja di lift boom area parkir pasar, orang kecil | 1200x655, 82 KB | terpakai 2026-12-31 (/pasang-cctv-parkiran/, dipotong atau diburamkan) | Halaman gudang atau area luas |
 | 36 | `Whisk_d737f0f5da4ecca8ebf487f9d0457239dr.webp` | Kamera dan DVR Hikvision dengan kotaknya di meja | 1200x655, 56 KB | terpakai (/paket-cctv/hikvision-2mp/, 2026-12-21) | - |
-| 37 | `Whisk_dd7975134541cc89dca43ebe4ddd7870dr.webp` | Teknisi di bangku memasang kabel di plafon lorong, dari belakang | 1200x655, 51 KB | cocok (ilustrasi AI, wajib keterangan "ilustrasi") | Halaman ruko atau kantor |
+| 37 | `Whisk_dd7975134541cc89dca43ebe4ddd7870dr.webp` | Teknisi di bangku memasang kabel di plafon lorong, dari belakang | 1200x655, 51 KB | terpakai 2026-12-31 (/cctv-untuk-banyak-outlet/, dipotong atau diburamkan) | Halaman ruko atau kantor |
 | 38 | `apa bedanya DVR dan NVR CCTV.webp` | Pria merapikan kabel di meja penuh kabel | 1200x614, 71 KB | terpakai 2026-12-31 (/blog/kabel-cctv-rapi/, dipotong atau diburamkan) | - |
 | 39 | `bedakan hardisk cctv wd purple vs skyhawk.webp` | Monitor 16 kanal ruangan dalam | 1200x675, 134 KB | terpakai (/, galeri beranda, 2026-12-30) | Halaman kantor atau rumah |
 | 40 | `berbagai jenis kabel cctv.webp` | Monitor jalan gang dan motor, beberapa kanal | 1200x675, 132 KB | terpakai (/jasa-pasang-cctv-ciledug/, 2026-12-30) | - |
@@ -184,7 +184,7 @@ Seleksi awal 158 file melalui lembar kontak. Status ragu tidak memberi izin paka
 | 164 | `61-pemasangan-cctv-rumah-tinggal-4-kamera-indoor-taman.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 176 KB | terpakai (/pasang-cctv-rumah/, 2026-12-30) | - |
 | 165 | `62-pasang-cctv-rumah-12-kamera-live-view.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 167 KB | terpakai 2026-12-31 (/jasa-pasang-cctv-bogor/, dipotong atau diburamkan) | - |
 | 166 | `63-kamera-cctv-wifi-ezviz-c8w-4mp-outdoor.webp` | Perangkat atau rekaman bermerek | 1200x675, 51 KB | tidak cocok (merek di luar daftar terlihat) | - |
-| 167 | `64-kamera-cctv-wifi-ezviz-c6n-2mp-indoor.webp` | Perangkat atau rekaman bermerek | 1200x675, 66 KB | tidak cocok (merek di luar daftar terlihat) | - |
+| 167 | `64-kamera-cctv-wifi-ezviz-c6n-2mp-indoor.webp` | Perangkat atau rekaman bermerek | 1200x675, 66 KB | terpakai 2026-12-31 (/paket-cctv-wifi/, dipotong atau diburamkan) | - |
 | 168 | `65-pasang-cctv-gang-perumahan-night-vision-malam.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 47 KB | terpakai (/blog/cctv-malam-hari/, 2026-12-30) | - |
 | 169 | `66-hasil-pasang-cctv-12-kamera-kantor-hikvision-live.webp` | Tampilan satu atau beberapa sudut rekaman CCTV | 1200x675, 80 KB | ragu (cek ukuran penuh: orang, pelat, merek, dan identitas lokasi) | - |
 | 170 | `67-paket-nvr-hikvision-monitor-set-pasang-cctv.webp` | Perekam di bawah monitor | 1200x675, 40 KB | terpakai (/blog/perbedaan-dvr-dan-nvr/, potongan bebas merek monitor dan watermark) | - |

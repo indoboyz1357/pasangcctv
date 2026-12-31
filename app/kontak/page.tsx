@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import Link from "next/link";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -404,7 +405,7 @@ export default function Kontak() {
                   ruang kerja meja kasir kecil, di mana sudah tersedia colokan stopkontak
                   dan sinyal WiFi rumah yang kuat. Anda cukup membeli kamera WiFi mandiri di
                   toko online dan mengaturnya sendiri tanpa perlu jasa teknisi.
-                </p>
+                </p> <WirelessNote />
               </div>
 
               <div className="bg-surface p-5 rounded-lg border border-border space-y-2">

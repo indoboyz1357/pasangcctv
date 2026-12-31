@@ -11,12 +11,13 @@ Setiap klaim di situs harus punya sumber. Sumber utama: `stats.md`. Sumber kedua
 - "tanpa biaya tersembunyi", "dijamin", "100 persen aman", "pasti"
 - Jumlah proyek, jumlah pelanggan, waktu respons, sertifikasi
 - Nama klien tertentu (hotel, kejaksaan, kementerian) sebelum klien mengizinkan
-- Harga kabel LAN Rp9.000 per meter (belum ada paket IP camera)
+- Kuota Jaify "gratis selamanya" sebagai janji PasangCCTV (tulis: ditanggung Jaify, menurut Jaify)
+- Lama baterai S2-4GS dalam hari
 - Ulasan, rating, testimoni (rating CCTVGO tidak boleh dipakai)
 - Stok barang ("tersedia", "ready stock") dan ketersediaan di schema (`availability`)
 - Spesifikasi DVR, hard disk, kabel untuk HiLook dan Hikvision
 - Isi paket HiLook dan Hikvision selain yang dikonfirmasi pemilik (kamera, DVR, hard disk, kabel, pemasangan, setting ke HP)
-- Merek selain Loewix, HiLook, Hikvision
+- Merek selain Loewix, HiLook, Hikvision, EZVIZ, dan Jaify
 - Biaya lain di luar harga paket selain kabel (misalnya bongkar tembok), karena belum ada datanya
 
 ## Diizinkan
@@ -37,7 +38,7 @@ Setiap klaim di situs harus punya sumber. Sumber utama: `stats.md`. Sumber kedua
 - Teknisi setting ke HP dan mengajarkan cara melihat playback atau rekaman
 - Semua paket sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP
 - Rekomendasi jumlah kamera: rumah satu lantai 2 sampai 4, rumah dua lantai 4 sampai 8, ruko dua lantai 4, kantor 6 sampai 8
-- Kabel di luar paket: Rp6.000 per meter (coaxial RG59+P, analog). Tarif kabel LAN belum dipakai.
+- Kabel di luar paket: Rp6.000 per meter (coaxial RG59+P, analog). Kabel LAN Rp9.000 per meter hanya untuk kamera EZVIZ, sudah termasuk ongkos tarik (pemilik 2026-12-31).
 - Cara bayar: 2 sampai 8 kamera setelah pemasangan, 9 sampai 16 kamera DP 50 persen sisanya setelah pemasangan
 - Nama usaha dan suara penulis: PasangCCTV, "Tim PasangCCTV"
 

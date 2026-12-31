@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import Link from "next/link";
 import { ContentFigure } from "@/components/ContentFigure";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -179,7 +180,7 @@ export default function TambahKameraCCTV() {
           <section id="tidak-perlu-jasa">
             <h2 className={headingStyle}>Kapan Anda tidak perlu jasa kami</h2>
             <div className={copyStyle}>
-              <p>Kalau hanya ingin melihat satu ruangan tambahan di dalam rumah dan rekamannya tidak harus masuk DVR, satu kamera WiFi lebih sederhana. Bandingkan di artikel <Link href="/blog/cctv-wifi-vs-kabel/" className={linkStyle}>CCTV WiFi dan kabel</Link>.</p>
+              <p>Kalau hanya ingin melihat satu ruangan tambahan di dalam rumah dan rekamannya tidak harus masuk DVR, satu kamera WiFi lebih sederhana. Bandingkan di artikel <Link href="/blog/cctv-wifi-vs-kabel/" className={linkStyle}>CCTV WiFi dan kabel</Link>.</p> <WirelessNote />
             </div>
           </section>
 

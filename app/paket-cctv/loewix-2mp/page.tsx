@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import Link from "next/link";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -403,7 +404,7 @@ export default function Loewix2mpPage() {
                 kerja kecil dan terdapat colokan listrik di dekatnya, kamera WiFi mandiri dari
                 toko online sudah sangat mencukupi. Anda bisa memasangnya sendiri tanpa perlu
                 mengeluarkan biaya jasa instalasi dan tanpa perlu menarik kabel ke mesin DVR.
-              </p>
+              </p> <WirelessNote />
               <p>
                 Paket instalasi Loewix 2MP ini menjadi pilihan tepat ketika Anda membutuhkan pengawasan
                 permanen yang stabil, rekam fisik terpusat di hard disk DVR yang tidak membebani

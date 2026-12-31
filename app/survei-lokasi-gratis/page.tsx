@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import Link from "next/link";
 import { ContentFigure } from "@/components/ContentFigure";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -167,7 +168,7 @@ export default function SurveiLokasiGratis() {
 
           <section id="tidak-perlu-jasa">
             <h2 className={headingStyle}>Kapan Anda tidak perlu survei</h2>
-            <p className={copyStyle}>Kalau Anda hanya butuh satu kamera di dalam ruangan dan tidak perlu rekaman di DVR, tidak perlu memanggil kami. Kamera WiFi yang diatur sendiri sudah cukup.</p>
+            <p className={copyStyle}>Kalau Anda hanya butuh satu kamera di dalam ruangan dan tidak perlu rekaman di DVR, tidak perlu memanggil kami. Kamera WiFi yang diatur sendiri sudah cukup.</p> <WirelessNote />
           </section>
 
           <section aria-labelledby="faq-survei">

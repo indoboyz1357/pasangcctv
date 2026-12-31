@@ -102,6 +102,10 @@ Pemilik 2026-12-30: halaman boleh dikerjakan beberapa sekaligus, tanpa brief. Pa
 | - | /checklist-survei-cctv/ | checklist survei cctv | selesai, di-push 2026-12-31 |
 | - | /kebijakan-privasi/ | kebijakan privasi | selesai, di-push 2026-12-31 |
 | - | /blog/posisi-pemasangan-cctv-rumah/ | posisi pemasangan cctv rumah | selesai, di-push 2026-12-31 |
+| - | /paket-cctv-wifi/ | paket cctv wifi | selesai, di-push 2026-12-31 |
+| - | /cctv-4g-tanpa-wifi/ | cctv 4g | selesai, di-push 2026-12-31 |
+| - | /cctv-untuk-banyak-outlet/ | cctv untuk banyak outlet | selesai, di-push 2026-12-31 |
+| - | /cctv-tenaga-surya/ | cctv tenaga surya | selesai, di-push 2026-12-31 |
 | 49 | /jasa-service-cctv/ | jasa service cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 50 | /tambah-kamera-cctv/ | tambah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 51 | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |

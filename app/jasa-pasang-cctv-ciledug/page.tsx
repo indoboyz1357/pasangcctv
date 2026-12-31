@@ -1,3 +1,4 @@
+import { WirelessNote } from "@/components/WirelessNote";
 import Link from "next/link";
 import { ContentFigure } from "@/components/ContentFigure";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -204,7 +205,7 @@ export default function JasaPasangCCTVCiledug() {
           <section id="tidak-perlu-jasa">
             <h2 className={headingStyle}>Kapan Anda tidak perlu jasa kami</h2>
             <div className={copyStyle}>
-              <p>Kalau hanya butuh satu kamera di dalam ruangan dan tidak perlu rekaman di DVR, kamera WiFi yang dipasang sendiri sudah cukup, meskipun kantor kami dekat dari rumah Anda.</p>
+              <p>Kalau hanya butuh satu kamera di dalam ruangan dan tidak perlu rekaman di DVR, kamera WiFi yang dipasang sendiri sudah cukup, meskipun kantor kami dekat dari rumah Anda.</p> <WirelessNote />
             </div>
           </section>
 
