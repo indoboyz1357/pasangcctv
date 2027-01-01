@@ -23,7 +23,7 @@ export interface AreaCity {
     | "pasangRestoran" | "pasangPerumahan" | "pasangKos" | "pasangSekolah"
     | "pasangPabrik" | "pasangHotel" | "pasangToko" | "pasangProyek" | "pasangParkiran" | "pasangSalon"
     | "areaKabupatenTangerang" | "areaBsdSerpong" | "areaBintaro" | "areaPamulang" | "areaCiputat" | "pasangApartemen" | "pasangMasjid" | "upgradeCctv" | "settingHp" | "gantiHardDisk"
-    | "merekHikvision" | "merekHilook" | "merekLoewix" | "cctvColorvu" | "garansiCctv" | "caraPemesanan" | "faq" | "checklistSurvei" | "kebijakanPrivasi"
+    | "garansiCctv" | "caraPemesanan" | "faq" | "checklistSurvei" | "kebijakanPrivasi"
     | "paketCctvWifi" | "cctv4g" | "cctvBanyakOutlet" | "cctvTenagaSurya"
     | "ezvizC6n" | "ezvizH8c" | "jaifyM3" | "jaifyS23g" | "jaifyS24gs" | "loewixIp4mp" | "hikvisionIp2mp";
   // Hanya untuk halaman jenis tempat (content/place-pages.ts).

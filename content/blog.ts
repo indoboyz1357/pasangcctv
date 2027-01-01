@@ -4872,8 +4872,8 @@ export const ARTICLES: readonly BlogArticle[] = [
         ],
         links: [
           {
-            href: "/cctv-colorvu/",
-            label: "CCTV ColorVu",
+            href: "/paket-cctv/loewix-2mp/",
+            label: "paket CCTV Loewix 2MP ColorVu",
           },
         ],
       },

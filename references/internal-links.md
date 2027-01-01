@@ -305,10 +305,9 @@ Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan ba
 | /, /paket-cctv/, menu, semua bagian "tidak perlu jasa" | CCTV 4G | /cctv-4g-tanpa-wifi/ |
 | /, /paket-cctv/, artikel banyak cabang | CCTV untuk Banyak Outlet | /cctv-untuk-banyak-outlet/ |
 | /, proyek, Kabupaten Tangerang | CCTV Tenaga Surya | /cctv-tenaga-surya/ |
-| /paket-cctv/ | CCTV Hikvision | /cctv-hikvision/ |
-| /paket-cctv/ | CCTV HiLook | /cctv-hilook/ |
-| /paket-cctv/ | CCTV Loewix | /cctv-loewix/ |
-| CCTV Loewix, artikel CCTV malam hari | CCTV ColorVu | /cctv-colorvu/ |
+| artikel CCTV malam hari | paket CCTV Loewix 2MP ColorVu | /paket-cctv/loewix-2mp/ |
+| IP camera Loewix 4MP, EZVIZ H8C | CCTV malam hari | /blog/cctv-malam-hari/ |
+| /paket-cctv/, /faq/ | nama seri atau merek | halaman seri di /paket-cctv/ |
 | /paket-cctv/, footer | Garansi CCTV | /garansi-cctv/ |
 | /survei-lokasi-gratis/, footer | Cara Pesan CCTV | /cara-pemesanan/ |
 | /kontak/, footer | FAQ CCTV | /faq/ |

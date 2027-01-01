@@ -14,8 +14,8 @@ Halaman saat ini:
 - IP camera dengan NVR: `/paket-cctv/loewix-ip-4mp/`, `/paket-cctv/hikvision-ip-2mp/` (data di `IP_SERIES`, terpisah dari `SERIES` analog; isi di `content/ip-pages.ts`)
 - Testimoni beranda: `content/testimonials.ts`, hanya dari pelanggan asli. Kosong berarti tidak tampil
 - Kamera satuan tanpa DVR: `/paket-cctv-wifi/`, `/cctv-4g-tanpa-wifi/`, `/cctv-untuk-banyak-outlet/`, `/cctv-tenaga-surya/` (isi di `content/wireless-pages.ts`, harga di `WIRELESS_CAMERAS`). Setiap tipe punya halaman sendiri di bawah induknya, misalnya `/paket-cctv-wifi/ezviz-c6n/` dan `/cctv-4g-tanpa-wifi/jaify-m3/` (isi di `content/wireless-products.ts`, permintaan pemilik 2026-12-31). Halaman per merek belum dibuat
-- Merek dan fitur: `/cctv-hikvision/`, `/cctv-hilook/`, `/cctv-loewix/`, `/cctv-colorvu/`
-- Informasi: `/garansi-cctv/`, `/cara-pemesanan/`, `/faq/`, `/checklist-survei-cctv/`, `/kebijakan-privasi/` (isi halaman merek dan informasi di `content/info-pages.ts`)
+- Merek kamera kabel hanya punya halaman seri di bawah `/paket-cctv/` (keputusan pemilik 2027-01-02). Halaman `/cctv-<merek>/` dihapus dan dialihkan lewat `vercel.json`, jangan dibuat lagi
+- Informasi: `/garansi-cctv/`, `/cara-pemesanan/`, `/faq/`, `/checklist-survei-cctv/`, `/kebijakan-privasi/` (isi halaman informasi di `content/info-pages.ts`)
 - Area sekitar kantor: `/jasa-pasang-cctv-kabupaten-tangerang/`, `-bsd-serpong/`, `-bintaro/`, `-pamulang/`, `-ciputat/` (isi di `content/area-cities-tangerang-raya.ts`)
 - Survei lokasi gratis (`/survei-lokasi-gratis/`)
 - Layanan: `/jasa-service-cctv/`, `/tambah-kamera-cctv/`, `/pindah-lokasi-cctv/`

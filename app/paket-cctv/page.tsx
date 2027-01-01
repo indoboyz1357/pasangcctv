@@ -293,9 +293,9 @@ export default function PaketCCTV() {
                 .
               </p>
               <p>
-                Lebih mudah mulai dari merek? Baca kelebihan dan batasnya di
-                halaman <Link href="/cctv-loewix/" className="text-accent hover:underline">CCTV Loewix</Link>, <Link href="/cctv-hilook/" className="text-accent hover:underline">CCTV HiLook</Link>, dan{" "}
-                <Link href="/cctv-hikvision/" className="text-accent hover:underline">CCTV Hikvision</Link>. Masa tanggungannya dijelaskan
+                Lebih mudah mulai dari merek? Buka halaman serinya: <Link href="/paket-cctv/loewix-2mp/" className="text-accent hover:underline">Loewix 2MP</Link>,{" "}
+                <Link href="/paket-cctv/hilook-2mp/" className="text-accent hover:underline">HiLook 2MP</Link>, <Link href="/paket-cctv/hilook-5mp/" className="text-accent hover:underline">HiLook 5MP</Link>,{" "}
+                <Link href="/paket-cctv/hikvision-2mp/" className="text-accent hover:underline">Hikvision 2MP</Link>, dan <Link href="/paket-cctv/hikvision-5mp/" className="text-accent hover:underline">Hikvision 5MP</Link>. Masa tanggungannya dijelaskan
                 di <Link href="/garansi-cctv/" className="text-accent hover:underline">garansi CCTV</Link>.
               </p>
               <p>

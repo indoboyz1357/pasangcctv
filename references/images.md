@@ -471,10 +471,10 @@ Hanya gambar utama yang baru.
 
 | File lokal | Asal | Halaman |
 |---|---|---|
-| `ilustrasi-ragam-bentuk-kamera-hikvision.webp` | `hiview (5).webp` | /cctv-hikvision/ |
-| `ilustrasi-kamera-dan-dvr-hilook.webp` | `CCTV Depok_ Trusted Security Solutions.webp` | /cctv-hilook/ |
-| `ilustrasi-empat-kamera-dan-dvr-loewix.webp` | `Premium Loewix CCTV Security Package.webp` | /cctv-loewix/ |
-| `ilustrasi-gambar-malam-berwarna-dan-hitam-putih.webp` | `cctv colorvu vs ir (1).webp` | /cctv-colorvu/ |
+| `ilustrasi-ragam-bentuk-kamera-hikvision.webp` | `hiview (5).webp` | beranda (kartu paket) |
+| `ilustrasi-kamera-dan-dvr-hilook.webp` | `CCTV Depok_ Trusted Security Solutions.webp` | beranda (kartu paket) |
+| `ilustrasi-empat-kamera-dan-dvr-loewix.webp` | `Premium Loewix CCTV Security Package.webp` | beranda (kartu paket) |
+| `ilustrasi-gambar-malam-berwarna-dan-hitam-putih.webp` | `cctv colorvu vs ir (1).webp` | belum dipakai lagi (halaman dihapus 2027-01-02) |
 | `rak-berisi-kotak-kamera-dan-dvr-hikvision.webp` | `lokasi fisik toko cctv jakarta.webp` | /garansi-cctv/ |
 | `ilustrasi-petugas-survei-membawa-papan-catatan.webp` | `Teknisi_CCTVGO_Survei_Lokasi_Jabodetabek_983da8f0.webp` | /cara-pemesanan/ |
 | `ilustrasi-deretan-kamera-cctv-di-meja-pamer.webp` | `Whisk_7db216a3f22786e9ab04f310c87006b3dr.webp` | /faq/ |

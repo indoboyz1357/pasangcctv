@@ -117,7 +117,7 @@ export const LOEWIX_IP_4MP: AreaCity = {
       title: "Suara dan cahaya kameranya",
       blocks: [
         "Kamera ini merekam suara satu arah: Anda mendengar, tetapi tidak bisa menjawab. Beri tahu orang di sekitarnya bahwa suara ikut direkam, dan matikan di titik yang tidak memerlukannya.",
-        "Warna malam dibantu lampu putih. Jangan menghadapkannya ke jendela kamar tetangga. Pertimbangannya dijelaskan di [[/cctv-colorvu/|CCTV ColorVu]].",
+        "Warna malam dibantu lampu putih. Jangan menghadapkannya ke jendela kamar tetangga. Pertimbangannya dijelaskan di [[/blog/cctv-malam-hari/|CCTV malam hari]].",
       ],
     },
     {

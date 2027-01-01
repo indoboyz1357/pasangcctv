@@ -92,10 +92,10 @@ Pemilik 2026-12-30: halaman boleh dikerjakan beberapa sekaligus, tanpa brief. Pa
 | - | /upgrade-cctv-lama/ | upgrade cctv lama | selesai, di-push 2026-12-31 |
 | - | /jasa-setting-cctv-ke-hp/ | jasa setting cctv ke hp | selesai, di-push 2026-12-31 |
 | - | /ganti-hard-disk-cctv/ | ganti hard disk cctv | selesai, di-push 2026-12-31 |
-| - | /cctv-hikvision/ | cctv hikvision | selesai, di-push 2026-12-31 |
-| - | /cctv-hilook/ | cctv hilook | selesai, di-push 2026-12-31 |
-| - | /cctv-loewix/ | cctv loewix | selesai, di-push 2026-12-31 |
-| - | /cctv-colorvu/ | cctv colorvu | selesai, di-push 2026-12-31 |
+| - | /cctv-hikvision/ | cctv hikvision | dihapus 2027-01-02, dialihkan ke /paket-cctv/hikvision-2mp/ |
+| - | /cctv-hilook/ | cctv hilook | dihapus 2027-01-02, dialihkan ke /paket-cctv/hilook-2mp/ |
+| - | /cctv-loewix/ | cctv loewix | dihapus 2027-01-02, dialihkan ke /paket-cctv/loewix-2mp/ |
+| - | /cctv-colorvu/ | cctv colorvu | dihapus 2027-01-02, dialihkan ke /blog/cctv-malam-hari/ |
 | - | /garansi-cctv/ | garansi cctv | selesai, di-push 2026-12-31 |
 | - | /cara-pemesanan/ | cara pesan cctv | selesai, di-push 2026-12-31 |
 | - | /faq/ | faq cctv | selesai, di-push 2026-12-31 |

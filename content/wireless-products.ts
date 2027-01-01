@@ -244,7 +244,7 @@ export const EZVIZ_H8C: AreaCity = {
       title: "Tiga pilihan gambar malam",
       blocks: [
         "Pilihan pertama berwarna, dengan lampu sorot menyala terus. Pilihan kedua hitam putih memakai inframerah, tanpa cahaya yang terlihat. Pilihan ketiga otomatis: lampunya baru menyala saat ada orang.",
-        "Untuk rumah yang berdekatan, mulai dari pilihan ketiga. Lampu yang menyala semalaman bisa mengganggu kamar tetangga. Beda gambar berwarna dan inframerah dijelaskan di [[/cctv-colorvu/|CCTV ColorVu]].",
+        "Untuk rumah yang berdekatan, mulai dari pilihan ketiga. Lampu yang menyala semalaman bisa mengganggu kamar tetangga. Beda gambar berwarna dan inframerah dijelaskan di [[/blog/cctv-malam-hari/|CCTV malam hari]].",
       ],
     },
     {
