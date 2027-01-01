@@ -111,6 +111,8 @@ Pemilik 2026-12-30: halaman boleh dikerjakan beberapa sekaligus, tanpa brief. Pa
 | - | /cctv-4g-tanpa-wifi/jaify-m3/ | jaify m3 | selesai, di-push 2026-12-31 |
 | - | /cctv-4g-tanpa-wifi/jaify-s2-3g/ | jaify s2-3g | selesai, di-push 2026-12-31 |
 | - | /cctv-4g-tanpa-wifi/jaify-s2-4gs/ | jaify s2-4gs | selesai, di-push 2026-12-31 |
+| - | /paket-cctv/loewix-ip-4mp/ | ip camera loewix 4mp | selesai, di-push 2027-01-02 |
+| - | /paket-cctv/hikvision-ip-2mp/ | ip camera hikvision 2mp | selesai, di-push 2027-01-02 |
 | 49 | /jasa-service-cctv/ | jasa service cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 50 | /tambah-kamera-cctv/ | tambah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |
 | 51 | /pindah-lokasi-cctv/ | jasa pindah kamera cctv | selesai, di-push 2026-12-30 (commit 8b1df55) |

@@ -120,6 +120,8 @@ const pages = [
   { file: "cctv-4g-tanpa-wifi/jaify-m3/index.html", url: "https://pasangcctv.my.id/cctv-4g-tanpa-wifi/jaify-m3/", keyword: "jaify m3", minImages: 2 },
   { file: "cctv-4g-tanpa-wifi/jaify-s2-3g/index.html", url: "https://pasangcctv.my.id/cctv-4g-tanpa-wifi/jaify-s2-3g/", keyword: "jaify s2-3g", minImages: 2 },
   { file: "cctv-4g-tanpa-wifi/jaify-s2-4gs/index.html", url: "https://pasangcctv.my.id/cctv-4g-tanpa-wifi/jaify-s2-4gs/", keyword: "jaify s2-4gs", minImages: 2 },
+  { file: "paket-cctv/loewix-ip-4mp/index.html", url: "https://pasangcctv.my.id/paket-cctv/loewix-ip-4mp/", keyword: "ip camera loewix 4mp", minImages: 1 },
+  { file: "paket-cctv/hikvision-ip-2mp/index.html", url: "https://pasangcctv.my.id/paket-cctv/hikvision-ip-2mp/", keyword: "ip camera hikvision 2mp", minImages: 1 },
   { file: "jasa-service-cctv/index.html", url: "https://pasangcctv.my.id/jasa-service-cctv/", keyword: "jasa service cctv", minImages: 2 },
   { file: "tambah-kamera-cctv/index.html", url: "https://pasangcctv.my.id/tambah-kamera-cctv/", keyword: "tambah kamera cctv", minImages: 2 },
   { file: "pindah-lokasi-cctv/index.html", url: "https://pasangcctv.my.id/pindah-lokasi-cctv/", keyword: "jasa pindah kamera cctv", minImages: 2 },

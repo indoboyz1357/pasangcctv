@@ -6,7 +6,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { PackageSeriesCard } from "@/components/PackageSeriesCard";
 import { SITE } from "@/content/site";
-import { SERIES, PAYMENT_NOTES, EXTRA_CABLE } from "@/content/packages";
+import { SERIES, IP_SERIES, PAYMENT_NOTES, EXTRA_CABLE, LAN_CABLE } from "@/content/packages";
 import { PACKAGE_FAQ } from "@/content/faq";
 import { PAGES, buildMetadata } from "@/content/seo";
 import { ContentFigure } from "@/components/ContentFigure";
@@ -38,7 +38,7 @@ const jsonLd = {
     {
       "@type": "ItemList",
       name: "Paket CCTV per seri",
-      itemListElement: SERIES.map((series, index) => ({
+      itemListElement: [...SERIES, ...IP_SERIES].map((series, index) => ({
         "@type": "ListItem",
         position: index + 1,
         name: `Paket CCTV ${series.title}`,
@@ -97,7 +97,7 @@ export default function PaketCCTV() {
           </h1>
           <p className="mt-4 text-text-secondary max-w-2xl leading-relaxed">
             Tabel harga paket CCTV di bawah dibagi menurut merek dan resolusi.
-            Semua harga sudah termasuk kamera, DVR, hard disk, kabel,
+            Semua harga sudah termasuk kamera, perekam, hard disk, kabel,
             pemasangan, dan setting pemantauan ke HP. Paket Loewix juga sudah
             termasuk power supply dan konektor. Apa saja yang membuat total
             berubah dijelaskan di halaman{" "}
@@ -118,7 +118,7 @@ export default function PaketCCTV() {
             alt="Ilustrasi berbagai jenis kamera CCTV, seperti dome, bullet, dan PTZ, di atas latar biru gelap"
             width={960}
             height={524}
-            caption="Ilustrasi berbagai jenis kamera CCTV. Paket 2 sampai 16 kamera di halaman ini memakai kamera analog Loewix, HiLook, dan Hikvision."
+            caption="Ilustrasi berbagai jenis kamera CCTV. Halaman ini memuat paket analog dengan DVR dan IP camera dengan NVR."
             className="mt-8"
           />
         </div>
@@ -148,7 +148,8 @@ export default function PaketCCTV() {
                   className={isLoewix ? "md:col-span-2" : ""}
                 >
                   <PackageSeriesCard
-                    series={series}
+                    // Rincian perekam dan hard disk seri lain ada di halaman serinya, supaya halaman ini tidak terlalu panjang.
+                    series={isLoewix ? series : { ...series, hasSpecs: false }}
                     detailHref={`/paket-cctv/${series.id}/`}
                     description={
                       isLoewix
@@ -159,6 +160,17 @@ export default function PaketCCTV() {
                 </ScrollReveal>
               );
             })}
+          </div>
+
+          <h2 id="ip-camera" className="mt-14 text-2xl font-extrabold text-white mb-2 scroll-mt-20">Harga paket IP camera dengan NVR</h2>
+          <p className="text-text-secondary text-sm mb-8 max-w-3xl leading-relaxed">
+            Kamera tersambung dengan kabel LAN ke switch PoE, lalu ke NVR. Listriknya
+            lewat kabel yang sama, jadi tidak perlu stopkontak di dekat setiap kamera.
+          </p>
+          <div className="grid grid-cols-1 gap-6">
+            {IP_SERIES.map((series) => (
+              <PackageSeriesCard key={series.id} series={{ ...series, packages: series.packages.filter(({ cameras }) => [2, 4, 6, 8, 12, 16].includes(cameras)) }} detailHref={`/paket-cctv/${series.id}/`} />
+            ))}
           </div>
 
           <ScrollReveal className="mt-8">
@@ -200,6 +212,13 @@ export default function PaketCCTV() {
                     </span>
                   </li>
                 ))}
+                <li className="flex items-start gap-2">
+                  <IconCheck />
+                  <span>
+                    <span className="font-bold text-white">{LAN_CABLE.priceFormatted} per meter</span>{" "}
+                    untuk kabel LAN (IP camera dan kamera WiFi), sudah termasuk ongkos tarik
+                  </span>
+                </li>
               </ul>
             </div>
           </ScrollReveal>

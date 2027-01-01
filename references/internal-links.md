@@ -294,6 +294,8 @@ Artikel cara memilih jasa dan gambar buram ditautkan dari artikel terkait dan ba
 | artikel cctv-diretas | Kalau lupa password CCTV | /blog/lupa-password-cctv/ |
 | artikel deteksi-gerak-cctv | Mengatur CCTV saat mudik | /blog/cctv-saat-mudik/ |
 | artikel cara-melihat-cctv-dari-hp | Memantau CCTV banyak cabang | /blog/cctv-banyak-cabang/ |
+| /, /paket-cctv/, menu, halaman merek | IP Camera Loewix 4MP | /paket-cctv/loewix-ip-4mp/ |
+| /, /paket-cctv/, menu, halaman merek | IP Camera Hikvision 2MP | /paket-cctv/hikvision-ip-2mp/ |
 | tabel kamera satuan di semua halaman, halaman tipe lain | EZVIZ C6N | /paket-cctv-wifi/ezviz-c6n/ |
 | tabel kamera satuan di semua halaman, halaman tipe lain | EZVIZ H8C | /paket-cctv-wifi/ezviz-h8c/ |
 | tabel kamera satuan di semua halaman, halaman tipe lain | Jaify M3 | /cctv-4g-tanpa-wifi/jaify-m3/ |

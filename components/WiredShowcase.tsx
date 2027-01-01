@@ -11,7 +11,7 @@ export function WiredShowcase() {
         <ScrollReveal key={series.id} delay={i * 60}>
           <ProductCard
             id={`kartu-${series.id}-whatsapp-btn`}
-            badge="Paket kabel"
+            badge={series.recorder === "NVR" ? "IP camera + NVR" : "Analog + DVR"}
             title={series.title}
             text={WIRED_TEXT[series.id] ?? ""}
             image={PRODUCT_IMAGES[series.id]}
@@ -19,7 +19,7 @@ export function WiredShowcase() {
             note={`Garansi unit ${series.warranty}.`}
             buttonText={`Tanya paket ${series.name}`}
             message={`Halo, saya ingin tanya paket CCTV ${series.title}.`}
-            detail={{ href: `/paket-cctv/${series.id}/`, text: `Rincian paket CCTV ${series.title}` }}
+            detail={{ href: `/paket-cctv/${series.id}/`, text: `Rincian ${series.brand} ${series.resolution.split(" ColorVu")[0]}` }}
           />
         </ScrollReveal>
       ))}

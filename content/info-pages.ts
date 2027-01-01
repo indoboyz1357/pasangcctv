@@ -38,7 +38,7 @@ export const HIKVISION: AreaCity = {
           alt: "Ilustrasi deretan kamera Hikvision dengan berbagai bentuk kubah dan lensa",
           caption: "Ilustrasi ragam bentuk kamera. Tidak semuanya ada di paket kami, jadi cocokkan tipenya sebelum memesan.",
         },
-        "Keduanya memakai kamera analog HD, kabel coaxial, dan DVR Hikvision. Kamera IP Hikvision memakai jalur yang berbeda dan tidak termasuk dalam paket di situs ini.",
+        "Keduanya memakai kamera analog HD, kabel coaxial, dan DVR Hikvision. Untuk kamera IP dengan NVR, lihat [[/paket-cctv/hikvision-ip-2mp/|Hikvision IP 2MP]].",
       ],
     },
     {
@@ -327,7 +327,7 @@ export const LOEWIX: AreaCity = {
   },
   intro: [
     `CCTV Loewix adalah pilihan dengan harga paling rendah di daftar kami. Paket 2 kamera ${loewix(2)}, dan 4 kamera ${loewix(4)}, sudah termasuk pemasangan di Jabodetabek.`,
-    "Serinya satu, yaitu 2MP ColorVu dengan rekam suara 1 arah. Garansi unitnya 1 tahun, lebih pendek daripada HiLook dan Hikvision.",
+    "Halaman ini membahas seri 2MP ColorVu dengan rekam suara 1 arah. Ada juga [[/paket-cctv/loewix-ip-4mp/|Loewix IP 4MP]] dengan NVR. Garansi unitnya 1 tahun, lebih pendek daripada HiLook dan Hikvision.",
   ],
   sections: [
     {
@@ -399,7 +399,7 @@ export const LOEWIX: AreaCity = {
       id: "jujur",
       title: "Yang perlu Anda pertimbangkan",
       blocks: [
-        "Garansi unitnya 1 tahun, sedangkan HiLook dan Hikvision 2 tahun. Resolusinya hanya 2MP, jadi titik yang jaraknya lebih dari sekitar 10 meter lebih cocok memakai seri 5MP dari merek lain.",
+        "Garansi unitnya 1 tahun, sedangkan HiLook dan Hikvision 2 tahun. Resolusi seri analognya 2MP, jadi titik yang jaraknya lebih dari sekitar 10 meter lebih cocok memakai seri IP 4MP atau 5MP dari merek lain.",
         "Kalau kantor Anda mensyaratkan merek tertentu di dokumen pengadaan, periksa dulu apakah Loewix diterima.",
         {
           type: "figure",
@@ -459,7 +459,7 @@ export const LOEWIX: AreaCity = {
     },
     {
       question: "Apakah ada Loewix 5MP?",
-      answer: "Di daftar kami hanya ada seri 2MP. Untuk 5MP, pilihannya HiLook atau Hikvision.",
+      answer: "Tidak ada. Loewix tersedia dalam 2MP analog dan 4MP IP camera. Untuk 5MP, pilihannya HiLook atau Hikvision.",
     },
   ],
   closing: {
@@ -481,7 +481,7 @@ export const COLORVU: AreaCity = {
   },
   intro: [
     "CCTV ColorVu tetap menampilkan warna pada malam hari, sedangkan kamera inframerah berubah menjadi hitam putih. Caranya adalah lensa yang menangkap lebih banyak cahaya, sensor yang peka, dan lampu putih di badan kamera.",
-    `Di daftar kami, seri yang memakai ColorVu adalah Loewix 2MP. Paket 4 kameranya ${loewix(4)}, sudah terpasang.`,
+    `Di daftar kami, seri yang memakai ColorVu adalah Loewix 2MP dan [[/paket-cctv/loewix-ip-4mp/|Loewix IP 4MP]]. Paket 4 kamera seri 2MP ${loewix(4)}, sudah terpasang.`,
   ],
   sections: [
     {
@@ -612,7 +612,7 @@ export const COLORVU: AreaCity = {
     },
     {
       question: "Paket mana yang memakai ColorVu?",
-      answer: "Di daftar kami, seri Loewix 2MP.",
+      answer: "Di daftar kami, seri Loewix 2MP dan Loewix IP 4MP.",
     },
   ],
   closing: {

@@ -198,7 +198,7 @@ export default function PasangCCTVKantor() {
 
           <section id="tidak-perlu-jasa">
             <h2 className={headingStyle}>Kapan Anda tidak perlu jasa kami</h2>
-            <p className={copyStyle}>Kalau kantor Anda hanya satu ruangan, cukup dipantau satu kamera, dan tidak perlu rekaman di DVR, kamera WiFi yang diatur sendiri sudah memadai.</p> <WirelessNote />
+            <p className={copyStyle}>Kalau kantor Anda hanya satu ruangan, cukup dipantau satu kamera, dan tidak perlu rekaman di DVR, kamera WiFi yang diatur sendiri sudah memadai. Untuk kantor yang ingin kameranya masuk jaringan, lihat <Link href={PAGES.hikvisionIp2mp.path} className={linkStyle}>IP camera Hikvision 2MP</Link>.</p> <WirelessNote />
           </section>
 
           <section aria-labelledby="faq-kantor">

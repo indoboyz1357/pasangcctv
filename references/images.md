@@ -513,3 +513,5 @@ Dirender sendiri dengan Blender. Kameranya berdesain umum, bukan bentuk EZVIZ at
 | `ilustrasi-kamera-4g-di-meja-kasir-toko.webp` | Jaify M3 |
 | `ilustrasi-kamera-4g-luar-dengan-stopkontak.webp` | Jaify S2-3G |
 | `ilustrasi-kamera-4g-dengan-panel-surya-di-kebun.webp` | Jaify S2-4GS |
+| `ilustrasi-ip-camera-switch-poe-dan-nvr.webp` | Loewix IP 4MP (kartu dan halaman) |
+| `ilustrasi-kamera-kubah-ip-dan-switch-poe.webp` | Hikvision IP 2MP (kartu dan halaman) |

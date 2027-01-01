@@ -26,6 +26,8 @@ export interface Series {
   // Deskripsi singkat di bawah garansi. Hanya fakta dari stats.md.
   description?: string;
   hasSpecs: boolean;
+  // Judul kolom perekam. Kosong berarti DVR.
+  recorder?: "DVR" | "NVR";
   packages: SeriesPackage[];
 }
 
@@ -272,6 +274,68 @@ const HIKVISION_5MP: Series = {
   ),
 };
 
+// IP camera dengan NVR dan switch PoE (data pemilik, ditambahkan 2027-01-01). Lihat stats.md.
+// Dipisah dari SERIES karena halaman lain menjelaskan paket analog (DVR, coaxial).
+const LOEWIX_IP: Series = {
+  id: "loewix-ip-4mp",
+  brand: "Loewix",
+  name: "Loewix IP",
+  resolution: "IP 4MP",
+  title: "Loewix IP 4MP ColorVu + Audio",
+  warranty: WARRANTY.loewix,
+  description: "IP camera dengan NVR dan switch PoE. Gambar malam berwarna dan rekam suara 1 arah. Sudah termasuk kabel LAN, pemasangan, dan setting ke HP.",
+  hasSpecs: true,
+  recorder: "NVR",
+  packages: [
+    pkg(2, 4730000, { dvr: "8 channel", hdd: "1TB", cable: "40 meter" }),
+    pkg(3, 5795000, { dvr: "8 channel", hdd: "1TB", cable: "60 meter" }),
+    pkg(4, 6860000, { dvr: "8 channel", hdd: "1TB", cable: "80 meter" }),
+    pkg(5, 7925000, { dvr: "8 channel", hdd: "1TB", cable: "100 meter" }),
+    pkg(6, 9540000, { dvr: "8 channel", hdd: "2TB", cable: "120 meter" }),
+    pkg(7, 10605000, { dvr: "8 channel", hdd: "2TB", cable: "140 meter" }),
+    pkg(8, 11670000, { dvr: "8 channel", hdd: "2TB", cable: "160 meter" }),
+    pkg(9, 14035000, { dvr: "16 channel", hdd: "2TB", cable: "180 meter" }),
+    pkg(10, 15100000, { dvr: "16 channel", hdd: "2TB", cable: "200 meter" }),
+    pkg(11, 16165000, { dvr: "16 channel", hdd: "2TB", cable: "220 meter" }),
+    pkg(12, 18530000, { dvr: "16 channel", hdd: "4TB", cable: "240 meter" }),
+    pkg(13, 19595000, { dvr: "16 channel", hdd: "4TB", cable: "260 meter" }),
+    pkg(14, 20660000, { dvr: "16 channel", hdd: "4TB", cable: "280 meter" }),
+    pkg(15, 21725000, { dvr: "16 channel", hdd: "4TB", cable: "300 meter" }),
+    pkg(16, 22790000, { dvr: "16 channel", hdd: "4TB", cable: "320 meter" }),
+  ],
+};
+
+const HIKVISION_IP: Series = {
+  id: "hikvision-ip-2mp",
+  brand: "Hikvision",
+  name: "Hikvision IP",
+  resolution: "IP 2MP",
+  title: "Hikvision IP 2MP",
+  warranty: WARRANTY.hikvision,
+  description: "IP camera dengan NVR dan switch PoE dari Hikvision. Sudah termasuk kabel LAN, pemasangan, dan setting ke HP.",
+  hasSpecs: true,
+  recorder: "NVR",
+  packages: [
+    pkg(2, 5800000, { dvr: "4 channel", hdd: "1TB", cable: "40 meter" }),
+    pkg(3, 7100000, { dvr: "4 channel", hdd: "1TB", cable: "60 meter" }),
+    pkg(4, 8450000, { dvr: "4 channel", hdd: "1TB", cable: "80 meter" }),
+    pkg(5, 10700000, { dvr: "8 channel", hdd: "1TB", cable: "100 meter" }),
+    pkg(6, 12800000, { dvr: "8 channel", hdd: "2TB", cable: "120 meter" }),
+    pkg(7, 14100000, { dvr: "8 channel", hdd: "2TB", cable: "140 meter" }),
+    pkg(8, 15450000, { dvr: "8 channel", hdd: "2TB", cable: "160 meter" }),
+    pkg(9, 20450000, { dvr: "16 channel", hdd: "2TB", cable: "180 meter" }),
+    pkg(10, 21800000, { dvr: "16 channel", hdd: "2TB", cable: "200 meter" }),
+    pkg(11, 23100000, { dvr: "16 channel", hdd: "2TB", cable: "220 meter" }),
+    pkg(12, 25750000, { dvr: "16 channel", hdd: "4TB", cable: "240 meter" }),
+    pkg(13, 27050000, { dvr: "16 channel", hdd: "4TB", cable: "260 meter" }),
+    pkg(14, 28450000, { dvr: "16 channel", hdd: "4TB", cable: "280 meter" }),
+    pkg(15, 29750000, { dvr: "16 channel", hdd: "4TB", cable: "300 meter" }),
+    pkg(16, 31100000, { dvr: "16 channel", hdd: "4TB", cable: "320 meter" }),
+  ],
+};
+
+export const IP_SERIES: Series[] = [LOEWIX_IP, HIKVISION_IP];
+
 // Urutan tampil di halaman: Loewix lebih dulu, lalu 2MP, lalu 5MP.
 export const SERIES: Series[] = [
   LOEWIX,
@@ -286,15 +350,19 @@ export const OTHER_SERIES: Series[] = SERIES.filter((s) => s.id !== LOEWIX.id);
 
 // Kartu di beranda: semua seri, dengan jumlah kamera berikut.
 export const PREVIEW_CAMERAS = [2, 4, 6, 8, 16];
-export const PREVIEW_SERIES: Series[] = SERIES.map(
+export const PREVIEW_SERIES: Series[] = [...SERIES, ...IP_SERIES].map(
   (s) => ({
     ...s,
     packages: s.packages.filter((p) => PREVIEW_CAMERAS.includes(p.cameras)),
   })
 );
 
+export function getSeries(seriesId: string): Series | undefined {
+  return [...SERIES, ...IP_SERIES].find((s) => s.id === seriesId);
+}
+
 export function getPackage(seriesId: string, cameras: number): SeriesPackage {
-  const series = SERIES.find((s) => s.id === seriesId);
+  const series = getSeries(seriesId);
   const found = series?.packages.find((p) => p.cameras === cameras);
   if (!found) {
     throw new Error(`Paket tidak ditemukan: ${seriesId} ${cameras} kamera`);
@@ -383,5 +451,5 @@ export function wirelessMinPrice(group: WirelessCamera["group"]): string {
   return formatRupiah(Math.min(...WIRELESS_CAMERAS.filter((item) => item.group === group).map((item) => item.price)));
 }
 
-// Kabel LAN dari router ke kamera WiFi kalau sinyal tidak sampai. Sudah termasuk ongkos tarik (pemilik 2026-12-31).
+// Kabel LAN: dari router ke kamera WiFi kalau sinyal tidak sampai, dan kelebihan kabel paket IP camera. Sudah termasuk ongkos tarik (pemilik 2026-12-31).
 export const LAN_CABLE = { pricePerMeter: 9000, priceFormatted: formatRupiah(9000) } as const;

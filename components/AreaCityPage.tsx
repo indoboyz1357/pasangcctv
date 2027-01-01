@@ -4,11 +4,12 @@ import Link from "next/link";
 import { ContentFigure } from "@/components/ContentFigure";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { JsonLd } from "@/components/JsonLd";
+import { PackageSeriesCard } from "@/components/PackageSeriesCard";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { WirelessNote } from "@/components/WirelessNote";
 import { WirelessTable } from "@/components/WirelessTable";
 import type { AreaBlock, AreaCity } from "@/content/area-cities";
-import { SERIES, getPackage, getWireless } from "@/content/packages";
+import { SERIES, getPackage, getSeries, getWireless } from "@/content/packages";
 import { PAGES } from "@/content/seo";
 import { SITE } from "@/content/site";
 
@@ -65,6 +66,10 @@ function Block({ block, city }: { block: AreaBlock; city: string }) {
       return <PriceTable counts={block.counts} city={city} />;
     case "products":
       return <WirelessTable group={block.group} ids={block.ids} counts={block.counts} caption={`Harga kamera satuan terpasang, ${city}`} />;
+    case "series": {
+      const series = getSeries(block.id);
+      return series ? <PackageSeriesCard series={series} /> : null;
+    }
     case "figure":
       return <ContentFigure src={`/images/${block.file}`} alt={block.alt} width={block.width} height={block.height} caption={block.caption} />;
   }
@@ -82,6 +87,7 @@ export function AreaCityPage({ city }: { city: AreaCity }) {
     { name: city.name, path: page.path },
   ];
   const product = city.place?.productId ? getWireless(city.place.productId) : undefined;
+  const series = city.place?.seriesId ? getSeries(city.place.seriesId) : undefined;
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -96,6 +102,23 @@ export function AreaCityPage({ city }: { city: AreaCity }) {
             "@type": "Offer",
             url: pageUrl,
             price: product.price,
+            priceCurrency: "IDR",
+            seller: { "@id": `${SITE.url}/#localbusiness` },
+          },
+        }
+        : series
+        ? {
+          "@type": "Product",
+          "@id": `${pageUrl}#produk`,
+          name: `Paket CCTV ${series.title}`,
+          description: page.description,
+          brand: { "@type": "Brand", name: series.brand },
+          offers: {
+            "@type": "AggregateOffer",
+            url: pageUrl,
+            lowPrice: Math.min(...series.packages.map((item) => item.price)),
+            highPrice: Math.max(...series.packages.map((item) => item.price)),
+            offerCount: series.packages.length,
             priceCurrency: "IDR",
             seller: { "@id": `${SITE.url}/#localbusiness` },
           },

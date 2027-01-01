@@ -80,6 +80,8 @@ Satu keyword utama hanya untuk satu halaman. Volume pencarian belum dicek: isi k
 | Artikel Komponen CCTV | /blog/komponen-cctv/ | komponen cctv | perangkat cctv, alat cctv | Informasional | belum dicek |
 | Artikel CCTV saat mudik | /blog/cctv-saat-mudik/ | cctv saat mudik | cctv rumah kosong | Informasional | belum dicek |
 | Artikel CCTV banyak cabang | /blog/cctv-banyak-cabang/ | cctv banyak cabang | cctv multi cabang | Informasional | belum dicek |
+| IP Camera Loewix 4MP | /paket-cctv/loewix-ip-4mp/ | ip camera loewix 4mp | loewix ip cam, paket nvr loewix | Transaksional | belum dicek |
+| IP Camera Hikvision 2MP | /paket-cctv/hikvision-ip-2mp/ | ip camera hikvision 2mp | paket nvr hikvision, ip cam hikvision | Transaksional | belum dicek |
 | EZVIZ C6N | /paket-cctv-wifi/ezviz-c6n/ | ezviz c6n | harga ezviz c6n, jasa pasang ezviz | Transaksional | belum dicek |
 | EZVIZ H8C | /paket-cctv-wifi/ezviz-h8c/ | ezviz h8c | harga ezviz h8c, cctv outdoor ada sirene | Transaksional | belum dicek |
 | Jaify M3 | /cctv-4g-tanpa-wifi/jaify-m3/ | jaify m3 | jaify m3-3g, harga jaify m3 | Transaksional | belum dicek |

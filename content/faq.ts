@@ -4,7 +4,7 @@
 // Jangan menambah FAQ tanpa mengecek kebenarannya (lihat references/faq-bank.md dan claims.md).
 
 import { CONTACT } from "@/content/site";
-import { getPackage, EXTRA_CABLE, LABOR_ONLY_PER_CAMERA_FORMATTED, LAN_CABLE } from "@/content/packages";
+import { getPackage, EXTRA_CABLE, LABOR_ONLY_PER_CAMERA_FORMATTED } from "@/content/packages";
 
 export interface FaqItem {
   question: string;
@@ -23,7 +23,7 @@ export const HOME_FAQ: FaqItem[] = [
   {
     question: "Apakah harga sudah termasuk pemasangan?",
     answer:
-      "Ya. Paket kabel sudah termasuk kamera, DVR, hard disk, kabel, pemasangan, dan setting ke HP. Kamera WiFi dan 4G dijual per kamera, sudah termasuk kartu memori 64 GB, pemasangan, dan setting ke HP.",
+      "Ya. Paket kabel sudah termasuk kamera, perekam, hard disk, kabel, pemasangan, dan setting ke HP. Kamera WiFi dan 4G dijual per kamera, sudah termasuk kartu memori 64 GB, pemasangan, dan setting ke HP.",
   },
   {
     question: "Apakah survei lokasi gratis?",
@@ -35,11 +35,6 @@ export const HOME_FAQ: FaqItem[] = [
     answer: `Kirim pesan WhatsApp ke ${CONTACT.phone}. Sebutkan jenis tempat, perkiraan jumlah kamera, dan area Anda.`,
   },
   {
-    question: "Kamera apa yang digunakan?",
-    answer:
-      "Paket utama memakai kamera Loewix 2MP ColorVu. Gambarnya tetap berwarna di malam hari. Tersedia juga kamera HiLook dan Hikvision, masing-masing dalam resolusi 2MP dan 5MP. Untuk kamera satuan, kami memakai EZVIZ (WiFi) dan Jaify (4G).",
-  },
-  {
     question: "Area mana saja yang dilayani?",
     answer:
       "Kami melayani Jabodetabek: Jakarta, Bogor, Depok, Tangerang, dan Bekasi. Kantor kami buka 24 jam.",
@@ -48,15 +43,6 @@ export const HOME_FAQ: FaqItem[] = [
     question: "Berapa meter kabel yang termasuk paket Loewix?",
     answer:
       "Paket 2 kamera mendapat 40 meter, paket 4 kamera 80 meter, paket 8 kamera 160 meter, dan paket 16 kamera 320 meter. Daftar lengkap semua paket ada di halaman paket CCTV.",
-  },
-  {
-    question: "Berapa biaya kabel di luar paket?",
-    answer: `Kabel yang melebihi jatah paket dikenakan ${coaxial.priceFormatted} per meter untuk kabel coaxial RG59+P. Kabel LAN untuk kamera WiFi yang tidak terjangkau sinyal ${LAN_CABLE.priceFormatted} per meter, sudah termasuk ongkos tarik.`,
-  },
-  {
-    question: "Berapa lama garansi kamera CCTV?",
-    answer:
-      "Kamera Loewix, EZVIZ, dan Jaify bergaransi 1 tahun. Kamera HiLook dan Hikvision bergaransi 2 tahun.",
   },
   {
     question: "Apakah bisa memilih kamera indoor atau outdoor?",

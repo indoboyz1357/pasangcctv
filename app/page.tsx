@@ -1,4 +1,5 @@
 import { WirelessNote } from "@/components/WirelessNote";
+import { Testimonials } from "@/components/Testimonials";
 import { WiredShowcase } from "@/components/WiredShowcase";
 import { WirelessShowcase } from "@/components/WirelessShowcase";
 import { Fragment } from "react";
@@ -332,10 +333,10 @@ export default function Home() {
         <div className="container-max">
           <ScrollReveal>
             <div className="label-tag">CCTV kabel</div>
-            <h2 className="section-title">Paket CCTV kabel dengan DVR</h2>
+            <h2 className="section-title">Paket CCTV kabel, DVR dan NVR</h2>
             <p className="section-subtitle">
               Untuk beberapa titik yang terekam di satu tempat. Harga sudah termasuk kamera,
-              DVR, hard disk, kabel, pemasangan, dan setting ke HP.
+              perekam, hard disk, kabel, pemasangan, dan setting ke HP.
             </p>
           </ScrollReveal>
           <WiredShowcase />
@@ -462,6 +463,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Testimonials />
 
       {/* ── Cara kerja ── */}
       <section id="cara-kerja" className="section-padding bg-surface border-y border-border">

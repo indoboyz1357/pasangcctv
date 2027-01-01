@@ -1430,6 +1430,10 @@ export const ARTICLES: readonly BlogArticle[] = [
         ],
         links: [
           {
+            href: "/paket-cctv/loewix-ip-4mp/",
+            label: "Paket IP camera Loewix 4MP",
+          },
+          {
             href: "/upgrade-cctv-lama/",
             label: "Upgrade CCTV lama",
           },
@@ -1465,7 +1469,7 @@ export const ARTICLES: readonly BlogArticle[] = [
         id: "pilih",
         title: "Mana yang cocok untuk Anda",
         paragraphs: [
-          "Pilih analog kalau kameranya untuk rumah, ruko, atau toko, kalau coaxial sudah tertanam, atau kalau Anda ingin sistem yang mudah diperbaiki. Paket 2 sampai 16 kamera kami memakai kamera analog dan DVR.",
+          "Pilih analog kalau kameranya untuk rumah, ruko, atau toko, kalau coaxial sudah tertanam, atau kalau Anda ingin sistem yang mudah diperbaiki. Kami memasang keduanya, analog dengan DVR dan IP camera dengan NVR.",
           "Pertimbangkan IP kalau bangunannya besar, jaraknya jauh antargedung, atau Anda punya petugas jaringan sendiri. Untuk kebutuhan seperti itu, bicarakan dulu saat survei, karena penawarannya tidak bisa disamakan dengan paket.",
           "Kalau yang dibutuhkan hanya satu kamera di dalam ruangan, Anda tidak perlu memilih CCTV analog dan IP dengan perekam. Satu kamera WiFi sudah cukup, dan Anda tidak perlu jasa kami.",
         ],
@@ -4787,7 +4791,7 @@ export const ARTICLES: readonly BlogArticle[] = [
         id: "paket-kami",
         title: "Kabel yang dipakai di paket kami",
         paragraphs: [
-          "Paket kami yang memakai DVR berisi kamera analog, jadi kabelnya coaxial RG59+P. Paket sudah memuat jatah kabel. Kelebihannya dihitung per meter, dan tarifnya ada di halaman harga. Kamera WiFi dan 4G kami jual per kamera, tanpa DVR.",
+          "Paket kami yang memakai DVR berisi kamera analog, jadi kabelnya coaxial RG59+P. Paket IP camera memakai kabel LAN. Paket sudah memuat jatah kabel. Kelebihannya dihitung per meter, dan tarifnya ada di halaman harga. Kamera WiFi dan 4G kami jual per kamera, tanpa DVR.",
           "Saran kami: ukur jarak kabel dulu sebelum memilih paket. Ukur mengikuti jalurnya, dari kamera naik ke plafon, menyusuri ruangan, lalu turun ke DVR. Hasilnya hampir selalu lebih panjang daripada jarak lurus di denah.",
         ],
         links: [
@@ -4821,7 +4825,7 @@ export const ARTICLES: readonly BlogArticle[] = [
       },
       {
         question: "Kabel apa yang dipakai di paket PasangCCTV?",
-        answer: "Coaxial RG59+P, karena semua paket memakai kamera analog. Panjang di luar jatah paket dihitung per meter.",
+        answer: "Coaxial RG59+P untuk paket analog, dan kabel LAN Cat 6 untuk paket IP camera. Panjang di luar jatah paket dihitung per meter.",
       },
     ],
     sources: [

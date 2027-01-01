@@ -57,7 +57,7 @@ export function PackageSeriesCard({
               {series.hasSpecs && (
                 <>
                   <th scope="col" className="px-2 py-2 text-left text-text-secondary font-medium">
-                    DVR
+                    {series.recorder ?? "DVR"}
                   </th>
                   <th scope="col" className="px-2 py-2 text-left text-text-secondary font-medium">
                     Hard disk

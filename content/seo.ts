@@ -489,6 +489,22 @@ export const PAGES = {
     ogAlt: "PasangCCTV, Jaify S2-4GS",
     lastModified: "2026-12-31",
   },
+  loewixIp4mp: {
+    path: "/paket-cctv/loewix-ip-4mp/",
+    title: `IP Camera Loewix 4MP, Paket NVR Terpasang | ${SITE.name}`,
+    description: `IP camera Loewix 4MP mulai ${getPackage("loewix-ip-4mp", 2).priceFormatted} terpasang. Malam berwarna, rekam suara, lengkap dengan NVR, switch PoE, dan kabel LAN untuk 2 sampai 16 kamera.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, IP Camera Loewix 4MP",
+    lastModified: "2027-01-01",
+  },
+  hikvisionIp2mp: {
+    path: "/paket-cctv/hikvision-ip-2mp/",
+    title: `IP Camera Hikvision 2MP, Paket NVR PoE | ${SITE.name}`,
+    description: `IP camera Hikvision 2MP mulai ${getPackage("hikvision-ip-2mp", 2).priceFormatted} terpasang. Lengkap dengan NVR, switch PoE, dan kabel LAN untuk 2 sampai 16 kamera, garansi 2 tahun.`,
+    ogImage: "/og/home.png",
+    ogAlt: "PasangCCTV, IP Camera Hikvision 2MP",
+    lastModified: "2027-01-01",
+  },
   pasangKantor: {
     path: "/pasang-cctv-kantor/",
     title: `Pasang CCTV Kantor: Titik Kamera dan Harga | ${SITE.name}`,

@@ -10,7 +10,7 @@ const PACKAGE_LINKS = [
   {
     href: "/paket-cctv/",
     title: "Semua Paket CCTV",
-    desc: "Perbandingan 5 seri kamera & harga lengkap",
+    desc: "Harga semua seri kamera",
     highlight: false,
   },
   {
@@ -41,6 +41,18 @@ const PACKAGE_LINKS = [
     href: "/paket-cctv/hikvision-5mp/",
     title: "Hikvision 5MP Ultra HD",
     desc: "2–16 kamera, garansi 2 tahun",
+    highlight: false,
+  },
+  {
+    href: "/paket-cctv/loewix-ip-4mp/",
+    title: "IP Camera Loewix 4MP",
+    desc: "NVR dan PoE, malam berwarna",
+    highlight: false,
+  },
+  {
+    href: "/paket-cctv/hikvision-ip-2mp/",
+    title: "IP Camera Hikvision 2MP",
+    desc: "NVR dan PoE, garansi 2 tahun",
     highlight: false,
   },
   {

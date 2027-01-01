@@ -46,6 +46,51 @@ Semua: rumah tinggal, ruko, kantor, gudang.
 ## Brand
 Brand yang dijual: Loewix (seri utama, tabel lengkap di bawah), HiLook, dan Hikvision untuk paket kabel. EZVIZ (WiFi) dan Jaify (4G) untuk kamera satuan (pemilik 2026-12-31). Merek kamera satuan akan ditambah bertahap oleh pemilik. Brand lain belum dikonfirmasi, jangan ditulis (termasuk HiView dan Dahua).
 
+## Paket IP camera dengan NVR dan switch PoE (pemilik 2027-01-01)
+Termasuk kamera indoor/outdoor, NVR, hard disk, switch PoE, konektor RJ45, supporting device, kabel LAN Cat 6, pemasangan, dan setting ke HP.
+
+### Loewix IP 4MP ColorVu + 1 Way Audio
+Harga = total rincian + Rp100.000 (aturan pemilik 2026-12-20, `references/harga/loewix-ip-4mp.md`). Garansi unit 1 tahun. Switch PoE 8 port (2 sampai 8 kamera), 16 port gigabit (9 sampai 16).
+
+| Kamera | Harga | NVR | Hard disk | Kabel LAN |
+|---|---|---|---|---|
+| 2 | Rp4.730.000 | 8 ch | 1TB | 40 meter |
+| 3 | Rp5.795.000 | 8 ch | 1TB | 60 meter |
+| 4 | Rp6.860.000 | 8 ch | 1TB | 80 meter |
+| 5 | Rp7.925.000 | 8 ch | 1TB | 100 meter |
+| 6 | Rp9.540.000 | 8 ch | 2TB | 120 meter |
+| 7 | Rp10.605.000 | 8 ch | 2TB | 140 meter |
+| 8 | Rp11.670.000 | 8 ch | 2TB | 160 meter |
+| 9 | Rp14.035.000 | 16 ch | 2TB | 180 meter |
+| 10 | Rp15.100.000 | 16 ch | 2TB | 200 meter |
+| 11 | Rp16.165.000 | 16 ch | 2TB | 220 meter |
+| 12 | Rp18.530.000 | 16 ch | 4TB | 240 meter |
+| 13 | Rp19.595.000 | 16 ch | 4TB | 260 meter |
+| 14 | Rp20.660.000 | 16 ch | 4TB | 280 meter |
+| 15 | Rp21.725.000 | 16 ch | 4TB | 300 meter |
+| 16 | Rp22.790.000 | 16 ch | 4TB | 320 meter |
+
+### Hikvision IP 2MP
+Harga = harga paket di daftar pemilik + Rp100.000, karena daftar ini tidak memuat total rincian (`references/harga/hikvision-ip-2mp.md`). Garansi unit 2 tahun. Kamera DS-2CD1121G0-I (dome dalam) dan DS-2CD1021G0-I (bullet luar), NVR 7104NI-Q1/M, 7108NI-Q1/M, 7616NI-Q2, switch DS-3E0106P-E/M, DS-3E0310P-E/M, DS-3E0318P-E/M.
+
+| Kamera | Harga | NVR | Hard disk | Kabel LAN |
+|---|---|---|---|---|
+| 2 | Rp5.800.000 | 4 ch | 1TB | 40 meter |
+| 3 | Rp7.100.000 | 4 ch | 1TB | 60 meter |
+| 4 | Rp8.450.000 | 4 ch | 1TB | 80 meter |
+| 5 | Rp10.700.000 | 8 ch | 1TB | 100 meter |
+| 6 | Rp12.800.000 | 8 ch | 2TB | 120 meter |
+| 7 | Rp14.100.000 | 8 ch | 2TB | 140 meter |
+| 8 | Rp15.450.000 | 8 ch | 2TB | 160 meter |
+| 9 | Rp20.450.000 | 16 ch | 2TB | 180 meter |
+| 10 | Rp21.800.000 | 16 ch | 2TB | 200 meter |
+| 11 | Rp23.100.000 | 16 ch | 2TB | 220 meter |
+| 12 | Rp25.750.000 | 16 ch | 4TB | 240 meter |
+| 13 | Rp27.050.000 | 16 ch | 4TB | 260 meter |
+| 14 | Rp28.450.000 | 16 ch | 4TB | 280 meter |
+| 15 | Rp29.750.000 | 16 ch | 4TB | 300 meter |
+| 16 | Rp31.100.000 | 16 ch | 4TB | 320 meter |
+
 ## Kamera satuan tanpa DVR (pemilik 2026-12-31)
 Harga per kamera, sudah termasuk pemasangan, kartu memori 64 GB, kabel listrik 5 meter, steker, dan terminal. Jaify juga sudah termasuk kartu Telkomsel.
 
@@ -95,7 +140,7 @@ Semua paket: kamera 2MP ColorVu (gambar berwarna siang dan malam), rekam suara 1
 ## Kabel di luar paket (dikonfirmasi pemilik 2026-10-31)
 Semua paket di situs ini (Loewix, HiLook, Hikvision) adalah kamera analog. Kabel yang melebihi jatah paket dikenakan:
 - Coaxial RG59+P (kamera analog): Rp6.000 per meter. Ini satu-satunya tarif yang ditulis di situs.
-- Kabel LAN (kamera IP): Rp9.000 per meter. Belum relevan dan tidak ditulis di situs, karena belum ada paket IP camera. Tulis setelah pemilik menambah paket IP camera.
+- Kabel LAN (IP camera dan kamera WiFi): Rp9.000 per meter, sudah termasuk ongkos tarik. Dipakai untuk kelebihan jatah paket IP camera sejak 2027-01-01.
 
 ## Paket CCTV HiLook 2MP (Dikonfirmasi pemilik 2026-11-01, harga diperbarui 2026-12-20)
 Harga per 2026-12-20: total rincian daftar harga pemilik + Rp100.000 per paket (lihat `references/harga/hilook-2mp.md`). Termasuk unit kamera indoor/outdoor, DVR HiLook, hard disk, power supply, konektor BNC+DC, supporting device, kabel CCTV, jasa instalasi, dan setting ke HP. Garansi unit 2 tahun.
